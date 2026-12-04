@@ -1,0 +1,33 @@
+{
+  "status": "SYNTHETIC_SINGLE_VIEW_PLANNER_AND_SEMANTIC_CONTROLS_PASS",
+  "job_id": "20261204T143439Z-8e7cba92",
+  "project_task": "GRAVIQ-ARTIQ-GENESYS-SINGLE-VIEW-001",
+  "backend": "S10 via HP queue; no fallback",
+  "control_groups": 152,
+  "raw_word_mutation_variants_derived_from_test_loops": 21532,
+  "artifact_root": "/srv/codex-hil-nvme/gic-single-view-s10-20261204-v1",
+  "accounting": {
+    "started": "2026-12-04T14:34:44.875871+00:00",
+    "ended": "2026-12-04T14:35:57.859933+00:00",
+    "elapsed_seconds": 72.98406007140875,
+    "cpu_seconds": 72.977352,
+    "cpu_hours": 0.020271486666666665,
+    "cgroup_memory_peak_bytes": 17465344,
+    "exit_code": 0
+  },
+  "hardware_accessed": false,
+  "runtime_admitted": false,
+  "physical_complete": false,
+  "input_sha256": {
+    "gic_single_view_model.py": "b83370f140ffafe3db6d2de84caf3bac06cfd6a1ee9b6f6672f2675237d16c75",
+    "test_gic_single_view_model.py": "78c704146fa55ddc46495cb34a75e32630572fe5a14e355b4de21cf605166907",
+    "validate-gic-manifest-v2.py": "a26cb4bbba6fab54b6136b23e2f2dbc8f659a3457e061ff25a4c2c39551c6f39",
+    "validate-gic-snapshot.py": "006e90da858caa24c173ac0ea368853eeaa308e5831265bcf0d85bf2578b00d5"
+  },
+  "documentation_sha256": "7b55dfda360639b22d9f42c4a3973409522ba388a19bfb025f94a687828c0552",
+  "limitations": [
+    "Synthetic-only descriptions/comparison; no callback executor or MMIO/backend",
+    "No real CPU0 context/image/security/time authentication",
+    "References/reasons ignored for payload equality, preserved in source evidence"
+  ]
+}
