@@ -1,0 +1,47 @@
+{
+  "status": "NATIVE_RAM_FRAME_DECODER_PASS",
+  "job_id": "20261204T160139Z-e8d31e4b",
+  "project_task": "GRAVIQ-ARTIQ-GENESYS-GIC-FRAME-VIEW-RAM-001",
+  "collected_utc": "2026-12-04T16:03:12.465923+00:00",
+  "accounting": {
+    "job_id": "20261204T160139Z-e8d31e4b",
+    "project_task": "GRAVIQ-ARTIQ-GENESYS-GIC-FRAME-VIEW-RAM-001",
+    "started": "2026-12-04T16:01:45.318729+00:00",
+    "ended": "2026-12-04T16:01:46.355391+00:00",
+    "elapsed_seconds": 1.0366599522531033,
+    "exit_code": 0,
+    "error": null,
+    "cpu_seconds": 1.0347659999999999,
+    "cpu_hours": 0.00028743499999999995,
+    "largest_process_peak_rss_kib": 36400,
+    "cgroup_memory_peak_bytes": 30982144,
+    "gpu_hours": null,
+    "gpu_reason": "No compute GPU detected",
+    "inputs": {
+      "gic_frame_view_ram.c": "5603a7f61fe8e86872ce2ee3798b6e2bc40c3ccac869aecca16c4806435980a7",
+      "gic_frame_view_ram.h": "d0ce4432b3c66cf183fa3efc77f6b377dec0e3d2eeca22c1c974b332722f4a68",
+      "test_gic_frame_view_ram.c": "04d63f92671b3845085843455e3dc47208af3a0f6ea9e1b0ceb7be8612fdde6b",
+      "s10-gic-frame-view-ram.py": "bb65266c0a147368b0d5b88dc70b7718272813ad585e4314bdd14b2be43590d5",
+      "vector-frame-fixture.json": "b7f1d6301e7506eb7389e9db0a1b333aceba5539a14eb0fb61fb3d572abc74e6"
+    }
+  },
+  "native_controls": 2278,
+  "input_hashes_verified": true,
+  "disabled_zero_text_identical": true,
+  "module_has_no_bss_or_undefined_symbols": true,
+  "raw_alignment_cases": 16,
+  "real_guard_page_boundary_test": true,
+  "artifact_root": "/srv/codex-hil-nvme/gic-frame-view-ram-s10-20261204-v1",
+  "hardware_accessed": false,
+  "runtime_admitted": false,
+  "physical_complete": false,
+  "handler_installed": false,
+  "limits": [
+    "Native synthetic RAM bytes only; no A53 code/stack/capture/exception execution",
+    "Decoder supplies slots/known flags only, no continuation classifier or frame/banked write",
+    "Failure leaves output unchanged; callers must check current return status, not cached data",
+    "Native decoder only; no C continuation predicate/proposal port yet",
+    "No fabricated missing register slots; caller must use availability flags and current status"
+  ],
+  "next_safe_offline": "Qualify the isolated separately compiled decoder for A53 with a freestanding RAM-only harness via S10: inspect ABI/layout/static frame parts, symbols/instructions and default-off behavior; run only synthetic RAM decode cases under QEMU. No real stack/banked capture, load specimen execution, handler install or MMIO."
+}

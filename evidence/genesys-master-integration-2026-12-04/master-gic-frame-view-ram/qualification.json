@@ -1,0 +1,176 @@
+{
+  "status": "NATIVE_RAM_FRAME_DECODER_PASS",
+  "controls": 2278,
+  "logs": {
+    "enabled": "PASS 2278 native RAM decode controls\n",
+    "default": "PASS disabled no access\n",
+    "zero": "PASS disabled no access\n"
+  },
+  "disabled_zero_text_identical": true,
+  "module_has_no_bss_or_undefined_symbols": true,
+  "commands": [
+    [
+      "gcc",
+      "-std=c11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fno-builtin",
+      "-fsanitize=address,undefined",
+      "-fno-omit-frame-pointer",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T160139Z-e8d31e4b/artifacts",
+      "-DGFV_ENABLE_RAM_ONLY=1",
+      "gic_frame_view_ram.c",
+      "test_gic_frame_view_ram.c",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T160139Z-e8d31e4b/artifacts/enabled"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T160139Z-e8d31e4b/artifacts/enabled"
+    ],
+    [
+      "gcc",
+      "-std=c11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fno-builtin",
+      "-DGFV_ENABLE_RAM_ONLY=1",
+      "-c",
+      "gic_frame_view_ram.c",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T160139Z-e8d31e4b/artifacts/enabled.o"
+    ],
+    [
+      "nm",
+      "-u",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T160139Z-e8d31e4b/artifacts/enabled.o"
+    ],
+    [
+      "nm",
+      "-S",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T160139Z-e8d31e4b/artifacts/enabled.o"
+    ],
+    [
+      "objcopy",
+      "-O",
+      "binary",
+      "--only-section=.text",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T160139Z-e8d31e4b/artifacts/enabled.o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T160139Z-e8d31e4b/artifacts/enabled.text"
+    ],
+    [
+      "gcc",
+      "-std=c11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fno-builtin",
+      "-fsanitize=address,undefined",
+      "-fno-omit-frame-pointer",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T160139Z-e8d31e4b/artifacts",
+      "gic_frame_view_ram.c",
+      "test_gic_frame_view_ram.c",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T160139Z-e8d31e4b/artifacts/default"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T160139Z-e8d31e4b/artifacts/default"
+    ],
+    [
+      "gcc",
+      "-std=c11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fno-builtin",
+      "-c",
+      "gic_frame_view_ram.c",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T160139Z-e8d31e4b/artifacts/default.o"
+    ],
+    [
+      "nm",
+      "-u",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T160139Z-e8d31e4b/artifacts/default.o"
+    ],
+    [
+      "nm",
+      "-S",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T160139Z-e8d31e4b/artifacts/default.o"
+    ],
+    [
+      "objcopy",
+      "-O",
+      "binary",
+      "--only-section=.text",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T160139Z-e8d31e4b/artifacts/default.o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T160139Z-e8d31e4b/artifacts/default.text"
+    ],
+    [
+      "gcc",
+      "-std=c11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fno-builtin",
+      "-fsanitize=address,undefined",
+      "-fno-omit-frame-pointer",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T160139Z-e8d31e4b/artifacts",
+      "-DGFV_ENABLE_RAM_ONLY=0",
+      "gic_frame_view_ram.c",
+      "test_gic_frame_view_ram.c",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T160139Z-e8d31e4b/artifacts/zero"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T160139Z-e8d31e4b/artifacts/zero"
+    ],
+    [
+      "gcc",
+      "-std=c11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fno-builtin",
+      "-DGFV_ENABLE_RAM_ONLY=0",
+      "-c",
+      "gic_frame_view_ram.c",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T160139Z-e8d31e4b/artifacts/zero.o"
+    ],
+    [
+      "nm",
+      "-u",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T160139Z-e8d31e4b/artifacts/zero.o"
+    ],
+    [
+      "nm",
+      "-S",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T160139Z-e8d31e4b/artifacts/zero.o"
+    ],
+    [
+      "objcopy",
+      "-O",
+      "binary",
+      "--only-section=.text",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T160139Z-e8d31e4b/artifacts/zero.o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T160139Z-e8d31e4b/artifacts/zero.text"
+    ]
+  ],
+  "hardware_accessed": false,
+  "runtime_admitted": false,
+  "physical_complete": false,
+  "handler_installed": false,
+  "limits": [
+    "Native synthetic RAM bytes only; no A53 code/stack/capture/exception execution",
+    "Decoder supplies slots/known flags only, no continuation classifier or frame/banked write",
+    "Failure leaves output unchanged; callers must check current return status, not cached data"
+  ]
+}
