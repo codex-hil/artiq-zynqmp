@@ -1,0 +1,36 @@
+# Default-off serialized RAM publication adapter — preparation
+
+S10 job `20261204T211714Z-7d5dbe8a` QUEUED behind an existing task.
+Nine explicit input hashes verified. No compiled-test/PASS or A53 claim.
+
+`gpr_begin`, `gpr_finish`, `gpr_fail`, `gpr_take` operate only on caller-owned
+stable accessible aligned RAM. Enable `GPR_ENABLE_RAM_ONLY=1` explicitly;
+default/zero return DISABLED without touching objects. Caller preinitializes an
+EMPTY slot before exposure; there is no initialization/rearm API. The numeric
+owner is a logical declaration, not authentication or an interrupt-safe lock.
+The implementation uses ordinary writes; concurrency is explicitly unsupported.
+
+Preflight checks buffer sizes/alignment/extents/aliasing before state access or
+mutation. A buffer error preserves WRITING rather than consuming it a second
+time. A valid begin already consumes the slot. Correct-owner finish delegates
+to the qualified constructor: refusal (including disabled constructor) enters
+FAILED; success enters READY. A disabled/refused diagnostic read leaves READY
+and old output intact; only successful current take reaches TAKEN. No operation
+returns TAKEN/FAILED to EMPTY. Nested/repeated begin refuses without modifying
+the outer slot. Invalid state refuses without mutation. No retained borrowed
+pointer, actual hook, cache operation, handler or retrieval backend is supplied.
+
+Prepared native ASan/UBSan tests generate 2401 histories (seven initial states,
+seven operations, depth3) against the independently qualified immutable model:
+7203 transition checks plus seven direct buffer/alias/malformed tests =7210.
+Model `short` represents constructor refusal; the C vector uses unsupported
+source0 with valid buffer sizes so it reaches that semantic failure. A genuinely
+short C buffer is separately checked as untouched preflight refusal. Constructor
+and consumer disabled modes, default/zero and forced assertion are separate.
+No unknown/rearm public function exists, so model unknown/rearm operations are
+omitted from C histories; terminal begin refusal still checks no rearming.
+
+Next collect the existing job, diagnose any failure, then add any missing
+boundary controls and perform separate A53 ABI/instruction qualification.
+This adapter does not validate live capture, multicore/nested exceptions,
+physical readout after a nonreturning handler or recovery safety.
