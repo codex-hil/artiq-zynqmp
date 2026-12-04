@@ -57,7 +57,7 @@
     "/srv/codex-hil-data/artiq-zynqmp/work/kasli-master/artiq/gateware/targets/kasli.py": "4abb4c8c27c8192fa8f919988486ea9bace401401e6726374e63e5766bc3b1b7",
     "/srv/codex-hil-data/artiq-zynqmp/work/kasli-master/artiq/gateware/drtio/core.py": "12ed3fee864879c4dba4e1302f8f8ebf0d116376bc87e3ff099780104f0deb1d"
   },
-  "next_safe_offline": "Separate a RAM-only foreground adapter from the sentinel harness; preserve default-off behavior/single-use ownership and qualify API. No live backend, retained firmware edit or deployment.",
+  "next_safe_offline": "Isolated A53 compile/QEMU of separate RAM-only adapter with callbacks, default-off BSS/callback absence and actual wrapper/cursor/helper frames; preserve copy equivalence, no retained source edit/backend/deployment.",
   "hardware_accessed": false,
   "isolated_master_backend": {
     "status": "THREE_SIMULATION_TESTS_PASS",
@@ -2347,5 +2347,150 @@
       }
     ],
     "evidence": "evidence/genesys-master-integration-2026-12-04/master-gic-foreground-ram/report.json"
+  },
+  "master_gic_foreground_adapter_20261204": {
+    "mutants_refused": [
+      "repeat-arm",
+      "withdrawal-status",
+      "early-publication"
+    ],
+    "status": "NATIVE_PRIVATE_RAM_ADAPTER_20_FRESH_PROCESS_CASES_PASS",
+    "runs": [
+      {
+        "mode": "disabled",
+        "case": 0,
+        "result": "PASS adapter_case=0 calls=0"
+      },
+      {
+        "mode": "disabled",
+        "case": 1,
+        "result": "PASS adapter_case=1 calls=0"
+      },
+      {
+        "mode": "disabled",
+        "case": 2,
+        "result": "PASS adapter_case=2 calls=0"
+      },
+      {
+        "mode": "disabled",
+        "case": 3,
+        "result": "PASS adapter_case=3 calls=0"
+      },
+      {
+        "mode": "disabled",
+        "case": 4,
+        "result": "PASS adapter_case=4 calls=0"
+      },
+      {
+        "mode": "disabled",
+        "case": 5,
+        "result": "PASS adapter_case=5 calls=0"
+      },
+      {
+        "mode": "disabled",
+        "case": 6,
+        "result": "PASS adapter_case=6 calls=0"
+      },
+      {
+        "mode": "disabled",
+        "case": 7,
+        "result": "PASS adapter_case=7 calls=0"
+      },
+      {
+        "mode": "disabled",
+        "case": 8,
+        "result": "PASS adapter_case=8 calls=0"
+      },
+      {
+        "mode": "disabled",
+        "case": 9,
+        "result": "PASS adapter_case=9 calls=0"
+      },
+      {
+        "mode": "enabled",
+        "case": 0,
+        "result": "PASS adapter_case=0 calls=56"
+      },
+      {
+        "mode": "enabled",
+        "case": 1,
+        "result": "PASS adapter_case=1 calls=296"
+      },
+      {
+        "mode": "enabled",
+        "case": 2,
+        "result": "PASS adapter_case=2 calls=1292"
+      },
+      {
+        "mode": "enabled",
+        "case": 3,
+        "result": "PASS adapter_case=3 calls=2"
+      },
+      {
+        "mode": "enabled",
+        "case": 4,
+        "result": "PASS adapter_case=4 calls=1"
+      },
+      {
+        "mode": "enabled",
+        "case": 5,
+        "result": "PASS adapter_case=5 calls=296"
+      },
+      {
+        "mode": "enabled",
+        "case": 6,
+        "result": "PASS adapter_case=6 calls=296"
+      },
+      {
+        "mode": "enabled",
+        "case": 7,
+        "result": "PASS adapter_case=7 calls=0"
+      },
+      {
+        "mode": "enabled",
+        "case": 8,
+        "result": "PASS adapter_case=8 calls=0"
+      },
+      {
+        "mode": "enabled",
+        "case": 9,
+        "result": "PASS adapter_case=9 calls=1"
+      }
+    ],
+    "hardware_accessed": false,
+    "runtime_admitted": false,
+    "default_off_bss_and_undefined_symbols": 0,
+    "bindings": [
+      {
+        "path": "/srv/codex-hil-nvme/artiq-zynqmp/work/artiq-new-wip/diagnostics/drtio/aux_protocol/gic_observer_mock.h",
+        "sha256": "8f26a7ef3191e9562c816118b2b98f0294a18fa65b02af03b80d01d3b6d4cbf4"
+      },
+      {
+        "path": "/srv/codex-hil-nvme/artiq-zynqmp/work/artiq-new-wip/diagnostics/drtio/aux_protocol/gic_observer_cursor_mock.h",
+        "sha256": "36faf96863bfa08561e7837a70badb7088f6aa396fd0d82d5f0ac389dd1f472f"
+      },
+      {
+        "path": "/srv/codex-hil-nvme/artiq-zynqmp/work/artiq-new-wip/diagnostics/drtio/aux_protocol/gic_foreground_ram_adapter.h",
+        "sha256": "f62c82b86fc2d084dfd4cbb12ffc9ce143ec19d99e21158be7c939d2491340ac"
+      },
+      {
+        "path": "/srv/codex-hil-nvme/artiq-zynqmp/work/artiq-new-wip/diagnostics/drtio/aux_protocol/gic_foreground_ram_adapter.c",
+        "sha256": "8ec2f2a395cb3ef4bce4a32b6652b4c2f3d886e36f82343070d388477cbc759e"
+      },
+      {
+        "path": "/srv/codex-hil-nvme/artiq-zynqmp/work/artiq-new-wip/diagnostics/drtio/aux_protocol/test_gic_foreground_ram_adapter.c",
+        "sha256": "7b8383f21d38b969db5a7e6bfdb9ed1457e0ca84c860109798f5d3a1d5307be0"
+      }
+    ],
+    "limits": [
+      "Native ASan/UBSan RAM callbacks only, not A53 codegen or physical timing",
+      "Fresh process per independent test; product module has no reset/rearm API",
+      "Private owner plus recursion refusal is not an IRQ/thread lock",
+      "Returned pointer requires fresh peek before use; no revocation of copied data",
+      "No retained source change, loop hook binding, live backend or deployment"
+    ],
+    "artifact_root": "/srv/codex-hil-nvme/gic-foreground-adapter-20261204-v2",
+    "runner_sha256": "a9381bb42cf6751c067681c45447a90872aaf62f04ae3d9c9d574d5192e6e01a",
+    "evidence": "evidence/genesys-master-integration-2026-12-04/master-gic-foreground-adapter/report.json"
   }
 }
