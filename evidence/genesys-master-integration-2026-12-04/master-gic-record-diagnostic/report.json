@@ -1,5 +1,5 @@
 {
-  "status": "NATIVE_BASE_PASS3595_EDGE_JOB_QUEUED_A53_NOT_RUN",
+  "status": "NATIVE_BASE3595_EDGES648_PASS_A53_QUEUED",
   "project_task": "GRAVIQ-ARTIQ-GENESYS-GIC-RECORD-DIAGNOSTIC-001",
   "hp_task": "/home/codex-hil/graviq-plock/tasks/gic-record-diagnostic-20261204-v1/task.json",
   "source_sha256": {
@@ -17,9 +17,9 @@
   "a53_tested": false,
   "hardware_access": false,
   "recovery_admitted": false,
-  "next": "Collect existing edge job, inspect native outcome; then A53 ABI/instruction qualification.",
+  "next": "Collect existing A53 job20261204T202021Z-4ea10712; inspect real result and any failure before retry.",
   "followup_edges": {
-    "status": "SUBMITTED_QUEUED_NOT_EXECUTED",
+    "status": "NATIVE_SANITIZERS_PASS648",
     "files": {
       "test_gic_record_diagnostic_edges.c": "67a4943830d0ca1f2ada63b39454848ea58cd60bc33dafa8d72acc9b52107ecd",
       "s10-gic-record-diagnostic-edges.py": "5982ba5553b510dabe191d7a966031572421042938f78b9c9d575cabd6520f41"
@@ -30,5 +30,7 @@
     "job_id": "20261204T195858Z-de963e8c"
   },
   "queue_observation": "Edge job20261204T195858Z-de963e8c queued behind existing jobs; no preemption or duplicate.",
-  "native_report": "native/report.json"
+  "native_report": "native/report.json",
+  "edge_report": "edges/report.json",
+  "a53_job": "20261204T202021Z-4ea10712"
 }

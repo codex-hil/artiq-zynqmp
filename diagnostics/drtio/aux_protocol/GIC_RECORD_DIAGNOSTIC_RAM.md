@@ -1,3 +1,13 @@
+2026-12-04 edge qualification update: S10 job
+`20261204T195858Z-de963e8c` PASS648 under ASan/UBSan, default/zero and
+forced assertion controls passed. Original six inputs verified against commit
+`a0ad553`; four binaries and mode outputs verified. Workload exit0,
+wall2.885653s, CPU0.0004665636h, process peakRSS34160KiB,
+cgroup peak29319168B. Immutable original test inputs are distinct from the
+later conditional A53 source revision. Controller verified dependency evidence
+and submitted exactly one A53 job `20261204T202021Z-4ea10712` (QUEUED).
+Nine A53 input hashes verified. No A53 or hardware PASS yet.
+
 2026-12-04 qualification update: native base job
 `20261204T175107Z-f16d258d` PASS3595 controls under ASan/UBSan, default/zero
 PASS, forced assertion abort correctly detected. Six source and four binary
