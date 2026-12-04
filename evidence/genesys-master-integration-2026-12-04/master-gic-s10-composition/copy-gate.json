@@ -1,0 +1,53 @@
+{
+  "status": "COPY_ONLY_DEFAULT_OFF_TEXT_RELOCATION_BSS_IDENTITY_PASS",
+  "default_off_text_identical": true,
+  "default_off_canonical_relocations_identical": true,
+  "bss_bytes": 104,
+  "enabled_last_calls": [
+    [
+      996,
+      "xemacif_input"
+    ],
+    [
+      1000,
+      "transfer_data"
+    ],
+    [
+      1004,
+      "genesys_kernel_poll"
+    ],
+    [
+      1008,
+      "goc_copy_only_foreground_noop"
+    ]
+  ],
+  "enabled_new_undefined_symbol": "goc_copy_only_foreground_noop",
+  "frames_bytes": {
+    "default-off": {
+      "print_ip": 32,
+      "print_ip_settings": 48,
+      "main": 80
+    },
+    "enabled-unbound": {
+      "print_ip": 32,
+      "print_ip_settings": 48,
+      "main": 80
+    }
+  },
+  "instruction_corruption_refused": true,
+  "bindings": {
+    "retained-main.o": "69af2bbe9bde910950b4d686f1905a5ed4ff89a1870647e85586fd1901ddc18b",
+    "default-off.o": "f486e85addab1c8dc8cce6df2981a7ef5bf1efde30493190f7b09db907e6af5b",
+    "enabled-unbound.o": "0fa84efad1391a4553677544991ee281665df112df65b51f387a9f3e66ec6909",
+    "main.c": "c6f30dd648cc2b88e15640d39d87e79cd5c2206ab7b1b941880e28ece97e9aeb"
+  },
+  "hardware_accessed": false,
+  "retained_modified": false,
+  "runtime_admitted": false,
+  "limits": [
+    "Source-copy object only; no hook definition, cursor/backend storage or runnable image",
+    "No source/path normalization: text, readonly data, raw relocations and target meanings match",
+    "Enabled call order does not prove scheduler fairness, IRQ safety or physical management latency",
+    "Retained/current runtime identity remains unproven; no deployment"
+  ]
+}
