@@ -57,7 +57,7 @@
     "/srv/codex-hil-data/artiq-zynqmp/work/kasli-master/artiq/gateware/targets/kasli.py": "4abb4c8c27c8192fa8f919988486ea9bace401401e6726374e63e5766bc3b1b7",
     "/srv/codex-hil-data/artiq-zynqmp/work/kasli-master/artiq/gateware/drtio/core.py": "12ed3fee864879c4dba4e1302f8f8ebf0d116376bc87e3ff099780104f0deb1d"
   },
-  "next_safe_offline": "Isolated A53 QEMU behavior of disabled/enabled GIC mock observer with explicit RAM callbacks and bounded memset helper; no live backend or deployment. Include helper/callback frames before any aggregate stack claim.",
+  "next_safe_offline": "Review primary GIC400/AMD documentation for exact register read side effects, security-view/banked CPU access and context-observation limitations. Mock execution qualification is complete at its scope; do not bind live backend or deploy runtime.",
   "hardware_accessed": false,
   "isolated_master_backend": {
     "status": "THREE_SIMULATION_TESTS_PASS",
@@ -1125,5 +1125,218 @@
       }
     ],
     "evidence": "evidence/genesys-master-integration-2026-12-04/master-gic-a53/report.json"
+  },
+  "master_gic_qemu_20261204": {
+    "status": "A53_QEMU_GIC_MOCK_43172_CASES_AND_ASSERT_NEGATIVE_PASS",
+    "runs": [
+      {
+        "mode": "disabled",
+        "exit_code": 0,
+        "cases": 2
+      },
+      {
+        "mode": "enabled",
+        "exit_code": 0,
+        "cases": 43170
+      },
+      {
+        "mode": "negative",
+        "exit_code": 99,
+        "cases": 1
+      }
+    ],
+    "frames_bytes": {
+      "disabled": {
+        "main": 80,
+        "gic_test_check": 0,
+        "memset": 16,
+        "gic_test_pass": 16
+      },
+      "enabled": {
+        "context": 0,
+        "reset": 16,
+        "read_word": 80,
+        "gmo_observe": 208,
+        "main": 208,
+        "gic_test_check": 0,
+        "memset": 16,
+        "gic_test_pass": 16
+      },
+      "negative": {
+        "context": 0,
+        "read_word": 80,
+        "reset": 16,
+        "gmo_observe": 208,
+        "main": 208,
+        "gic_test_check": 0,
+        "memset": 16,
+        "gic_test_pass": 16
+      }
+    },
+    "enabled_test_conditional_max_bytes": 496,
+    "disabled_test_conditional_max_bytes": 96,
+    "preexecution_elf_sha256": {
+      "disabled": "9a79fa25b4b19238d5b6606e5afcf3d8dcce520ccf536c26e52beae9512a84ea",
+      "enabled": "0c5c218a8fdcba44f963f85ef9afcdfd90737b4a35bbe3243d6da45af83ec6fc",
+      "negative": "b7a14b594528cb6555944b24e6c3dd45979c47d43340216d5638b4e37258c643"
+    },
+    "hardware_accessed": false,
+    "runtime_admitted": false,
+    "limits": [
+      "A53 Linux-user ordinary function calls, not IRQ/privileged/GIC hardware execution",
+      "496B=main208+observer208+RAMread80; callback, helper and source bindings apply only to this linked test",
+      "Earlier compile-only observer192B is not this linked test208B frame",
+      "No real MMIO/bank context/IRQ nesting/FPU/worker/management/recovery qualification",
+      "Static result guard, exclusive sequential harness; no concurrency/reentry guarantee"
+    ],
+    "artifact_root": "/srv/codex-hil-nvme/gic-mock-qemu-20261204-v1",
+    "artifact_bindings": [
+      {
+        "name": "artifacts.sha256",
+        "sha256": "0c03acffe51c4c8aa0edb79cf7891ce9cf2cb2a393c91fb2a31aa8eb49edb7a0"
+      },
+      {
+        "name": "build-console.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "build-gic-mock-qemu.sh",
+        "sha256": "55ab4eb6ef7fd399901e23d007090f0edcbb8eb3610bf26397d8524e9be8269e"
+      },
+      {
+        "name": "compiler.txt",
+        "sha256": "9b19910b11551d798b293812024adbd14572dcf783016d8b5a4c13adeacc359c"
+      },
+      {
+        "name": "disabled-execution.log",
+        "sha256": "26303dc7645cade2bf1603cae506871764494b4308bd1ce0d4d69cd4d4bc4489"
+      },
+      {
+        "name": "disabled-support.o",
+        "sha256": "53e72d76f7e4d62c99d88102291b33917f10f373fc9eef8dbfcf85cca5f4062f"
+      },
+      {
+        "name": "disabled-support.su",
+        "sha256": "42cb41a36b5110ce1c574bda86d2c3770ba7a125014a3ac2af2827fec969fdeb"
+      },
+      {
+        "name": "disabled-test.o",
+        "sha256": "fa5a82078e18e412470c1dfde3535adb1d3f391f8962026a521b14839a5fcde4"
+      },
+      {
+        "name": "disabled-test.su",
+        "sha256": "e1ac88bf93ec993580e3b224b14597133730e3ed887b3da1ebe9fd147a0c3e3a"
+      },
+      {
+        "name": "disabled.dis",
+        "sha256": "e78195c56df2b4bb4b098f651910d1c3f89f88dd482649ba3f6ae2aa27a8e9ca"
+      },
+      {
+        "name": "disabled.elf",
+        "sha256": "9a79fa25b4b19238d5b6606e5afcf3d8dcce520ccf536c26e52beae9512a84ea"
+      },
+      {
+        "name": "disabled.nm",
+        "sha256": "50a3380dfbc7b0cb1b3ec17b1ef3d2ffec9048cb2d4dd7ebde7fc3656be36a0c"
+      },
+      {
+        "name": "disabled.undefined",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "enabled-execution.log",
+        "sha256": "26303dc7645cade2bf1603cae506871764494b4308bd1ce0d4d69cd4d4bc4489"
+      },
+      {
+        "name": "enabled-support.o",
+        "sha256": "8906e7a847f38d1070139503b7399926bb278b088c477111703d17b1c1aa6f40"
+      },
+      {
+        "name": "enabled-support.su",
+        "sha256": "42cb41a36b5110ce1c574bda86d2c3770ba7a125014a3ac2af2827fec969fdeb"
+      },
+      {
+        "name": "enabled-test.o",
+        "sha256": "ecf9a3756849f3cd9ea6ca5b64ce695bc1ba098961a55d992ee99433de51a9a8"
+      },
+      {
+        "name": "enabled-test.su",
+        "sha256": "31576d6351dd44cfb432c87e5286cf3debf6b726427f20671cd1ee849be3e082"
+      },
+      {
+        "name": "enabled.dis",
+        "sha256": "9668096d25687ae4a6f3bfafd099d2eadde6917f9a3253bc2e3712c5c9f1e10d"
+      },
+      {
+        "name": "enabled.elf",
+        "sha256": "0c5c218a8fdcba44f963f85ef9afcdfd90737b4a35bbe3243d6da45af83ec6fc"
+      },
+      {
+        "name": "enabled.nm",
+        "sha256": "e607bd00dc58972ad13c5d59795a4d1eaf07183cc4420d01ebe13b6503b24d31"
+      },
+      {
+        "name": "enabled.undefined",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "gic_mock_a53_support.c",
+        "sha256": "b4b61cbd20570b859eebf1bfdd5893128518a31a59e64409d273df9632e0197e"
+      },
+      {
+        "name": "gic_mock_a53_support.h",
+        "sha256": "a4068eb388f54b839acdd692e7a8226f460729c2bd700258d6d813338466a53d"
+      },
+      {
+        "name": "gic_observer_mock.h",
+        "sha256": "8f26a7ef3191e9562c816118b2b98f0294a18fa65b02af03b80d01d3b6d4cbf4"
+      },
+      {
+        "name": "negative-execution.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "negative-support.o",
+        "sha256": "8906e7a847f38d1070139503b7399926bb278b088c477111703d17b1c1aa6f40"
+      },
+      {
+        "name": "negative-support.su",
+        "sha256": "42cb41a36b5110ce1c574bda86d2c3770ba7a125014a3ac2af2827fec969fdeb"
+      },
+      {
+        "name": "negative-test.o",
+        "sha256": "c49190890a976b763ae9969500871b25390227ca6c5abb2c4ebce1c7fbffe641"
+      },
+      {
+        "name": "negative-test.su",
+        "sha256": "967e62c8b38da397cf928843d48199054313262b822ddbe5f642fc10f8d0f333"
+      },
+      {
+        "name": "negative.dis",
+        "sha256": "6b286fdcfec33bdc8f2de182089e83e1c18b05f70fe651f85e66aa3438df19e2"
+      },
+      {
+        "name": "negative.elf",
+        "sha256": "b7a14b594528cb6555944b24e6c3dd45979c47d43340216d5638b4e37258c643"
+      },
+      {
+        "name": "negative.nm",
+        "sha256": "23433154fe11e43fb4f6c08d191cd3130dcc5a9f1002d4a8cbbff8778b5d8b43"
+      },
+      {
+        "name": "negative.undefined",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "test_gic_observer_mock.c",
+        "sha256": "70055aab466540a40c9e64a539dd92dc5735750af6e9277aab1235038129becc"
+      }
+    ],
+    "native_regression": {
+      "disabled": "PASS checks=2 result_bytes=5224 max_reads=1290",
+      "enabled": "PASS checks=43170 result_bytes=5224 max_reads=1290"
+    },
+    "runner_sha256": "525c5cc21a940f9879f99261b4263e21af54526c8a3fb29e12b5a54fbfc5b545",
+    "evidence": "evidence/genesys-master-integration-2026-12-04/master-gic-qemu/report.json"
   }
 }

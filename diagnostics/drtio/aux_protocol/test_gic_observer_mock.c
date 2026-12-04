@@ -1,7 +1,11 @@
 /* SPDX-License-Identifier: LGPL-3.0-or-later */
 #include "gic_observer_mock.h"
+#ifdef GMO_TEST_A53
+#include "gic_mock_a53_support.h"
+#else
 #include <assert.h>
 #include <stdio.h>
+#endif
 static unsigned calls,contexts,typer,fail_at,unavailable_view,ctx_error;
 static int fail_code;
 static uint64_t bad_address;static uint32_t bad_word;static unsigned bad_view;
@@ -27,7 +31,10 @@ static int read_word(void *opaque,unsigned view,uint64_t address,uint32_t *word)
 }
 static void reset(void){calls=contexts=ctx_error=0;bad_address=0;bad_word=bad_view=0;fail_at=~0u;unavailable_view=~0u;memset(seen,0,sizeof(seen));memset(visited,0,sizeof(visited));}
 int main(void) {
- struct { uint64_t before;struct gmo_result result;uint64_t after; } guard={0};
+ static struct { uint64_t before;struct gmo_result result;uint64_t after; } guard;
+#ifdef GMO_FORCE_FAILURE
+ assert(0);
+#endif
  guard.before=0x1234;guard.after=0x5678;
  struct gmo_callbacks cb={context,read_word,0};unsigned checks=0;
  struct gmo_result *out=&guard.result;
@@ -67,5 +74,10 @@ int main(void) {
  assert(!calls&&!out->valid);checks++;
 #endif
  assert(guard.before==0x1234&&guard.after==0x5678);
+#ifdef GMO_TEST_A53
+ gic_test_pass(checks);
+#else
  printf("PASS checks=%u result_bytes=%zu max_reads=%u\n",checks,sizeof(*out),2*GMO_MAX_WORDS);
+#endif
+ return 0;
 }

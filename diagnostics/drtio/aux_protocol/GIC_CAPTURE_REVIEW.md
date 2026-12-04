@@ -92,3 +92,19 @@ these callee stacks and caller/IRQ/FPU nesting are excluded. Object contains
 no FP/SIMD/system instructions under the tested compiler flags. No program
 was linked/executed/deployed. Next qualify RAM-only callbacks/helper and
 mock behavior under A53 QEMU; no live MMIO binding is authorized by this audit.
+
+## A53 Linux-user mock execution
+
+Shared C suite passed enabled43170/default-disabled2 cases under Cortex-A53
+QEMU; forced assertion returns99 withoutPASS. Native ASan/UBSan regression
+also passes after moving test result guard to static storage. No libc or
+unresolved symbols: linked test helper memset is bounded to5224bytes and has
+a16B frame, check0B, context0B, RAMread80B. This particular linked observer
+has208B ownframe (the earlier compile-only192B does not transfer). Testmain208B
+gives conditional496B along main->observer->RAMread->check; disabledtest96B.
+These are test-call-chain numbers, not IRQ/FPU/production stack qualification.
+The only SVCs are Linux-user test write/exit; no GIC/MMIO instructions execute.
+
+Mock qualification is complete at this scope. Next review primary vendor/Arm
+documentation for register read side effects and security/CPU bank selection;
+no live collector follows automatically from these tests.
