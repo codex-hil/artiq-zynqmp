@@ -1,0 +1,23 @@
+
+/srv/codex-hil-data/artiq-zynqmp/build-vivado/debug-services-2026-10-09/amd/app/build/lwip_echo_server.elf:     file format elf64-littleaarch64
+
+
+Disassembly of section .text:
+
+0000000000000488 <IRQInterruptHandler>:
+     488:	a9bf07e0 	stp	x0, x1, [sp, #-16]!
+     48c:	a9bf0fe2 	stp	x2, x3, [sp, #-16]!
+     490:	a9bf17e4 	stp	x4, x5, [sp, #-16]!
+     494:	a9bf1fe6 	stp	x6, x7, [sp, #-16]!
+     498:	a9bf27e8 	stp	x8, x9, [sp, #-16]!
+     49c:	a9bf2fea 	stp	x10, x11, [sp, #-16]!
+     4a0:	a9bf37ec 	stp	x12, x13, [sp, #-16]!
+     4a4:	a9bf3fee 	stp	x14, x15, [sp, #-16]!
+     4a8:	a9bf47f0 	stp	x16, x17, [sp, #-16]!
+     4ac:	a9bf4ff2 	stp	x18, x19, [sp, #-16]!
+     4b0:	a9bf7bfd 	stp	x29, x30, [sp, #-16]!
+     4b4:	d53e1140 	mrs	x0, cptr_el3
+     4b8:	d53e4021 	mrs	x1, elr_el3
+     4bc:	d53e4002 	mrs	x2, spsr_el3
+     4c0:	a9bf07e0 	stp	x0, x1, [sp, #-16]!
+     4c4:	f81f0fe2 	str	x2, [sp, #-16]!

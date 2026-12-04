@@ -1,0 +1,12 @@
+
+/srv/codex-hil-data/artiq-zynqmp/build-vivado/debug-services-2026-10-09/amd/app/build/lwip_echo_server.elf:     file format elf64-littleaarch64
+
+
+Disassembly of section .text:
+
+0000000000005440 <SynchronousInterrupt>:
+    5440:	d00002a0 	adrp	x0, 5b000 <_ZN4core7unicode12unicode_data9uppercase14BITSET_MAPPING17h0a76e49749514c5aE+0x5d90>
+    5444:	91142000 	add	x0, x0, #0x508
+    5448:	a9410001 	ldp	x1, x0, [x0, #16]
+    544c:	aa0103f0 	mov	x16, x1
+    5450:	d61f0200 	br	x16
