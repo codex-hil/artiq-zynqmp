@@ -1,3 +1,13 @@
+2026-12-04 qualification update: native base job
+`20261204T175107Z-f16d258d` PASS3595 controls under ASan/UBSan, default/zero
+PASS, forced assertion abort correctly detected. Six source and four binary
+hashes verified. Workload exit0; wall2.870542s, CPU0.00045872h,
+process peakRSS33280KiB, cgroup peak29483008B. Accounting retained.
+Edge job `20261204T195858Z-de963e8c` is QUEUED behind existing tasks,
+not yet executed; six inputs hash-verified. Activity category research and
+specific activity description recorded in its queue spec. A53 remains NOT_RUN.
+The preparation notes below describe their historical pre-qualification state.
+
 # Default-off owned record diagnostic decoder
 
 Implementation prepared; qualification pending on the HP/S10 queue.

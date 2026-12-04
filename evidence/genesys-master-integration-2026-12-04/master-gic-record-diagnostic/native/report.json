@@ -1,0 +1,112 @@
+{
+  "status": "NATIVE_DIAGNOSTIC_ONLY_SANITIZERS_PASS",
+  "runs": [
+    {
+      "mode": "enabled",
+      "exit_code": 0,
+      "stdout": "GRD_DIAGNOSTIC_PASS 3595\n",
+      "sha256": "d31a7dbcb3912be661197632cd66591838d897db9199dfb83133968f3dfd9326",
+      "command": [
+        "gcc",
+        "-std=c11",
+        "-O2",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-Wno-unused-function",
+        "-Wno-unused-variable",
+        "-fsanitize=address,undefined",
+        "-fno-omit-frame-pointer",
+        "-no-pie",
+        "-DGCR_ENABLE_RAM_ONLY=1",
+        "-DGRD_ENABLE_RAM_ONLY=1",
+        "gic_record_diagnostic_ram.c",
+        "gic_capture_record_ram.c",
+        "test_gic_record_diagnostic_ram.c",
+        "-o",
+        "/home/gkasprowicz/graviq-worker/jobs/20261204T175107Z-f16d258d/artifacts/enabled.test"
+      ]
+    },
+    {
+      "mode": "default",
+      "exit_code": 0,
+      "stdout": "GRD_DISABLED_PASS\n",
+      "sha256": "e8c027a657a095d93f34c45ea3617fed3b2f11f67b455cfb917ca3b6095f2e04",
+      "command": [
+        "gcc",
+        "-std=c11",
+        "-O2",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-Wno-unused-function",
+        "-Wno-unused-variable",
+        "-fsanitize=address,undefined",
+        "-fno-omit-frame-pointer",
+        "-no-pie",
+        "-DGCR_ENABLE_RAM_ONLY=1",
+        "gic_record_diagnostic_ram.c",
+        "gic_capture_record_ram.c",
+        "test_gic_record_diagnostic_ram.c",
+        "-o",
+        "/home/gkasprowicz/graviq-worker/jobs/20261204T175107Z-f16d258d/artifacts/default.test"
+      ]
+    },
+    {
+      "mode": "zero",
+      "exit_code": 0,
+      "stdout": "GRD_DISABLED_PASS\n",
+      "sha256": "e8c027a657a095d93f34c45ea3617fed3b2f11f67b455cfb917ca3b6095f2e04",
+      "command": [
+        "gcc",
+        "-std=c11",
+        "-O2",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-Wno-unused-function",
+        "-Wno-unused-variable",
+        "-fsanitize=address,undefined",
+        "-fno-omit-frame-pointer",
+        "-no-pie",
+        "-DGCR_ENABLE_RAM_ONLY=1",
+        "-DGRD_ENABLE_RAM_ONLY=0",
+        "gic_record_diagnostic_ram.c",
+        "gic_capture_record_ram.c",
+        "test_gic_record_diagnostic_ram.c",
+        "-o",
+        "/home/gkasprowicz/graviq-worker/jobs/20261204T175107Z-f16d258d/artifacts/zero.test"
+      ]
+    },
+    {
+      "mode": "assert",
+      "exit_code": -6,
+      "stdout": "",
+      "sha256": "1dd4cc9cdb7e1d08e371e955ac368a627a6208c4177e21aa0774fe53459bb729",
+      "command": [
+        "gcc",
+        "-std=c11",
+        "-O2",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-Wno-unused-function",
+        "-Wno-unused-variable",
+        "-fsanitize=address,undefined",
+        "-fno-omit-frame-pointer",
+        "-no-pie",
+        "-DGCR_ENABLE_RAM_ONLY=1",
+        "-DGRD_ENABLE_RAM_ONLY=1",
+        "-DGRD_TEST_FORCE_FAILURE=1",
+        "gic_record_diagnostic_ram.c",
+        "gic_capture_record_ram.c",
+        "test_gic_record_diagnostic_ram.c",
+        "-o",
+        "/home/gkasprowicz/graviq-worker/jobs/20261204T175107Z-f16d258d/artifacts/assert.test"
+      ]
+    }
+  ],
+  "hardware_access": false,
+  "recovery_admitted": false,
+  "a53_tested": false
+}

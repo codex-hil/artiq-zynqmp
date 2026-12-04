@@ -1,5 +1,5 @@
 {
-  "status": "IMPLEMENTED_NOT_QUALIFIED_SUBMISSION_WAITING_CONTROLLER_LOCK",
+  "status": "NATIVE_BASE_PASS3595_EDGE_JOB_QUEUED_A53_NOT_RUN",
   "project_task": "GRAVIQ-ARTIQ-GENESYS-GIC-RECORD-DIAGNOSTIC-001",
   "hp_task": "/home/codex-hil/graviq-plock/tasks/gic-record-diagnostic-20261204-v1/task.json",
   "source_sha256": {
@@ -12,21 +12,23 @@
   },
   "submission_process_observed_hp": 117974,
   "local_session": 83380,
-  "job_id": null,
-  "tests_passed": false,
+  "job_id": "20261204T175107Z-f16d258d",
+  "tests_passed": true,
   "a53_tested": false,
   "hardware_access": false,
   "recovery_admitted": false,
-  "next": "Monitor EXISTING submit process and queue; do not resubmit. Collect actual workload result, inspect any failure before retry.",
+  "next": "Collect existing edge job, inspect native outcome; then A53 ABI/instruction qualification.",
   "followup_edges": {
-    "status": "PREPARED_NOT_SUBMITTED_NOT_EXECUTED",
+    "status": "SUBMITTED_QUEUED_NOT_EXECUTED",
     "files": {
       "test_gic_record_diagnostic_edges.c": "67a4943830d0ca1f2ada63b39454848ea58cd60bc33dafa8d72acc9b52107ecd",
       "s10-gic-record-diagnostic-edges.py": "5982ba5553b510dabe191d7a966031572421042938f78b9c9d575cabd6520f41"
     },
     "planned_controls": 648,
     "scope": "stale outputs/current refusal, all raw context bits, source poison/PROT_NONE, input/output page guards, misaligned output",
-    "dispatch_gate": "Inspect original native workload result before followup submission"
+    "dispatch_gate": "Inspect original native workload result before followup submission",
+    "job_id": "20261204T195858Z-de963e8c"
   },
-  "queue_observation": "HP submit PID117974 still waiting controller lock; owner tick PID117190 transferring earlier job20261204T173552Z-471ae09f via rsync PID118318. No duplicate or intervention."
+  "queue_observation": "Edge job20261204T195858Z-de963e8c queued behind existing jobs; no preemption or duplicate.",
+  "native_report": "native/report.json"
 }
