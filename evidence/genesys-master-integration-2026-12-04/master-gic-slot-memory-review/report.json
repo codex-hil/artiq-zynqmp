@@ -1,0 +1,147 @@
+{
+  "status": "RETAINED_MEMORY_REVIEW_COMPLETE_DAP_VISIBILITY_NOT_QUALIFIED",
+  "retained_root": "/srv/codex-hil-data/artiq-zynqmp/build-vivado/debug-services-2026-10-09/amd",
+  "source_sha256": {
+    "app/build/lwip_echo_server.elf": "29f9a64abeb88ab724ca8e6d372d5f7f0cf51080e3790efbcf1040201e8947c3",
+    "app/src/lscript.ld": "dd2fa4ae6e8af2488b93f9d67b01b9f2b014a7b07bc596712ff4e269d8859e75",
+    "app/src/main.c": "a8bc1f8eaf6b058cc5556957f1f0618cfd39ec46b56f72aa74309a8a329b86b6",
+    "app/src/platform_zynqmp.c": "76830b48abe799d5804526bef485635fd1c8a1ba668bf2940df0b4fedd91033c",
+    "bsp/libsrc/standalone/src/arm/ARMv8/64bit/gcc/boot.S": "6cc5576d746903aafee717d2f37c506132d602e6f4743b90ee3ac75d15f1d568",
+    "bsp/libsrc/standalone/src/arm/ARMv8/64bit/gcc/xil-crt0.S": "6fcd42e5af22893e37c48137d26d0cc05540ad367648a73bbfc650d1f8733dca",
+    "bsp/libsrc/standalone/src/arm/ARMv8/64bit/platform/ZynqMP/gcc/translation_table.S": "d1a443413137d6b3196ca169a1a9dc3939cdaf97bd4e4fc194376ea75989cdb2"
+  },
+  "sections": {
+    ".bss": {
+      "address": "0x200000",
+      "size": "0x800d40",
+      "alignment": 2097152,
+      "type": 8
+    },
+    ".heap": {
+      "address": "0xa00d40",
+      "size": "0xa000",
+      "alignment": 1,
+      "type": 8
+    },
+    ".stack": {
+      "address": "0xa0ad40",
+      "size": "0xb000",
+      "alignment": 1,
+      "type": 8
+    },
+    ".mmu_tbl0": {
+      "address": "0x5d000",
+      "size": "0x10",
+      "alignment": 1,
+      "type": 1
+    },
+    ".mmu_tbl1": {
+      "address": "0x5e000",
+      "size": "0x2000",
+      "alignment": 1,
+      "type": 1
+    },
+    ".mmu_tbl2": {
+      "address": "0x60000",
+      "size": "0x4000",
+      "alignment": 1,
+      "type": 1
+    }
+  },
+  "static_walks": {
+    "0x200000": {
+      "walk": [
+        {
+          "shift": 39,
+          "entry": "0x5d000",
+          "descriptor": "0x5e003"
+        },
+        {
+          "shift": 30,
+          "entry": "0x5e000",
+          "descriptor": "0x60003"
+        },
+        {
+          "shift": 21,
+          "entry": "0x60008",
+          "descriptor": "0x200705"
+        }
+      ],
+      "attribute_index": 1,
+      "retained_boot_mair_byte": 255,
+      "source_interpretation": "Normal inner/outer write-back write/read-allocate; not a live MMU observation"
+    },
+    "0xa00d40": {
+      "walk": [
+        {
+          "shift": 39,
+          "entry": "0x5d000",
+          "descriptor": "0x5e003"
+        },
+        {
+          "shift": 30,
+          "entry": "0x5e000",
+          "descriptor": "0x60003"
+        },
+        {
+          "shift": 21,
+          "entry": "0x60028",
+          "descriptor": "0xa00705"
+        }
+      ],
+      "attribute_index": 1,
+      "retained_boot_mair_byte": 255,
+      "source_interpretation": "Normal inner/outer write-back write/read-allocate; not a live MMU observation"
+    },
+    "0xa0ad40": {
+      "walk": [
+        {
+          "shift": 39,
+          "entry": "0x5d000",
+          "descriptor": "0x5e003"
+        },
+        {
+          "shift": 30,
+          "entry": "0x5e000",
+          "descriptor": "0x60003"
+        },
+        {
+          "shift": 21,
+          "entry": "0x60028",
+          "descriptor": "0xa00705"
+        }
+      ],
+      "attribute_index": 1,
+      "retained_boot_mair_byte": 255,
+      "source_interpretation": "Normal inner/outer write-back write/read-allocate; not a live MMU observation"
+    },
+    "0xfffc0000": {
+      "walk": [
+        {
+          "shift": 39,
+          "entry": "0x5d000",
+          "descriptor": "0x5e003"
+        },
+        {
+          "shift": 30,
+          "entry": "0x5e018",
+          "descriptor": "0x63003"
+        },
+        {
+          "shift": 21,
+          "entry": "0x63ff8",
+          "descriptor": "0xffe00705"
+        }
+      ],
+      "attribute_index": 1,
+      "retained_boot_mair_byte": 255,
+      "source_interpretation": "Normal inner/outer write-back write/read-allocate; not a live MMU observation"
+    }
+  },
+  "slot_address_reserved": false,
+  "dap_visibility_qualified": false,
+  "hardware_access": false,
+  "build_run": false,
+  "runtime_admitted": false,
+  "next_safe_offline": "Specify copy-only linker reservation and cache visibility admission manifest; reject arbitrary free addresses, OCM-as-uncached assumptions, and cacheline sharing. No actual linker/MMU/cache changes."
+}
