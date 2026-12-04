@@ -52,3 +52,32 @@ Next offline work: an explicit synthetic-v1-to-v2 adapter that preserves raw
 words, marks unavailable/filtered/alias cases without inventing independent
 observations, and refuses promotion of mock metadata into physical evidence.
 No runtime or live backend follows automatically from this adapter.
+
+## Synthetic v1 adapter delivered
+
+```sh
+python3 diagnostics/drtio/aux_protocol/convert-gic-synthetic-v2.py INPUT \
+  --expected-image-sha256 DECLARED_EXPECTED_SHA256 \
+  --output NEW_DIRECTORY
+```
+
+Only `kind=synthetic` passes. v1 structure, coverage, image-declaration match and
+stable bookends are validated first. The adapter does not mutate the source or
+collect observations. It writes `manifest.json`, `validation.json` and
+`conversion.json` only into a new directory. File size is bounded to2MiB.
+
+Every source word maps to its address independently of source read-log order.
+Non-secure raw words have zero known_mask except common TYPER: v1 did not prove
+per-bit visibility. Secure ABPR is explicitly aliased; Non-secure ABPR is null
+unavailable, with its original synthetic raw value retained as uninterpreted
+metadata in the conversion receipt. No new sample or zero is invented.
+Source file SHA256, transport and time declarations are retained; they are
+provenance, not authentication. The output remains synthetic and all physical
+completeness/admission flags remain false. Seventy-three controls cover all32
+geometries/two nonzero fixtures, exact word mapping, refusals and CLI behavior.
+
+The file-only conversion task is complete. Next safe project work is a
+source-only review of a default-disabled observer insertion point in retained
+CPU0 firmware, checking foreground ownership and management-loop scheduling.
+No live bank selection, GIC reads, IRQ hooks or runtime patch/deployment follows
+from that review. The live-capture provenance gates remain open.
