@@ -1,0 +1,22 @@
+{
+  "status": "OFFLINE_SPECIFICATION_COMPLETE_NOT_IMPLEMENTED",
+  "source_sha256": {
+    "GIC_SINGLE_SLOT_PUBLICATION.md": "72d749ded3fc556e6f2fcaa2270ada7316a0ada9d077f4725e6797c350f43e1b",
+    "GIC_INTEGRATION_READINESS.md": "86da1805d230f24b40b4f2c0d0a998f2877402ece760fe78d838684a757fd038",
+    "gic_capture_record_ram.h": "a9c685c16218338d657f299bf30fa977e6fe2a2112766b9c56368201f64d051e",
+    "gic_record_diagnostic_ram.h": "66de7b977774a3f77310133d35ed3b618717345fecefd833c844641389be9d50"
+  },
+  "states": [
+    "EMPTY",
+    "WRITING",
+    "READY",
+    "TAKEN",
+    "FAILED"
+  ],
+  "rearm_api": false,
+  "production_hook_defined": false,
+  "post_fault_retrieval_backend_qualified": false,
+  "hardware_access": false,
+  "build_run": false,
+  "next_safe_offline": "Immutable RAM lifecycle model and independent transition oracle on S10; serialized logic only, no atomics/handler/retrieval implementation."
+}
