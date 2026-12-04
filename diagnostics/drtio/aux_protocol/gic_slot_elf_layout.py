@@ -13,6 +13,9 @@ class Result:
     static_reservation_validated: bool = False
     hardware_admitted: bool = False
     recovery_admitted: bool = False
+    section_type: int | None = None
+    section_flags: int | None = None
+    neighbors: tuple[tuple[str,int,int], ...] = ()
 class Invalid(Exception):pass
 class Refuse(Exception):pass
 
@@ -90,6 +93,8 @@ def inspect(image,expected_sha256,symbol,section,address):
                     admit(slot_end<=end(va,fs) and row[4]+address-sa==o+address-va,'slot file/load mapping mismatch')
                 covering.append((va,ms))
         admit(len(covering)==1,'unique writable load coverage required')
-        return Result('ELF_LAYOUT_ONLY','Static ownership, exclusion completeness, mapping/cache semantics and live visibility remain unverified',(address,slot_end),(sa,section_end))
+        neighbors=[('section:'+names[i],x[3],end(x[3],x[5])) for i,x in enumerate(rows) if i!=sh and x[2]&2 and x[5]]
+        neighbors += [('object:'+name,va,end(va,n)) for name,osh,va,n in objects if name!=symbol]
+        return Result('ELF_LAYOUT_ONLY','Static ownership, exclusion completeness, mapping/cache semantics and live visibility remain unverified',(address,slot_end),(sa,section_end),section_type=row[1],section_flags=row[2],neighbors=tuple(neighbors))
     except Invalid as exc:return Result('INVALID_INPUT',str(exc))
     except Refuse as exc:return Result('LAYOUT_REFUSED',str(exc))
