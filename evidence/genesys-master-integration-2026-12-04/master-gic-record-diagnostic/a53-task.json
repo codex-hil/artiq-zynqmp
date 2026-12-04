@@ -1,0 +1,25 @@
+{
+  "project_task": "GRAVIQ-ARTIQ-GENESYS-GIC-RECORD-DIAGNOSTIC-A53-001",
+  "activity_category": "research",
+  "activity_description": "Qualify separate diagnostic record consumer A53 ABI, stack frames, instruction restrictions and RAM lifetime in Linux-user QEMU; no hardware access.",
+  "source": "/home/codex-hil/graviq-plock/tasks/gic-record-diagnostic-a53-20261204-v1",
+  "files": [
+    "gic_record_diagnostic_ram.c",
+    "gic_record_diagnostic_ram.h",
+    "gic_capture_record_ram.c",
+    "gic_capture_record_ram.h",
+    "test_gic_record_diagnostic_ram.c",
+    "test_gic_record_diagnostic_edges.c",
+    "gic_capture_record_a53_support.c",
+    "gic_capture_record_a53_support.h",
+    "s10-gic-record-diagnostic-a53.py"
+  ],
+  "command": [
+    "python3",
+    "s10-gic-record-diagnostic-a53.py"
+  ],
+  "cpus": 2,
+  "memory_mib": 512,
+  "memory_swap_mib": 0,
+  "seconds": 180
+}

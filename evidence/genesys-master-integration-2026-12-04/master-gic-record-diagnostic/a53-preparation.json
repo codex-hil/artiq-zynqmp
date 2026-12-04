@@ -1,5 +1,5 @@
 {
-  "status": "PREPARED_NOT_SUBMITTED_NOT_EXECUTED",
+  "status": "STAGED_DEPENDENCY_CONTROLLER_ACTIVE_A53_NOT_SUBMITTED",
   "native_edge_dependency": "20261204T195858Z-de963e8c",
   "planned_controls": 4243,
   "activity_category": "research",
@@ -19,8 +19,14 @@
   "notes": [
     "Test files add conditional A53 support includes and pass output only; existing queue inputs remain immutable copies of original native versions.",
     "Historical native qualification binds prior source hashes, not the new conditional source hashes.",
-    "Original edges job must be collected and inspected before submitting this new A53 suite."
+    "Original edges job must be collected and inspected before submitting this new A53 suite.",
+    "Bounded 80-minute poll, no queue reordering or duplicate workloads. Requires workload exit0, original input hashes, all edge modes and binary/output hashes before one A53 submit. Controller raises on failure or ambiguity; no retry."
   ],
   "hardware_access": false,
-  "recovery_admitted": false
+  "recovery_admitted": false,
+  "controller_unit": "genesys-grd-a53-after-edges-20261204-v1.service",
+  "controller_host": "hp-z2",
+  "controller_sha256": "d7347b0eb646068470a88db1a194d44e276526a2bcf6b08c1293a279b3aef5bd",
+  "controller_limit_seconds": 5400,
+  "edge_job_state": "queued"
 }
