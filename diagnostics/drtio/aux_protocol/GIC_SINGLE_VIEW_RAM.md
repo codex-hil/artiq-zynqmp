@@ -59,3 +59,27 @@ entry frames remain additional. This is not a production aggregate budget.
 Separate compilation and exact-main RAM composition are the next check.
 Full artifacts, including disassembly and trace, remain on the local NVMe at
 `/srv/codex-hil-nvme/gic-single-view-a53-s10-20261204-v1/artifacts`.
+
+## Separate-unit main-loop composition
+
+S10 job `20261204T151922Z-83c79bec` passed 12 scenarios of 6,000 turns
+plus the deliberate missing-hook refusal (exit 99, no PASS). The module was
+compiled as a separate unit and linked with the hash-bound copied main objects.
+All BSP/lwIP/worker/debug definitions were RAM sentinels. Both fixed views,
+maximum Secure geometry, bounded callbacks per turn, service order, periodic
+and permanent busy, callback unavailable/errors, completed-result withdrawal,
+and disabled module/hook controls were exercised. No real service was run.
+
+The linked module owns 5,360 B aligned to 64 B. Static own frames are step
+144 B, arm/peek 0 B, hook 48 B, callback entry 32 B, read 64 B and context
+32 B. Compiler part/clone names are included in the qualification ceilings.
+These are separate frames, not a production aggregate stack or timing budget.
+Disabled module variants have no static data or undefined symbols. The
+617 explicit bundle members and four queue inputs were hash-verified after
+collection, as were the ELFs. Retained main source and copied main object
+bindings remain unchanged. Evidence and full local artifacts are recorded in
+`evidence/genesys-master-integration-2026-12-04/master-gic-single-view-composition/report.json`.
+
+The next source review must establish CPU0 mapping, access semantics and
+synchronous-abort behavior before a live callback can be considered. Current
+RAM qualification does not admit a backend or deployment.

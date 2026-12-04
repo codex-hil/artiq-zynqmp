@@ -3540,5 +3540,103 @@
       "Sorted callback trace uses same payload set; no authenticated security bank/context or time bound"
     ],
     "next_safe_offline": "Compile the qualified single-view module as a separate unit and compose it with the unchanged exact-main copy and RAM-only service sentinels through S10. Check default-off equivalence, service ordering, busy/fault withdrawal and actual linked stack frames; keep original firmware and live backends untouched."
+  },
+  "single_view_composition_20261204": {
+    "status": "S10_EXACT_MAIN_SINGLE_VIEW_RAM_12_CASES_AND_NEGATIVE_PASS",
+    "job_id": "20261204T151922Z-83c79bec",
+    "project_task": "GRAVIQ-ARTIQ-GENESYS-SINGLE-VIEW-COMPOSITION-001",
+    "collected_utc": "2026-12-04T15:20:54.454201+00:00",
+    "accounting": {
+      "job_id": "20261204T151922Z-83c79bec",
+      "project_task": "GRAVIQ-ARTIQ-GENESYS-SINGLE-VIEW-COMPOSITION-001",
+      "started": "2026-12-04T15:19:28.307806+00:00",
+      "ended": "2026-12-04T15:19:30.133339+00:00",
+      "elapsed_seconds": 1.8255222775042057,
+      "exit_code": 0,
+      "error": null,
+      "cpu_seconds": 1.7924629999999997,
+      "cpu_hours": 0.0004979063888888888,
+      "largest_process_peak_rss_kib": 36800,
+      "cgroup_memory_peak_bytes": 37908480,
+      "gpu_hours": null,
+      "gpu_reason": "No compute GPU detected",
+      "inputs": {
+        "s10-gic-single-view-composition.py": "9702c600fb3bc3f0cb55bb20e391ffdb13a0d02519bb992b84b41ac8266f2d48",
+        "inputs.tar.gz": "3e359aa46e24a8b535a9b4a57279076e2272135c190b23edcf856f1dc5f7d6a6",
+        "bundle-manifest.json": "6a13d1db72d1b7c9aa6572eb2329826a652b8396491a008001532c81f0231408",
+        "main-object-bindings.json": "4d40026b526a855e2e8768dc6b05e1094e1e71065399bd2e5efe97fe15f37e60"
+      }
+    },
+    "successful_cases": 12,
+    "turns_per_case": 6000,
+    "missing_hook_exit_code": 99,
+    "missing_hook_no_pass": true,
+    "bundle_files_verified": 617,
+    "queue_inputs_verified": true,
+    "collected_elf_hashes_verified": true,
+    "enabled_frames_bytes": {
+      "gsv_arm": 0,
+      "gsv_step": 144,
+      "gsv_peek": 0,
+      "check.part.0": 0,
+      "callback_entry": 32,
+      "context": 32,
+      "read_word": 64,
+      "memset": 16,
+      "goc_copy_only_foreground_noop": 48,
+      "init_platform": 0,
+      "lwip_init": 0,
+      "print_app_header": 0,
+      "print": 0,
+      "xil_printf": 0,
+      "snprintf": 16,
+      "xemac_add": 0,
+      "netif_set_default": 0,
+      "netif_set_up": 0,
+      "dhcp_start": 0,
+      "genesys_management_start": 16,
+      "genesys_debug_start": 0,
+      "genesys_kernel_start": 0,
+      "start_application": 64,
+      "tcp_fasttmr": 16,
+      "tcp_slowtmr": 16,
+      "xemacif_input": 16,
+      "transfer_data": 16,
+      "genesys_kernel_poll": 16,
+      "gic_foreground_test_entry": 16
+    },
+    "storage": {
+      "enabled": {
+        "private_owner_bytes": 5360,
+        "alignment": 64
+      },
+      "default-off": {
+        "private_owner_bytes": 0
+      },
+      "adapter-off": {
+        "private_owner_bytes": 0
+      },
+      "missing-hook": {
+        "private_owner_bytes": 5360,
+        "alignment": 64
+      }
+    },
+    "retained_main_sha256": "a8bc1f8eaf6b058cc5556957f1f0618cfd39ec46b56f72aa74309a8a329b86b6",
+    "main_object_bindings": {
+      "default-off.o": "f486e85addab1c8dc8cce6df2981a7ef5bf1efde30493190f7b09db907e6af5b",
+      "enabled-unbound.o": "0fa84efad1391a4553677544991ee281665df112df65b51f387a9f3e66ec6909"
+    },
+    "artifact_root": "/srv/codex-hil-nvme/gic-single-view-composition-s10-20261204-v1",
+    "hardware_accessed": false,
+    "runtime_admitted": false,
+    "physical_complete": false,
+    "limits": [
+      "A53 Linux-user RAM-only service sentinels, not physical network/IRQ/recovery",
+      "No retained source edit; exact copied main objects supplied by checksum",
+      "No live GIC backend or deployable firmware",
+      "Own static frames only, no production aggregate stack/time bound",
+      "No real worker mailbox, IRQ/FPU, GIC MMIO, identity or recovery execution"
+    ],
+    "next_safe_offline": "Read-only source review of retained CPU0 startup/MMU/GIC mapping and synchronous-abort handling. Determine requirements for a bounded, single-view CPU0 callback without security transitions; keep any future backend default-off and unbound. No live register reads or firmware deployment until source/identity/abort/time/service gates are qualified."
   }
 }
