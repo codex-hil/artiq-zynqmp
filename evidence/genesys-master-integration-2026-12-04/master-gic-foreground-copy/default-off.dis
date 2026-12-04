@@ -1,0 +1,369 @@
+
+default-off.o:     file format elf64-littleaarch64
+
+
+Disassembly of section .text:
+
+0000000000000000 <print_ip>:
+   0:	a9be7bfd 	stp	x29, x30, [sp, #-32]!
+   4:	910003fd 	mov	x29, sp
+   8:	f9000fe0 	str	x0, [sp, #24]
+   c:	f9000be1 	str	x1, [sp, #16]
+  10:	f9400fe0 	ldr	x0, [sp, #24]
+  14:	94000000 	bl	0 <print>
+			14: R_AARCH64_CALL26	print
+  18:	f9400be0 	ldr	x0, [sp, #16]
+  1c:	39400000 	ldrb	w0, [x0]
+  20:	2a0003e1 	mov	w1, w0
+  24:	f9400be0 	ldr	x0, [sp, #16]
+  28:	91000400 	add	x0, x0, #0x1
+  2c:	39400000 	ldrb	w0, [x0]
+  30:	2a0003e2 	mov	w2, w0
+  34:	f9400be0 	ldr	x0, [sp, #16]
+  38:	91000800 	add	x0, x0, #0x2
+  3c:	39400000 	ldrb	w0, [x0]
+  40:	2a0003e3 	mov	w3, w0
+  44:	f9400be0 	ldr	x0, [sp, #16]
+  48:	91000c00 	add	x0, x0, #0x3
+  4c:	39400000 	ldrb	w0, [x0]
+  50:	2a0003e4 	mov	w4, w0
+  54:	90000000 	adrp	x0, 0 <print_ip>
+			54: R_AARCH64_ADR_PREL_PG_HI21	.rodata
+  58:	91000000 	add	x0, x0, #0x0
+			58: R_AARCH64_ADD_ABS_LO12_NC	.rodata
+  5c:	94000000 	bl	0 <xil_printf>
+			5c: R_AARCH64_CALL26	xil_printf
+  60:	d503201f 	nop
+  64:	a8c27bfd 	ldp	x29, x30, [sp], #32
+  68:	d65f03c0 	ret
+
+000000000000006c <print_ip_settings>:
+  6c:	a9bd7bfd 	stp	x29, x30, [sp, #-48]!
+  70:	910003fd 	mov	x29, sp
+  74:	f90017e0 	str	x0, [sp, #40]
+  78:	f90013e1 	str	x1, [sp, #32]
+  7c:	f9000fe2 	str	x2, [sp, #24]
+  80:	f94017e1 	ldr	x1, [sp, #40]
+  84:	90000000 	adrp	x0, 0 <print_ip>
+			84: R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x10
+  88:	91000000 	add	x0, x0, #0x0
+			88: R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x10
+  8c:	94000000 	bl	0 <print_ip>
+			8c: R_AARCH64_CALL26	print_ip
+  90:	f94013e1 	ldr	x1, [sp, #32]
+  94:	90000000 	adrp	x0, 0 <print_ip>
+			94: R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x20
+  98:	91000000 	add	x0, x0, #0x0
+			98: R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x20
+  9c:	94000000 	bl	0 <print_ip>
+			9c: R_AARCH64_CALL26	print_ip
+  a0:	f9400fe1 	ldr	x1, [sp, #24]
+  a4:	90000000 	adrp	x0, 0 <print_ip>
+			a4: R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x30
+  a8:	91000000 	add	x0, x0, #0x0
+			a8: R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x30
+  ac:	94000000 	bl	0 <print_ip>
+			ac: R_AARCH64_CALL26	print_ip
+  b0:	d503201f 	nop
+  b4:	a8c37bfd 	ldp	x29, x30, [sp], #48
+  b8:	d65f03c0 	ret
+
+00000000000000bc <main>:
+  bc:	a9bb7bfd 	stp	x29, x30, [sp, #-80]!
+  c0:	910003fd 	mov	x29, sp
+  c4:	90000000 	adrp	x0, 0 <print_ip>
+			c4: R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x1a0
+  c8:	91000001 	add	x1, x0, #0x0
+			c8: R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x1a0
+  cc:	9100a3e0 	add	x0, sp, #0x28
+  d0:	b9400022 	ldr	w2, [x1]
+  d4:	b9000002 	str	w2, [x0]
+  d8:	79400821 	ldrh	w1, [x1, #4]
+  dc:	79000801 	strh	w1, [x0, #4]
+  e0:	90000000 	adrp	x0, 0 <print_ip>
+			e0: R_AARCH64_ADR_PREL_PG_HI21	echo_netif
+  e4:	91000000 	add	x0, x0, #0x0
+			e4: R_AARCH64_ADD_ABS_LO12_NC	echo_netif
+  e8:	90000001 	adrp	x1, 0 <print_ip>
+			e8: R_AARCH64_ADR_PREL_PG_HI21	.bss+0x8
+  ec:	91000021 	add	x1, x1, #0x0
+			ec: R_AARCH64_ADD_ABS_LO12_NC	.bss+0x8
+  f0:	f9000001 	str	x1, [x0]
+  f4:	94000000 	bl	0 <init_platform>
+			f4: R_AARCH64_CALL26	init_platform
+  f8:	90000000 	adrp	x0, 0 <print_ip>
+			f8: R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x40
+  fc:	91000000 	add	x0, x0, #0x0
+			fc: R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x40
+ 100:	94000000 	bl	0 <xil_printf>
+			100: R_AARCH64_CALL26	xil_printf
+ 104:	b90043ff 	str	wzr, [sp, #64]
+ 108:	b90033ff 	str	wzr, [sp, #48]
+ 10c:	b9003bff 	str	wzr, [sp, #56]
+ 110:	94000000 	bl	0 <print_app_header>
+			110: R_AARCH64_CALL26	print_app_header
+ 114:	94000000 	bl	0 <lwip_init>
+			114: R_AARCH64_CALL26	lwip_init
+ 118:	90000000 	adrp	x0, 0 <print_ip>
+			118: R_AARCH64_ADR_PREL_PG_HI21	echo_netif
+ 11c:	91000000 	add	x0, x0, #0x0
+			11c: R_AARCH64_ADD_ABS_LO12_NC	echo_netif
+ 120:	f9400000 	ldr	x0, [x0]
+ 124:	9100a3e4 	add	x4, sp, #0x28
+ 128:	9100c3e3 	add	x3, sp, #0x30
+ 12c:	9100e3e2 	add	x2, sp, #0x38
+ 130:	910103e1 	add	x1, sp, #0x40
+ 134:	d2bfe165 	mov	x5, #0xff0b0000            	// #4278910976
+ 138:	94000000 	bl	0 <xemac_add>
+			138: R_AARCH64_CALL26	xemac_add
+ 13c:	f100001f 	cmp	x0, #0x0
+ 140:	540000c1 	b.ne	158 <main+0x9c>  // b.any
+ 144:	90000000 	adrp	x0, 0 <print_ip>
+			144: R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x78
+ 148:	91000000 	add	x0, x0, #0x0
+			148: R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x78
+ 14c:	94000000 	bl	0 <xil_printf>
+			14c: R_AARCH64_CALL26	xil_printf
+ 150:	12800000 	mov	w0, #0xffffffff            	// #-1
+ 154:	140000a8 	b	3f4 <main+0x338>
+ 158:	90000000 	adrp	x0, 0 <print_ip>
+			158: R_AARCH64_ADR_PREL_PG_HI21	echo_netif
+ 15c:	91000000 	add	x0, x0, #0x0
+			15c: R_AARCH64_ADD_ABS_LO12_NC	echo_netif
+ 160:	f9400000 	ldr	x0, [x0]
+ 164:	94000000 	bl	0 <netif_set_default>
+			164: R_AARCH64_CALL26	netif_set_default
+ 168:	90000000 	adrp	x0, 0 <print_ip>
+			168: R_AARCH64_ADR_PREL_PG_HI21	echo_netif
+ 16c:	91000000 	add	x0, x0, #0x0
+			16c: R_AARCH64_ADD_ABS_LO12_NC	echo_netif
+ 170:	f9400000 	ldr	x0, [x0]
+ 174:	94000000 	bl	0 <netif_set_up>
+			174: R_AARCH64_CALL26	netif_set_up
+ 178:	90000000 	adrp	x0, 0 <print_ip>
+			178: R_AARCH64_ADR_PREL_PG_HI21	echo_netif
+ 17c:	91000000 	add	x0, x0, #0x0
+			17c: R_AARCH64_ADD_ABS_LO12_NC	echo_netif
+ 180:	f9400000 	ldr	x0, [x0]
+ 184:	94000000 	bl	0 <dhcp_start>
+			184: R_AARCH64_CALL26	dhcp_start
+ 188:	39013fe0 	strb	w0, [sp, #79]
+ 18c:	39c13fe0 	ldrsb	w0, [sp, #79]
+ 190:	7100001f 	cmp	w0, #0x0
+ 194:	54000100 	b.eq	1b4 <main+0xf8>  // b.none
+ 198:	39c13fe0 	ldrsb	w0, [sp, #79]
+ 19c:	2a0003e1 	mov	w1, w0
+ 1a0:	90000000 	adrp	x0, 0 <print_ip>
+			1a0: R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x98
+ 1a4:	91000000 	add	x0, x0, #0x0
+			1a4: R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x98
+ 1a8:	94000000 	bl	0 <xil_printf>
+			1a8: R_AARCH64_CALL26	xil_printf
+ 1ac:	52800020 	mov	w0, #0x1                   	// #1
+ 1b0:	14000091 	b	3f4 <main+0x338>
+ 1b4:	90000000 	adrp	x0, 0 <dhcp_timoutcntr>
+			1b4: R_AARCH64_ADR_PREL_PG_HI21	dhcp_timoutcntr
+ 1b8:	91000000 	add	x0, x0, #0x0
+			1b8: R_AARCH64_ADD_ABS_LO12_NC	dhcp_timoutcntr
+ 1bc:	52801e01 	mov	w1, #0xf0                  	// #240
+ 1c0:	b9000001 	str	w1, [x0]
+ 1c4:	14000005 	b	1d8 <main+0x11c>
+ 1c8:	90000000 	adrp	x0, 0 <print_ip>
+			1c8: R_AARCH64_ADR_PREL_PG_HI21	echo_netif
+ 1cc:	91000000 	add	x0, x0, #0x0
+			1cc: R_AARCH64_ADD_ABS_LO12_NC	echo_netif
+ 1d0:	f9400000 	ldr	x0, [x0]
+ 1d4:	94000000 	bl	0 <xemacif_input>
+			1d4: R_AARCH64_CALL26	xemacif_input
+ 1d8:	90000000 	adrp	x0, 0 <print_ip>
+			1d8: R_AARCH64_ADR_PREL_PG_HI21	echo_netif
+ 1dc:	91000000 	add	x0, x0, #0x0
+			1dc: R_AARCH64_ADD_ABS_LO12_NC	echo_netif
+ 1e0:	f9400000 	ldr	x0, [x0]
+ 1e4:	b9400800 	ldr	w0, [x0, #8]
+ 1e8:	7100001f 	cmp	w0, #0x0
+ 1ec:	540000c1 	b.ne	204 <main+0x148>  // b.any
+ 1f0:	90000000 	adrp	x0, 0 <dhcp_timoutcntr>
+			1f0: R_AARCH64_ADR_PREL_PG_HI21	dhcp_timoutcntr
+ 1f4:	91000000 	add	x0, x0, #0x0
+			1f4: R_AARCH64_ADD_ABS_LO12_NC	dhcp_timoutcntr
+ 1f8:	b9400000 	ldr	w0, [x0]
+ 1fc:	7100001f 	cmp	w0, #0x0
+ 200:	54fffe4c 	b.gt	1c8 <main+0x10c>
+ 204:	90000000 	adrp	x0, 0 <dhcp_timoutcntr>
+			204: R_AARCH64_ADR_PREL_PG_HI21	dhcp_timoutcntr
+ 208:	91000000 	add	x0, x0, #0x0
+			208: R_AARCH64_ADD_ABS_LO12_NC	dhcp_timoutcntr
+ 20c:	b9400000 	ldr	w0, [x0]
+ 210:	7100001f 	cmp	w0, #0x0
+ 214:	540001ec 	b.gt	250 <main+0x194>
+ 218:	90000000 	adrp	x0, 0 <print_ip>
+			218: R_AARCH64_ADR_PREL_PG_HI21	echo_netif
+ 21c:	91000000 	add	x0, x0, #0x0
+			21c: R_AARCH64_ADD_ABS_LO12_NC	echo_netif
+ 220:	f9400000 	ldr	x0, [x0]
+ 224:	b9400800 	ldr	w0, [x0, #8]
+ 228:	7100001f 	cmp	w0, #0x0
+ 22c:	54000121 	b.ne	250 <main+0x194>  // b.any
+ 230:	90000000 	adrp	x0, 0 <print_ip>
+			230: R_AARCH64_ADR_PREL_PG_HI21	.rodata+0xc0
+ 234:	91000000 	add	x0, x0, #0x0
+			234: R_AARCH64_ADD_ABS_LO12_NC	.rodata+0xc0
+ 238:	94000000 	bl	0 <xil_printf>
+			238: R_AARCH64_CALL26	xil_printf
+ 23c:	90000000 	adrp	x0, 0 <print_ip>
+			23c: R_AARCH64_ADR_PREL_PG_HI21	.rodata+0xd0
+ 240:	91000000 	add	x0, x0, #0x0
+			240: R_AARCH64_ADD_ABS_LO12_NC	.rodata+0xd0
+ 244:	94000000 	bl	0 <xil_printf>
+			244: R_AARCH64_CALL26	xil_printf
+ 248:	52800020 	mov	w0, #0x1                   	// #1
+ 24c:	1400006a 	b	3f4 <main+0x338>
+ 250:	90000000 	adrp	x0, 0 <print_ip>
+			250: R_AARCH64_ADR_PREL_PG_HI21	echo_netif
+ 254:	91000000 	add	x0, x0, #0x0
+			254: R_AARCH64_ADD_ABS_LO12_NC	echo_netif
+ 258:	f9400000 	ldr	x0, [x0]
+ 25c:	b9400800 	ldr	w0, [x0, #8]
+ 260:	b90043e0 	str	w0, [sp, #64]
+ 264:	90000000 	adrp	x0, 0 <print_ip>
+			264: R_AARCH64_ADR_PREL_PG_HI21	echo_netif
+ 268:	91000000 	add	x0, x0, #0x0
+			268: R_AARCH64_ADD_ABS_LO12_NC	echo_netif
+ 26c:	f9400000 	ldr	x0, [x0]
+ 270:	b9401000 	ldr	w0, [x0, #16]
+ 274:	b90033e0 	str	w0, [sp, #48]
+ 278:	90000000 	adrp	x0, 0 <print_ip>
+			278: R_AARCH64_ADR_PREL_PG_HI21	echo_netif
+ 27c:	91000000 	add	x0, x0, #0x0
+			27c: R_AARCH64_ADD_ABS_LO12_NC	echo_netif
+ 280:	f9400000 	ldr	x0, [x0]
+ 284:	b9400c00 	ldr	w0, [x0, #12]
+ 288:	b9003be0 	str	w0, [sp, #56]
+ 28c:	90000000 	adrp	x0, 0 <print_ip>
+			28c: R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x100
+ 290:	91000000 	add	x0, x0, #0x0
+			290: R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x100
+ 294:	94000000 	bl	0 <xil_printf>
+			294: R_AARCH64_CALL26	xil_printf
+ 298:	9100c3e2 	add	x2, sp, #0x30
+ 29c:	9100e3e1 	add	x1, sp, #0x38
+ 2a0:	910103e0 	add	x0, sp, #0x40
+ 2a4:	94000000 	bl	6c <print_ip_settings>
+			2a4: R_AARCH64_CALL26	print_ip_settings
+ 2a8:	910103e0 	add	x0, sp, #0x40
+ 2ac:	39400000 	ldrb	w0, [x0]
+ 2b0:	2a0003e1 	mov	w1, w0
+ 2b4:	910103e0 	add	x0, sp, #0x40
+ 2b8:	91000400 	add	x0, x0, #0x1
+ 2bc:	39400000 	ldrb	w0, [x0]
+ 2c0:	2a0003e2 	mov	w2, w0
+ 2c4:	910103e0 	add	x0, sp, #0x40
+ 2c8:	91000800 	add	x0, x0, #0x2
+ 2cc:	39400000 	ldrb	w0, [x0]
+ 2d0:	2a0003e3 	mov	w3, w0
+ 2d4:	910103e0 	add	x0, sp, #0x40
+ 2d8:	91000c00 	add	x0, x0, #0x3
+ 2dc:	39400000 	ldrb	w0, [x0]
+ 2e0:	910063e7 	add	x7, sp, #0x18
+ 2e4:	2a0003e6 	mov	w6, w0
+ 2e8:	2a0303e5 	mov	w5, w3
+ 2ec:	2a0203e4 	mov	w4, w2
+ 2f0:	2a0103e3 	mov	w3, w1
+ 2f4:	90000000 	adrp	x0, 0 <print_ip>
+			2f4: R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x120
+ 2f8:	91000002 	add	x2, x0, #0x0
+			2f8: R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x120
+ 2fc:	d2800201 	mov	x1, #0x10                  	// #16
+ 300:	aa0703e0 	mov	x0, x7
+ 304:	94000000 	bl	0 <snprintf>
+			304: R_AARCH64_CALL26	snprintf
+ 308:	b9004be0 	str	w0, [sp, #72]
+ 30c:	b9404be0 	ldr	w0, [sp, #72]
+ 310:	7100001f 	cmp	w0, #0x0
+ 314:	5400012d 	b.le	338 <main+0x27c>
+ 318:	b9404be0 	ldr	w0, [sp, #72]
+ 31c:	71003c1f 	cmp	w0, #0xf
+ 320:	540000cc 	b.gt	338 <main+0x27c>
+ 324:	b9804be1 	ldrsw	x1, [sp, #72]
+ 328:	910063e0 	add	x0, sp, #0x18
+ 32c:	94000000 	bl	0 <genesys_management_start>
+			32c: R_AARCH64_CALL26	genesys_management_start
+ 330:	7100001f 	cmp	w0, #0x0
+ 334:	540000c0 	b.eq	34c <main+0x290>  // b.none
+ 338:	90000000 	adrp	x0, 0 <print_ip>
+			338: R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x130
+ 33c:	91000000 	add	x0, x0, #0x0
+			33c: R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x130
+ 340:	94000000 	bl	0 <xil_printf>
+			340: R_AARCH64_CALL26	xil_printf
+ 344:	52800020 	mov	w0, #0x1                   	// #1
+ 348:	1400002b 	b	3f4 <main+0x338>
+ 34c:	94000000 	bl	0 <genesys_debug_start>
+			34c: R_AARCH64_CALL26	genesys_debug_start
+ 350:	7100001f 	cmp	w0, #0x0
+ 354:	540000c0 	b.eq	36c <main+0x2b0>  // b.none
+ 358:	90000000 	adrp	x0, 0 <print_ip>
+			358: R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x160
+ 35c:	91000000 	add	x0, x0, #0x0
+			35c: R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x160
+ 360:	94000000 	bl	0 <xil_printf>
+			360: R_AARCH64_CALL26	xil_printf
+ 364:	52800020 	mov	w0, #0x1                   	// #1
+ 368:	14000023 	b	3f4 <main+0x338>
+ 36c:	94000000 	bl	0 <genesys_kernel_start>
+			36c: R_AARCH64_CALL26	genesys_kernel_start
+ 370:	7100001f 	cmp	w0, #0x0
+ 374:	540000c0 	b.eq	38c <main+0x2d0>  // b.none
+ 378:	90000000 	adrp	x0, 0 <print_ip>
+			378: R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x180
+ 37c:	91000000 	add	x0, x0, #0x0
+			37c: R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x180
+ 380:	94000000 	bl	0 <xil_printf>
+			380: R_AARCH64_CALL26	xil_printf
+ 384:	52800020 	mov	w0, #0x1                   	// #1
+ 388:	1400001b 	b	3f4 <main+0x338>
+ 38c:	94000000 	bl	0 <start_application>
+			38c: R_AARCH64_CALL26	start_application
+ 390:	90000000 	adrp	x0, 0 <TcpFastTmrFlag>
+			390: R_AARCH64_ADR_PREL_PG_HI21	TcpFastTmrFlag
+ 394:	91000000 	add	x0, x0, #0x0
+			394: R_AARCH64_ADD_ABS_LO12_NC	TcpFastTmrFlag
+ 398:	b9400000 	ldr	w0, [x0]
+ 39c:	7100001f 	cmp	w0, #0x0
+ 3a0:	540000a0 	b.eq	3b4 <main+0x2f8>  // b.none
+ 3a4:	94000000 	bl	0 <tcp_fasttmr>
+			3a4: R_AARCH64_CALL26	tcp_fasttmr
+ 3a8:	90000000 	adrp	x0, 0 <TcpFastTmrFlag>
+			3a8: R_AARCH64_ADR_PREL_PG_HI21	TcpFastTmrFlag
+ 3ac:	91000000 	add	x0, x0, #0x0
+			3ac: R_AARCH64_ADD_ABS_LO12_NC	TcpFastTmrFlag
+ 3b0:	b900001f 	str	wzr, [x0]
+ 3b4:	90000000 	adrp	x0, 0 <TcpSlowTmrFlag>
+			3b4: R_AARCH64_ADR_PREL_PG_HI21	TcpSlowTmrFlag
+ 3b8:	91000000 	add	x0, x0, #0x0
+			3b8: R_AARCH64_ADD_ABS_LO12_NC	TcpSlowTmrFlag
+ 3bc:	b9400000 	ldr	w0, [x0]
+ 3c0:	7100001f 	cmp	w0, #0x0
+ 3c4:	540000a0 	b.eq	3d8 <main+0x31c>  // b.none
+ 3c8:	94000000 	bl	0 <tcp_slowtmr>
+			3c8: R_AARCH64_CALL26	tcp_slowtmr
+ 3cc:	90000000 	adrp	x0, 0 <TcpSlowTmrFlag>
+			3cc: R_AARCH64_ADR_PREL_PG_HI21	TcpSlowTmrFlag
+ 3d0:	91000000 	add	x0, x0, #0x0
+			3d0: R_AARCH64_ADD_ABS_LO12_NC	TcpSlowTmrFlag
+ 3d4:	b900001f 	str	wzr, [x0]
+ 3d8:	90000000 	adrp	x0, 0 <print_ip>
+			3d8: R_AARCH64_ADR_PREL_PG_HI21	echo_netif
+ 3dc:	91000000 	add	x0, x0, #0x0
+			3dc: R_AARCH64_ADD_ABS_LO12_NC	echo_netif
+ 3e0:	f9400000 	ldr	x0, [x0]
+ 3e4:	94000000 	bl	0 <xemacif_input>
+			3e4: R_AARCH64_CALL26	xemacif_input
+ 3e8:	94000000 	bl	0 <transfer_data>
+			3e8: R_AARCH64_CALL26	transfer_data
+ 3ec:	94000000 	bl	0 <genesys_kernel_poll>
+			3ec: R_AARCH64_CALL26	genesys_kernel_poll
+ 3f0:	17ffffe8 	b	390 <main+0x2d4>
+ 3f4:	a8c57bfd 	ldp	x29, x30, [sp], #80
+ 3f8:	d65f03c0 	ret

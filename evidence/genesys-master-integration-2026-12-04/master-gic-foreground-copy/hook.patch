@@ -1,0 +1,22 @@
+--- retained/main.c
++++ copy-only/main.c
+@@ -39,6 +39,9 @@
+ extern int genesys_kernel_start(void);
+ extern int genesys_debug_start(void);
+ extern void genesys_kernel_poll(void);
++#if defined(GOC_ENABLE_COPY_ONLY_FOREGROUND_HOOK) && GOC_ENABLE_COPY_ONLY_FOREGROUND_HOOK
++extern void goc_copy_only_foreground_noop(void);
++#endif
+ #include "platform_config.h"
+ #if defined (__arm__) || defined(__aarch64__)
+ #include "xil_printf.h"
+@@ -259,6 +262,9 @@
+ 		xemacif_input(echo_netif);
+ 		transfer_data();
+         genesys_kernel_poll();
++#if defined(GOC_ENABLE_COPY_ONLY_FOREGROUND_HOOK) && GOC_ENABLE_COPY_ONLY_FOREGROUND_HOOK
++        goc_copy_only_foreground_noop();
++#endif
+ 	}
+ 
+ 	/* never reached */

@@ -57,7 +57,7 @@
     "/srv/codex-hil-data/artiq-zynqmp/work/kasli-master/artiq/gateware/targets/kasli.py": "4abb4c8c27c8192fa8f919988486ea9bace401401e6726374e63e5766bc3b1b7",
     "/srv/codex-hil-data/artiq-zynqmp/work/kasli-master/artiq/gateware/drtio/core.py": "12ed3fee864879c4dba4e1302f8f8ebf0d116376bc87e3ff099780104f0deb1d"
   },
-  "next_safe_offline": "Separate copy-only default-off foreground no-op hook at reviewed retained main-loop location; compare default-off object text/relocations to retained object. No retained application edits, cursor enable, GIC backend or deployment.",
+  "next_safe_offline": "Bind copied foreground placeholder only in a separate A53 QEMU RAM cursor/sentinel harness; verify service ordering, busy/reentry/withdrawal and retain default-off object equivalence. No live MMIO backend or runnable retained firmware.",
   "hardware_accessed": false,
   "isolated_master_backend": {
     "status": "THREE_SIMULATION_TESTS_PASS",
@@ -1933,5 +1933,75 @@
     },
     "runner_sha256": "a375f4aa53154d57639771976d0d5cac38cc9abf2d61f4ed47a7f047327aef6c",
     "evidence": "evidence/genesys-master-integration-2026-12-04/master-gic-cursor-qemu/report.json"
+  },
+  "master_gic_foreground_copy_20261204": {
+    "status": "COPY_ONLY_DEFAULT_OFF_TEXT_RELOCATION_BSS_IDENTITY_PASS",
+    "default_off_text_identical": true,
+    "default_off_canonical_relocations_identical": true,
+    "bss_bytes": 104,
+    "enabled_last_calls": [
+      [
+        996,
+        "xemacif_input"
+      ],
+      [
+        1000,
+        "transfer_data"
+      ],
+      [
+        1004,
+        "genesys_kernel_poll"
+      ],
+      [
+        1008,
+        "goc_copy_only_foreground_noop"
+      ]
+    ],
+    "enabled_new_undefined_symbol": "goc_copy_only_foreground_noop",
+    "frames_bytes": {
+      "default-off": {
+        "print_ip": 32,
+        "print_ip_settings": 48,
+        "main": 80
+      },
+      "enabled-unbound": {
+        "print_ip": 32,
+        "print_ip_settings": 48,
+        "main": 80
+      }
+    },
+    "instruction_corruption_refused": true,
+    "bindings": {
+      "retained-main.o": "69af2bbe9bde910950b4d686f1905a5ed4ff89a1870647e85586fd1901ddc18b",
+      "default-off.o": "f486e85addab1c8dc8cce6df2981a7ef5bf1efde30493190f7b09db907e6af5b",
+      "enabled-unbound.o": "0fa84efad1391a4553677544991ee281665df112df65b51f387a9f3e66ec6909",
+      "main.c": "c6f30dd648cc2b88e15640d39d87e79cd5c2206ab7b1b941880e28ece97e9aeb"
+    },
+    "hardware_accessed": false,
+    "retained_modified": false,
+    "runtime_admitted": false,
+    "limits": [
+      "Source-copy object only; no hook definition, cursor/backend storage or runnable image",
+      "No source/path normalization: text, readonly data, raw relocations and target meanings match",
+      "Enabled call order does not prove scheduler fairness, IRQ safety or physical management latency",
+      "Retained/current runtime identity remains unproven; no deployment"
+    ],
+    "wrong_source_hash_refused_before_copy": true,
+    "artifact_root": "/srv/codex-hil-nvme/gic-foreground-copy-20261204-v1",
+    "source_bindings": [
+      {
+        "path": "diagnostics/drtio/aux_protocol/prepare-gic-foreground-copy.py",
+        "sha256": "d443a700fbcf5d1293e06a5bf37b3d6aee3acc63be377c633043af3486436ead"
+      },
+      {
+        "path": "diagnostics/drtio/aux_protocol/inspect-gic-foreground-copy.py",
+        "sha256": "63c9443bb3875a010fe9b337aa9ef4d9ae5f18fb5bdf701d7bd5da95f383f13e"
+      },
+      {
+        "path": "diagnostics/drtio/aux_protocol/GIC_FOREGROUND_COPY.md",
+        "sha256": "ca36707c9c4ce2faf66c7a9df86b6c6f3d39865e3a05fca05c60b1a702811642"
+      }
+    ],
+    "evidence": "evidence/genesys-master-integration-2026-12-04/master-gic-foreground-copy/report.json"
   }
 }
