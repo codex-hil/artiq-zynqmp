@@ -3442,5 +3442,44 @@
     "transport_recovered": true,
     "no_duplicate_execution": true,
     "evidence": "evidence/genesys-master-integration-2026-12-04/master-gic-single-view-executor/report.json"
+  },
+  "single_view_ram_native_20261204": {
+    "status": "NATIVE_RAM_ONLY_PASS",
+    "job_id": "20261204T150210Z-3c9849fb",
+    "project_task": "GRAVIQ-ARTIQ-GENESYS-SINGLE-VIEW-RAM-001",
+    "cases": 6869,
+    "accounting": {
+      "job_id": "20261204T150210Z-3c9849fb",
+      "project_task": "GRAVIQ-ARTIQ-GENESYS-SINGLE-VIEW-RAM-001",
+      "started": "2026-12-04T15:02:22.534938+00:00",
+      "ended": "2026-12-04T15:02:24.127799+00:00",
+      "elapsed_seconds": 1.592858199030161,
+      "exit_code": 0,
+      "error": null,
+      "cpu_seconds": 1.538655,
+      "cpu_hours": 0.0004274041666666667,
+      "largest_process_peak_rss_kib": 32520,
+      "cgroup_memory_peak_bytes": 49020928,
+      "gpu_hours": null,
+      "gpu_reason": "No compute GPU detected",
+      "inputs": {
+        "gic_single_view_ram.c": "9249ec2067f1184de65a43172cf0f639b17e77ceacc89e3f511955ca53eda4f4",
+        "gic_single_view_ram.h": "8d417b5820b7621c22f1c4beb13fd97bbe5226fb3b09881e8698359286a1aa4a",
+        "gic_observer_mock.h": "8f26a7ef3191e9562c816118b2b98f0294a18fa65b02af03b80d01d3b6d4cbf4",
+        "test_gic_single_view_ram.c": "964788c7200ede4fc59b0d43296098f0eb878bd21e9ab531e5859a17b12028f1",
+        "s10-gic-single-view-ram.py": "8c712c616e9e9f47e67d59caa1fb1636b458cbc14b3522680cbae176ccf284e4"
+      }
+    },
+    "input_hashes_verified": true,
+    "hardware_accessed": false,
+    "runtime_admitted": false,
+    "physical_complete": false,
+    "artifact_root": "/srv/codex-hil-nvme/gic-single-view-ram-s10-20261204-v1",
+    "limitations": [
+      "Native sanitizer tests only; no A53 stack or timing qualification",
+      "No MMIO, authenticated bank/context, service coexistence or physical proof",
+      "Old two-view adapter and retained firmware unchanged"
+    ],
+    "next_safe_offline": "Compare the C callback trace against the independent single-view Python plan, then qualify the isolated module on A53/QEMU with stack/symbol/instruction checks via S10; no live backend or firmware deployment."
   }
 }

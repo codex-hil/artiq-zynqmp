@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "test_output": "PASS 6869 cases\n",
+  "commands": [
+    [
+      "gcc",
+      "-std=c11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fsanitize=address,undefined",
+      "-fno-omit-frame-pointer",
+      "test_gic_single_view_ram.c",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T150210Z-3c9849fb/artifacts/test"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T150210Z-3c9849fb/artifacts/test"
+    ],
+    [
+      "gcc",
+      "-std=c11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-c",
+      "gic_single_view_ram.c",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T150210Z-3c9849fb/artifacts/default.o"
+    ],
+    [
+      "nm",
+      "-S",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T150210Z-3c9849fb/artifacts/default.o"
+    ],
+    [
+      "nm",
+      "-u",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T150210Z-3c9849fb/artifacts/default.o"
+    ],
+    [
+      "gcc",
+      "-std=c11",
+      "-O1",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DGSV_ENABLE_RAM_ONLY=0",
+      "-c",
+      "gic_single_view_ram.c",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T150210Z-3c9849fb/artifacts/zero.o"
+    ],
+    [
+      "nm",
+      "-S",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T150210Z-3c9849fb/artifacts/zero.o"
+    ],
+    [
+      "nm",
+      "-u",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T150210Z-3c9849fb/artifacts/zero.o"
+    ]
+  ],
+  "hardware_accessed": false,
+  "runtime_admitted": false,
+  "physical_complete": false
+}
