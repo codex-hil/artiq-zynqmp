@@ -26,3 +26,21 @@ unavailable/error at every callback boundary for 32/224/1020-slot geometries.
 Sanitizers and disabled-object checks run through the HP-controlled S10 queue.
 These are synthetic software tests, not A53 stack, MMIO latency, live context,
 security-bank provenance, service coexistence or physical qualification.
+
+## Ordered trace and A53 qualification candidate, 2026-12-04
+
+The revised C payload sequence follows the independent Python plan: geometry
+begin, sorted payload addresses, geometry end, with context at each boundary.
+This changes the prior native-qualified source hash; the prior result does not
+qualify this revision. `s10-gic-single-view-a53.py` compares all 64 ordered
+traces and repeats native sanitizer controls before compiling the unity harness
+for Cortex-A53, integer registers only, without libc. It executes under
+QEMU Linux-user, checks a forced assertion exits 99, and records static frame
+sizes, symbols, instructions and disabled-object text equivalence. The support
+SVC instructions implement only Linux-user test output/exit.
+
+Job `20261204T150947Z-c8cda6d6` was queued behind an existing GraviQ build.
+No result is claimed until HP collects its artifacts. This remains a separate
+RAM harness with no production service bindings or hardware backend. Frame
+limits are qualification checks for this isolated compiler build, not a
+production aggregate stack budget or callback latency guarantee.

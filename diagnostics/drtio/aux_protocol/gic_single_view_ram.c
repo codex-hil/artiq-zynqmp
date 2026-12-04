@@ -15,18 +15,18 @@ static int gsv_context_equal(const struct gmo_context *a,const struct gmo_contex
 }
 static uint64_t gsv_address(unsigned logical) {
  unsigned index=logical;
- if(gsv_owner.view==1&&index>=4)index++; /* skip Non-secure ABPR BEFORE callback */
- const unsigned cpu[]={0,4,8,0x1c,0x14};
- const unsigned offsets[]={0x100,0x80,0x400,0x800,0xc00},per[]={32,32,4,4,16};
+ const unsigned offsets[]={0x80,0x100,0x400,0x800,0xc00},per[]={32,32,4,4,16};
+ const unsigned cpu[]={0,4,8,0x14,0x1c};
  if(!index)return GMO_DIST+4;
- if(index<=5)return GMO_CPU+cpu[index-1];
- if(index==6)return GMO_DIST;
- index-=7;
+ if(index==1)return GMO_DIST;
+ index-=2;
  for(unsigned group=0;group<5;group++) {
   unsigned n=(gsv_owner.slots+per[group]-1)/per[group];
   if(index<n)return GMO_DIST+offsets[group]+4u*index;
   index-=n;
  }
+ /* Sorted payload agrees with independent plan; NS ABPR is never dispatched. */
+ if(index<5u-gsv_owner.view)return GMO_CPU+cpu[index];
  return 0;
 }
 enum gsv_state gsv_arm(unsigned view,uint32_t expected_typer,const struct gsv_callbacks *cb) {

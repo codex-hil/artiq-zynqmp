@@ -1,0 +1,36 @@
+{
+  "status": "QUEUED_NOT_EXECUTED",
+  "job_id": "20261204T150947Z-c8cda6d6",
+  "project_task": "GRAVIQ-ARTIQ-GENESYS-SINGLE-VIEW-A53-001",
+  "observed_utc": "2026-12-04T15:11:20.734297+00:00",
+  "queue_predecessor": "20261204T150918Z-9477c3c3",
+  "queue_predecessor_project": "GRAVIQ-KD11-BUFFER16-POSTROUTE-001",
+  "input_sha256": {
+    "gic_mock_a53_support.h": "a4068eb388f54b839acdd692e7a8226f460729c2bd700258d6d813338466a53d",
+    "gic_observer_mock.h": "8f26a7ef3191e9562c816118b2b98f0294a18fa65b02af03b80d01d3b6d4cbf4",
+    "gic_single_view_a53_support.c": "6cfc4aad8947fbf6840b68a23effb531bd80b77b78b1fe721c1b219e712eb899",
+    "gic_single_view_model.py": "b83370f140ffafe3db6d2de84caf3bac06cfd6a1ee9b6f6672f2675237d16c75",
+    "gic_single_view_ram.c": "59221871f8057f871cea0d96a5d5d077d91b5cf4c66fef8d30f50fae880ca68d",
+    "gic_single_view_ram.h": "8d417b5820b7621c22f1c4beb13fd97bbe5226fb3b09881e8698359286a1aa4a",
+    "s10-gic-single-view-a53.py": "f79cba646faa15d36ed4b367d2223dfec1066809add1d4b540a42a6f6f84cc36",
+    "test_gic_single_view_ram.c": "530b5448b609597c57c758e8edace240b69f7c7f923af63b54d5161a295c3084",
+    "validate-gic-manifest-v2.py": "a26cb4bbba6fab54b6136b23e2f2dbc8f659a3457e061ff25a4c2c39551c6f39",
+    "validate-gic-snapshot.py": "006e90da858caa24c173ac0ea368853eeaa308e5831265bcf0d85bf2578b00d5"
+  },
+  "input_hashes_verified": true,
+  "accounting": null,
+  "exit_code": null,
+  "qualification_pass": false,
+  "hardware_accessed": false,
+  "runtime_admitted": false,
+  "physical_complete": false,
+  "source_change": "C payload callback order aligned with sorted independent Python plan; revised candidate not yet retested. Prior native PASS belongs to prior hash.",
+  "requested_checks": [
+    "Native ASan/UBSan regression after ordering change",
+    "64 exact ordered traces vs independent plan",
+    "A53 RAM-only 6869 cases plus forced assertion exit99",
+    "Own static frame/symbol/instruction checks",
+    "Default/explicit-zero data and text equivalence"
+  ],
+  "next_safe_offline": "Monitor and collect existing queued S10 job 20261204T150947Z-c8cda6d6; inspect results/failures and accounting before claiming trace/native/A53 qualification. Do not duplicate or preempt the GraviQ build. If PASS, proceed to isolated exact-main RAM-service composition only; no live backend."
+}
