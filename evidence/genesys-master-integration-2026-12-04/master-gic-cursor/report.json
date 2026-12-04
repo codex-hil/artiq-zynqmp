@@ -1,0 +1,37 @@
+{
+  "status": "NATIVE_CURSOR_ASAN_UBSAN_AND_MUTANTS_PASS",
+  "outputs": {
+    "disabled": "PASS cursor_checks=1 max_clear=64 bytes=5272",
+    "enabled": "PASS cursor_checks=43360 max_clear=64 bytes=5272"
+  },
+  "mutants_refused": [
+    "clear-budget",
+    "priority-address",
+    "stale-publication"
+  ],
+  "hardware_accessed": false,
+  "runtime_admitted": false,
+  "bindings": [
+    {
+      "path": "/srv/codex-hil-nvme/artiq-zynqmp/work/artiq-new-wip/diagnostics/drtio/aux_protocol/gic_observer_mock.h",
+      "sha256": "8f26a7ef3191e9562c816118b2b98f0294a18fa65b02af03b80d01d3b6d4cbf4"
+    },
+    {
+      "path": "/srv/codex-hil-nvme/artiq-zynqmp/work/artiq-new-wip/diagnostics/drtio/aux_protocol/gic_observer_cursor_mock.h",
+      "sha256": "36faf96863bfa08561e7837a70badb7088f6aa396fd0d82d5f0ac389dd1f472f"
+    },
+    {
+      "path": "/srv/codex-hil-nvme/artiq-zynqmp/work/artiq-new-wip/diagnostics/drtio/aux_protocol/test_gic_observer_cursor_mock.c",
+      "sha256": "804070db4d2062b77ed8865ba25e57d7ed28bdc41ae309c3b7e12b4380812c86"
+    }
+  ],
+  "limits": [
+    "RAM-only ordinary foreground callbacks; one callback or <=64B clear per eligible turn",
+    "Sentinels show test ordering, not physical network latency or worker quiescence",
+    "Recursion flag is not an IRQ/thread lock; callback wall time/side effects uncontained",
+    "Private staging survives errors but valid remains revoked; exported pointers require fresh publish check",
+    "No firmware integration, GIC backend or physical observation"
+  ],
+  "artifact_root": "/srv/codex-hil-nvme/gic-cursor-mock-20261204-v2",
+  "runner_sha256": "2f4889dac5fc398973d9ddf1d31288f16f5914fd6c85dc2c609e02b2eeee5d49"
+}
