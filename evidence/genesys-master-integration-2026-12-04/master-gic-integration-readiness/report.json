@@ -1,0 +1,55 @@
+{
+  "status": "OFFLINE_RAM_CHAIN_QUALIFIED_LIVE_INTEGRATION_NOT_ADMITTED",
+  "evidence_sha256": {
+    "master-gic-retained-access-review/report.json": "47606d765a3b759de2620086cdab4d227ddb37211619cb86b7d2b3a4ae415bd4",
+    "master-gic-vector-capture-copy/report.json": "d5ece2830415430b7a878d3770f9de8172f343b9c2577835ea8ab6690d02e20b",
+    "master-gic-diagnostic-chain/report.json": "8c663f0f15609d24575cadee7dd7137b43fc7cbc47e46a3220f8724bc89b86a8",
+    "master-gic-record-diagnostic/a53/report.json": "a19d4b7d883ece4e3da96a91bca5b255939ff102de8d8821ad5b3e8f10ec3d11"
+  },
+  "gates": [
+    {
+      "gate": "RAM ownership and diagnostic chain",
+      "state": "PASS_SYNTHETIC_ONLY",
+      "evidence": "master-gic-diagnostic-chain/report.json"
+    },
+    {
+      "gate": "A53 separate diagnostic consumer",
+      "state": "PASS_LINUX_USER_ONLY",
+      "evidence": "master-gic-record-diagnostic/a53/report.json"
+    },
+    {
+      "gate": "Production capture hook",
+      "state": "UNDEFINED_INTENTIONALLY",
+      "required": "Design storage owner, one-shot publication, active/nested behavior and fault-independent retrieval before implementation."
+    },
+    {
+      "gate": "Current live image and security/CPU context",
+      "state": "NOT_VERIFIED",
+      "required": "Fresh board/transport/image/context evidence under canonical lease; retained ELF and raw labels insufficient."
+    },
+    {
+      "gate": "Exception and stalled-bus containment",
+      "state": "NOT_QUALIFIED",
+      "required": "Platform-qualified synchronous abort/SError and stalled-load behavior, preservation of FPU/IRQ/network/worker; no synthetic-model inference."
+    },
+    {
+      "gate": "Stack and nesting",
+      "state": "NOT_QUALIFIED_PRODUCTION",
+      "required": "Complete linked stack budget and nesting/FPU constraints; per-unit own-frame numbers insufficient."
+    },
+    {
+      "gate": "Restoration",
+      "state": "NOT_FRESHLY_QUALIFIED",
+      "required": "Current source/image-bound restore inputs, storage admission and approved recovery sequence before hardware trial."
+    },
+    {
+      "gate": "Genesys to KASLI04 cabling",
+      "state": "AWAITING_USER_ANSWER_IN_PLAN",
+      "required": "Confirm actual direct Genesys SFP+ to intended Kasli upstream port, not switch/prior master port."
+    }
+  ],
+  "hardware_access": false,
+  "build_run": false,
+  "recovery_admitted": false,
+  "next_safe_offline": "Specify caller-owned single-slot diagnostic publication lifecycle with no rearm, nesting refusal, fresh-result status and retrieval after nonreturning prior handler; keep actual production hook undefined."
+}
