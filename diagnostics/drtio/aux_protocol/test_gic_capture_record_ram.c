@@ -1,12 +1,16 @@
 /* SPDX-License-Identifier: LGPL-3.0-or-later */
 #define _GNU_SOURCE
 #include "gic_capture_record_ram.h"
+#ifdef GCR_TEST_A53
+#include "gic_capture_record_a53_support.h"
+#else
 #include <assert.h>
 #include <string.h>
 #include <stdlib.h>
 #include <stdio.h>
 #include <sys/mman.h>
 #include <unistd.h>
+#endif
 _Static_assert(sizeof(struct gcr_raw_context)==56,"seven raw words");
 _Static_assert(sizeof(struct gcr_record)==328,"owned record layout");
 #if defined(GCR_ENABLE_RAM_ONLY) && GCR_ENABLE_RAM_ONLY
@@ -24,6 +28,9 @@ static void reject(enum gcr_status expected,struct gcr_record *out,size_t os,con
 }
 #endif
 int main(void) {
+#ifdef GCR_FORCE_FAILURE
+ assert(0);
+#endif
  struct gcr_record out;memset(&out,0xa5,sizeof out);
 #if !defined(GCR_ENABLE_RAM_ONLY) || !GCR_ENABLE_RAM_ONLY
  struct gcr_record before;memcpy(&before,&out,sizeof out);
@@ -76,6 +83,11 @@ int main(void) {
  record_ok(owned,raw,&ctx,2);
  assert(!munmap(source,(size_t)page*2)&&!munmap(target,(size_t)page*2)&&!munmap(context,(size_t)page));cases++;
  assert(!memcmp(raw,raw_before,176)&&!memcmp(&ctx,&ctx_before,sizeof ctx));
- printf("PASS %u owned RAM record controls\n",cases);return 0;
+#ifdef GCR_TEST_A53
+ gcr_a53_pass(cases);
+#else
+ printf("PASS %u owned RAM record controls\n",cases);
+#endif
+ return 0;
 #endif
 }

@@ -51,3 +51,38 @@ compiler stack-protector helpers, if present, must be explicitly identified and
 verified; this is not a freestanding-runtime qualification.
 
 S10 job `20261204T171150Z-bdb7d153` collected **2,527 native controls PASS**, plus default/zero no-access and text-equivalence checks. Four input hashes match; module objects have no mutable storage or undefined helper. Wall 0.934276 s, CPU 0.000260666 h, cgroup peak 27910144 B. No actual capture or hook definition occurred. Next: separate A53 RAM-only ABI/frame/instruction/lifetime qualification. Evidence: `evidence/genesys-master-integration-2026-12-04/master-gic-capture-record-ram/report.json`.
+
+## A53 qualification candidate
+
+The shared test now has a freestanding Linux-user support branch for Cortex-A53.
+The constructor, test and support compile as separate units. Test-only helpers
+provide bounded RAM operations and Linux allocation/protection/output/exit
+calls; page size comes from the process auxiliary vector. They are never linked
+into firmware. All 2,527 enabled controls, including inaccessible-source lifetime
+and exact output/source guard-page boundaries, remain in the A53 suite.
+
+The runner checks a 26-word descriptor of record/context sizes, alignments and
+field offsets, all static frame records including compiler parts, no module
+mutable storage or undefined helpers, no module FPU/system/callback instructions,
+default/zero text equivalence and pre/post-run ELF hashes. The whole test ELF
+has no production capture symbol or privileged register access. A deliberate
+assertion must exit 99 with empty output. Test syscall SVC is isolated in support.
+These are Linux-user RAM tests, not actual banked capture or exception return.
+
+S10 job `20261204T172039Z-609afefd` was submitted; no A53 PASS is claimed until
+its results and accounting are collected. Production hook/firmware stay unchanged.
+
+S10 job `20261204T172039Z-609afefd` was collected with **2,527 enabled A53/QEMU
+controls PASS**, both disabled no-access runs and deliberate assertion exit 99.
+The 26-value ABI descriptor matches: record328 B/context56 B/alignment8 and all
+record/raw-context offsets. Six input hashes and all collected ELF hashes match.
+Constructor own static frame is 0 B; test reject416 B, record checker48 B and
+main944 B plus support frames are separately recorded, not a production budget.
+The module has no mutable storage, undefined helper, FPU/system instruction or
+production capture symbol. Guard-page/source-lifetime checks passed in Linux-user
+RAM; no actual capture or exception return occurred.
+
+Next: integrate the constructor only into the private synthetic wrapper harness,
+verify copy during lifetime and survival after fake-frame overwrite/return,
+including disabled/refusal behavior. The actual production hook stays undefined.
+Evidence: `evidence/genesys-master-integration-2026-12-04/master-gic-capture-record-a53/report.json`.
