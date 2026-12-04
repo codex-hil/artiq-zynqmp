@@ -1,0 +1,343 @@
+{
+  "status": "EXACT_COPY_MAIN_A53_RAM_FOREGROUND_10_CASES_AND_MISSING_HOOK_NEGATIVE_PASS",
+  "runs": [
+    {
+      "mode": "enabled",
+      "case": 0,
+      "turns": 1200,
+      "exit_code": 0
+    },
+    {
+      "mode": "enabled",
+      "case": 1,
+      "turns": 1200,
+      "exit_code": 0
+    },
+    {
+      "mode": "enabled",
+      "case": 2,
+      "turns": 1200,
+      "exit_code": 0
+    },
+    {
+      "mode": "enabled",
+      "case": 3,
+      "turns": 1200,
+      "exit_code": 0
+    },
+    {
+      "mode": "enabled",
+      "case": 4,
+      "turns": 1200,
+      "exit_code": 0
+    },
+    {
+      "mode": "enabled",
+      "case": 5,
+      "turns": 1200,
+      "exit_code": 0
+    },
+    {
+      "mode": "enabled",
+      "case": 6,
+      "turns": 1200,
+      "exit_code": 0
+    },
+    {
+      "mode": "enabled",
+      "case": 7,
+      "turns": 1200,
+      "exit_code": 0
+    },
+    {
+      "mode": "default-off",
+      "case": 0,
+      "turns": 1200,
+      "exit_code": 0
+    },
+    {
+      "mode": "default-off",
+      "case": 7,
+      "turns": 1200,
+      "exit_code": 0
+    },
+    {
+      "mode": "missing-hook",
+      "case": 0,
+      "turns": null,
+      "exit_code": 99
+    }
+  ],
+  "frames_bytes": {
+    "enabled": {
+      "check": 0,
+      "goc_step": 144,
+      "callback_entry": 32,
+      "read_word": 48,
+      "context": 32,
+      "memset": 16,
+      "goc_copy_only_foreground_noop": 64,
+      "init_platform": 0,
+      "lwip_init": 0,
+      "print_app_header": 0,
+      "print": 0,
+      "xil_printf": 0,
+      "snprintf": 16,
+      "xemac_add": 0,
+      "netif_set_default": 0,
+      "netif_set_up": 0,
+      "dhcp_start": 0,
+      "genesys_management_start": 16,
+      "genesys_debug_start": 0,
+      "genesys_kernel_start": 0,
+      "start_application": 48,
+      "tcp_fasttmr": 16,
+      "tcp_slowtmr": 16,
+      "xemacif_input": 16,
+      "transfer_data": 16,
+      "genesys_kernel_poll": 16,
+      "gic_foreground_test_entry": 16
+    },
+    "default-off": {
+      "check": 0,
+      "memset": 16,
+      "goc_copy_only_foreground_noop": 16,
+      "init_platform": 0,
+      "lwip_init": 0,
+      "print_app_header": 0,
+      "print": 0,
+      "xil_printf": 0,
+      "snprintf": 16,
+      "xemac_add": 0,
+      "netif_set_default": 0,
+      "netif_set_up": 0,
+      "dhcp_start": 0,
+      "genesys_management_start": 16,
+      "genesys_debug_start": 0,
+      "genesys_kernel_start": 0,
+      "start_application": 0,
+      "tcp_fasttmr": 16,
+      "tcp_slowtmr": 16,
+      "xemacif_input": 16,
+      "transfer_data": 16,
+      "genesys_kernel_poll": 16,
+      "gic_foreground_test_entry": 16
+    },
+    "missing-hook": {
+      "check": 0,
+      "goc_step": 144,
+      "callback_entry": 32,
+      "read_word": 48,
+      "context": 32,
+      "memset": 16,
+      "goc_copy_only_foreground_noop": 64,
+      "init_platform": 0,
+      "lwip_init": 0,
+      "print_app_header": 0,
+      "print": 0,
+      "xil_printf": 0,
+      "snprintf": 16,
+      "xemac_add": 0,
+      "netif_set_default": 0,
+      "netif_set_up": 0,
+      "dhcp_start": 0,
+      "genesys_management_start": 16,
+      "genesys_debug_start": 0,
+      "genesys_kernel_start": 0,
+      "start_application": 48,
+      "tcp_fasttmr": 16,
+      "tcp_slowtmr": 16,
+      "xemacif_input": 16,
+      "transfer_data": 16,
+      "genesys_kernel_poll": 16,
+      "gic_foreground_test_entry": 16
+    }
+  },
+  "preexecution_elf_sha256": {
+    "enabled": "5104944dff9b92a01919fff0975422aecb57e25bf85c8b37d82104920660b5b1",
+    "default-off": "6bb0f14e72dc94a0dd0b90c908620a06f55ac1e5f19b47e6835b5f916087350e",
+    "missing-hook": "75f341fb9ee9377c40276848296867e1fe15ed6cedc22f9fd460b41585f158fe"
+  },
+  "main_object_sha256": {
+    "default-off.o": "f486e85addab1c8dc8cce6df2981a7ef5bf1efde30493190f7b09db907e6af5b",
+    "enabled-unbound.o": "0fa84efad1391a4553677544991ee281665df112df65b51f387a9f3e66ec6909"
+  },
+  "hardware_accessed": false,
+  "runtime_admitted": false,
+  "limits": [
+    "Original copied main object; all BSP/lwIP/management/worker symbols are RAM-only sentinels, not real services",
+    "1200 turns per case proves test call order/count budget, not physical latency or hardware recovery",
+    "Failure at context/first/middle/final read, busy pause/permanent busy and post-ready withdrawal are mock-only",
+    "Only separate Linux-user test ELF linked, no retained firmware image/backend/deployment",
+    "Own frames include cursor144/read48/context32/callback_entry32/hook64; main80 from copy gate; no production aggregate bound"
+  ],
+  "artifact_root": "/srv/codex-hil-nvme/gic-foreground-ram-20261204-v3",
+  "source_bindings": [
+    {
+      "path": "diagnostics/drtio/aux_protocol/gic_foreground_ram_harness.c",
+      "sha256": "7088481c64bbc5f2e7e458fe32ef27aabd4bda1c7661be6c7fabc663ccf1ea22"
+    },
+    {
+      "path": "diagnostics/drtio/aux_protocol/run-gic-foreground-ram.py",
+      "sha256": "8a6754f15163d0a7d99874a5b1dd218946d13dd21a8bdae445328e5f0776b6e9"
+    },
+    {
+      "path": "diagnostics/drtio/aux_protocol/GIC_FOREGROUND_RAM.md",
+      "sha256": "d6bf2c8ab0333608afb9cbc40126c5a6ff8ed85d74af3f83595fd8de08ac9fb1"
+    }
+  ],
+  "artifact_bindings": [
+    {
+      "name": "build-console.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "build.sh",
+      "sha256": "aecd9770133d2206812659621156863faa70bd0db0c74e513bcd8395c8f22fb2"
+    },
+    {
+      "name": "commands.json",
+      "sha256": "6aaccd7c6392aa6613f30da90490392fb517028015f7d50e2d588e9d987053ee"
+    },
+    {
+      "name": "copy-gate.json",
+      "sha256": "bf1ee938618a4b885c3c17861809baaab1a4ef9678f489021cc05030f53642c5"
+    },
+    {
+      "name": "default-off-0.log",
+      "sha256": "25955f4c6999a708e1089feb0ac2fc9f2241a82ae7bb6513d500e52f9571db7a"
+    },
+    {
+      "name": "default-off-7.log",
+      "sha256": "25955f4c6999a708e1089feb0ac2fc9f2241a82ae7bb6513d500e52f9571db7a"
+    },
+    {
+      "name": "default-off-harness.o",
+      "sha256": "929c36c959876b689ac55c29c1d3c6d7ea722dba1782deb287431a786de5068c"
+    },
+    {
+      "name": "default-off-harness.su",
+      "sha256": "6e01e262f4be3f02d520c67c8d6f0560e0c82ba7222fee29430648cca8b8043f"
+    },
+    {
+      "name": "default-off.dis",
+      "sha256": "f19940aff3030ee6524dd3100b8b1816d76d61a798f9c9c5fa38f05184c20064"
+    },
+    {
+      "name": "default-off.elf",
+      "sha256": "6bb0f14e72dc94a0dd0b90c908620a06f55ac1e5f19b47e6835b5f916087350e"
+    },
+    {
+      "name": "default-off.nm",
+      "sha256": "e8d5f252763ec6f3f984d7497879128794cc96d12d8ef6b580c954730c68960d"
+    },
+    {
+      "name": "default-off.o",
+      "sha256": "f486e85addab1c8dc8cce6df2981a7ef5bf1efde30493190f7b09db907e6af5b"
+    },
+    {
+      "name": "default-off.undefined",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "enabled-0.log",
+      "sha256": "25955f4c6999a708e1089feb0ac2fc9f2241a82ae7bb6513d500e52f9571db7a"
+    },
+    {
+      "name": "enabled-1.log",
+      "sha256": "25955f4c6999a708e1089feb0ac2fc9f2241a82ae7bb6513d500e52f9571db7a"
+    },
+    {
+      "name": "enabled-2.log",
+      "sha256": "25955f4c6999a708e1089feb0ac2fc9f2241a82ae7bb6513d500e52f9571db7a"
+    },
+    {
+      "name": "enabled-3.log",
+      "sha256": "25955f4c6999a708e1089feb0ac2fc9f2241a82ae7bb6513d500e52f9571db7a"
+    },
+    {
+      "name": "enabled-4.log",
+      "sha256": "25955f4c6999a708e1089feb0ac2fc9f2241a82ae7bb6513d500e52f9571db7a"
+    },
+    {
+      "name": "enabled-5.log",
+      "sha256": "25955f4c6999a708e1089feb0ac2fc9f2241a82ae7bb6513d500e52f9571db7a"
+    },
+    {
+      "name": "enabled-6.log",
+      "sha256": "25955f4c6999a708e1089feb0ac2fc9f2241a82ae7bb6513d500e52f9571db7a"
+    },
+    {
+      "name": "enabled-7.log",
+      "sha256": "25955f4c6999a708e1089feb0ac2fc9f2241a82ae7bb6513d500e52f9571db7a"
+    },
+    {
+      "name": "enabled-harness.o",
+      "sha256": "9334c3138e9fd94102df4a33ee64a45d3cf6ec369104c3399d9481dbc687ce0d"
+    },
+    {
+      "name": "enabled-harness.su",
+      "sha256": "3fdb79638b49d9d413487942d2ac9b0b13072cfa4f540ab51c5ebd5c27efd9ec"
+    },
+    {
+      "name": "enabled-unbound.o",
+      "sha256": "0fa84efad1391a4553677544991ee281665df112df65b51f387a9f3e66ec6909"
+    },
+    {
+      "name": "enabled.dis",
+      "sha256": "2710bf23e6ba46801b61f3ad6adcb5996384573d2bcfc9fe053d6b37fbc27fc8"
+    },
+    {
+      "name": "enabled.elf",
+      "sha256": "5104944dff9b92a01919fff0975422aecb57e25bf85c8b37d82104920660b5b1"
+    },
+    {
+      "name": "enabled.nm",
+      "sha256": "8c5ff2ab387965cf27be3f7f19c541e13a6a4a0bcb2f0e212e7c207cccc3e43d"
+    },
+    {
+      "name": "enabled.undefined",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "gic_foreground_ram_harness.c",
+      "sha256": "7088481c64bbc5f2e7e458fe32ef27aabd4bda1c7661be6c7fabc663ccf1ea22"
+    },
+    {
+      "name": "gic_observer_cursor_mock.h",
+      "sha256": "36faf96863bfa08561e7837a70badb7088f6aa396fd0d82d5f0ac389dd1f472f"
+    },
+    {
+      "name": "gic_observer_mock.h",
+      "sha256": "8f26a7ef3191e9562c816118b2b98f0294a18fa65b02af03b80d01d3b6d4cbf4"
+    },
+    {
+      "name": "missing-hook-0.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "missing-hook-harness.o",
+      "sha256": "9334c3138e9fd94102df4a33ee64a45d3cf6ec369104c3399d9481dbc687ce0d"
+    },
+    {
+      "name": "missing-hook-harness.su",
+      "sha256": "3fdb79638b49d9d413487942d2ac9b0b13072cfa4f540ab51c5ebd5c27efd9ec"
+    },
+    {
+      "name": "missing-hook.dis",
+      "sha256": "d14da0fcc9e2b1ca6f68c70e16d346ab6e931885aecd5166539a27b77face433"
+    },
+    {
+      "name": "missing-hook.elf",
+      "sha256": "75f341fb9ee9377c40276848296867e1fe15ed6cedc22f9fd460b41585f158fe"
+    },
+    {
+      "name": "missing-hook.nm",
+      "sha256": "d4f473618555379574628626b3d5fda3c7d0eaeece5b0445efe42c474410c6dc"
+    },
+    {
+      "name": "missing-hook.undefined",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}
