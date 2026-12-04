@@ -1,0 +1,21 @@
+
+enabled.o:     file format elf64-littleaarch64
+
+
+Disassembly of section .text.gfc_capture_wrapper:
+
+0000000000000000 <gfc_copy_capture_wrapper>:
+   0:	a9bf7bfd 	stp	x29, x30, [sp, #-16]!
+   4:	910043e0 	add	x0, sp, #0x10
+   8:	d53e4021 	mrs	x1, elr_el3
+   c:	d53e4002 	mrs	x2, spsr_el3
+  10:	d53e5203 	mrs	x3, esr_el3
+  14:	d53e6004 	mrs	x4, far_el3
+  18:	d53800a5 	mrs	x5, mpidr_el1
+  1c:	d5384246 	mrs	x6, currentel
+  20:	d53b4227 	mrs	x7, daif
+  24:	94000000 	bl	0 <gfc_copy_capture_unbound>
+			24: R_AARCH64_CALL26	gfc_copy_capture_unbound
+  28:	a8c17bfd 	ldp	x29, x30, [sp], #16
+  2c:	14000000 	b	0 <SynchronousInterrupt>
+			2c: R_AARCH64_JUMP26	SynchronousInterrupt

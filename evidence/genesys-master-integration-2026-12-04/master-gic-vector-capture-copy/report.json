@@ -1,0 +1,55 @@
+{
+  "status": "COPY_ONLY_DEFAULT_OFF_VECTOR_IDENTITY_UNBOUND_CAPTURE_ABI_PASS",
+  "job_id": "20261204T164857Z-b04bfd53",
+  "project_task": "GRAVIQ-ARTIQ-GENESYS-GIC-VECTOR-CAPTURE-COPY-001",
+  "collected_utc": "2026-12-04T16:51:54.447083+00:00",
+  "accounting": {
+    "job_id": "20261204T164857Z-b04bfd53",
+    "project_task": "GRAVIQ-ARTIQ-GENESYS-GIC-VECTOR-CAPTURE-COPY-001",
+    "started": "2026-12-04T16:49:02.889069+00:00",
+    "ended": "2026-12-04T16:49:03.208389+00:00",
+    "elapsed_seconds": 0.3193223774433136,
+    "exit_code": 0,
+    "error": null,
+    "cpu_seconds": 0.31178399999999995,
+    "cpu_hours": 8.660666666666666e-05,
+    "largest_process_peak_rss_kib": 23040,
+    "cgroup_memory_peak_bytes": 22016000,
+    "gpu_hours": null,
+    "gpu_reason": "No compute GPU detected",
+    "inputs": {
+      "s10-gic-vector-capture-copy.py": "4a1e659ec6ccaa2efe35db1f2a5c7f76440d93ec40c32fdf2511e4f1e5f9017c",
+      "gic_vector_capture_copy.h": "42bcc7086650cf9bc4b458aec46628f92488c715e693b09b0685e03d3af38f64",
+      "inputs.tar.gz": "2c34fd2cf128792ba0ec76e6b86996abcfaf5914e34279e72830d967f53c6d50",
+      "bundle-manifest.json": "0e9d10b6b414592f011bf77a51957c39ab2a51335f31a407847c133059060006"
+    }
+  },
+  "queue_inputs_verified": 4,
+  "bundle_inputs_verified": 11,
+  "default_zero_original_full_object_identical": true,
+  "enabled_vector_bytes_identical": true,
+  "enabled_only_vector_relocation_change": "SynchronousInterrupt CALL26 -> gfc_copy_capture_wrapper",
+  "prior_fpu_irq_fiq_serror_preserved": true,
+  "wrapper_bytes": 48,
+  "wrapper_own_stack_bytes": 16,
+  "missing_hook_link_refused": true,
+  "wrong_el_refused": true,
+  "retained_source_and_object_rechecked_unchanged": true,
+  "artifact_root": "/srv/codex-hil-nvme/gic-vector-capture-copy-s10-20261204-v1",
+  "executed_generated_code": false,
+  "hardware_accessed": false,
+  "runtime_admitted": false,
+  "physical_complete": false,
+  "handler_installed": false,
+  "limits": [
+    "Compile-only copied vector/wrapper; no hook definition or linked enabled runtime",
+    "Eight raw integer arguments do not authenticate live image/security/request/ownership",
+    "No ELR/SPSR/DAIF/SCR/MMU/GIC write or recovery action; prior default handler still nonreturns",
+    "Wrapper16B excludes capture callee/vector/IRQ/FPU nesting; no production budget/time bound"
+  ],
+  "next_safe_offline": "Create a separately named isolated A53 RAM-only wrapper ABI harness with explicit synthetic substitutions for EL3 register reads. Check saved-SP+16 relation, all eight arguments, stack/register/prior-chain preservation; keep actual wrapper object/production hook unbound and unchanged. S10 only; no actual privileged reads, exception capture/return, handler install or MMIO.",
+  "exact_patch_artifact": {
+    "path": "/srv/codex-hil-nvme/gic-vector-capture-copy-s10-20261204-v1/capture.patch",
+    "sha256": "aeaf596364d74288ca01e242ccc79995e02e7e6c4b99cc0504fdd1915ed0018e"
+  }
+}

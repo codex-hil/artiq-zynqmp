@@ -1,0 +1,216 @@
+{
+  "status": "COPY_ONLY_DEFAULT_OFF_VECTOR_IDENTITY_UNBOUND_CAPTURE_ABI_PASS",
+  "default_zero_original_full_object_identical": true,
+  "enabled_original_vector_bytes_identical": true,
+  "enabled_only_vector_relocation_change": "SynchronousInterrupt CALL26 -> gfc_copy_capture_wrapper",
+  "prior_fpu_irq_fiq_serror_symbols_and_relocations_preserved": true,
+  "wrapper_bytes": 48,
+  "wrapper_own_stack_bytes": 16,
+  "wrapper_instruction_words": [
+    "0xa9bf7bfd",
+    "0x910043e0",
+    "0xd53e4021",
+    "0xd53e4002",
+    "0xd53e5203",
+    "0xd53e6004",
+    "0xd53800a5",
+    "0xd5384246",
+    "0xd53b4227",
+    "0x94000000",
+    "0xa8c17bfd",
+    "0x14000000"
+  ],
+  "missing_hook_link_refused": true,
+  "wrong_el_refused": true,
+  "header_default_hidden": true,
+  "retained_object_sha256": "7f45a28466a4056ccab44d81dfdb4b10e9ba2b271f25bfd4d0b49483c573309c",
+  "bundle_inputs": {
+    "original/asm_vectors.S": "077d75537b9acd54e8a0691868e24641e59f1d7979dc603290b16bbb2346c5ba",
+    "copy/asm_vectors.S": "bcb8f5b6f8997ad076829c11dcbaed509de85cb0674a10054521636dfe591aaf",
+    "retained-vectors.o": "7f45a28466a4056ccab44d81dfdb4b10e9ba2b271f25bfd4d0b49483c573309c",
+    "Xilinx.spec": "b9273e64cea0f2f99dbd79e2cfcfb5b8357b446a6f1e1f1b8da27faf4036d81d",
+    "gen-include/bspconfig.h": "9243b88394de4c4504b71a0abf545d177d18986c97af22128692adb4729dead7",
+    "bsp-include/bspconfig.h": "9243b88394de4c4504b71a0abf545d177d18986c97af22128692adb4729dead7",
+    "gen-include/xmem_config.h": "04ba01537451e9725bca878b974e5f7e909fdc198df42cacf6f7356ec71427c8",
+    "bsp-include/xmem_config.h": "04ba01537451e9725bca878b974e5f7e909fdc198df42cacf6f7356ec71427c8",
+    "gen-include/xparameters_ps.h": "a5cbd3f48e61be04ce213fbaf68bbdcf5d2b94d038639a80c89ebdfba5369548",
+    "bsp-include/xparameters_ps.h": "a5cbd3f48e61be04ce213fbaf68bbdcf5d2b94d038639a80c89ebdfba5369548",
+    "retained-command.json": "00504e11658203f6543b61dffb67ad4bcc9b2dae59bcdc25d778ddeed3fc5597"
+  },
+  "commands": [
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-DSDT",
+      "-MMD",
+      "-MP",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T164857Z-b04bfd53/artifacts/work/gen-include",
+      "-isystem",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T164857Z-b04bfd53/artifacts/work/bsp-include",
+      "-specs=/home/gkasprowicz/graviq-worker/jobs/20261204T164857Z-b04bfd53/artifacts/work/Xilinx.spec",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T164857Z-b04bfd53/artifacts/work/bsp-include",
+      "-c",
+      "original/asm_vectors.S",
+      "-o",
+      "original.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objdump",
+      "-D",
+      "-r",
+      "--section=.vectors",
+      "original.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-DSDT",
+      "-MMD",
+      "-MP",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T164857Z-b04bfd53/artifacts/work/gen-include",
+      "-isystem",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T164857Z-b04bfd53/artifacts/work/bsp-include",
+      "-specs=/home/gkasprowicz/graviq-worker/jobs/20261204T164857Z-b04bfd53/artifacts/work/Xilinx.spec",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T164857Z-b04bfd53/artifacts/work/bsp-include",
+      "-c",
+      "copy/asm_vectors.S",
+      "-o",
+      "default.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objdump",
+      "-D",
+      "-r",
+      "--section=.vectors",
+      "default.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-DSDT",
+      "-MMD",
+      "-MP",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T164857Z-b04bfd53/artifacts/work/gen-include",
+      "-isystem",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T164857Z-b04bfd53/artifacts/work/bsp-include",
+      "-specs=/home/gkasprowicz/graviq-worker/jobs/20261204T164857Z-b04bfd53/artifacts/work/Xilinx.spec",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T164857Z-b04bfd53/artifacts/work/bsp-include",
+      "-DGFC_ENABLE_COPY_ONLY_CAPTURE=0",
+      "-c",
+      "copy/asm_vectors.S",
+      "-o",
+      "zero.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objdump",
+      "-D",
+      "-r",
+      "--section=.vectors",
+      "zero.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-DSDT",
+      "-MMD",
+      "-MP",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T164857Z-b04bfd53/artifacts/work/gen-include",
+      "-isystem",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T164857Z-b04bfd53/artifacts/work/bsp-include",
+      "-specs=/home/gkasprowicz/graviq-worker/jobs/20261204T164857Z-b04bfd53/artifacts/work/Xilinx.spec",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T164857Z-b04bfd53/artifacts/work/bsp-include",
+      "-DGFC_ENABLE_COPY_ONLY_CAPTURE=1",
+      "-c",
+      "copy/asm_vectors.S",
+      "-o",
+      "enabled.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objdump",
+      "-D",
+      "-r",
+      "--section=.vectors",
+      "enabled.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objdump",
+      "-dr",
+      "--section=.text.gfc_capture_wrapper",
+      "enabled.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-c",
+      "sentinels.S",
+      "-o",
+      "sentinels.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-ld",
+      "-Ttext=0x10000",
+      "-e",
+      "_boot",
+      "default.o",
+      "sentinels.o",
+      "-o",
+      "default-inspection.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-u",
+      "default-inspection.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-ld",
+      "-Ttext=0x10000",
+      "-e",
+      "_boot",
+      "enabled.o",
+      "sentinels.o",
+      "-o",
+      "must-not-link.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T164857Z-b04bfd53/artifacts/work/override",
+      "-DSDT",
+      "-MMD",
+      "-MP",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T164857Z-b04bfd53/artifacts/work/gen-include",
+      "-isystem",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T164857Z-b04bfd53/artifacts/work/bsp-include",
+      "-specs=/home/gkasprowicz/graviq-worker/jobs/20261204T164857Z-b04bfd53/artifacts/work/Xilinx.spec",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T164857Z-b04bfd53/artifacts/work/bsp-include",
+      "-DGFC_ENABLE_COPY_ONLY_CAPTURE=1",
+      "-c",
+      "copy/asm_vectors.S",
+      "-o",
+      "wrong-el.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T164857Z-b04bfd53/input",
+      "-DGFC_ENABLE_COPY_ONLY_CAPTURE=1",
+      "-fsyntax-only",
+      "prototype.c"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-std=c11",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T164857Z-b04bfd53/input",
+      "-fsyntax-only",
+      "prototype.c"
+    ]
+  ],
+  "executed_generated_code": false,
+  "hardware_accessed": false,
+  "runtime_admitted": false,
+  "handler_installed": false,
+  "physical_complete": false,
+  "limits": [
+    "Compile-only copied vector/wrapper; no hook definition or linked enabled runtime",
+    "Eight raw integer arguments do not authenticate live image/security/request/ownership",
+    "No ELR/SPSR/DAIF/SCR/MMU/GIC write or recovery action; prior default handler still nonreturns",
+    "Wrapper16B excludes capture callee/vector/IRQ/FPU nesting; no production budget/time bound"
+  ]
+}

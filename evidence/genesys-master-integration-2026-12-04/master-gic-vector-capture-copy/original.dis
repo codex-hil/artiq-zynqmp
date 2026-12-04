@@ -1,0 +1,267 @@
+
+original.o:     file format elf64-littleaarch64
+
+
+Disassembly of section .vectors:
+
+0000000000000000 <_vector_table>:
+   0:	14000000 	b	0 <_boot>
+			0: R_AARCH64_JUMP26	_boot
+	...
+ 200:	14000061 	b	384 <SynchronousInterruptHandler>
+	...
+ 280:	14000082 	b	488 <IRQInterruptHandler>
+	...
+ 300:	140000a1 	b	584 <FIQInterruptHandler>
+	...
+ 380:	140000c0 	b	680 <SErrorInterruptHandler>
+
+0000000000000384 <SynchronousInterruptHandler>:
+ 384:	a9bf07e0 	stp	x0, x1, [sp, #-16]!
+ 388:	a9bf0fe2 	stp	x2, x3, [sp, #-16]!
+ 38c:	a9bf17e4 	stp	x4, x5, [sp, #-16]!
+ 390:	a9bf1fe6 	stp	x6, x7, [sp, #-16]!
+ 394:	a9bf27e8 	stp	x8, x9, [sp, #-16]!
+ 398:	a9bf2fea 	stp	x10, x11, [sp, #-16]!
+ 39c:	a9bf37ec 	stp	x12, x13, [sp, #-16]!
+ 3a0:	a9bf3fee 	stp	x14, x15, [sp, #-16]!
+ 3a4:	a9bf47f0 	stp	x16, x17, [sp, #-16]!
+ 3a8:	a9bf4ff2 	stp	x18, x19, [sp, #-16]!
+ 3ac:	a9bf7bfd 	stp	x29, x30, [sp, #-16]!
+ 3b0:	d53e5200 	mrs	x0, esr_el3
+ 3b4:	92661400 	and	x0, x0, #0xfc000000
+ 3b8:	d2a38001 	mov	x1, #0x1c000000            	// #469762048
+ 3bc:	eb01001f 	cmp	x0, x1
+ 3c0:	540004a1 	b.ne	454 <synchronoushandler>  // b.any
+ 3c4:	d53e1141 	mrs	x1, cptr_el3
+ 3c8:	9275f821 	and	x1, x1, #0xfffffffffffffbff
+ 3cc:	d51e1141 	msr	cptr_el3, x1
+ 3d0:	d5033fdf 	isb
+ 3d4:	58002a60 	ldr	x0, 920 <FPUStatus+0x8>
+ 3d8:	39400001 	ldrb	w1, [x0]
+ 3dc:	350000e1 	cbnz	w1, 3f8 <storefloat>
+ 3e0:	52800021 	mov	w1, #0x1                   	// #1
+ 3e4:	39000001 	strb	w1, [x0]
+ 3e8:	58002a00 	ldr	x0, 928 <FPUStatus+0x10>
+ 3ec:	58002a21 	ldr	x1, 930 <FPUStatus+0x18>
+ 3f0:	f9000020 	str	x0, [x1]
+ 3f4:	14000019 	b	458 <restorecontext>
+
+00000000000003f8 <storefloat>:
+ 3f8:	580029c1 	ldr	x1, 930 <FPUStatus+0x18>
+ 3fc:	f9400020 	ldr	x0, [x1]
+ 400:	ac810400 	stp	q0, q1, [x0], #32
+ 404:	ac810c02 	stp	q2, q3, [x0], #32
+ 408:	ac811404 	stp	q4, q5, [x0], #32
+ 40c:	ac811c06 	stp	q6, q7, [x0], #32
+ 410:	ac812408 	stp	q8, q9, [x0], #32
+ 414:	ac812c0a 	stp	q10, q11, [x0], #32
+ 418:	ac81340c 	stp	q12, q13, [x0], #32
+ 41c:	ac813c0e 	stp	q14, q15, [x0], #32
+ 420:	ac814410 	stp	q16, q17, [x0], #32
+ 424:	ac814c12 	stp	q18, q19, [x0], #32
+ 428:	ac815414 	stp	q20, q21, [x0], #32
+ 42c:	ac815c16 	stp	q22, q23, [x0], #32
+ 430:	ac816418 	stp	q24, q25, [x0], #32
+ 434:	ac816c1a 	stp	q26, q27, [x0], #32
+ 438:	ac81741c 	stp	q28, q29, [x0], #32
+ 43c:	ac817c1e 	stp	q30, q31, [x0], #32
+ 440:	d53b4402 	mrs	x2, fpcr
+ 444:	d53b4423 	mrs	x3, fpsr
+ 448:	a8810c02 	stp	x2, x3, [x0], #16
+ 44c:	f9000020 	str	x0, [x1]
+ 450:	14000002 	b	458 <restorecontext>
+
+0000000000000454 <synchronoushandler>:
+ 454:	94000000 	bl	0 <SynchronousInterrupt>
+			454: R_AARCH64_CALL26	SynchronousInterrupt
+
+0000000000000458 <restorecontext>:
+ 458:	a8c17bfd 	ldp	x29, x30, [sp], #16
+ 45c:	a8c14ff2 	ldp	x18, x19, [sp], #16
+ 460:	a8c147f0 	ldp	x16, x17, [sp], #16
+ 464:	a8c13fee 	ldp	x14, x15, [sp], #16
+ 468:	a8c137ec 	ldp	x12, x13, [sp], #16
+ 46c:	a8c12fea 	ldp	x10, x11, [sp], #16
+ 470:	a8c127e8 	ldp	x8, x9, [sp], #16
+ 474:	a8c11fe6 	ldp	x6, x7, [sp], #16
+ 478:	a8c117e4 	ldp	x4, x5, [sp], #16
+ 47c:	a8c10fe2 	ldp	x2, x3, [sp], #16
+ 480:	a8c107e0 	ldp	x0, x1, [sp], #16
+ 484:	d69f03e0 	eret
+
+0000000000000488 <IRQInterruptHandler>:
+ 488:	a9bf07e0 	stp	x0, x1, [sp, #-16]!
+ 48c:	a9bf0fe2 	stp	x2, x3, [sp, #-16]!
+ 490:	a9bf17e4 	stp	x4, x5, [sp, #-16]!
+ 494:	a9bf1fe6 	stp	x6, x7, [sp, #-16]!
+ 498:	a9bf27e8 	stp	x8, x9, [sp, #-16]!
+ 49c:	a9bf2fea 	stp	x10, x11, [sp, #-16]!
+ 4a0:	a9bf37ec 	stp	x12, x13, [sp, #-16]!
+ 4a4:	a9bf3fee 	stp	x14, x15, [sp, #-16]!
+ 4a8:	a9bf47f0 	stp	x16, x17, [sp, #-16]!
+ 4ac:	a9bf4ff2 	stp	x18, x19, [sp, #-16]!
+ 4b0:	a9bf7bfd 	stp	x29, x30, [sp, #-16]!
+ 4b4:	d53e1140 	mrs	x0, cptr_el3
+ 4b8:	d53e4021 	mrs	x1, elr_el3
+ 4bc:	d53e4002 	mrs	x2, spsr_el3
+ 4c0:	a9bf07e0 	stp	x0, x1, [sp, #-16]!
+ 4c4:	f81f0fe2 	str	x2, [sp, #-16]!
+ 4c8:	d53e1141 	mrs	x1, cptr_el3
+ 4cc:	b2760021 	orr	x1, x1, #0x400
+ 4d0:	d51e1141 	msr	cptr_el3, x1
+ 4d4:	d5033fdf 	isb
+ 4d8:	94000000 	bl	0 <IRQInterrupt>
+			4d8: R_AARCH64_CALL26	IRQInterrupt
+ 4dc:	d53e1140 	mrs	x0, cptr_el3
+ 4e0:	f2760000 	ands	x0, x0, #0x400
+ 4e4:	540002e1 	b.ne	540 <RestorePrevState>  // b.any
+ 4e8:	58002241 	ldr	x1, 930 <FPUStatus+0x18>
+ 4ec:	f9400020 	ldr	x0, [x1]
+ 4f0:	a9ff0c02 	ldp	x2, x3, [x0, #-16]!
+ 4f4:	d51b4402 	msr	fpcr, x2
+ 4f8:	d51b4423 	msr	fpsr, x3
+ 4fc:	adff7c1e 	ldp	q30, q31, [x0, #-32]!
+ 500:	adff741c 	ldp	q28, q29, [x0, #-32]!
+ 504:	adff6c1a 	ldp	q26, q27, [x0, #-32]!
+ 508:	adff6418 	ldp	q24, q25, [x0, #-32]!
+ 50c:	adff5c16 	ldp	q22, q23, [x0, #-32]!
+ 510:	adff5414 	ldp	q20, q21, [x0, #-32]!
+ 514:	adff4c12 	ldp	q18, q19, [x0, #-32]!
+ 518:	adff4410 	ldp	q16, q17, [x0, #-32]!
+ 51c:	adff3c0e 	ldp	q14, q15, [x0, #-32]!
+ 520:	adff340c 	ldp	q12, q13, [x0, #-32]!
+ 524:	adff2c0a 	ldp	q10, q11, [x0, #-32]!
+ 528:	adff2408 	ldp	q8, q9, [x0, #-32]!
+ 52c:	adff1c06 	ldp	q6, q7, [x0, #-32]!
+ 530:	adff1404 	ldp	q4, q5, [x0, #-32]!
+ 534:	adff0c02 	ldp	q2, q3, [x0, #-32]!
+ 538:	adff0400 	ldp	q0, q1, [x0, #-32]!
+ 53c:	f9000020 	str	x0, [x1]
+
+0000000000000540 <RestorePrevState>:
+ 540:	f84107e2 	ldr	x2, [sp], #16
+ 544:	a8c107e0 	ldp	x0, x1, [sp], #16
+ 548:	d51e1140 	msr	cptr_el3, x0
+ 54c:	d51e4021 	msr	elr_el3, x1
+ 550:	d51e4002 	msr	spsr_el3, x2
+ 554:	a8c17bfd 	ldp	x29, x30, [sp], #16
+ 558:	a8c14ff2 	ldp	x18, x19, [sp], #16
+ 55c:	a8c147f0 	ldp	x16, x17, [sp], #16
+ 560:	a8c13fee 	ldp	x14, x15, [sp], #16
+ 564:	a8c137ec 	ldp	x12, x13, [sp], #16
+ 568:	a8c12fea 	ldp	x10, x11, [sp], #16
+ 56c:	a8c127e8 	ldp	x8, x9, [sp], #16
+ 570:	a8c11fe6 	ldp	x6, x7, [sp], #16
+ 574:	a8c117e4 	ldp	x4, x5, [sp], #16
+ 578:	a8c10fe2 	ldp	x2, x3, [sp], #16
+ 57c:	a8c107e0 	ldp	x0, x1, [sp], #16
+ 580:	d69f03e0 	eret
+
+0000000000000584 <FIQInterruptHandler>:
+ 584:	a9bf07e0 	stp	x0, x1, [sp, #-16]!
+ 588:	a9bf0fe2 	stp	x2, x3, [sp, #-16]!
+ 58c:	a9bf17e4 	stp	x4, x5, [sp, #-16]!
+ 590:	a9bf1fe6 	stp	x6, x7, [sp, #-16]!
+ 594:	a9bf27e8 	stp	x8, x9, [sp, #-16]!
+ 598:	a9bf2fea 	stp	x10, x11, [sp, #-16]!
+ 59c:	a9bf37ec 	stp	x12, x13, [sp, #-16]!
+ 5a0:	a9bf3fee 	stp	x14, x15, [sp, #-16]!
+ 5a4:	a9bf47f0 	stp	x16, x17, [sp, #-16]!
+ 5a8:	a9bf4ff2 	stp	x18, x19, [sp, #-16]!
+ 5ac:	a9bf7bfd 	stp	x29, x30, [sp, #-16]!
+ 5b0:	d53e1140 	mrs	x0, cptr_el3
+ 5b4:	d53e4021 	mrs	x1, elr_el3
+ 5b8:	d53e4002 	mrs	x2, spsr_el3
+ 5bc:	a9bf07e0 	stp	x0, x1, [sp, #-16]!
+ 5c0:	f81f0fe2 	str	x2, [sp, #-16]!
+ 5c4:	d53e1141 	mrs	x1, cptr_el3
+ 5c8:	b2760021 	orr	x1, x1, #0x400
+ 5cc:	d51e1141 	msr	cptr_el3, x1
+ 5d0:	d5033fdf 	isb
+ 5d4:	94000000 	bl	0 <FIQInterrupt>
+			5d4: R_AARCH64_CALL26	FIQInterrupt
+ 5d8:	d53e1140 	mrs	x0, cptr_el3
+ 5dc:	f2760000 	ands	x0, x0, #0x400
+ 5e0:	540002e1 	b.ne	63c <RestorePrevStatefiq>  // b.any
+ 5e4:	58001a61 	ldr	x1, 930 <FPUStatus+0x18>
+ 5e8:	f9400020 	ldr	x0, [x1]
+ 5ec:	a9ff0c02 	ldp	x2, x3, [x0, #-16]!
+ 5f0:	d51b4402 	msr	fpcr, x2
+ 5f4:	d51b4423 	msr	fpsr, x3
+ 5f8:	adff7c1e 	ldp	q30, q31, [x0, #-32]!
+ 5fc:	adff741c 	ldp	q28, q29, [x0, #-32]!
+ 600:	adff6c1a 	ldp	q26, q27, [x0, #-32]!
+ 604:	adff6418 	ldp	q24, q25, [x0, #-32]!
+ 608:	adff5c16 	ldp	q22, q23, [x0, #-32]!
+ 60c:	adff5414 	ldp	q20, q21, [x0, #-32]!
+ 610:	adff4c12 	ldp	q18, q19, [x0, #-32]!
+ 614:	adff4410 	ldp	q16, q17, [x0, #-32]!
+ 618:	adff3c0e 	ldp	q14, q15, [x0, #-32]!
+ 61c:	adff340c 	ldp	q12, q13, [x0, #-32]!
+ 620:	adff2c0a 	ldp	q10, q11, [x0, #-32]!
+ 624:	adff2408 	ldp	q8, q9, [x0, #-32]!
+ 628:	adff1c06 	ldp	q6, q7, [x0, #-32]!
+ 62c:	adff1404 	ldp	q4, q5, [x0, #-32]!
+ 630:	adff0c02 	ldp	q2, q3, [x0, #-32]!
+ 634:	adff0400 	ldp	q0, q1, [x0, #-32]!
+ 638:	f9000020 	str	x0, [x1]
+
+000000000000063c <RestorePrevStatefiq>:
+ 63c:	f84107e2 	ldr	x2, [sp], #16
+ 640:	a8c107e0 	ldp	x0, x1, [sp], #16
+ 644:	d51e1140 	msr	cptr_el3, x0
+ 648:	d51e4021 	msr	elr_el3, x1
+ 64c:	d51e4002 	msr	spsr_el3, x2
+ 650:	a8c17bfd 	ldp	x29, x30, [sp], #16
+ 654:	a8c14ff2 	ldp	x18, x19, [sp], #16
+ 658:	a8c147f0 	ldp	x16, x17, [sp], #16
+ 65c:	a8c13fee 	ldp	x14, x15, [sp], #16
+ 660:	a8c137ec 	ldp	x12, x13, [sp], #16
+ 664:	a8c12fea 	ldp	x10, x11, [sp], #16
+ 668:	a8c127e8 	ldp	x8, x9, [sp], #16
+ 66c:	a8c11fe6 	ldp	x6, x7, [sp], #16
+ 670:	a8c117e4 	ldp	x4, x5, [sp], #16
+ 674:	a8c10fe2 	ldp	x2, x3, [sp], #16
+ 678:	a8c107e0 	ldp	x0, x1, [sp], #16
+ 67c:	d69f03e0 	eret
+
+0000000000000680 <SErrorInterruptHandler>:
+ 680:	a9bf07e0 	stp	x0, x1, [sp, #-16]!
+ 684:	a9bf0fe2 	stp	x2, x3, [sp, #-16]!
+ 688:	a9bf17e4 	stp	x4, x5, [sp, #-16]!
+ 68c:	a9bf1fe6 	stp	x6, x7, [sp, #-16]!
+ 690:	a9bf27e8 	stp	x8, x9, [sp, #-16]!
+ 694:	a9bf2fea 	stp	x10, x11, [sp, #-16]!
+ 698:	a9bf37ec 	stp	x12, x13, [sp, #-16]!
+ 69c:	a9bf3fee 	stp	x14, x15, [sp, #-16]!
+ 6a0:	a9bf47f0 	stp	x16, x17, [sp, #-16]!
+ 6a4:	a9bf4ff2 	stp	x18, x19, [sp, #-16]!
+ 6a8:	a9bf7bfd 	stp	x29, x30, [sp, #-16]!
+ 6ac:	94000000 	bl	0 <SErrorInterrupt>
+			6ac: R_AARCH64_CALL26	SErrorInterrupt
+ 6b0:	a8c17bfd 	ldp	x29, x30, [sp], #16
+ 6b4:	a8c14ff2 	ldp	x18, x19, [sp], #16
+ 6b8:	a8c147f0 	ldp	x16, x17, [sp], #16
+ 6bc:	a8c13fee 	ldp	x14, x15, [sp], #16
+ 6c0:	a8c137ec 	ldp	x12, x13, [sp], #16
+ 6c4:	a8c12fea 	ldp	x10, x11, [sp], #16
+ 6c8:	a8c127e8 	ldp	x8, x9, [sp], #16
+ 6cc:	a8c11fe6 	ldp	x6, x7, [sp], #16
+ 6d0:	a8c117e4 	ldp	x4, x5, [sp], #16
+ 6d4:	a8c10fe2 	ldp	x2, x3, [sp], #16
+ 6d8:	a8c107e0 	ldp	x0, x1, [sp], #16
+ 6dc:	d69f03e0 	eret
+	...
+
+0000000000000700 <FPUContext>:
+	...
+
+0000000000000910 <FPUContextBase>:
+	...
+
+0000000000000918 <FPUStatus>:
+	...
+			920: R_AARCH64_ABS64	FPUStatus
+			928: R_AARCH64_ABS64	.vectors+0x700
+			930: R_AARCH64_ABS64	.vectors+0x910
