@@ -1,11 +1,20 @@
 {
-  "status": "RAM_SINGLE_VIEW_EXECUTOR_IMPLEMENTED_TEST_RESULT_PENDING_TRANSPORT",
+  "status": "SINGLE_VIEW_RAM_EXECUTOR_SYNTHETIC_CONTROLS_PASS",
   "job_id": "20261204T144415Z-870ae1c6",
   "project_task": "GRAVIQ-ARTIQ-GENESYS-SINGLE-VIEW-EXECUTOR-001",
   "backend": "S10 via HP queue; no fallback or duplicate",
-  "last_known_worker_state": "running",
-  "test_result": "NOT_COLLECTED",
-  "accounting": "NOT_COLLECTED_DO_NOT_INFER_ZERO_OR_SUCCESS",
+  "last_known_worker_state": "completed",
+  "test_result": "PASS_SYNTHETIC_ONLY",
+  "accounting": {
+    "started": "2026-12-04T14:45:02.804273+00:00",
+    "ended": "2026-12-04T14:45:52.777981+00:00",
+    "elapsed_seconds": 49.97370873019099,
+    "cpu_seconds": 49.966934,
+    "cpu_hours": 0.01387970388888889,
+    "cgroup_memory_peak_bytes": 21180416,
+    "largest_process_peak_rss_kib": 23680,
+    "exit_code": 0
+  },
   "documented_utc": "2026-12-04T14:47:11Z",
   "artifact_root": "/srv/codex-hil-nvme/gic-single-view-executor-s10-20261204-v1",
   "hp_job_root": "~/.local/state/graviq-plock/jobs/20261204T144415Z-870ae1c6",
@@ -25,5 +34,12 @@
     "Other view never executed or fabricated; peek copies a small unverified summary",
     "No live callback/backend, C memory/stack or physical timing qualification"
   ],
-  "next_safe_offline": "Monitor and collect existing job20261204T144415Z-870ae1c6 via HP queue after S10 SSH recovers; do not resubmit. Inspect result/checkpoint/accounting before further changes."
+  "next_safe_offline": "Port the qualified single-view plan/executor to an isolated default-disabled C RAM cursor with bounded static storage/clearing and same end-context/geometry/fault semantics; use S10 queue. Keep two-view adapter/retained firmware unchanged, no live backend.",
+  "control_groups": 79,
+  "failure_variants": 9918,
+  "collected_utc": "2026-12-04T14:53:28Z",
+  "collection_only_this_turn": true,
+  "new_job_submitted_this_turn": false,
+  "transport_recovered": true,
+  "no_duplicate_execution": true
 }

@@ -36,3 +36,18 @@ the queue job ID, source hashes and accounting, including control/transport
 failures. An inaccessible worker must not trigger a duplicate active job or
 turn an uncollected result into PASS. No live backend or hardware operation
 follows automatically from this prototype.
+
+## Collected S10 result
+
+Existing job20261204T144415Z-870ae1c6 completed with exit0:79controlgroups,
+9918exhaustivefailurevariants. All five source hashes match. Wall49.973709s,
+CPU49.966934s/0.013879704CPU-h; runner cgrouppeak21180416B. Both runner and
+systemd accounting are preserved separately without adding their peaks.
+Earlier pre-dispatch/monitoring SSH failures delayed observation/collection;
+they were not a workload failure. HP automatic collection completed; this
+follow-up fetched that result only, with no duplicate or new workload.
+
+Next safe step is a separate default-disabled C RAM implementation with
+bounded static storage/clearing and the same qualified single-view/end-check
+semantics. No Python result qualifies target stack, real-time behavior,
+current image/security provenance or live GIC access.

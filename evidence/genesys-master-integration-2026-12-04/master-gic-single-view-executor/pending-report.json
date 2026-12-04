@@ -1,0 +1,29 @@
+{
+  "status": "RAM_SINGLE_VIEW_EXECUTOR_IMPLEMENTED_TEST_RESULT_PENDING_TRANSPORT",
+  "job_id": "20261204T144415Z-870ae1c6",
+  "project_task": "GRAVIQ-ARTIQ-GENESYS-SINGLE-VIEW-EXECUTOR-001",
+  "backend": "S10 via HP queue; no fallback or duplicate",
+  "last_known_worker_state": "running",
+  "test_result": "NOT_COLLECTED",
+  "accounting": "NOT_COLLECTED_DO_NOT_INFER_ZERO_OR_SUCCESS",
+  "documented_utc": "2026-12-04T14:47:11Z",
+  "artifact_root": "/srv/codex-hil-nvme/gic-single-view-executor-s10-20261204-v1",
+  "hp_job_root": "~/.local/state/graviq-plock/jobs/20261204T144415Z-870ae1c6",
+  "input_sha256": {
+    "gic_single_view_executor_mock.py": "f99e820441ee21fd058192b1d8eabf2f5323a20cb849a359b954b41498955af2",
+    "test_gic_single_view_executor_mock.py": "a979c25051b8c01b2aa303a6953cd974269980e1741a544a868f57f36b350922",
+    "gic_single_view_model.py": "b83370f140ffafe3db6d2de84caf3bac06cfd6a1ee9b6f6672f2675237d16c75",
+    "validate-gic-manifest-v2.py": "a26cb4bbba6fab54b6136b23e2f2dbc8f659a3457e061ff25a4c2c39551c6f39",
+    "validate-gic-snapshot.py": "006e90da858caa24c173ac0ea368853eeaa308e5831265bcf0d85bf2578b00d5"
+  },
+  "hardware_accessed": false,
+  "runtime_admitted": false,
+  "physical_complete": false,
+  "implementation": [
+    "One callback or one raw-word comparison per turn",
+    "Ending context/geometry changes cause terminal refusal; cancellation also revokes readiness",
+    "Other view never executed or fabricated; peek copies a small unverified summary",
+    "No live callback/backend, C memory/stack or physical timing qualification"
+  ],
+  "next_safe_offline": "Monitor and collect existing job20261204T144415Z-870ae1c6 via HP queue after S10 SSH recovers; do not resubmit. Inspect result/checkpoint/accounting before further changes."
+}
