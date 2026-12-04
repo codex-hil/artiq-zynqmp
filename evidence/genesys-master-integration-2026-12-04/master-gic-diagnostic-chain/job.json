@@ -1,0 +1,39 @@
+{
+  "project_task": "GRAVIQ-ARTIQ-GENESYS-GIC-DIAGNOSTIC-CHAIN-001",
+  "activity_category": "research",
+  "activity_description": "Qualify private synthetic A53 wrapper, owned capture record and diagnostic consumer composition, source poisoning and stale-output refusal; no hardware access.",
+  "source": "/home/codex-hil/graviq-plock/tasks/gic-vector-diagnostic-chain-20261204-v1",
+  "files": [
+    "gic_vector_capture_abi_test.S",
+    "gic_vector_diagnostic_chain_test.c",
+    "gic_capture_record_ram.c",
+    "gic_capture_record_ram.h",
+    "gic_record_diagnostic_ram.c",
+    "gic_record_diagnostic_ram.h",
+    "s10-gic-vector-diagnostic-chain.py",
+    "copy-asm_vectors.S",
+    "production-wrapper.o",
+    "bindings.json"
+  ],
+  "command": [
+    "python3",
+    "s10-gic-vector-diagnostic-chain.py"
+  ],
+  "cpus": 2,
+  "memory_mib": 512,
+  "memory_swap_mib": 0,
+  "seconds": 180,
+  "id": "20261204T204019Z-02d4326c",
+  "inputs": {
+    "gic_vector_capture_abi_test.S": "4d3367841aee157837d9acc343d01b025da5b26ccada4d2da9873dbfa3d0f0c6",
+    "gic_vector_diagnostic_chain_test.c": "afadb42499ba4a06b3166d23a8e81983a92c1c9847abd91d43d959db7bcac416",
+    "gic_capture_record_ram.c": "b7263a34dccb9c2b23a7c860744dc2c8e6a3e3d1d43c5ea2c30e1400839afbf8",
+    "gic_capture_record_ram.h": "a9c685c16218338d657f299bf30fa977e6fe2a2112766b9c56368201f64d051e",
+    "gic_record_diagnostic_ram.c": "875a0b44d573d00c88cc9050ebbf647daf2da9c5a2d16bcb2fe1d899fa42c931",
+    "gic_record_diagnostic_ram.h": "66de7b977774a3f77310133d35ed3b618717345fecefd833c844641389be9d50",
+    "s10-gic-vector-diagnostic-chain.py": "e18affba3ee96cce5126b985f6c9ad426aa3bcd727a4511e8f9fdcdbead352c6",
+    "copy-asm_vectors.S": "bcb8f5b6f8997ad076829c11dcbaed509de85cb0674a10054521636dfe591aaf",
+    "production-wrapper.o": "d658493ed3236cb1c50b49289cac55fcf0bc1ffb97f09cba64da34f6334bcc95",
+    "bindings.json": "4911c26ae74131bfd3e746c1eb41d8d7c8760cb8b9d3156d6439c5b81dd7f7ab"
+  }
+}
