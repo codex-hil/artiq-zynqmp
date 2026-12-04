@@ -27,3 +27,15 @@ short inaccessible input and output preservation; default/zero and a deliberatel
 failing assertion are separate modes. They have not yet produced a result.
 After native qualification, broaden relevant lifetime/stale/guard controls and
 qualify the separate unit ABI/instructions on A53 before considering integration.
+
+## Prepared follow-up edge suite
+
+`test_gic_record_diagnostic_edges.c` and its separate S10 runner are prepared,
+not submitted or executed. They add 648 expected controls covering raw context
+bit copies without provenance promotion, stale outputs across successful and
+refused invocations, source poisoning followed by PROT_NONE, a record ending
+at an inaccessible page, an output ending at an inaccessible page, and output
+misalignment with unchanged backing bytes. Default/zero use inaccessible inputs
+and outputs. A separate forced assertion checks test failure detection.
+Original six submitted source files remain hash-identical. Inspect the first
+native job result before dispatching this follow-up; no duplicate is needed.
