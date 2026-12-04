@@ -1,0 +1,109 @@
+{
+  "status": "A53_MOCK_OBJECT_ABI_FRAME_AUDIT_PASS",
+  "frames_bytes": {
+    "disabled": {
+      "gmo_a53_probe": 32,
+      "gmo_a53_second_probe": 16
+    },
+    "enabled": {
+      "gmo_observe.part.0": 192,
+      "gmo_a53_probe": 0,
+      "gmo_a53_second_probe": 0
+    }
+  },
+  "object_sha256": {
+    "disabled": "30159f4d9283139dabec18e2ec40dd90a77d34f754af755a5032173f063678e1",
+    "enabled": "69352957a10bbd075f1d72ac7d023f82615df1e608eee20434880c74164491e5"
+  },
+  "result_bytes": 5224,
+  "static_pair_bytes": 10448,
+  "bss_base_alignment": 64,
+  "result_stride": 5224,
+  "external_helpers": [
+    "memset"
+  ],
+  "enabled_indirect_callback_sites": 3,
+  "hardware_accessed": false,
+  "runtime_admitted": false,
+  "limits": [
+    "Compile-only object; no A53 execution or runtime linkage",
+    "192B is observer own frame only, excluding external memset and callbacks, caller, IRQ/FPU nesting",
+    "64B base alignment applies to array; second element is only naturally aligned",
+    "No hardware binding/security view authentication, callback watchdog or production stack qualification"
+  ],
+  "negative_control": "weakened stack metadata refused",
+  "compiler": "aarch64-none-elf-gcc (Arm GNU Toolchain 13.2.rel1 (Build arm-13.7)) 13.2.1 20231009\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+  "build_host_identity": {
+    "host": "codex-hil-Precision-5820-Tower-X-Series",
+    "eno1_mac": "e4:54:e8:65:f9:fa",
+    "ssh_pinned_alias": "192.168.2.7",
+    "address_used": "192.168.2.20"
+  },
+  "artifact_root": "/srv/codex-hil-nvme/gic-observer-a53-20261204-v1",
+  "artifact_bindings": [
+    {
+      "name": "artifacts.sha256",
+      "sha256": "32806c1cd00ac50088a96b382d44ff8992535d6f5e573d84b4b359221858b783"
+    },
+    {
+      "name": "build-console.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "build-gic-observer-a53-probe.sh",
+      "sha256": "cda8fa15dc469fdda24e0b1036c7fda426765e66d73ab80b7bbcbc6dee96afb8"
+    },
+    {
+      "name": "compiler.txt",
+      "sha256": "9b19910b11551d798b293812024adbd14572dcf783016d8b5a4c13adeacc359c"
+    },
+    {
+      "name": "disabled.dis",
+      "sha256": "5a4f47f646e9f772910eeecd88b42058be796291d7bca71ecfa7c7031fccc7bd"
+    },
+    {
+      "name": "disabled.elf-info",
+      "sha256": "45de2e8f25ecd86d09665e9267dc0fdea78ad34fde0fb2febcab9d8ac04ba9bd"
+    },
+    {
+      "name": "disabled.nm",
+      "sha256": "ecdac786969059cf02c0020a787e2fce850491cbcaf027abb79f6a4eb96e0411"
+    },
+    {
+      "name": "disabled.o",
+      "sha256": "30159f4d9283139dabec18e2ec40dd90a77d34f754af755a5032173f063678e1"
+    },
+    {
+      "name": "disabled.su",
+      "sha256": "1fc738772a50b31ae30e633587140938ded02b89ca7d87491574d9082b1bc28c"
+    },
+    {
+      "name": "enabled.dis",
+      "sha256": "3b7a04b2523da5dccb4e3a03d38387edbbbf66f8fcc74c37ea11696ff34cf290"
+    },
+    {
+      "name": "enabled.elf-info",
+      "sha256": "2bc1d5cdd76427772109877cd907e4db3bc2015aa4dfc5b004f4e0ea7e8a521e"
+    },
+    {
+      "name": "enabled.nm",
+      "sha256": "322a8de5ce9693c77bb17d54785dd0e96ca2317286d31f33e4138cce9bcca261"
+    },
+    {
+      "name": "enabled.o",
+      "sha256": "69352957a10bbd075f1d72ac7d023f82615df1e608eee20434880c74164491e5"
+    },
+    {
+      "name": "enabled.su",
+      "sha256": "bd3267dbd9c4f0c2dbd19a70b0a70fc711d15a0a909518d0e66dccf572ade021"
+    },
+    {
+      "name": "gic_observer_a53_probe.c",
+      "sha256": "78e4aa9629bcbccce6f67b8a2eb8da6017a4810c32a31888792020170dfa71a1"
+    },
+    {
+      "name": "gic_observer_mock.h",
+      "sha256": "8f26a7ef3191e9562c816118b2b98f0294a18fa65b02af03b80d01d3b6d4cbf4"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+
+disabled.o:     file format elf64-littleaarch64
+
+
+Disassembly of section .text:
+
+0000000000000000 <gmo_a53_probe>:
+   0:	a9be7bfd 	stp	x29, x30, [sp, #-32]!
+   4:	d2828d02 	mov	x2, #0x1468                	// #5224
+   8:	52800001 	mov	w1, #0x0                   	// #0
+   c:	910003fd 	mov	x29, sp
+  10:	f9000bf3 	str	x19, [sp, #16]
+  14:	90000013 	adrp	x19, 0 <gmo_a53_probe>
+			14: R_AARCH64_ADR_PREL_PG_HI21	.bss
+  18:	91000260 	add	x0, x19, #0x0
+			18: R_AARCH64_ADD_ABS_LO12_NC	.bss
+  1c:	94000000 	bl	0 <memset>
+			1c: R_AARCH64_CALL26	memset
+  20:	52800000 	mov	w0, #0x0                   	// #0
+  24:	b900027f 	str	wzr, [x19]
+			24: R_AARCH64_LDST32_ABS_LO12_NC	.bss
+  28:	f9400bf3 	ldr	x19, [sp, #16]
+  2c:	a8c27bfd 	ldp	x29, x30, [sp], #32
+  30:	d65f03c0 	ret
+  34:	d503201f 	nop
+  38:	d503201f 	nop
+  3c:	d503201f 	nop
+
+0000000000000040 <gmo_a53_second_probe>:
+  40:	a9bf7bfd 	stp	x29, x30, [sp, #-16]!
+  44:	d2828d02 	mov	x2, #0x1468                	// #5224
+  48:	52800001 	mov	w1, #0x0                   	// #0
+  4c:	910003fd 	mov	x29, sp
+  50:	90000000 	adrp	x0, 0 <gmo_a53_probe>
+			50: R_AARCH64_ADR_PREL_PG_HI21	.bss+0x1468
+  54:	91000000 	add	x0, x0, #0x0
+			54: R_AARCH64_ADD_ABS_LO12_NC	.bss+0x1468
+  58:	94000000 	bl	0 <memset>
+			58: R_AARCH64_CALL26	memset
+  5c:	90000001 	adrp	x1, 0 <gmo_a53_probe>
+			5c: R_AARCH64_ADR_PREL_PG_HI21	.bss+0x1468
+  60:	52800000 	mov	w0, #0x0                   	// #0
+  64:	a8c17bfd 	ldp	x29, x30, [sp], #16
+  68:	b900003f 	str	wzr, [x1]
+			68: R_AARCH64_LDST32_ABS_LO12_NC	.bss+0x1468
+  6c:	d65f03c0 	ret

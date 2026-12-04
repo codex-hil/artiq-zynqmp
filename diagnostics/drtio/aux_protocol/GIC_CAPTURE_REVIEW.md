@@ -81,3 +81,14 @@ no C production bookend collector or authenticated context backend is implied.
 Next isolated target qualification should establish A53 compile/ABI and stack
 frames of this mock interface with explicit static result storage. This cannot
 qualify real GIC access semantics, live bank selection, IRQ nesting or recovery.
+
+## A53 compile-only results
+
+ARM GNU13.2 Cortex-A53/mgeneral-regs-only/O2 probe: result5224B, staticpair10448B;
+array base alignment64, second result stride5224 (natural alignment only).
+Enabled observer own frame192B, wrappers tail-call with0B frames. Disabled
+wrappers32/16B. External memset and three indirect callback callsites remain;
+these callee stacks and caller/IRQ/FPU nesting are excluded. Object contains
+no FP/SIMD/system instructions under the tested compiler flags. No program
+was linked/executed/deployed. Next qualify RAM-only callbacks/helper and
+mock behavior under A53 QEMU; no live MMIO binding is authorized by this audit.
