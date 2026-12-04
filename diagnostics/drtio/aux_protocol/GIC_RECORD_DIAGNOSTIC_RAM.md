@@ -49,3 +49,22 @@ misalignment with unchanged backing bytes. Default/zero use inaccessible inputs
 and outputs. A separate forced assertion checks test failure detection.
 Original six submitted source files remain hash-identical. Inspect the first
 native job result before dispatching this follow-up; no duplicate is needed.
+
+## A53 preparation (not executed)
+
+The edge job remains queued. A separate runner is prepared for both suites:
+3595 base + 648 edge controls, enabled/default/zero/forced-failure modes.
+It separately compiles the consumer, constructor, test and private Linux-user
+support. A 14-word descriptor checks the 280-byte output layout/alignment and
+field offsets. It audits module symbols, mutable data, undefined helpers,
+privileged/FP instructions and individual compiler stack frames, and compares
+disabled/zero text. The actual tests and descriptor are not yet qualified.
+The runner's Python syntax was parsed locally; no local build was performed.
+
+The two test sources now have conditional A53-only support includes and pass
+reporting; no product module changed. Prior native evidence remains tied to its
+original six hashes, retained in the immutable jobs and collection. This source
+revision requires its own A53 evidence. The support copy is generated from the
+qualified test helper, with the expected count and diagnostic ABI descriptor
+changed explicitly. No production hook is defined. Dispatch only after examining
+the existing native edge result; add the recorded activity fields to the task.

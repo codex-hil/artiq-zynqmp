@@ -1,0 +1,26 @@
+{
+  "status": "PREPARED_NOT_SUBMITTED_NOT_EXECUTED",
+  "native_edge_dependency": "20261204T195858Z-de963e8c",
+  "planned_controls": 4243,
+  "activity_category": "research",
+  "activity_description": "Qualify separate diagnostic record consumer A53 ABI, stack frames, instructions and RAM lifetime under Linux-user QEMU.",
+  "source_sha256": {
+    "gic_record_diagnostic_ram.c": "875a0b44d573d00c88cc9050ebbf647daf2da9c5a2d16bcb2fe1d899fa42c931",
+    "gic_record_diagnostic_ram.h": "66de7b977774a3f77310133d35ed3b618717345fecefd833c844641389be9d50",
+    "gic_capture_record_ram.c": "b7263a34dccb9c2b23a7c860744dc2c8e6a3e3d1d43c5ea2c30e1400839afbf8",
+    "gic_capture_record_ram.h": "a9c685c16218338d657f299bf30fa977e6fe2a2112766b9c56368201f64d051e",
+    "test_gic_record_diagnostic_ram.c": "d1b644d75f05cc8b1465f4cebe10d0bcafae5c75b4ad7cf13d8f95e810a99bf3",
+    "test_gic_record_diagnostic_edges.c": "04a59cbe81300880acd19af4a7e4f251a4a587eddb7d46f9c4aba988f7243eae",
+    "gic_capture_record_a53_support.c": "3726bd611278c4af7763e746092beb167cc3e10b57b570bd4e8addaed53219af",
+    "gic_capture_record_a53_support.h": "252fc46854f961745352711d3df1d9eebc31958a4de2e43ee3bfb9f6fb59038c",
+    "s10-gic-record-diagnostic-a53.py": "b7dade2db8da87041332fbf6c786468911feeea7300e0d03dda67862778effc3"
+  },
+  "local_verification": "Python AST parsed only; no local compilation or suite execution",
+  "notes": [
+    "Test files add conditional A53 support includes and pass output only; existing queue inputs remain immutable copies of original native versions.",
+    "Historical native qualification binds prior source hashes, not the new conditional source hashes.",
+    "Original edges job must be collected and inspected before submitting this new A53 suite."
+  ],
+  "hardware_access": false,
+  "recovery_admitted": false
+}

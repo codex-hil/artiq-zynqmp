@@ -1,11 +1,15 @@
 /* SPDX-License-Identifier: LGPL-3.0-or-later */
 #define _GNU_SOURCE
 #include "gic_record_diagnostic_ram.h"
+#ifdef GRD_TEST_A53
+#include "gic_capture_record_a53_support.h"
+#else
 #include <assert.h>
 #include <stdio.h>
 #include <string.h>
 #include <sys/mman.h>
 #include <unistd.h>
+#endif
 static unsigned count;
 static void rejected(struct grd_view *out,size_t os,const struct gcr_record *in,size_t is,enum gcr_status s) {
  struct grd_view old=*out;
@@ -68,6 +72,12 @@ int main(void) {
  assert(grd_decode((void*)(storage+1),sizeof(struct grd_view),r,sizeof(*r),GCR_COPIED_UNVERIFIED)==GRD_INVALID);
  assert(!memcmp(storage,backup,sizeof storage));count++;
  assert(!memcmp(&v,&stable,sizeof v));assert(!munmap(map,5*page));
- printf("GRD_EDGE_PASS %u\n",count);return 0;
+
+#ifdef GRD_TEST_A53
+ gcr_a53_pass(count);
+#else
+ printf("GRD_EDGE_PASS %u\n",count);
+#endif
+ return 0;
 #endif
 }
