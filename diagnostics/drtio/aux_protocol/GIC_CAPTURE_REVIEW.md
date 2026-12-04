@@ -52,3 +52,15 @@ unavailable views. It must not add an unrestricted network memory-read endpoint
 or silently patch retained BSP/firmware. First qualify its memory layout and
 callback-failure behavior offline. Actual bank semantics and deployment remain
 separate gates; do not generate or run a live collector from mock code.
+
+## Mock C interface delivered
+
+`gic_observer_mock.h` is disabled unless `GMO_ENABLE_MOCK_ONLY` is defined.
+It contains no MMIO/backend or deployment hook. Single-sample two-view storage
+is 5224 bytes on the tested native ABI; maximum register callback count1290.
+Context-unavailable returns INCOMPLETE; any failed observation clears partial
+bank storage and valid. This is not a two-bookend collector, callback watchdog,
+thread-safe API or stack qualification. Callers must provide exclusive
+nonaliasing storage and bounded mock callbacks. Native ASan/UBSan tests cover
+all32 geometries and every callback failure boundary. Next is differential
+C/Python coverage/value checking, not hardware binding.

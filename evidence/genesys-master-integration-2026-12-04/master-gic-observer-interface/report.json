@@ -1,0 +1,26 @@
+{
+  "status": "NATIVE_MOCK_ASAN_UBSAN_PASS",
+  "outputs": {
+    "disabled": "PASS checks=2 result_bytes=5224 max_reads=1290",
+    "enabled": "PASS checks=43170 result_bytes=5224 max_reads=1290"
+  },
+  "hardware_accessed": false,
+  "runtime_admitted": false,
+  "limitations": [
+    "Explicit mock-only opt-in, no hardware/backend binding",
+    "Single sample, no independent bookend or context authentication",
+    "Callback read count bounded, wall time and callback side effects not contained",
+    "Caller provides exclusive nonaliasing output storage; no IRQ/concurrency/reentry guarantee",
+    "5224-byte result requires reviewed storage placement; not a production stack budget"
+  ],
+  "sources": [
+    {
+      "path": "diagnostics/drtio/aux_protocol/gic_observer_mock.h",
+      "sha256": "8f26a7ef3191e9562c816118b2b98f0294a18fa65b02af03b80d01d3b6d4cbf4"
+    },
+    {
+      "path": "diagnostics/drtio/aux_protocol/test_gic_observer_mock.c",
+      "sha256": "4cfa078c287ad055ec6d3e32de6e2fd6ea68285e694c76e7b1a77f72d3ae8675"
+    }
+  ]
+}
