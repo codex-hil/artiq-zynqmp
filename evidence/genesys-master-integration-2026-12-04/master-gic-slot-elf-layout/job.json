@@ -1,0 +1,29 @@
+{
+  "project_task": "GRAVIQ-ARTIQ-GENESYS-GIC-SLOT-ELF-001",
+  "activity_category": "research",
+  "activity_description": "Qualify bounded read-only AArch64 ELF slot layout checks with synthetic malformed fixtures and retained missing-slot negative; no reservation or hardware admission.",
+  "source": "/home/codex-hil/graviq-plock/tasks/gic-slot-elf-layout-20261204-v1",
+  "files": [
+    "gic_slot_elf_layout.py",
+    "test_gic_slot_elf_layout.py",
+    "s10-gic-slot-elf-layout.py",
+    "retained.elf",
+    "retained-binding.json"
+  ],
+  "command": [
+    "python3",
+    "s10-gic-slot-elf-layout.py"
+  ],
+  "cpus": 2,
+  "memory_mib": 512,
+  "memory_swap_mib": 0,
+  "seconds": 180,
+  "id": "20261204T215148Z-ece6bb23",
+  "inputs": {
+    "gic_slot_elf_layout.py": "492b81481eebf149b759380c0ca9aac1fe3c23f6f4788fa371be4d6ac2516355",
+    "test_gic_slot_elf_layout.py": "3f4a4f08c28cec88834563c4f15783f10e63c64bfded9df1e529fe8871baafcc",
+    "s10-gic-slot-elf-layout.py": "6944b603844f4aab60c930c4ce7f5548d30fd68fedb85cae17799aeb72959ad0",
+    "retained.elf": "29f9a64abeb88ab724ca8e6d372d5f7f0cf51080e3790efbcf1040201e8947c3",
+    "retained-binding.json": "273ea432e2e5cdf27d19da9bb979e2293fc9cdced8099ed533c72595afb411f6"
+  }
+}
