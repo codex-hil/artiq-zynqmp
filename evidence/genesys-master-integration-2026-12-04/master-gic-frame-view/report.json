@@ -1,0 +1,62 @@
+{
+  "status": "READ_ONLY_SYNTHETIC_176_BYTE_FRAME_VIEW_PASS",
+  "job_id": "20261204T155506Z-0daa7bca",
+  "project_task": "GRAVIQ-ARTIQ-GENESYS-GIC-FRAME-VIEW-001",
+  "collected_utc": "2026-12-04T15:56:35.102474+00:00",
+  "accounting": {
+    "job_id": "20261204T155506Z-0daa7bca",
+    "project_task": "GRAVIQ-ARTIQ-GENESYS-GIC-FRAME-VIEW-001",
+    "started": "2026-12-04T15:55:13.008979+00:00",
+    "ended": "2026-12-04T15:55:13.297829+00:00",
+    "elapsed_seconds": 0.2888496182858944,
+    "exit_code": 0,
+    "error": null,
+    "cpu_seconds": 0.287918,
+    "cpu_hours": 7.997722222222223e-05,
+    "largest_process_peak_rss_kib": 16320,
+    "cgroup_memory_peak_bytes": 20967424,
+    "gpu_hours": null,
+    "gpu_reason": "No compute GPU detected",
+    "inputs": {
+      "gic_frame_view_model.py": "f2ed9b24a0d1807e4f4302def6d22d59684dc7b56f235123ae9813a707fa271d",
+      "test_gic_frame_view_model.py": "c475bafc4e36ef58e0a0fb789be654e624755bb762ecba77049c2e90a1ef221d",
+      "s10-gic-frame-view.py": "55ca834b24493637fdc85f98af51c76c8dfd224afe5c9be7535df9cb62e96821",
+      "gic_saved_frame_model.py": "a367f80a927dce129c415a2234db56ce5080062d7a273ca5f4499dfdeceb9d17",
+      "gic_fault_admission_model.py": "3f64c9cdb72e3390c4ed9236d9b629e5f9936f5b350fc826cb61865b9159b15a",
+      "load-abi-fixture.json": "d35ad34501f242a5e706850d856c8109d1506a7a27b3f588faad87bc69d21e9a",
+      "vector-frame-fixture.json": "b7f1d6301e7506eb7389e9db0a1b333aceba5539a14eb0fb61fb3d572abc74e6"
+    }
+  },
+  "cases": 1658,
+  "unbound_proposals": 1276,
+  "delegated_without_target": 382,
+  "input_hashes_verified": true,
+  "layout_bytes": 176,
+  "missing_registers": [
+    "x20",
+    "x21",
+    "x22",
+    "x23",
+    "x24",
+    "x25",
+    "x26",
+    "x27",
+    "x28"
+  ],
+  "banked_context_separate": true,
+  "layout_and_code_fixtures_are_distinct_images": true,
+  "artifact_root": "/srv/codex-hil-nvme/gic-frame-view-s10-20261204-v1",
+  "executed_generated_code": false,
+  "hardware_accessed": false,
+  "runtime_admitted": false,
+  "physical_complete": false,
+  "recovery_performed": false,
+  "handler_installed": false,
+  "limits": [
+    "Read-only Python model of synthetic bytes, not live stack capture or actual handler",
+    "Banked/image/mapping/recoverability labels unauthenticated; no finite bus bound",
+    "Diagnostic decode can succeed while continuation proposal refuses; no fabricated missing register values",
+    "Neither original nor returned view ELR is modified; target is unbound data only"
+  ],
+  "next_safe_offline": "Port the read-only 176-byte decoding/availability contract to an isolated default-disabled C RAM module. Qualify exact bounds including unaligned byte buffers, missing banked context and preservation using S10 sanitizers; no stack capture, vector/handler install, banked-register writes or MMIO execution."
+}
