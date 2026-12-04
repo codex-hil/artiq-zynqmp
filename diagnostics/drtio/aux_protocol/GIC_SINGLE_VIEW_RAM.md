@@ -44,3 +44,18 @@ No result is claimed until HP collects its artifacts. This remains a separate
 RAM harness with no production service bindings or hardware backend. Frame
 limits are qualification checks for this isolated compiler build, not a
 production aggregate stack budget or callback latency guarantee.
+
+The existing job was collected successfully: 64 ordered traces / 43,448
+operations match the Python plan; native sanitizer and A53/QEMU each pass
+6,869 cases. The deliberate assertion exits 99 without a PASS marker. Ten
+source hashes and the collected ELF hashes match. Wall time 4.941834 s,
+CPU 0.001345241 h, runner cgroup peak 39,927,808 B.
+
+The enabled unity build has a 5,360-byte private owner. `gsv_step` is split:
+the entry wrapper is 0 B and `gsv_step.part.0` has a 144-byte static frame.
+This was explicitly reviewed because the runner's threshold lookup selects
+only the wrapper name. Arm/peek are 0 B; callback, harness and rejected recursive
+entry frames remain additional. This is not a production aggregate budget.
+Separate compilation and exact-main RAM composition are the next check.
+Full artifacts, including disassembly and trace, remain on the local NVMe at
+`/srv/codex-hil-nvme/gic-single-view-a53-s10-20261204-v1/artifacts`.
