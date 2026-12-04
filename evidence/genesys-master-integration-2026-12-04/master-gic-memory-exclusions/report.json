@@ -1,0 +1,112 @@
+{
+  "status": "PARTIAL_READ_ONLY_EXCLUSION_INVENTORY_NOT_ALLOCATION_AUTHORITY",
+  "source_sha256": {
+    "/srv/codex-hil-data/artiq-zynqmp/build-vivado/debug-services-2026-10-09/amd/app/build/lwip_echo_server.elf": "29f9a64abeb88ab724ca8e6d372d5f7f0cf51080e3790efbcf1040201e8947c3",
+    "/srv/codex-hil-data/artiq-zynqmp/build-vivado/debug-services-2026-10-09/amd/app/src/lscript.ld": "dd2fa4ae6e8af2488b93f9d67b01b9f2b014a7b07bc596712ff4e269d8859e75",
+    "/srv/codex-hil-data/artiq-zynqmp/build-vivado/debug-services-2026-10-09/amd/app/src/kernel_lwip.c": "c0da107f4b2f2806e4b179b8605c9a9dddbd2795d9e1426447bd02e484200666",
+    "/srv/codex-hil-data/artiq-zynqmp/build/kernel-worker-dma-final/worker32.elf": "393fea490a45f3f3140de1a078313ad963bb3c429c32f6fe16012bf29cd305e7",
+    "/srv/codex-hil-data/artiq-zynqmp/build/kernel-worker-dma-final/start64.elf": "3691159b5298bec6ccce2edb4b264a1a0e5238e5573940fc968c0d16b7d0544d",
+    "/home/codex-hil/artiq-zynqmp/work/artiq-new-wip/boards/genesys_zu-5ev/3_kernel/c/link32.ld": "56ff8f0aa3a339f88fc4dd32a088626e1b0f0af609266434576661353b9cead5",
+    "/home/codex-hil/artiq-zynqmp/work/artiq-new-wip/boards/genesys_zu-5ev/3_kernel/src/lib.rs": "eed3546a4c960669e83b5cc2cd464ab08684b02e010706f4800d18f5339ed9be",
+    "/home/codex-hil/artiq-zynqmp/work/artiq-new-wip/boards/genesys_zu-5ev/3_kernel/src/dma.rs": "c1decd7ee55270b1a32a9da824743c0923b9b5b395338b8628b593bc15351d93",
+    "/home/codex-hil/artiq-zynqmp/work/artiq-new-wip/scripts/run_kernel_worker.tcl": "b7a2704a05808689a5b122d9ea9fa4c7d7e6f6293ccbc35ee69914f9106aef90",
+    "/home/codex-hil/artiq-zynqmp/work/artiq-new-wip/scripts/load_rtio_runtime.py": "9172a0bc1183a218064d6333d86e45130db89cad73809d7245989eda6dcb45e7"
+  },
+  "cpu0_loads": [
+    {
+      "begin": 0,
+      "end": 416320,
+      "source": "ELF64 PT_LOAD",
+      "physical_begin": 0
+    },
+    {
+      "begin": 2097152,
+      "end": 10575168,
+      "source": "ELF64 PT_LOAD",
+      "physical_begin": 2097152
+    }
+  ],
+  "worker_loads": [
+    {
+      "begin": 538968064,
+      "end": 540109654,
+      "source": "ELF32 PT_LOAD",
+      "physical_begin": 538968064
+    }
+  ],
+  "bridge_loads": [
+    {
+      "begin": 536870912,
+      "end": 536871000,
+      "source": "ELF64 PT_LOAD",
+      "physical_begin": 536870912
+    }
+  ],
+  "additional_exclusions": [
+    {
+      "begin": 536870912,
+      "end": 536871000,
+      "owner": "CPU1 A53-to-A32 bridge",
+      "basis": "retained start64.elf PT_LOAD",
+      "confidence": "RETAINED_ELF"
+    },
+    {
+      "begin": 538968064,
+      "end": 540109654,
+      "owner": "CPU1 worker image/BSS",
+      "basis": "retained worker32.elf PT_LOAD",
+      "confidence": "RETAINED_ELF"
+    },
+    {
+      "begin": 540109656,
+      "end": 540175200,
+      "owner": "CPU1 post-BSS alignment/stack footprint",
+      "basis": "retained _bss_end/_stack_top symbols; 64KiB stack reservation in current link32.ld",
+      "confidence": "RETAINED_SYMBOLS_PLUS_CURRENT_SOURCE"
+    },
+    {
+      "begin": 537915392,
+      "end": 537919744,
+      "owner": "CPU0/CPU1 mailbox and body",
+      "basis": "retained kernel_lwip.c MAILBOX +256+4096",
+      "confidence": "RETAINED_CPU0_SOURCE"
+    },
+    {
+      "begin": 537915392,
+      "end": 537920000,
+      "owner": "worker restore mailbox zeroing footprint",
+      "basis": "current run_kernel_worker.tcl mwr 1152 default32-bit words; not executed in this review",
+      "confidence": "CURRENT_RESTORE_SCRIPT_INTERPRETATION"
+    },
+    {
+      "begin": 553648128,
+      "end": 554696704,
+      "owner": "kernel input buffer",
+      "basis": "retained CPU0 source INPUT/KERNEL_MAX_INPUT",
+      "confidence": "RETAINED_CPU0_SOURCE"
+    },
+    {
+      "begin": 570425344,
+      "end": 572522496,
+      "owner": "CPU1 local CoreDMA store",
+      "basis": "current dma.rs BASE32slots*65536; not fresh binding to retained worker",
+      "confidence": "CURRENT_SOURCE_DECLARATION"
+    }
+  ],
+  "linker_map_search": {
+    "scope": "/srv/codex-hil-data/artiq-zynqmp/build-vivado/debug-services-2026-10-09",
+    "pattern": "*.map",
+    "found": []
+  },
+  "missing": [
+    "No retained link map found within dated debug-services build tree",
+    "Current Rust/linker source is not independently bound here to exact retained worker binary",
+    "PMU/FSBL/other CPU lifetime and DMA/PL master destinations not a complete reviewed memory plan",
+    "No diagnostic-slot exclusive owner or actual live image/visibility evidence"
+  ],
+  "address_selected": false,
+  "exclusions_complete": false,
+  "hardware_access": false,
+  "build_run": false,
+  "next_safe_offline": "Read-only interval overlay/report for combined ELF and declared non-ELF exclusions, preserving evidence classes and rejecting incomplete ownership; no free-region recommendation."
+}
