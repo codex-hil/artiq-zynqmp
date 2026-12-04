@@ -1,0 +1,269 @@
+{
+  "status": "COMPILE_ONLY_A53_LOAD_ABI_PASS",
+  "executed_generated_code": false,
+  "hardware_accessed": false,
+  "runtime_admitted": false,
+  "physical_complete": false,
+  "handler_installed": false,
+  "words": [
+    "0xaa0003e2",
+    "0xd2800081",
+    "0xf2bf2021",
+    "0xb9400020",
+    "0xb9000040",
+    "0x52800000",
+    "0xd65f03c0",
+    "0x52800040",
+    "0xd65f03c0"
+  ],
+  "linked_symbols": {
+    "gfl_typer_probe": "0x10000",
+    "gfl_load_pc": "0x1000c",
+    "gfl_recovery_pc": "0x1001c",
+    "gfl_probe_end": "0x10024"
+  },
+  "object_offsets": {
+    "gfl_typer_probe": 0,
+    "gfl_load_pc": 12,
+    "gfl_recovery_pc": 28,
+    "gfl_probe_end": 36
+  },
+  "instruction_bytes": 36,
+  "mutants_rejected": 13,
+  "disabled_header_reference_rejected": true,
+  "elf_sha256": "4b713254df5790888de7a648f8e2191b4cc557a5bfbc939433e4b33a9a4ff9f8",
+  "commands": [
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-mcpu=cortex-a53",
+      "-mgeneral-regs-only",
+      "-ffreestanding",
+      "-c",
+      "gic_fault_load_a53.S",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/default.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-u",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/default.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-S",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/default.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objcopy",
+      "-O",
+      "binary",
+      "--only-section=.text.gfl_probe",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/default.o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/default.text"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-n",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/default.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-mcpu=cortex-a53",
+      "-mgeneral-regs-only",
+      "-ffreestanding",
+      "-DGFL_ENABLE_COMPILE_ONLY=0",
+      "-c",
+      "gic_fault_load_a53.S",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/zero.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-u",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/zero.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-S",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/zero.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objcopy",
+      "-O",
+      "binary",
+      "--only-section=.text.gfl_probe",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/zero.o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/zero.text"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-n",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/zero.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-mcpu=cortex-a53",
+      "-mgeneral-regs-only",
+      "-ffreestanding",
+      "-DGFL_ENABLE_COMPILE_ONLY=1",
+      "-c",
+      "gic_fault_load_a53.S",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/enabled.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-u",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/enabled.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-S",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/enabled.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objcopy",
+      "-O",
+      "binary",
+      "--only-section=.text.gfl_probe",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/enabled.o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/enabled.text"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-n",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/enabled.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-mcpu=cortex-a53",
+      "-mgeneral-regs-only",
+      "-ffreestanding",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I.",
+      "-DGFL_ENABLE_COMPILE_ONLY=1",
+      "-fsyntax-only",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/abi.c"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-mcpu=cortex-a53",
+      "-mgeneral-regs-only",
+      "-ffreestanding",
+      "-std=c11",
+      "-I.",
+      "-fsyntax-only",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/abi.c"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-ld",
+      "-Ttext=0x10000",
+      "-e",
+      "gfl_typer_probe",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/enabled.o",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/enabled.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objcopy",
+      "-O",
+      "binary",
+      "--only-section=.text",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/enabled.elf",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/linked.text"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-n",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/enabled.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-u",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/enabled.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objdump",
+      "-d",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/enabled.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-n",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/enabled.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-n",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/enabled.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-n",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/enabled.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-n",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/enabled.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-n",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/enabled.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-n",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/enabled.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-n",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/enabled.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-n",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/enabled.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-n",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/enabled.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-n",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/enabled.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-n",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/enabled.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-n",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/enabled.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-n",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/enabled.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-n",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/enabled.elf"
+    ]
+  ],
+  "limits": [
+    "Instruction layout only; no load/abort/recovery execution or time bound",
+    "Recovery PC is not connected to any exception frame or handler",
+    "Private output mapping and live CPU/image/security/IRQ/FPU/service recovery remain unqualified"
+  ]
+}

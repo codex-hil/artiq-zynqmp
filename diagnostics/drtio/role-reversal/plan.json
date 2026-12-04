@@ -3787,5 +3787,65 @@
       "https://documentation-service.arm.com/static/5e9075f9c8052b1608761519#page=166"
     ],
     "next_safe_offline": "Prepare a compile-only, default-disabled A53 load/recovery ABI contract with exact instruction/symbol and continuation bounds, explicit saved-state ownership and no runtime hook or exception-handler installation. Qualify through S10 without executing MMIO. Retain all live identity/platform recoverability/bus completion/coexistence gates."
+  },
+  "fault_load_abi_20261204": {
+    "status": "COMPILE_ONLY_A53_LOAD_ABI_PASS",
+    "job_id": "20261204T153440Z-20215688",
+    "project_task": "GRAVIQ-ARTIQ-GENESYS-GIC-FAULT-LOAD-ABI-001",
+    "collected_utc": "2026-12-04T15:36:04.351151+00:00",
+    "accounting": {
+      "job_id": "20261204T153440Z-20215688",
+      "project_task": "GRAVIQ-ARTIQ-GENESYS-GIC-FAULT-LOAD-ABI-001",
+      "started": "2026-12-04T15:34:46.339409+00:00",
+      "ended": "2026-12-04T15:34:46.591344+00:00",
+      "elapsed_seconds": 0.251936212182045,
+      "exit_code": 0,
+      "error": null,
+      "cpu_seconds": 0.256389,
+      "cpu_hours": 7.121916666666666e-05,
+      "largest_process_peak_rss_kib": 23040,
+      "cgroup_memory_peak_bytes": 19619840,
+      "gpu_hours": null,
+      "gpu_reason": "No compute GPU detected",
+      "inputs": {
+        "gic_fault_load_a53.S": "fc13eb21764ded54a6356c25de69b48a527250c756ceb032637e3e8bdebe64b2",
+        "gic_fault_load_a53.h": "cdaa95f69e8fe745213f8c40cbe6f03b42c5a11fdbceb14672207c384a7b27ae",
+        "s10-gic-fault-load-abi.py": "7a69330e109870259318e0c69b93da5dd7cca8b083e4d06e2f4417309713433d"
+      }
+    },
+    "input_hashes_verified": true,
+    "collected_elf_hash_verified": true,
+    "instruction_bytes": 36,
+    "mutants_rejected": 13,
+    "linked_symbols": {
+      "gfl_typer_probe": "0x10000",
+      "gfl_load_pc": "0x1000c",
+      "gfl_recovery_pc": "0x1001c",
+      "gfl_probe_end": "0x10024"
+    },
+    "instruction_words": [
+      "0xaa0003e2",
+      "0xd2800081",
+      "0xf2bf2021",
+      "0xb9400020",
+      "0xb9000040",
+      "0x52800000",
+      "0xd65f03c0",
+      "0x52800040",
+      "0xd65f03c0"
+    ],
+    "disabled_header_reference_rejected": true,
+    "artifact_root": "/srv/codex-hil-nvme/gic-fault-load-abi-s10-20261204-v1",
+    "executed_generated_code": false,
+    "hardware_accessed": false,
+    "runtime_admitted": false,
+    "physical_complete": false,
+    "handler_installed": false,
+    "limits": [
+      "Instruction layout only; no load/abort/recovery execution or time bound",
+      "Recovery PC is not connected to any exception frame or handler",
+      "Private output mapping and live CPU/image/security/IRQ/FPU/service recovery remain unqualified"
+    ],
+    "next_safe_offline": "Model saved-frame continuation with compiled load/recovery/end symbols and immutable frame snapshots, checking exact authorized ELR-only edit and preservation of all other state; all ambiguous/unrelated/nested events must leave the entire frame unchanged. RAM-only S10 qualification, no exception installation or MMIO execution."
   }
 }

@@ -1,0 +1,23 @@
+{
+  "project_task": "GRAVIQ-ARTIQ-GENESYS-GIC-FAULT-LOAD-ABI-001",
+  "source": "/home/codex-hil/graviq-plock/tasks/gic-fault-load-abi-20261204-v1",
+  "files": [
+    "gic_fault_load_a53.S",
+    "gic_fault_load_a53.h",
+    "s10-gic-fault-load-abi.py"
+  ],
+  "command": [
+    "python3",
+    "s10-gic-fault-load-abi.py"
+  ],
+  "cpus": 2,
+  "memory_mib": 512,
+  "memory_swap_mib": 0,
+  "seconds": 120,
+  "id": "20261204T153440Z-20215688",
+  "inputs": {
+    "gic_fault_load_a53.S": "fc13eb21764ded54a6356c25de69b48a527250c756ceb032637e3e8bdebe64b2",
+    "gic_fault_load_a53.h": "cdaa95f69e8fe745213f8c40cbe6f03b42c5a11fdbceb14672207c384a7b27ae",
+    "s10-gic-fault-load-abi.py": "7a69330e109870259318e0c69b93da5dd7cca8b083e4d06e2f4417309713433d"
+  }
+}

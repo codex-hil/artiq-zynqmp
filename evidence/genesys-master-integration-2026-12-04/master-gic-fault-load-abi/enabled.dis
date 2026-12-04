@@ -1,0 +1,20 @@
+
+/home/gkasprowicz/graviq-worker/jobs/20261204T153440Z-20215688/artifacts/enabled.elf:     file format elf64-littleaarch64
+
+
+Disassembly of section .text:
+
+0000000000010000 <gfl_typer_probe>:
+   10000:	aa0003e2 	mov	x2, x0
+   10004:	d2800081 	mov	x1, #0x4                   	// #4
+   10008:	f2bf2021 	movk	x1, #0xf901, lsl #16
+
+000000000001000c <gfl_load_pc>:
+   1000c:	b9400020 	ldr	w0, [x1]
+   10010:	b9000040 	str	w0, [x2]
+   10014:	52800000 	mov	w0, #0x0                   	// #0
+   10018:	d65f03c0 	ret
+
+000000000001001c <gfl_recovery_pc>:
+   1001c:	52800040 	mov	w0, #0x2                   	// #2
+   10020:	d65f03c0 	ret
