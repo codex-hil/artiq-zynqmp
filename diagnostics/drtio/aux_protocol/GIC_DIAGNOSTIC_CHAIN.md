@@ -1,3 +1,18 @@
+2026-12-04 result: job `20261204T204019Z-02d4326c` PASS384 iterations
+(six modes x64), four negative controls exit99/empty output. Ten input hashes,
+ten ELF hashes and mode outputs verified. Workload exit0; wall3.962408s,
+CPU0.0011063075h, process peakRSS34880KiB, cgroup peak26464256B.
+Constructor/consumer own frames0B each; validator176B, checkers/prior48B,
+test main96B. Wrapper16B/capture16B/exercise272B are separate components,
+not a production stack bound. Full logs/objects/disassembly remain on NVMe,
+with hashes in collection.json and queue accounting retained on HP.
+
+This completes private synthetic RAM-chain qualification only. No actual EL3
+capture, exception return, hook definition, MMIO or physical validation occurred.
+Next: read-only integration readiness audit, separating qualified RAM dataflow
+from missing live identity/security/capture/containment/restoration evidence.
+The preparation details below are retained as the tested scope.
+
 # Private synthetic diagnostic chain — preparation
 
 S10 job `20261204T204019Z-02d4326c` is queued; no execution/PASS claim.
