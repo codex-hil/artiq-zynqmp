@@ -12,6 +12,21 @@ def run(cmd,expected=0):
  return cp.stdout+cp.stderr
 common=['-std=c11','-O2','-Wall','-Wextra','-Werror','-mcpu=cortex-a53','-mgeneral-regs-only','-ffreestanding','-fno-builtin','-fno-tree-loop-distribute-patterns','-fstack-usage','-I'+str(src),'-I'+str(out)]
 allowed={'gfv_decode','gfv_slot_for_register','extent','overlaps','little_word','rejected','main','call6','gfv_a53_check','memset','memcpy','memcmp','mmap','mprotect','munmap','malloc','free','sysconf','puts','gfv_a53_pass','gfv_a53_entry'}
+def has_fp_operand(instructions):
+ for line in instructions.splitlines():
+  fields=line.split('//',1)[0].strip().split(None,1)
+  if len(fields)!=2:continue
+  mnemonic,operands=fields
+  if mnemonic in ('b','bl') or mnemonic.startswith('b.'):continue
+  if mnemonic in ('cbz','cbnz','tbz','tbnz','adr','adrp'):operands=operands.split(',')[0]
+  operands=re.sub(r'\b[0-9a-f]+\s+<[^>]+>','',operands)
+  if re.search(r'\b[qdsv][0-9]+\b',operands):return True
+ return False
+# Branch/address labels are not register operands; real FP/SIMD remains rejected.
+for ins in ('b d0 <gfv_decode+0xd0>','b.eq d0 <label>','cbz x0, d0 <label>','tbz x0, #1, d0 <label>','adrp x1, d0 <label>','mov x0, x1 // d0'):
+ assert not has_fp_operand(ins),ins
+for ins in ('fmov d0, x0','ldr q0, [x1]','str s1, [x2]','mov v0.16b, v1.16b'):
+ assert has_fp_operand(ins),ins
 frames={};runs=[];layouts={}
 for mode,defs in [('enabled',['-DGFV_ENABLE_RAM_ONLY=1']),('default',[]),('zero',['-DGFV_ENABLE_RAM_ONLY=0']),('negative',['-DGFV_ENABLE_RAM_ONLY=1','-DGFV_FORCE_FAILURE'])]:
  objects=[];frame={}
@@ -28,7 +43,7 @@ for mode,defs in [('enabled',['-DGFV_ENABLE_RAM_ONLY=1']),('default',[]),('zero'
  module_dis=run([str(prefix)+'-objdump','-d',objects[0]]);(out/(mode+'-module.dis')).write_text(module_dis)
  module_ins='\n'.join(re.findall(r'^\s*[0-9a-f]+:\s+[0-9a-f]{8}\s+(.+)$',module_dis,re.M))
  assert not re.search(r'^(?:mrs|msr|eret|svc|hvc|smc|dc|ic|tlbi|blr)\b',module_ins,re.M)
- assert not re.search(r'\b[qdsv][0-9]+\b',module_ins)
+ assert not has_fp_operand(module_ins)
  run([str(prefix)+'-objcopy','-O','binary','--only-section=.text',objects[0],str(out/(mode+'.text'))])
  elf=out/(mode+'.elf');run([str(prefix)+'-gcc','-nostdlib','-static','-Wl,-e,_start','-Wl,--build-id=none',*objects,'-o',str(elf)])
  assert not run([str(prefix)+'-nm','-u',str(elf)]).strip()
@@ -38,7 +53,7 @@ for mode,defs in [('enabled',['-DGFV_ENABLE_RAM_ONLY=1']),('default',[]),('zero'
  dis=run([str(prefix)+'-objdump','-d',str(elf)]);(out/(mode+'.dis')).write_text(dis)
  ins='\n'.join(re.findall(r'^\s*[0-9a-f]+:\s+[0-9a-f]{8}\s+(.+)$',dis,re.M))
  assert not re.search(r'^(?:mrs|msr|eret|hvc|smc|dc|ic|tlbi)\b',ins,re.M)
- assert not re.search(r'\b[qdsv][0-9]+\b',ins)
+ assert not has_fp_operand(ins)
  address=int(next(line.split()[0] for line in symbols.splitlines() if line.endswith(' gfv_a53_layout')),16)
  raw=elf.read_bytes();shoff=struct.unpack_from('<Q',raw,40)[0];size,count,names=struct.unpack_from('<HHH',raw,58)
  rows=[struct.unpack_from('<IIQQQQIIQQ',raw,shoff+i*size) for i in range(count)];row=next(r for r in rows if r[1]!=8 and r[2]&2 and r[3]<=address and address+48<=r[3]+r[5])

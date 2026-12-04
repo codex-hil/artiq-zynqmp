@@ -72,3 +72,23 @@ and initially queued behind GraviQ bit generation (`20261204T160508Z-be834ce0`).
 The candidate has no A53 PASS until collection and inspection. No duplicate,
 fallback, real frame capture, banked-register read/write, exception handler,
 load-specimen execution, MMIO or deployment is introduced by this qualification.
+
+The first attempt exited 1 before test execution: a regex classified hexadecimal
+branch target `d0` as FP register `D0`. It was diagnosed from the disassembly;
+no decoder/test/support code changed. The parser now distinguishes register
+operands from branch/address labels, with negative branch-label and positive
+real FP/SIMD controls. The failed workload/logs/accounting remain in evidence.
+Corrected S10 job `20261204T161432Z-1635581d` was collected with **2,278 enabled
+A53/QEMU controls PASS**, default/zero no-access runs and deliberate assertion
+exit 99 without PASS. Both attempts' seven input hashes and retry ELF hashes
+were verified. Retry wall 1.518982 s, CPU 0.000424678 h, cgroup peak 27,078,656 B.
+
+A53 layout is view 232 B/alignment 8, context 72 B/alignment 8, with the recorded
+field offsets matching the fixture. Decoder and slot lookup own frames are 0 B
+in this build; incoming stack arguments and callers remain additional. The
+test `rejected` frame is 288 B and main 960 B, with helper frames separately
+recorded. This is not a production aggregate stack bound. No real frame capture,
+banked register access, exception return, load specimen or MMIO was executed.
+Next: a default-disabled C RAM-only proposal predicate, checked against the
+Python model; no installed handler or recovery action. Evidence:
+`evidence/genesys-master-integration-2026-12-04/master-gic-frame-view-a53/report.json`.

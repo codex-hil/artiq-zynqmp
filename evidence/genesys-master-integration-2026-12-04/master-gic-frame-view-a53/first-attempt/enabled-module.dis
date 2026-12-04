@@ -1,0 +1,159 @@
+
+/home/gkasprowicz/graviq-worker/jobs/20261204T160608Z-11b94e84/artifacts/enabled-gic_frame_view_ram.o:     file format elf64-littleaarch64
+
+
+Disassembly of section .text:
+
+0000000000000000 <gfv_decode>:
+   0:	aa0003e8 	mov	x8, x0
+   4:	f1039c3f 	cmp	x1, #0xe7
+   8:	540006e9 	b.ls	e4 <gfv_decode+0xe4>  // b.plast
+   c:	f100001f 	cmp	x0, #0x0
+  10:	92801d01 	mov	x1, #0xffffffffffffff17    	// #-233
+  14:	92400800 	and	x0, x0, #0x7
+  18:	fa411102 	ccmp	x8, x1, #0x2, ne	// ne = any
+  1c:	fa409800 	ccmp	x0, #0x0, #0x0, ls	// ls = plast
+  20:	52800020 	mov	w0, #0x1                   	// #1
+  24:	54000040 	b.eq	2c <gfv_decode+0x2c>  // b.none
+  28:	d65f03c0 	ret
+  2c:	f102c07f 	cmp	x3, #0xb0
+  30:	d2800401 	mov	x1, #0x20                  	// #32
+  34:	f94003e3 	ldr	x3, [sp]
+  38:	fa410060 	ccmp	x3, x1, #0x0, eq	// eq = none
+  3c:	54ffff61 	b.ne	28 <gfv_decode+0x28>  // b.any
+  40:	f100005f 	cmp	x2, #0x0
+  44:	92801601 	mov	x1, #0xffffffffffffff4f    	// #-177
+  48:	fa411042 	ccmp	x2, x1, #0x2, ne	// ne = any
+  4c:	54fffee8 	b.hi	28 <gfv_decode+0x28>  // b.pmore
+  50:	f10000ff 	cmp	x7, #0x0
+  54:	92800401 	mov	x1, #0xffffffffffffffdf    	// #-33
+  58:	fa4110e2 	ccmp	x7, x1, #0x2, ne	// ne = any
+  5c:	54fffe68 	b.hi	28 <gfv_decode+0x28>  // b.pmore
+  60:	b4000465 	cbz	x5, ec <gfv_decode+0xec>
+  64:	f10120df 	cmp	x6, #0x48
+  68:	54fffe01 	b.ne	28 <gfv_decode+0x28>  // b.any
+  6c:	f24008a1 	ands	x1, x5, #0x7
+  70:	92800903 	mov	x3, #0xffffffffffffffb7    	// #-73
+  74:	910120a6 	add	x6, x5, #0x48
+  78:	fa4300a2 	ccmp	x5, x3, #0x2, eq	// eq = none
+  7c:	54fffd68 	b.hi	28 <gfv_decode+0x28>  // b.pmore
+  80:	9102c040 	add	x0, x2, #0xb0
+  84:	9103a101 	add	x1, x8, #0xe8
+  88:	eb00011f 	cmp	x8, x0
+  8c:	52800040 	mov	w0, #0x2                   	// #2
+  90:	fa423020 	ccmp	x1, x2, #0x0, cc	// cc = lo, ul, last
+  94:	54fffca8 	b.hi	28 <gfv_decode+0x28>  // b.pmore
+  98:	910080e3 	add	x3, x7, #0x20
+  9c:	eb03011f 	cmp	x8, x3
+  a0:	fa473020 	ccmp	x1, x7, #0x0, cc	// cc = lo, ul, last
+  a4:	54fffc28 	b.hi	28 <gfv_decode+0x28>  // b.pmore
+  a8:	b4000085 	cbz	x5, b8 <gfv_decode+0xb8>
+  ac:	eb06011f 	cmp	x8, x6
+  b0:	fa453020 	ccmp	x1, x5, #0x0, cc	// cc = lo, ul, last
+  b4:	54fffba8 	b.hi	28 <gfv_decode+0x28>  // b.pmore
+  b8:	90000006 	adrp	x6, 0 <gfv_decode>
+  bc:	910000c6 	add	x6, x6, #0x0
+  c0:	d2800000 	mov	x0, #0x0                   	// #0
+  c4:	14000003 	b	d0 <gfv_decode+0xd0>
+  c8:	f100801f 	cmp	x0, #0x20
+  cc:	54000140 	b.eq	f4 <gfv_decode+0xf4>  // b.none
+  d0:	386068e3 	ldrb	w3, [x7, x0]
+  d4:	386068c1 	ldrb	w1, [x6, x0]
+  d8:	91000400 	add	x0, x0, #0x1
+  dc:	6b01007f 	cmp	w3, w1
+  e0:	54ffff40 	b.eq	c8 <gfv_decode+0xc8>  // b.none
+  e4:	52800020 	mov	w0, #0x1                   	// #1
+  e8:	d65f03c0 	ret
+  ec:	b4fffca6 	cbz	x6, 80 <gfv_decode+0x80>
+  f0:	d65f03c0 	ret
+  f4:	d1000481 	sub	x1, x4, #0x1
+  f8:	52800020 	mov	w0, #0x1                   	// #1
+  fc:	b102c83f 	cmn	x1, #0xb2
+ 100:	54fff948 	b.hi	28 <gfv_decode+0x28>  // b.pmore
+ 104:	f2400c89 	ands	x9, x4, #0xf
+ 108:	54fff901 	b.ne	28 <gfv_decode+0x28>  // b.any
+ 10c:	b40001e5 	cbz	x5, 148 <gfv_decode+0x148>
+ 110:	b94030a1 	ldr	w1, [x5, #48]
+ 114:	35fff8a1 	cbnz	w1, 28 <gfv_decode+0x28>
+ 118:	b94034a1 	ldr	w1, [x5, #52]
+ 11c:	6b00003f 	cmp	w1, w0
+ 120:	54fff848 	b.hi	28 <gfv_decode+0x28>  // b.pmore
+ 124:	b94038a1 	ldr	w1, [x5, #56]
+ 128:	71000c3f 	cmp	w1, #0x3
+ 12c:	54fff7e1 	b.ne	28 <gfv_decode+0x28>  // b.any
+ 130:	b9403ca1 	ldr	w1, [x5, #60]
+ 134:	6b00003f 	cmp	w1, w0
+ 138:	54fff788 	b.hi	28 <gfv_decode+0x28>  // b.pmore
+ 13c:	b94040a0 	ldr	w0, [x5, #64]
+ 140:	7100041f 	cmp	w0, #0x1
+ 144:	54fffd01 	b.ne	e4 <gfv_decode+0xe4>  // b.any
+ 148:	d2800007 	mov	x7, #0x0                   	// #0
+ 14c:	8b070046 	add	x6, x2, x7
+ 150:	d2800003 	mov	x3, #0x0                   	// #0
+ 154:	52800000 	mov	w0, #0x0                   	// #0
+ 158:	384014c1 	ldrb	w1, [x6], #1
+ 15c:	9ac02021 	lsl	x1, x1, x0
+ 160:	11002000 	add	w0, w0, #0x8
+ 164:	aa010063 	orr	x3, x3, x1
+ 168:	7101001f 	cmp	w0, #0x40
+ 16c:	54ffff61 	b.ne	158 <gfv_decode+0x158>  // b.any
+ 170:	f8276903 	str	x3, [x8, x7]
+ 174:	910020e7 	add	x7, x7, #0x8
+ 178:	f102c0ff 	cmp	x7, #0xb0
+ 17c:	54fffe81 	b.ne	14c <gfv_decode+0x14c>  // b.any
+ 180:	f10000bf 	cmp	x5, #0x0
+ 184:	f9005904 	str	x4, [x8, #176]
+ 188:	1a9f07e0 	cset	w0, ne	// ne = any
+ 18c:	b900d100 	str	w0, [x8, #208]
+ 190:	54000220 	b.eq	1d4 <gfv_decode+0x1d4>  // b.none
+ 194:	f94010a0 	ldr	x0, [x5, #32]
+ 198:	b9403ca1 	ldr	w1, [x5, #60]
+ 19c:	f9005d00 	str	x0, [x8, #184]
+ 1a0:	f94014a0 	ldr	x0, [x5, #40]
+ 1a4:	f9006100 	str	x0, [x8, #192]
+ 1a8:	340000a1 	cbz	w1, 1bc <gfv_decode+0x1bc>
+ 1ac:	92401000 	and	x0, x0, #0x1f
+ 1b0:	f100341f 	cmp	x0, #0xd
+ 1b4:	540001c0 	b.eq	1ec <gfv_decode+0x1ec>  // b.none
+ 1b8:	52800001 	mov	w1, #0x0                   	// #0
+ 1bc:	52800080 	mov	w0, #0x4                   	// #4
+ 1c0:	f9006509 	str	x9, [x8, #200]
+ 1c4:	b900d501 	str	w1, [x8, #212]
+ 1c8:	f9006d1f 	str	xzr, [x8, #216]
+ 1cc:	b900e11f 	str	wzr, [x8, #224]
+ 1d0:	d65f03c0 	ret
+ 1d4:	52800060 	mov	w0, #0x3                   	// #3
+ 1d8:	a90bfd1f 	stp	xzr, xzr, [x8, #184]
+ 1dc:	f900651f 	str	xzr, [x8, #200]
+ 1e0:	f80d411f 	stur	xzr, [x8, #212]
+ 1e4:	f80dc11f 	stur	xzr, [x8, #220]
+ 1e8:	d65f03c0 	ret
+ 1ec:	9102c089 	add	x9, x4, #0xb0
+ 1f0:	52800021 	mov	w1, #0x1                   	// #1
+ 1f4:	17fffff2 	b	1bc <gfv_decode+0x1bc>
+ 1f8:	d503201f 	nop
+ 1fc:	d503201f 	nop
+
+0000000000000200 <gfv_slot_for_register>:
+ 200:	2a0003e2 	mov	w2, w0
+ 204:	b4000261 	cbz	x1, 250 <gfv_slot_for_register+0x50>
+ 208:	92400423 	and	x3, x1, #0x3
+ 20c:	52800000 	mov	w0, #0x0                   	// #0
+ 210:	b50000e3 	cbnz	x3, 22c <gfv_slot_for_register+0x2c>
+ 214:	71004c5f 	cmp	w2, #0x13
+ 218:	540000c8 	b.hi	230 <gfv_slot_for_register+0x30>  // b.pmore
+ 21c:	521f7842 	eor	w2, w2, #0xfffffffe
+ 220:	11005842 	add	w2, w2, #0x16
+ 224:	52800020 	mov	w0, #0x1                   	// #1
+ 228:	b9000022 	str	w2, [x1]
+ 22c:	d65f03c0 	ret
+ 230:	7100745f 	cmp	w2, #0x1d
+ 234:	540000a0 	b.eq	248 <gfv_slot_for_register+0x48>  // b.none
+ 238:	7100785f 	cmp	w2, #0x1e
+ 23c:	54ffff81 	b.ne	22c <gfv_slot_for_register+0x2c>  // b.any
+ 240:	52800022 	mov	w2, #0x1                   	// #1
+ 244:	17fffff8 	b	224 <gfv_slot_for_register+0x24>
+ 248:	52800002 	mov	w2, #0x0                   	// #0
+ 24c:	17fffff6 	b	224 <gfv_slot_for_register+0x24>
+ 250:	52800000 	mov	w0, #0x0                   	// #0
+ 254:	d65f03c0 	ret
