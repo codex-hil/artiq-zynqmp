@@ -1,3 +1,18 @@
+2026-12-04 A53 qualification update: S10 job
+`20261204T202021Z-4ea10712` PASS4243 (3595 base + 648 edges),
+default/zero and two forced assertions exit99/empty output. Nine input hashes,
+eight ELF hashes and outputs verified. Output ABI280B/align8/all14 descriptor
+values matched; consumer own frame0B, constructor0B. Harness base reject944B/
+main1888B and edge reject352B/main1856B; helpers reported separately. These
+are not production aggregate stack bounds. Consumer module has no mutable
+storage/undefined helpers/FP/SIMD/privileged instructions; default/zero text
+identical. Workload exit0; wall3.295665s, CPU0.0009191828h,
+process peakRSS34560KiB, cgroup peak25452544B. Full artifacts retained on NVMe
+and accounting collected on HP. Linux-user QEMU only, not EL3 or physical proof.
+No production hook, handler, MMIO or recovery admission was introduced.
+Next safe step: private synthetic wrapper/owned record/diagnostic composition
+with independent output surviving both frame and intermediate-record poisoning.
+
 2026-12-04 edge qualification update: S10 job
 `20261204T195858Z-de963e8c` PASS648 under ASan/UBSan, default/zero and
 forced assertion controls passed. Original six inputs verified against commit

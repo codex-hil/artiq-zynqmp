@@ -1,5 +1,5 @@
 {
-  "status": "NATIVE_BASE3595_EDGES648_PASS_A53_QUEUED",
+  "status": "NATIVE_AND_A53_PASS4243",
   "project_task": "GRAVIQ-ARTIQ-GENESYS-GIC-RECORD-DIAGNOSTIC-001",
   "hp_task": "/home/codex-hil/graviq-plock/tasks/gic-record-diagnostic-20261204-v1/task.json",
   "source_sha256": {
@@ -14,10 +14,10 @@
   "local_session": 83380,
   "job_id": "20261204T175107Z-f16d258d",
   "tests_passed": true,
-  "a53_tested": false,
+  "a53_tested": true,
   "hardware_access": false,
   "recovery_admitted": false,
-  "next": "Collect existing A53 job20261204T202021Z-4ea10712; inspect real result and any failure before retry.",
+  "next": "Private synthetic wrapper + owned record + diagnostic consumer composition; poison both borrowed frame and intermediate record; no production hook or hardware.",
   "followup_edges": {
     "status": "NATIVE_SANITIZERS_PASS648",
     "files": {
@@ -32,5 +32,6 @@
   "queue_observation": "Edge job20261204T195858Z-de963e8c queued behind existing jobs; no preemption or duplicate.",
   "native_report": "native/report.json",
   "edge_report": "edges/report.json",
-  "a53_job": "20261204T202021Z-4ea10712"
+  "a53_job": "20261204T202021Z-4ea10712",
+  "a53_report": "a53/report.json"
 }
