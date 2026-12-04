@@ -57,7 +57,7 @@
     "/srv/codex-hil-data/artiq-zynqmp/work/kasli-master/artiq/gateware/targets/kasli.py": "4abb4c8c27c8192fa8f919988486ea9bace401401e6726374e63e5766bc3b1b7",
     "/srv/codex-hil-data/artiq-zynqmp/work/kasli-master/artiq/gateware/drtio/core.py": "12ed3fee864879c4dba4e1302f8f8ebf0d116376bc87e3ff099780104f0deb1d"
   },
-  "next_safe_offline": "Isolated A53 compile/QEMU of separate RAM-only adapter with callbacks, default-off BSS/callback absence and actual wrapper/cursor/helper frames; preserve copy equivalence, no retained source edit/backend/deployment.",
+  "next_safe_offline": "Compose separate RAM adapter with exact copied main and RAM service sentinels under A53 QEMU; verify order/busy/failure/withdrawal and original default-off object equivalence. No retained edit, live backend or deployment.",
   "hardware_accessed": false,
   "isolated_master_backend": {
     "status": "THREE_SIMULATION_TESTS_PASS",
@@ -2492,5 +2492,712 @@
     "artifact_root": "/srv/codex-hil-nvme/gic-foreground-adapter-20261204-v2",
     "runner_sha256": "a9381bb42cf6751c067681c45447a90872aaf62f04ae3d9c9d574d5192e6e01a",
     "evidence": "evidence/genesys-master-integration-2026-12-04/master-gic-foreground-adapter/report.json"
+  },
+  "master_gic_adapter_qemu_20261204": {
+    "status": "A53_PRIVATE_ADAPTER_30_CASES_AND_ASSERT_NEGATIVE_PASS",
+    "runs": [
+      {
+        "mode": "disabled",
+        "case": 0,
+        "exit_code": 0
+      },
+      {
+        "mode": "disabled",
+        "case": 1,
+        "exit_code": 0
+      },
+      {
+        "mode": "disabled",
+        "case": 2,
+        "exit_code": 0
+      },
+      {
+        "mode": "disabled",
+        "case": 3,
+        "exit_code": 0
+      },
+      {
+        "mode": "disabled",
+        "case": 4,
+        "exit_code": 0
+      },
+      {
+        "mode": "disabled",
+        "case": 5,
+        "exit_code": 0
+      },
+      {
+        "mode": "disabled",
+        "case": 6,
+        "exit_code": 0
+      },
+      {
+        "mode": "disabled",
+        "case": 7,
+        "exit_code": 0
+      },
+      {
+        "mode": "disabled",
+        "case": 8,
+        "exit_code": 0
+      },
+      {
+        "mode": "disabled",
+        "case": 9,
+        "exit_code": 0
+      },
+      {
+        "mode": "enabled",
+        "case": 0,
+        "exit_code": 0
+      },
+      {
+        "mode": "enabled",
+        "case": 1,
+        "exit_code": 0
+      },
+      {
+        "mode": "enabled",
+        "case": 2,
+        "exit_code": 0
+      },
+      {
+        "mode": "enabled",
+        "case": 3,
+        "exit_code": 0
+      },
+      {
+        "mode": "enabled",
+        "case": 4,
+        "exit_code": 0
+      },
+      {
+        "mode": "enabled",
+        "case": 5,
+        "exit_code": 0
+      },
+      {
+        "mode": "enabled",
+        "case": 6,
+        "exit_code": 0
+      },
+      {
+        "mode": "enabled",
+        "case": 7,
+        "exit_code": 0
+      },
+      {
+        "mode": "enabled",
+        "case": 8,
+        "exit_code": 0
+      },
+      {
+        "mode": "enabled",
+        "case": 9,
+        "exit_code": 0
+      },
+      {
+        "mode": "explicit-zero",
+        "case": 0,
+        "exit_code": 0
+      },
+      {
+        "mode": "explicit-zero",
+        "case": 1,
+        "exit_code": 0
+      },
+      {
+        "mode": "explicit-zero",
+        "case": 2,
+        "exit_code": 0
+      },
+      {
+        "mode": "explicit-zero",
+        "case": 3,
+        "exit_code": 0
+      },
+      {
+        "mode": "explicit-zero",
+        "case": 4,
+        "exit_code": 0
+      },
+      {
+        "mode": "explicit-zero",
+        "case": 5,
+        "exit_code": 0
+      },
+      {
+        "mode": "explicit-zero",
+        "case": 6,
+        "exit_code": 0
+      },
+      {
+        "mode": "explicit-zero",
+        "case": 7,
+        "exit_code": 0
+      },
+      {
+        "mode": "explicit-zero",
+        "case": 8,
+        "exit_code": 0
+      },
+      {
+        "mode": "explicit-zero",
+        "case": 9,
+        "exit_code": 0
+      },
+      {
+        "mode": "negative",
+        "case": 0,
+        "exit_code": 99
+      }
+    ],
+    "frames_bytes": {
+      "disabled": {
+        "goa_arm": 0,
+        "goa_poll": 0,
+        "goa_peek": 0,
+        "doomed": 16,
+        "entry": 48,
+        "read_word": 64,
+        "context": 64,
+        "main": 80,
+        "gic_test_check": 0,
+        "memset": 16,
+        "gic_test_pass": 16
+      },
+      "enabled": {
+        "goa_arm": 0,
+        "goa_poll": 160,
+        "goa_peek": 0,
+        "doomed": 16,
+        "entry": 64,
+        "read_word": 64,
+        "context": 48,
+        "main": 96,
+        "gic_test_check": 0,
+        "memset": 16,
+        "gic_test_pass": 16
+      },
+      "explicit-zero": {
+        "goa_arm": 0,
+        "goa_poll": 0,
+        "goa_peek": 0,
+        "doomed": 16,
+        "entry": 48,
+        "read_word": 64,
+        "context": 64,
+        "main": 80,
+        "gic_test_check": 0,
+        "memset": 16,
+        "gic_test_pass": 16
+      },
+      "negative": {
+        "goa_arm": 0,
+        "goa_poll": 160,
+        "goa_peek": 0,
+        "doomed": 16,
+        "entry": 64,
+        "read_word": 64,
+        "context": 48,
+        "main": 96,
+        "gic_test_check": 0,
+        "memset": 16,
+        "gic_test_pass": 16
+      }
+    },
+    "preexecution_elf_sha256": {
+      "disabled": "e4922ebf3fc8f5f8e5bee7b2c3e7246a630780a8891035b8fedf9b9024353acc",
+      "enabled": "662352d94cf0f66b27c96db22b71b7645d4c8645ee07d5adb53d4e9bcd4527cc",
+      "explicit-zero": "e4922ebf3fc8f5f8e5bee7b2c3e7246a630780a8891035b8fedf9b9024353acc",
+      "negative": "7f4244527e54ae10e89c2a657248b5f2fa6303127d4a08cc8b8a1aef2a2096f6"
+    },
+    "disabled_macro0_text_identical": true,
+    "enabled_private_bss_bytes": 5272,
+    "enabled_bss_alignment": 64,
+    "hardware_accessed": false,
+    "runtime_admitted": false,
+    "limits": [
+      "A53 Linux-user RAM-only callbacks; no real services/IRQ/MMIO execution",
+      "Poll160B includes inline cursor, arm/peek0B; test callbacks/main/helper and recursive rejection excluded from own-frame figure",
+      "Default-disabled and explicit0 adapters have no BSS/undefined/callback calls; test harness storage remains separate",
+      "Only mock ABI/state behavior, not physical timing/current image/bank or recovery qualification",
+      "No runtime hook binding/retained source edit/deployment or production aggregate stack budget"
+    ],
+    "artifact_root": "/srv/codex-hil-nvme/gic-adapter-qemu-20261204-v1",
+    "artifact_bindings": [
+      {
+        "name": "artifacts.sha256",
+        "sha256": "6a18f506aa5536144d93bebf22829c946807156e36143777561c1a2dc5eb500a"
+      },
+      {
+        "name": "build-console.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "build-gic-adapter-qemu.sh",
+        "sha256": "3e936ac700ab03df015bfc208f5b1046aade57acbad3513620684e4719276f38"
+      },
+      {
+        "name": "compiler.txt",
+        "sha256": "9b19910b11551d798b293812024adbd14572dcf783016d8b5a4c13adeacc359c"
+      },
+      {
+        "name": "disabled-0.log",
+        "sha256": "2652d778da964baf52c8067dbd0d1c1d331401ea85801aa7368fa04406db674d"
+      },
+      {
+        "name": "disabled-1.log",
+        "sha256": "2652d778da964baf52c8067dbd0d1c1d331401ea85801aa7368fa04406db674d"
+      },
+      {
+        "name": "disabled-2.log",
+        "sha256": "2652d778da964baf52c8067dbd0d1c1d331401ea85801aa7368fa04406db674d"
+      },
+      {
+        "name": "disabled-3.log",
+        "sha256": "2652d778da964baf52c8067dbd0d1c1d331401ea85801aa7368fa04406db674d"
+      },
+      {
+        "name": "disabled-4.log",
+        "sha256": "2652d778da964baf52c8067dbd0d1c1d331401ea85801aa7368fa04406db674d"
+      },
+      {
+        "name": "disabled-5.log",
+        "sha256": "2652d778da964baf52c8067dbd0d1c1d331401ea85801aa7368fa04406db674d"
+      },
+      {
+        "name": "disabled-6.log",
+        "sha256": "2652d778da964baf52c8067dbd0d1c1d331401ea85801aa7368fa04406db674d"
+      },
+      {
+        "name": "disabled-7.log",
+        "sha256": "2652d778da964baf52c8067dbd0d1c1d331401ea85801aa7368fa04406db674d"
+      },
+      {
+        "name": "disabled-8.log",
+        "sha256": "2652d778da964baf52c8067dbd0d1c1d331401ea85801aa7368fa04406db674d"
+      },
+      {
+        "name": "disabled-9.log",
+        "sha256": "2652d778da964baf52c8067dbd0d1c1d331401ea85801aa7368fa04406db674d"
+      },
+      {
+        "name": "disabled-adapter.nm",
+        "sha256": "b3646c08c8d6cd761cc151f1a97492a089a039f51200f26cfd91f52e44f81e88"
+      },
+      {
+        "name": "disabled-gic_adapter_a53_support.o",
+        "sha256": "8ca972c1bf866264c73d1c5ba93641c7a07f8c6361f069e5b5a7b01a6926e6f5"
+      },
+      {
+        "name": "disabled-gic_adapter_a53_support.su",
+        "sha256": "edee77c12364b7bbce8488ccc0e53ceb228de111ea0be6477887233cf1a15a6a"
+      },
+      {
+        "name": "disabled-gic_foreground_ram_adapter.o",
+        "sha256": "879cda1018f376c8b52319a8ca009f2556c2895c363ce4bd72425265a38cfa68"
+      },
+      {
+        "name": "disabled-gic_foreground_ram_adapter.su",
+        "sha256": "1b254e462e5cdd37c867f1a282d757322d228b957787f7ba3ce7f376e26dded9"
+      },
+      {
+        "name": "disabled-test_gic_foreground_ram_adapter.o",
+        "sha256": "193d63ec5018fef2bcb52dabdda94b03b79fa58a12e09cf005fdcd0ac869a3f5"
+      },
+      {
+        "name": "disabled-test_gic_foreground_ram_adapter.su",
+        "sha256": "bf6d91316ebfdc276803e7ba167ea204e1dc4c0acc82f32d63ebd72b73b5a2d9"
+      },
+      {
+        "name": "disabled.dis",
+        "sha256": "4eb289f6cd8844388b4ca61b8e61c70b6cf28fcaf7649031a202b99bb51fb55b"
+      },
+      {
+        "name": "disabled.elf",
+        "sha256": "e4922ebf3fc8f5f8e5bee7b2c3e7246a630780a8891035b8fedf9b9024353acc"
+      },
+      {
+        "name": "disabled.undefined",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "enabled-0.log",
+        "sha256": "2652d778da964baf52c8067dbd0d1c1d331401ea85801aa7368fa04406db674d"
+      },
+      {
+        "name": "enabled-1.log",
+        "sha256": "2652d778da964baf52c8067dbd0d1c1d331401ea85801aa7368fa04406db674d"
+      },
+      {
+        "name": "enabled-2.log",
+        "sha256": "2652d778da964baf52c8067dbd0d1c1d331401ea85801aa7368fa04406db674d"
+      },
+      {
+        "name": "enabled-3.log",
+        "sha256": "2652d778da964baf52c8067dbd0d1c1d331401ea85801aa7368fa04406db674d"
+      },
+      {
+        "name": "enabled-4.log",
+        "sha256": "2652d778da964baf52c8067dbd0d1c1d331401ea85801aa7368fa04406db674d"
+      },
+      {
+        "name": "enabled-5.log",
+        "sha256": "2652d778da964baf52c8067dbd0d1c1d331401ea85801aa7368fa04406db674d"
+      },
+      {
+        "name": "enabled-6.log",
+        "sha256": "2652d778da964baf52c8067dbd0d1c1d331401ea85801aa7368fa04406db674d"
+      },
+      {
+        "name": "enabled-7.log",
+        "sha256": "2652d778da964baf52c8067dbd0d1c1d331401ea85801aa7368fa04406db674d"
+      },
+      {
+        "name": "enabled-8.log",
+        "sha256": "2652d778da964baf52c8067dbd0d1c1d331401ea85801aa7368fa04406db674d"
+      },
+      {
+        "name": "enabled-9.log",
+        "sha256": "2652d778da964baf52c8067dbd0d1c1d331401ea85801aa7368fa04406db674d"
+      },
+      {
+        "name": "enabled-adapter.nm",
+        "sha256": "b18ceceef002c928cd7f80de7870339495ed49c6379e85c1a71f1d2663f04c67"
+      },
+      {
+        "name": "enabled-gic_adapter_a53_support.o",
+        "sha256": "8ca972c1bf866264c73d1c5ba93641c7a07f8c6361f069e5b5a7b01a6926e6f5"
+      },
+      {
+        "name": "enabled-gic_adapter_a53_support.su",
+        "sha256": "edee77c12364b7bbce8488ccc0e53ceb228de111ea0be6477887233cf1a15a6a"
+      },
+      {
+        "name": "enabled-gic_foreground_ram_adapter.o",
+        "sha256": "6142059415fb8687f722f6804155d1eef94b3a22629ca25e9cc3eb496332857e"
+      },
+      {
+        "name": "enabled-gic_foreground_ram_adapter.su",
+        "sha256": "8401ed3e7e7d698b9b7fafb7225755b92bb81e04996368e7c0f1e3f70be54569"
+      },
+      {
+        "name": "enabled-test_gic_foreground_ram_adapter.o",
+        "sha256": "89ff825f5693061900a7433d1a74d56a0d20eb6fb1f5a50f534f7c2988261c65"
+      },
+      {
+        "name": "enabled-test_gic_foreground_ram_adapter.su",
+        "sha256": "2464ef174860f0d7a612eb79c7c86c04339ecfe3ec8b78250707ac94f4901410"
+      },
+      {
+        "name": "enabled.dis",
+        "sha256": "8686f70ae769805eb620e75a2e9b44ede3c763ab6c84665befaa41f4d9261049"
+      },
+      {
+        "name": "enabled.elf",
+        "sha256": "662352d94cf0f66b27c96db22b71b7645d4c8645ee07d5adb53d4e9bcd4527cc"
+      },
+      {
+        "name": "enabled.undefined",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "explicit-zero-0.log",
+        "sha256": "2652d778da964baf52c8067dbd0d1c1d331401ea85801aa7368fa04406db674d"
+      },
+      {
+        "name": "explicit-zero-1.log",
+        "sha256": "2652d778da964baf52c8067dbd0d1c1d331401ea85801aa7368fa04406db674d"
+      },
+      {
+        "name": "explicit-zero-2.log",
+        "sha256": "2652d778da964baf52c8067dbd0d1c1d331401ea85801aa7368fa04406db674d"
+      },
+      {
+        "name": "explicit-zero-3.log",
+        "sha256": "2652d778da964baf52c8067dbd0d1c1d331401ea85801aa7368fa04406db674d"
+      },
+      {
+        "name": "explicit-zero-4.log",
+        "sha256": "2652d778da964baf52c8067dbd0d1c1d331401ea85801aa7368fa04406db674d"
+      },
+      {
+        "name": "explicit-zero-5.log",
+        "sha256": "2652d778da964baf52c8067dbd0d1c1d331401ea85801aa7368fa04406db674d"
+      },
+      {
+        "name": "explicit-zero-6.log",
+        "sha256": "2652d778da964baf52c8067dbd0d1c1d331401ea85801aa7368fa04406db674d"
+      },
+      {
+        "name": "explicit-zero-7.log",
+        "sha256": "2652d778da964baf52c8067dbd0d1c1d331401ea85801aa7368fa04406db674d"
+      },
+      {
+        "name": "explicit-zero-8.log",
+        "sha256": "2652d778da964baf52c8067dbd0d1c1d331401ea85801aa7368fa04406db674d"
+      },
+      {
+        "name": "explicit-zero-9.log",
+        "sha256": "2652d778da964baf52c8067dbd0d1c1d331401ea85801aa7368fa04406db674d"
+      },
+      {
+        "name": "explicit-zero-adapter.nm",
+        "sha256": "b3646c08c8d6cd761cc151f1a97492a089a039f51200f26cfd91f52e44f81e88"
+      },
+      {
+        "name": "explicit-zero-gic_adapter_a53_support.o",
+        "sha256": "8ca972c1bf866264c73d1c5ba93641c7a07f8c6361f069e5b5a7b01a6926e6f5"
+      },
+      {
+        "name": "explicit-zero-gic_adapter_a53_support.su",
+        "sha256": "edee77c12364b7bbce8488ccc0e53ceb228de111ea0be6477887233cf1a15a6a"
+      },
+      {
+        "name": "explicit-zero-gic_foreground_ram_adapter.o",
+        "sha256": "879cda1018f376c8b52319a8ca009f2556c2895c363ce4bd72425265a38cfa68"
+      },
+      {
+        "name": "explicit-zero-gic_foreground_ram_adapter.su",
+        "sha256": "1b254e462e5cdd37c867f1a282d757322d228b957787f7ba3ce7f376e26dded9"
+      },
+      {
+        "name": "explicit-zero-test_gic_foreground_ram_adapter.o",
+        "sha256": "193d63ec5018fef2bcb52dabdda94b03b79fa58a12e09cf005fdcd0ac869a3f5"
+      },
+      {
+        "name": "explicit-zero-test_gic_foreground_ram_adapter.su",
+        "sha256": "bf6d91316ebfdc276803e7ba167ea204e1dc4c0acc82f32d63ebd72b73b5a2d9"
+      },
+      {
+        "name": "explicit-zero.dis",
+        "sha256": "d1ac1aeea5100df23e65b32011ba2a727023d2ae132ea3318daa1e400747b207"
+      },
+      {
+        "name": "explicit-zero.elf",
+        "sha256": "e4922ebf3fc8f5f8e5bee7b2c3e7246a630780a8891035b8fedf9b9024353acc"
+      },
+      {
+        "name": "explicit-zero.undefined",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "gic_adapter_a53_support.c",
+        "sha256": "3e43fad458a582ad0b66521272c3ed7819405799a6efc2a7397b28279e42e3e3"
+      },
+      {
+        "name": "gic_foreground_ram_adapter.c",
+        "sha256": "8ec2f2a395cb3ef4bce4a32b6652b4c2f3d886e36f82343070d388477cbc759e"
+      },
+      {
+        "name": "gic_foreground_ram_adapter.h",
+        "sha256": "f62c82b86fc2d084dfd4cbb12ffc9ce143ec19d99e21158be7c939d2491340ac"
+      },
+      {
+        "name": "gic_mock_a53_support.h",
+        "sha256": "a4068eb388f54b839acdd692e7a8226f460729c2bd700258d6d813338466a53d"
+      },
+      {
+        "name": "gic_observer_cursor_mock.h",
+        "sha256": "36faf96863bfa08561e7837a70badb7088f6aa396fd0d82d5f0ac389dd1f472f"
+      },
+      {
+        "name": "gic_observer_mock.h",
+        "sha256": "8f26a7ef3191e9562c816118b2b98f0294a18fa65b02af03b80d01d3b6d4cbf4"
+      },
+      {
+        "name": "negative-0.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "negative-adapter.nm",
+        "sha256": "b18ceceef002c928cd7f80de7870339495ed49c6379e85c1a71f1d2663f04c67"
+      },
+      {
+        "name": "negative-gic_adapter_a53_support.o",
+        "sha256": "8ca972c1bf866264c73d1c5ba93641c7a07f8c6361f069e5b5a7b01a6926e6f5"
+      },
+      {
+        "name": "negative-gic_adapter_a53_support.su",
+        "sha256": "edee77c12364b7bbce8488ccc0e53ceb228de111ea0be6477887233cf1a15a6a"
+      },
+      {
+        "name": "negative-gic_foreground_ram_adapter.o",
+        "sha256": "6142059415fb8687f722f6804155d1eef94b3a22629ca25e9cc3eb496332857e"
+      },
+      {
+        "name": "negative-gic_foreground_ram_adapter.su",
+        "sha256": "8401ed3e7e7d698b9b7fafb7225755b92bb81e04996368e7c0f1e3f70be54569"
+      },
+      {
+        "name": "negative-test_gic_foreground_ram_adapter.o",
+        "sha256": "d8748091299b3f76cf5de50fcdc83fbcee0b84bfa58208683b5a1c0d3477c470"
+      },
+      {
+        "name": "negative-test_gic_foreground_ram_adapter.su",
+        "sha256": "2464ef174860f0d7a612eb79c7c86c04339ecfe3ec8b78250707ac94f4901410"
+      },
+      {
+        "name": "negative.dis",
+        "sha256": "033b52c8e7e3e9b022017eef047bf2e82adec62dd319054a72e16a239947d40b"
+      },
+      {
+        "name": "negative.elf",
+        "sha256": "7f4244527e54ae10e89c2a657248b5f2fa6303127d4a08cc8b8a1aef2a2096f6"
+      },
+      {
+        "name": "negative.undefined",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "test_gic_foreground_ram_adapter.c",
+        "sha256": "74feb8a286df44483169ff835e6e85abac867994102229bdee56666940d4a0fb"
+      }
+    ],
+    "native_regression": {
+      "mutants_refused": [
+        "repeat-arm",
+        "withdrawal-status",
+        "early-publication"
+      ],
+      "status": "NATIVE_PRIVATE_RAM_ADAPTER_20_FRESH_PROCESS_CASES_PASS",
+      "runs": [
+        {
+          "mode": "disabled",
+          "case": 0,
+          "result": "PASS adapter_case=0 calls=0"
+        },
+        {
+          "mode": "disabled",
+          "case": 1,
+          "result": "PASS adapter_case=1 calls=0"
+        },
+        {
+          "mode": "disabled",
+          "case": 2,
+          "result": "PASS adapter_case=2 calls=0"
+        },
+        {
+          "mode": "disabled",
+          "case": 3,
+          "result": "PASS adapter_case=3 calls=0"
+        },
+        {
+          "mode": "disabled",
+          "case": 4,
+          "result": "PASS adapter_case=4 calls=0"
+        },
+        {
+          "mode": "disabled",
+          "case": 5,
+          "result": "PASS adapter_case=5 calls=0"
+        },
+        {
+          "mode": "disabled",
+          "case": 6,
+          "result": "PASS adapter_case=6 calls=0"
+        },
+        {
+          "mode": "disabled",
+          "case": 7,
+          "result": "PASS adapter_case=7 calls=0"
+        },
+        {
+          "mode": "disabled",
+          "case": 8,
+          "result": "PASS adapter_case=8 calls=0"
+        },
+        {
+          "mode": "disabled",
+          "case": 9,
+          "result": "PASS adapter_case=9 calls=0"
+        },
+        {
+          "mode": "enabled",
+          "case": 0,
+          "result": "PASS adapter_case=0 calls=56"
+        },
+        {
+          "mode": "enabled",
+          "case": 1,
+          "result": "PASS adapter_case=1 calls=296"
+        },
+        {
+          "mode": "enabled",
+          "case": 2,
+          "result": "PASS adapter_case=2 calls=1292"
+        },
+        {
+          "mode": "enabled",
+          "case": 3,
+          "result": "PASS adapter_case=3 calls=2"
+        },
+        {
+          "mode": "enabled",
+          "case": 4,
+          "result": "PASS adapter_case=4 calls=1"
+        },
+        {
+          "mode": "enabled",
+          "case": 5,
+          "result": "PASS adapter_case=5 calls=296"
+        },
+        {
+          "mode": "enabled",
+          "case": 6,
+          "result": "PASS adapter_case=6 calls=296"
+        },
+        {
+          "mode": "enabled",
+          "case": 7,
+          "result": "PASS adapter_case=7 calls=0"
+        },
+        {
+          "mode": "enabled",
+          "case": 8,
+          "result": "PASS adapter_case=8 calls=0"
+        },
+        {
+          "mode": "enabled",
+          "case": 9,
+          "result": "PASS adapter_case=9 calls=1"
+        }
+      ],
+      "hardware_accessed": false,
+      "runtime_admitted": false,
+      "default_off_bss_and_undefined_symbols": 0,
+      "bindings": [
+        {
+          "path": "/srv/codex-hil-nvme/artiq-zynqmp/work/artiq-new-wip/diagnostics/drtio/aux_protocol/gic_observer_mock.h",
+          "sha256": "8f26a7ef3191e9562c816118b2b98f0294a18fa65b02af03b80d01d3b6d4cbf4"
+        },
+        {
+          "path": "/srv/codex-hil-nvme/artiq-zynqmp/work/artiq-new-wip/diagnostics/drtio/aux_protocol/gic_observer_cursor_mock.h",
+          "sha256": "36faf96863bfa08561e7837a70badb7088f6aa396fd0d82d5f0ac389dd1f472f"
+        },
+        {
+          "path": "/srv/codex-hil-nvme/artiq-zynqmp/work/artiq-new-wip/diagnostics/drtio/aux_protocol/gic_foreground_ram_adapter.h",
+          "sha256": "f62c82b86fc2d084dfd4cbb12ffc9ce143ec19d99e21158be7c939d2491340ac"
+        },
+        {
+          "path": "/srv/codex-hil-nvme/artiq-zynqmp/work/artiq-new-wip/diagnostics/drtio/aux_protocol/gic_foreground_ram_adapter.c",
+          "sha256": "8ec2f2a395cb3ef4bce4a32b6652b4c2f3d886e36f82343070d388477cbc759e"
+        },
+        {
+          "path": "/srv/codex-hil-nvme/artiq-zynqmp/work/artiq-new-wip/diagnostics/drtio/aux_protocol/test_gic_foreground_ram_adapter.c",
+          "sha256": "74feb8a286df44483169ff835e6e85abac867994102229bdee56666940d4a0fb"
+        }
+      ],
+      "limits": [
+        "Native ASan/UBSan RAM callbacks only, not A53 codegen or physical timing",
+        "Fresh process per independent test; product module has no reset/rearm API",
+        "Private owner plus recursion refusal is not an IRQ/thread lock",
+        "Returned pointer requires fresh peek before use; no revocation of copied data",
+        "No retained source change, loop hook binding, live backend or deployment"
+      ]
+    },
+    "runner_sha256": "25a7a02571faaffbbf5a9638009803555dd26ccc71a08df1249e13777de03115",
+    "evidence": "evidence/genesys-master-integration-2026-12-04/master-gic-adapter-qemu/report.json"
   }
 }

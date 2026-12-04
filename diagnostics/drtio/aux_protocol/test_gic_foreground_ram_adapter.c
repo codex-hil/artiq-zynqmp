@@ -1,7 +1,11 @@
 /* SPDX-License-Identifier: LGPL-3.0-or-later */
 #include "gic_foreground_ram_adapter.h"
+#ifdef GOA_TEST_A53
+#include "gic_mock_a53_support.h"
+#else
 #include <assert.h>
 #include <stdio.h>
+#endif
 static unsigned scenario,typer,calls,turn,network_turn,worker_turn;
 static int doomed(void *opaque,unsigned view,struct gmo_context *out) {(void)opaque;(void)view;(void)out;assert(0);return -1;}
 static int entry(void) {
@@ -26,6 +30,9 @@ static int read_word(void *opaque,unsigned view,uint64_t address,uint32_t *out) 
  *out=address==GMO_DIST+4?typer:0;return 0;
 }
 int main(int argc,char **argv) {
+#ifdef GOA_FORCE_FAILURE
+ assert(0);
+#endif
  assert(argc==2&&argv[1][0]>='0'&&argv[1][0]<='9'&&!argv[1][1]);scenario=(unsigned)(argv[1][0]-'0');
  typer=scenario==0?0:scenario==2?31:6;
  struct gmo_callbacks cb={context,read_word,NULL};
@@ -62,5 +69,10 @@ int main(int argc,char **argv) {
   assert(calls==saved);
  }
 #endif
+#ifdef GOA_TEST_A53
+ gic_test_pass(scenario);
+#else
  printf("PASS adapter_case=%u calls=%u\n",scenario,calls);
+#endif
+ return 0;
 }

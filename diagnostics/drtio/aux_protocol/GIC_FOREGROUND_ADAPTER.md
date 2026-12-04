@@ -48,3 +48,27 @@ Next isolated qualification: compile/link the separate adapter under A53 QEMU
 with RAM callbacks, check default-off BSS/callback absence and actual wrapper/
 cursor/helper frames. Preserve existing source-copy equivalence. No retained
 firmware source edit, runtime hook binding, live backend or deployment occurs.
+
+## A53 separate-module qualification
+
+Thirty fresh Linux-user Cortex-A53 cases pass across enabled, default-disabled
+and explicit-macro0 builds. The forced-assert variant exits99 withoutPASS.
+The shared native sanitizer/three-mutant suite also passes after adding the
+test-only A53 entry/support path.
+
+Default-disabled/explicit0 adapter .text bytes match; both object BSS sizes
+are0 and neither has undefined dependencies/callback calls. Enabled object
+has one local owner5272B with BSS alignment64. Actual linked own frames:
+arm0B, peek0B, poll160B (cursor inlined), testentry64B, RAMread64B,
+context48B, testmain96B, boundedmemset16B. A recursive rejected poll consumes
+its own160B frame. No production aggregate stack budget is implied. The
+Linux-user memset helper refuses any request over64B.
+
+No undefined ELF symbols or FP/SIMD/privileged instructions occur. SVCs are
+only write/exit test support. Code/source/ELF hashes are bound before execution.
+No physical GIC, timer, IRQ, worker or network driver executes in this test.
+
+Next isolated composition: link this separate adapter into the existing copied
+main + RAM service sentinel harness. Recheck service ordering, busy/failure/
+withdrawal behavior and original default-off object equivalence. Keep all
+callbacks RAM-only; do not edit retained sources, bind live MMIO or deploy.
