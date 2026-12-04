@@ -1,0 +1,250 @@
+{
+  "status": "A53_QEMU_CURSOR_43361_CASES_AND_ASSERT_NEGATIVE_PASS",
+  "runs": [
+    {
+      "mode": "disabled",
+      "exit_code": 0,
+      "cases": 1
+    },
+    {
+      "mode": "enabled",
+      "exit_code": 0,
+      "cases": 43360
+    },
+    {
+      "mode": "negative",
+      "exit_code": 99,
+      "cases": 1
+    }
+  ],
+  "frames_bytes": {
+    "disabled": {
+      "main": 80,
+      "gic_test_check": 0,
+      "memset": 16,
+      "memcmp": 16,
+      "gic_test_pass": 16
+    },
+    "enabled": {
+      "fresh": 16,
+      "goc_step": 144,
+      "context": 48,
+      "read_word": 96,
+      "tick": 64,
+      "main": 304,
+      "gic_test_check": 0,
+      "memset": 16,
+      "memcmp": 16,
+      "gic_test_pass": 16
+    },
+    "negative": {
+      "fresh": 16,
+      "goc_step": 144,
+      "context": 48,
+      "read_word": 96,
+      "tick": 64,
+      "main": 304,
+      "gic_test_check": 0,
+      "memset": 16,
+      "memcmp": 16,
+      "gic_test_pass": 16
+    }
+  },
+  "preexecution_elf_sha256": {
+    "disabled": "a9b45b5f0575172d5c47dbec1d86fa93ac0af48acc4c81c562e2ed17da558f81",
+    "enabled": "91ee85ba2ff070cc4f9050413faddf37b135f9f8e65183544adb42c67e44285f",
+    "negative": "fcab85e79ad1ea21ed54b738db88efc4b23689312b35fe6f8b53e1243db5cf5e"
+  },
+  "hardware_accessed": false,
+  "runtime_admitted": false,
+  "limits": [
+    "A53 Linux-user ordinary RAM callbacks; no real GIC/IRQ or physical timing",
+    "Own step144B frame excludes callbacks/read96/context48/helpers and rejected-recursion step144B",
+    "Main304/tick64 frames belong to this harness, not retained firmware; no production aggregate budget",
+    "Earlier synchronous frames192/208B and test496B do not transfer",
+    "No runtime patch/backend/bank authentication, worker quiescence or management recovery qualification"
+  ],
+  "artifact_root": "/srv/codex-hil-nvme/gic-cursor-qemu-20261204-v1",
+  "artifact_bindings": [
+    {
+      "name": "artifacts.sha256",
+      "sha256": "8cfee064d44cdc9d5832010b4e317f5329488850958051482216a75413561de3"
+    },
+    {
+      "name": "build-console.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "build-gic-cursor-qemu.sh",
+      "sha256": "e93c329d9edb5d5771b72210c88f38f62c91c23ad176aaf28645338261cc0ffa"
+    },
+    {
+      "name": "compiler.txt",
+      "sha256": "9b19910b11551d798b293812024adbd14572dcf783016d8b5a4c13adeacc359c"
+    },
+    {
+      "name": "disabled-execution.log",
+      "sha256": "69f06e7324658fa3ac9054cd393a1e151aeda10e3ba2439763d5df5477c4e26f"
+    },
+    {
+      "name": "disabled-support.o",
+      "sha256": "7ef84b276d753410efc5ecc5706e17bee9cf0b72b35e4145339e0ba413d27c97"
+    },
+    {
+      "name": "disabled-support.su",
+      "sha256": "b5bc4dea09a42491575c20c04e1c0ce850b7872635b3eebb6e5ad9c75426f599"
+    },
+    {
+      "name": "disabled-test.o",
+      "sha256": "7886de9789692dba62e62b9614a5e9b71aafa788fe73ee494a33d6da9791bbc5"
+    },
+    {
+      "name": "disabled-test.su",
+      "sha256": "97ebe1140ee3b825218f1fb4ebd80397c2e5d206dbb6a717fa9bb6a59d817765"
+    },
+    {
+      "name": "disabled.dis",
+      "sha256": "e283378c12b566f04432757592e435aa3c8e1e46e5e1fd807d357ed582014ef3"
+    },
+    {
+      "name": "disabled.elf",
+      "sha256": "a9b45b5f0575172d5c47dbec1d86fa93ac0af48acc4c81c562e2ed17da558f81"
+    },
+    {
+      "name": "disabled.nm",
+      "sha256": "197d0ef12530743530a9f137b33f1c1210d52184f0f36b57c25ed3af529cc14b"
+    },
+    {
+      "name": "disabled.undefined",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "enabled-execution.log",
+      "sha256": "69f06e7324658fa3ac9054cd393a1e151aeda10e3ba2439763d5df5477c4e26f"
+    },
+    {
+      "name": "enabled-support.o",
+      "sha256": "295c2f1e1f22e02ed2db3f8775e6840c7ef384a8d04a18e6a47e185797187116"
+    },
+    {
+      "name": "enabled-support.su",
+      "sha256": "b5bc4dea09a42491575c20c04e1c0ce850b7872635b3eebb6e5ad9c75426f599"
+    },
+    {
+      "name": "enabled-test.o",
+      "sha256": "3c760f0589c884f6e1551453d2932887159b1966625c78dd8f243f6cb98cb23c"
+    },
+    {
+      "name": "enabled-test.su",
+      "sha256": "979abd271cc42eb1c6affff2d0b75042f34968b75d7fb6a129c1564fd7fcfa7f"
+    },
+    {
+      "name": "enabled.dis",
+      "sha256": "23169247f7ad3a73154d67e966b4b7e3ba73ff79ea0776f346a525d7e746c4e7"
+    },
+    {
+      "name": "enabled.elf",
+      "sha256": "91ee85ba2ff070cc4f9050413faddf37b135f9f8e65183544adb42c67e44285f"
+    },
+    {
+      "name": "enabled.nm",
+      "sha256": "47fb7e1290ba7f7a05ce15bad2d47d4182e3dbeb1cefdfa2ab25bc80b0ff7e82"
+    },
+    {
+      "name": "enabled.undefined",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "gic_cursor_a53_support.c",
+      "sha256": "ca83f25212a2324a878a530b4a989883542636f879793f80d6fd3045ae47fe15"
+    },
+    {
+      "name": "gic_mock_a53_support.h",
+      "sha256": "a4068eb388f54b839acdd692e7a8226f460729c2bd700258d6d813338466a53d"
+    },
+    {
+      "name": "gic_observer_cursor_mock.h",
+      "sha256": "36faf96863bfa08561e7837a70badb7088f6aa396fd0d82d5f0ac389dd1f472f"
+    },
+    {
+      "name": "gic_observer_mock.h",
+      "sha256": "8f26a7ef3191e9562c816118b2b98f0294a18fa65b02af03b80d01d3b6d4cbf4"
+    },
+    {
+      "name": "negative-execution.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "negative-support.o",
+      "sha256": "295c2f1e1f22e02ed2db3f8775e6840c7ef384a8d04a18e6a47e185797187116"
+    },
+    {
+      "name": "negative-support.su",
+      "sha256": "b5bc4dea09a42491575c20c04e1c0ce850b7872635b3eebb6e5ad9c75426f599"
+    },
+    {
+      "name": "negative-test.o",
+      "sha256": "9219112bc85ce8a6cdb5af9903f225c78def040fbff9a19cddc8f73543ee7152"
+    },
+    {
+      "name": "negative-test.su",
+      "sha256": "979abd271cc42eb1c6affff2d0b75042f34968b75d7fb6a129c1564fd7fcfa7f"
+    },
+    {
+      "name": "negative.dis",
+      "sha256": "2150773438485100a8aa96d6dbb50459636244f72bbf9afa248aa32ce3bce1c0"
+    },
+    {
+      "name": "negative.elf",
+      "sha256": "fcab85e79ad1ea21ed54b738db88efc4b23689312b35fe6f8b53e1243db5cf5e"
+    },
+    {
+      "name": "negative.nm",
+      "sha256": "366077f78524a509957d7a4a27b76984dbcfcfccb3a8a0578886a1e629727548"
+    },
+    {
+      "name": "negative.undefined",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "test_gic_observer_cursor_mock.c",
+      "sha256": "b32e2392b47f24a673f50f8985b55c0596ee8c0aab58269e7f5cfc17942f0223"
+    }
+  ],
+  "native_regression": {
+    "status": "NATIVE_CURSOR_ASAN_UBSAN_AND_MUTANTS_PASS",
+    "outputs": {
+      "disabled": "PASS cursor_checks=1 max_clear=64 bytes=5272",
+      "enabled": "PASS cursor_checks=43360 max_clear=64 bytes=5272"
+    },
+    "mutants_refused": [
+      "clear-budget",
+      "priority-address",
+      "stale-publication"
+    ],
+    "hardware_accessed": false,
+    "runtime_admitted": false,
+    "bindings": [
+      {
+        "path": "/srv/codex-hil-nvme/artiq-zynqmp/work/artiq-new-wip/diagnostics/drtio/aux_protocol/gic_observer_mock.h",
+        "sha256": "8f26a7ef3191e9562c816118b2b98f0294a18fa65b02af03b80d01d3b6d4cbf4"
+      },
+      {
+        "path": "/srv/codex-hil-nvme/artiq-zynqmp/work/artiq-new-wip/diagnostics/drtio/aux_protocol/gic_observer_cursor_mock.h",
+        "sha256": "36faf96863bfa08561e7837a70badb7088f6aa396fd0d82d5f0ac389dd1f472f"
+      },
+      {
+        "path": "/srv/codex-hil-nvme/artiq-zynqmp/work/artiq-new-wip/diagnostics/drtio/aux_protocol/test_gic_observer_cursor_mock.c",
+        "sha256": "b32e2392b47f24a673f50f8985b55c0596ee8c0aab58269e7f5cfc17942f0223"
+      }
+    ],
+    "limits": [
+      "RAM-only ordinary foreground callbacks; one callback or <=64B clear per eligible turn",
+      "Sentinels show test ordering, not physical network latency or worker quiescence",
+      "Recursion flag is not an IRQ/thread lock; callback wall time/side effects uncontained",
+      "Private staging survives errors but valid remains revoked; exported pointers require fresh publish check",
+      "No firmware integration, GIC backend or physical observation"
+    ]
+  },
+  "runner_sha256": "a375f4aa53154d57639771976d0d5cac38cc9abf2d61f4ed47a7f047327aef6c"
+}

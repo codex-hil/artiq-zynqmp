@@ -3,8 +3,12 @@
 #define GMO_ENABLE_MOCK_ONLY
 #endif
 #include "gic_observer_cursor_mock.h"
+#ifdef GOC_TEST_A53
+#include "gic_mock_a53_support.h"
+#else
 #include <assert.h>
 #include <stdio.h>
+#endif
 static struct goc_cursor cursor;
 static unsigned callbacks,typer,network_turn,worker_turn,turn,fail_at,reenter;
 static int fail_code;
@@ -47,6 +51,9 @@ static enum goc_phase tick(unsigned blocked) {
  return phase;
 }
 int main(void) {
+#ifdef GOC_FORCE_FAILURE
+ assert(0);
+#endif
  struct gmo_callbacks cb={context,read_word,0};unsigned checks=0;
 #ifndef GOC_ENABLE_MOCK_ONLY
  fresh();assert(goc_arm(&cursor,&cb)==GOC_DISABLED);
@@ -91,5 +98,10 @@ int main(void) {
  assert(callbacks==1&&!goc_publish(&cursor,0));checks++;
  fresh();assert(goc_arm(&cursor,NULL)==GOC_FAULT);assert(!callbacks&&!goc_publish(&cursor,0));checks++;
 #endif
+#ifdef GOC_TEST_A53
+ gic_test_pass(checks);
+#else
  printf("PASS cursor_checks=%u max_clear=%u bytes=%zu\n",checks,GOC_CLEAR_BUDGET,sizeof(cursor));
+#endif
+ return 0;
 }

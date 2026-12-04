@@ -51,3 +51,25 @@ Next isolated qualification: A53 compile/QEMU of this cursor with static storage
 and RAM callbacks, including its actual callback/helper/caller stack frames.
 Do not transfer the earlier synchronous observer's192/208B frames or496B test
 budget. No retained runtime modification, live backend or deployment is included.
+
+## A53 cursor qualification
+
+The shared suite can build with `GOC_TEST_A53` and the separate
+`gic_cursor_a53_support.c` Linux-user helper. It uses only bounded RAM
+memset/memcmp (maximum5272bytes) and write/exit syscalls. This helper is not
+a firmware libc replacement. All43361 cases pass under Cortex-A53 QEMU;
+forced assertion exits99 withoutPASS. Native sanitizer/mutant regression
+also passes after the test-only A53 adapter was added.
+
+Actual linked own frames: step144B, RAMread96B, context48B, tick64B,
+main304B, memset/memcmp16B each, assertioncheck0B. The deliberate rejected
+recursive step still consumes its own144B frame before returning BUSY.
+No production aggregate budget is claimed. The old synchronous observer's
+192/208B frames and496B test budget do not apply here. No undefined helper
+symbols, FP/SIMD or privileged instructions occur; SVC is confined to the
+Linux-user write/exit test support. Three indirect sites are RAM callbacks.
+
+Next safe work: prepare a separate copy-only, default-off foreground no-op
+hook at the reviewed retained main-loop location and compare default-off
+object text/relocations with the retained object. Do not edit the retained
+application, bind GIC callbacks, enable the cursor, or deploy any firmware.
