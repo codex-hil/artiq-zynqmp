@@ -1,0 +1,38 @@
+{
+  "mutants_refused": [
+    "priority-offset",
+    "cpu-order"
+  ],
+  "status": "NATIVE_C_PYTHON_MOCK_DIFFERENTIAL_PASS",
+  "checks": 1702,
+  "hardware_accessed": false,
+  "runtime_admitted": false,
+  "scope": "Exact callback address/order/value/context comparison; all32 geometries,2 seeds; every after-sample word mutation at32/224/1020 slots in both views refused",
+  "limitations": [
+    "Host mock callbacks only, no IRQ or real bank access",
+    "C bookend comparison exists only in test harness, no deployed collector",
+    "Matching bookends do not exclude ABA or authenticate contexts"
+  ],
+  "bindings": [
+    {
+      "path": "/srv/codex-hil-nvme/artiq-zynqmp/work/artiq-new-wip/diagnostics/drtio/aux_protocol/gic_observer_mock.h",
+      "sha256": "8f26a7ef3191e9562c816118b2b98f0294a18fa65b02af03b80d01d3b6d4cbf4"
+    },
+    {
+      "path": "/srv/codex-hil-nvme/artiq-zynqmp/work/artiq-new-wip/diagnostics/drtio/aux_protocol/gic_mock_differential.c",
+      "sha256": "7a4c356ad9b3cd647fecfb66cc1b862857ad59378ad8bb42613470da1ec1f31d"
+    },
+    {
+      "path": "/srv/codex-hil-nvme/artiq-zynqmp/work/artiq-new-wip/diagnostics/drtio/aux_protocol/mock-gic-reader.py",
+      "sha256": "478887cc715b5f008f88930066534cef3299e0cc5e202cfdde3bc42cce28a1b3"
+    },
+    {
+      "path": "/srv/codex-hil-nvme/artiq-zynqmp/work/artiq-new-wip/diagnostics/drtio/aux_protocol/validate-gic-snapshot.py",
+      "sha256": "b8f5acce227f69811d082b223d21dac00857d78a7adc354f7f73f56e01a866bf"
+    },
+    {
+      "path": "/srv/codex-hil-nvme/artiq-zynqmp/work/artiq-new-wip/diagnostics/drtio/aux_protocol/test-gic-mock-differential.py",
+      "sha256": "6b7fc9a85af51da8db505c207cd0dc459883c224a42143bd49c9b829d77f37d2"
+    }
+  ]
+}

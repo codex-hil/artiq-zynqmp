@@ -64,3 +64,20 @@ thread-safe API or stack qualification. Callers must provide exclusive
 nonaliasing storage and bounded mock callbacks. Native ASan/UBSan tests cover
 all32 geometries and every callback failure boundary. Next is differential
 C/Python coverage/value checking, not hardware binding.
+
+## Differential mock qualification
+
+`test-gic-mock-differential.py --work NEW_NVME_DIRECTORY --output REPORT`
+compiles `gic_mock_differential.c` with native GCC/UBSan. The C harness invokes
+`gmo_observe` twice into separate static buffers. Python independently generates
+address-dependent nonzero fixture words and runs the existing bookend reader;
+it does not replay C output as its own input. Both address/order/value traces
+and CPU/EL/DAIF contexts must agree. All32 TYPER geometries use two distinct
+seeds; every after-sample word at32/224/1020 slots is individually changed in
+either view and must prevent success. Deliberate priority-address and CPU-order
+mutants must fail the oracle. The comparison and stdout exporter are test-only;
+no C production bookend collector or authenticated context backend is implied.
+
+Next isolated target qualification should establish A53 compile/ABI and stack
+frames of this mock interface with explicit static result storage. This cannot
+qualify real GIC access semantics, live bank selection, IRQ nesting or recovery.
