@@ -2,12 +2,16 @@
 #define _GNU_SOURCE
 #include "gic_frame_view_ram.h"
 #include "frame_fixture.h"
+#ifdef GFV_TEST_A53
+#include "gic_frame_view_a53_support.h"
+#else
 #include <assert.h>
 #include <stdlib.h>
 #include <string.h>
 #include <stdio.h>
 #include <sys/mman.h>
 #include <unistd.h>
+#endif
 #if defined(GFV_ENABLE_RAM_ONLY) && GFV_ENABLE_RAM_ONLY
 static unsigned cases;
 static void rejected(enum gfv_status expected,struct gfv_view *out,size_t size,const unsigned char *raw,size_t count,uint64_t sp,const struct gfv_banked *ctx,size_t ctxsize,const uint8_t *hash,size_t hashsize) {
@@ -17,6 +21,9 @@ static void rejected(enum gfv_status expected,struct gfv_view *out,size_t size,c
 }
 #endif
 int main(void) {
+#ifdef GFV_FORCE_FAILURE
+ assert(0);
+#endif
  struct gfv_view out;memset(&out,0xa5,sizeof out);
 #if !defined(GFV_ENABLE_RAM_ONLY) || !GFV_ENABLE_RAM_ONLY
  struct gfv_view before=out;
@@ -89,6 +96,11 @@ int main(void) {
  assert(gfv_decode(&out,sizeof out,area+page-176,176,16,NULL,0,fixture_hash,32)==GFV_INTEGER_ONLY);assert(!munmap(area,(size_t)page*2));cases++;
  unsigned slot=99;assert(!gfv_slot_for_register(31,&slot)&&slot==99);assert(!gfv_slot_for_register(0,NULL));
  assert(!memcmp(raw,original,176)&&!memcmp(&ctx,&prior,sizeof ctx));
- printf("PASS %u native RAM decode controls\n",cases);return 0;
+#ifdef GFV_TEST_A53
+ gfv_a53_pass(cases);
+#else
+ printf("PASS %u native RAM decode controls\n",cases);
+#endif
+ return 0;
 #endif
 }

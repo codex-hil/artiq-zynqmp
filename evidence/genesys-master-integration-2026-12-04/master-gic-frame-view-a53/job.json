@@ -1,0 +1,31 @@
+{
+  "project_task": "GRAVIQ-ARTIQ-GENESYS-GIC-FRAME-VIEW-A53-001",
+  "source": "/home/codex-hil/graviq-plock/tasks/gic-frame-view-a53-20261204-v1",
+  "files": [
+    "gic_frame_view_ram.c",
+    "gic_frame_view_ram.h",
+    "test_gic_frame_view_ram.c",
+    "gic_frame_view_a53_support.c",
+    "gic_frame_view_a53_support.h",
+    "s10-gic-frame-view-a53.py",
+    "vector-frame-fixture.json"
+  ],
+  "command": [
+    "python3",
+    "s10-gic-frame-view-a53.py"
+  ],
+  "cpus": 2,
+  "memory_mib": 512,
+  "memory_swap_mib": 0,
+  "seconds": 180,
+  "id": "20261204T160608Z-11b94e84",
+  "inputs": {
+    "gic_frame_view_ram.c": "5603a7f61fe8e86872ce2ee3798b6e2bc40c3ccac869aecca16c4806435980a7",
+    "gic_frame_view_ram.h": "d0ce4432b3c66cf183fa3efc77f6b377dec0e3d2eeca22c1c974b332722f4a68",
+    "test_gic_frame_view_ram.c": "c17c98d5240302c3467d88b72018e865578f420a878190a3fdb9d5b1c9453764",
+    "gic_frame_view_a53_support.c": "25e4bfe243b28c29895bcd40eb29f154031c794e3ed9f89021bc8620ea4ca43e",
+    "gic_frame_view_a53_support.h": "bf4951ab2dfaa38cc1ea82e8ce40ddd44021cabc710e06cecc82ca743c20d97c",
+    "s10-gic-frame-view-a53.py": "b6df6f7d13ab55c4b282543693503436827ea5bbb4a9df30fa0c5e2f138b58d9",
+    "vector-frame-fixture.json": "b7f1d6301e7506eb7389e9db0a1b333aceba5539a14eb0fb61fb3d572abc74e6"
+  }
+}

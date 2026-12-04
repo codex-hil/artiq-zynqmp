@@ -49,3 +49,26 @@ RAM tests. The C module does not write banked registers, install vectors,
 link retained firmware or run the compile-only load specimen.
 
 S10 job `20261204T160139Z-e8d31e4b` was collected with exit 0: **2,278 enabled native controls PASS**, plus default and explicit-zero no-access runs. Five input hashes match; disabled text equivalence/no-BSS/no-undefined checks passed. Wall 1.036660 s, CPU 0.000287435 h, cgroup peak 30982144 B. Evidence: `evidence/genesys-master-integration-2026-12-04/master-gic-frame-view-ram/report.json`. Next: isolated A53 RAM harness/ABI/frame/instruction qualification on S10; no load-specimen execution, real capture, handler or MMIO.
+
+## A53 qualification candidate
+
+The shared test source now has a freestanding A53 Linux-user support branch.
+`gic_frame_view_a53_support.c` supplies bounded test-only RAM helpers and Linux
+write/exit/mmap/mprotect/munmap calls. Page size comes from the process auxiliary
+vector; the protected-page and all 16 alignment checks remain in the test.
+This support is not included in the decoder and is never part of real firmware.
+
+`s10-gic-frame-view-a53.py` compiles decoder, test and support as separate units
+for Cortex-A53, integer registers only. It checks ABI sizes/offsets from a linked
+layout descriptor, static frames including compiler parts, the module's lack
+of mutable storage/undefined helpers/system instructions, disabled text equality,
+and pre/post-run ELF hashes. It runs the enabled 2,278-control suite, two disabled
+variants and an intentional assertion expected to exit 99 with no PASS output.
+Linux SVC instructions belong to test support only; the decoder cannot contain
+them. Full harness/helper frames are recorded separately from decoder frames.
+
+Job `20261204T160608Z-11b94e84` was submitted through the HP-controlled S10 queue
+and initially queued behind GraviQ bit generation (`20261204T160508Z-be834ce0`).
+The candidate has no A53 PASS until collection and inspection. No duplicate,
+fallback, real frame capture, banked-register read/write, exception handler,
+load-specimen execution, MMIO or deployment is introduced by this qualification.
