@@ -1,0 +1,27 @@
+{
+  "project_task": "GRAVIQ-ARTIQ-GENESYS-GIC-SLOT-PREFLIGHT-001",
+  "activity_category": "research",
+  "activity_description": "Qualify offline diagnostic-slot manifest type/range/hash/cache-granule preflight with synthetic inputs, no ELF semantic or hardware admission claim.",
+  "source": "/home/codex-hil/graviq-plock/tasks/gic-slot-manifest-preflight-20261204-v1",
+  "files": [
+    "gic_slot_manifest_preflight.py",
+    "test_gic_slot_manifest_preflight.py",
+    "s10-gic-slot-manifest-preflight.py",
+    "gic_slot_manifest_unqualified.json"
+  ],
+  "command": [
+    "python3",
+    "s10-gic-slot-manifest-preflight.py"
+  ],
+  "cpus": 2,
+  "memory_mib": 512,
+  "memory_swap_mib": 0,
+  "seconds": 180,
+  "id": "20261204T214625Z-7286eec0",
+  "inputs": {
+    "gic_slot_manifest_preflight.py": "b72ed84c1709f37899ef9228429750cf4d21745bae20c8b2347efd8d59e9ba1c",
+    "test_gic_slot_manifest_preflight.py": "2b8acabe11c00d4f69ece6c96213d83bcb3aeb4a3352dfeb89371acdde657a63",
+    "s10-gic-slot-manifest-preflight.py": "6634862ba6729f8f77d36c6a07e31bf70d100486841da048f189298d0cc41376",
+    "gic_slot_manifest_unqualified.json": "dfa60e2ce5966671bf57f6863aced998aad0925d6160c79124b9f17b1ef1abf6"
+  }
+}
