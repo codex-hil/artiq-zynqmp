@@ -76,3 +76,45 @@ decoder or harness logic changed. This does not qualify a freestanding runtime.
 Next: separate A53 RAM-only proposal/ABI/frame/instruction/oracle qualification,
 including both fixed-view positive seeds. No real handler or MMIO execution.
 Evidence: `evidence/genesys-master-integration-2026-12-04/master-gic-frame-proposal-ram/report.json`.
+
+## A53 qualification candidate
+
+The new A53 runner builds proposal, decoder, harness and Linux-user support as
+four separate units. A shared fixture/oracle module uses the same packet schema
+and Python predicate as the native qualification, with positive seeds for both
+fixed views, every packet-bit flip for each seed and explicit boundary cases.
+The binary output stream is compared in full with Python reference decisions
+and a terminal count record. It is not a trace of hardware state.
+
+The test support implements only Linux-user read/write/exit calls and bounded
+RAM helpers (up to 1,024 B for the 688-byte test packet). Support syscalls are
+not part of either product module. Both modules must contain no privileged,
+FPU/SIMD or indirect callback instructions and no mutable storage. The proposal
+object may reference only the decoder; the complete ELF must be fully resolved.
+Default/explicit-zero text equivalence, disabled decoder behavior, deliberate
+assertion exit 99, pre/post-run ELF hashes and an explicit packet layout
+descriptor are checked. Static frames are recorded per unit including compiler
+parts, without claiming a production aggregate stack or timing budget.
+
+Job `20261204T163748Z-0479b8a9` was submitted through the S10 queue. Its result
+must be collected before claiming A53 PASS. This does not link a real vector,
+replace a handler, capture an exception/banked state, execute the compiled
+TYPER-load specimen or access a board.
+
+S10 job `20261204T163748Z-0479b8a9` was collected with **11,018 A53/QEMU oracle
+vectors PASS**, both positive-view seeds, 3,568 unbound proposals and 7,450
+refusals. Default/zero/decoder-disabled modes return no targets; forced assertion
+exits 99 with empty output. Fourteen input hashes and all collected ELF/output
+hashes match. Packet/result/state layout is 688/32/4 B. The proposal's own static
+frame is 320 B, decoder 0 B, harness main 144 B; support frames are separately
+recorded. This does not establish a production aggregate stack or time bound.
+The product modules have no mutable data or forbidden instructions, and the
+proposal's only unresolved object dependency is the decoder (fully linked in
+the test ELF). No native stack-protector runtime assumption was transferred.
+
+The next safe step is a copied, default-disabled synchronous-vector capture
+hook ABI, deliberately unbound, so the real saved-SP/banked-context interface
+can be inspected without installing a handler or writing ELR/SPSR. Default-off
+object equivalence and preservation of the old FPU/handler paths must be checked.
+Full packet/output binaries remain on the NVMe artifact root; evidence:
+`evidence/genesys-master-integration-2026-12-04/master-gic-frame-proposal-a53/report.json`.

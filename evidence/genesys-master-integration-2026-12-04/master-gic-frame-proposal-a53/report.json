@@ -1,0 +1,189 @@
+{
+  "status": "A53_RAM_PROPOSAL_ORACLE_ABI_PASS",
+  "job_id": "20261204T163748Z-0479b8a9",
+  "project_task": "GRAVIQ-ARTIQ-GENESYS-GIC-FRAME-PROPOSAL-A53-001",
+  "collected_utc": "2026-12-04T16:40:34.448093+00:00",
+  "accounting": {
+    "job_id": "20261204T163748Z-0479b8a9",
+    "project_task": "GRAVIQ-ARTIQ-GENESYS-GIC-FRAME-PROPOSAL-A53-001",
+    "started": "2026-12-04T16:37:54.368107+00:00",
+    "ended": "2026-12-04T16:37:57.801304+00:00",
+    "elapsed_seconds": 3.4331957809627056,
+    "exit_code": 0,
+    "error": null,
+    "cpu_seconds": 4.11226,
+    "cpu_hours": 0.0011422944444444444,
+    "largest_process_peak_rss_kib": 36160,
+    "cgroup_memory_peak_bytes": 52248576,
+    "gpu_hours": null,
+    "gpu_reason": "No compute GPU detected",
+    "inputs": {
+      "gic_frame_proposal_ram.c": "c507a2b0a979942c0f4f85b70cff7f963d9ae6d212a9b5d6f6edfe7ed8a8e654",
+      "gic_frame_proposal_ram.h": "1be6b62a6b1813f2d0f68c4d7eb3d234f88a118d721303921841b26b9c149f56",
+      "gic_frame_view_ram.c": "5603a7f61fe8e86872ce2ee3798b6e2bc40c3ccac869aecca16c4806435980a7",
+      "gic_frame_view_ram.h": "d0ce4432b3c66cf183fa3efc77f6b377dec0e3d2eeca22c1c974b332722f4a68",
+      "test_gic_frame_proposal_a53.c": "49fd66598aa756c20e3c6a33d2cc56d1a6d4ea7fa49aa2accd0716585ca6d07b",
+      "gic_frame_proposal_a53_support.c": "c1367b311d38f9334eaedf2db15edcc5477b2d92c9ceb27573f05d1b37b8193b",
+      "gic_frame_proposal_a53_support.h": "479ce95affce0d09a1d0c3e5c17ff42726d7f4d37d89b4e372ee9b299945df0f",
+      "gic_frame_proposal_vectors.py": "31e320deda23ef9b9c640fcc8b63fb99df657a1bfd77d6a9916edde509300f87",
+      "s10-gic-frame-proposal-a53.py": "0c5e060f9cac90aa11520b5b14bc227f1ff993263a5574561506c2fbb5be1310",
+      "gic_fault_admission_model.py": "3f64c9cdb72e3390c4ed9236d9b629e5f9936f5b350fc826cb61865b9159b15a",
+      "gic_saved_frame_model.py": "a367f80a927dce129c415a2234db56ce5080062d7a273ca5f4499dfdeceb9d17",
+      "gic_frame_view_model.py": "f2ed9b24a0d1807e4f4302def6d22d59684dc7b56f235123ae9813a707fa271d",
+      "load-abi-fixture.json": "d35ad34501f242a5e706850d856c8109d1506a7a27b3f588faad87bc69d21e9a",
+      "vector-frame-fixture.json": "b7f1d6301e7506eb7389e9db0a1b333aceba5539a14eb0fb61fb3d572abc74e6"
+    }
+  },
+  "vectors": 11018,
+  "oracle_proposals": 3568,
+  "oracle_delegations": 7450,
+  "both_view_positive_seeds": true,
+  "runs": [
+    {
+      "mode": "enabled",
+      "exit_code": 0,
+      "vectors": 11018,
+      "proposals": 3568,
+      "elf_sha256": "044e2647998eda2003ec4f85fd16cd9b74cba92f269554cbb5b31ea891c11847",
+      "output_sha256": "1198c9dc07c9d1adbe8e6258acd9624083b6a0d15ae57fd7580c3cc403768a70"
+    },
+    {
+      "mode": "default",
+      "exit_code": 0,
+      "vectors": 11018,
+      "proposals": 0,
+      "elf_sha256": "e23b07b1a8a1c6a63b63ad84f3b517b528c68eb49c0bbf7e2977cac0b8fc7440",
+      "output_sha256": "f05fa8a9ca7ec383c5bcdf22fd3196de506f73cfd6640722d72636cf8613eaed"
+    },
+    {
+      "mode": "zero",
+      "exit_code": 0,
+      "vectors": 11018,
+      "proposals": 0,
+      "elf_sha256": "e23b07b1a8a1c6a63b63ad84f3b517b528c68eb49c0bbf7e2977cac0b8fc7440",
+      "output_sha256": "f05fa8a9ca7ec383c5bcdf22fd3196de506f73cfd6640722d72636cf8613eaed"
+    },
+    {
+      "mode": "no-decoder",
+      "exit_code": 0,
+      "vectors": 11018,
+      "proposals": 0,
+      "elf_sha256": "c197693931ff9c189790cff6264cc09bc11f4681f5dea283a6317a13b34bdc95",
+      "output_sha256": "f05fa8a9ca7ec383c5bcdf22fd3196de506f73cfd6640722d72636cf8613eaed"
+    },
+    {
+      "mode": "negative",
+      "exit_code": 99,
+      "vectors": 0,
+      "proposals": 0,
+      "elf_sha256": "1cb75071ff2cf2d19af5b5736583f35dbc7a1719a0d63c2f1f0ef8f726dd7dec",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "input_hashes_verified": true,
+  "collected_elf_and_output_hashes_verified": true,
+  "enabled_frames_bytes": {
+    "gic_frame_proposal_ram": {
+      "gfp_evaluate": 320
+    },
+    "gic_frame_view_ram": {
+      "gfv_decode": 0,
+      "gfv_slot_for_register": 0
+    },
+    "test_gic_frame_proposal_a53": {
+      "main": 144
+    },
+    "gic_frame_proposal_a53_support": {
+      "gfp_test_check": 0,
+      "memset": 16,
+      "memcpy": 16,
+      "memcmp": 16,
+      "gfp_test_read": 16,
+      "gfp_test_emit": 32,
+      "gfp_test_done": 32
+    }
+  },
+  "layouts": {
+    "enabled": [
+      688,
+      240,
+      104,
+      72,
+      416,
+      624,
+      656,
+      672,
+      680,
+      32,
+      4
+    ],
+    "default": [
+      688,
+      240,
+      104,
+      72,
+      416,
+      624,
+      656,
+      672,
+      680,
+      32,
+      4
+    ],
+    "zero": [
+      688,
+      240,
+      104,
+      72,
+      416,
+      624,
+      656,
+      672,
+      680,
+      32,
+      4
+    ],
+    "no-decoder": [
+      688,
+      240,
+      104,
+      72,
+      416,
+      624,
+      656,
+      672,
+      680,
+      32,
+      4
+    ],
+    "negative": [
+      688,
+      240,
+      104,
+      72,
+      416,
+      624,
+      656,
+      672,
+      680,
+      32,
+      4
+    ]
+  },
+  "module_mutable_storage": false,
+  "proposal_only_undefined_dependency": "gfv_decode",
+  "artifact_root": "/srv/codex-hil-nvme/gic-frame-proposal-a53-s10-20261204-v1",
+  "hardware_accessed": false,
+  "runtime_admitted": false,
+  "physical_complete": false,
+  "recovery_performed": false,
+  "handler_installed": false,
+  "limits": [
+    "A53 Linux-user synthetic RAM packets only, test support syscalls not firmware",
+    "Static frames reported per unit including parts; no production aggregate/bus-time bound",
+    "No actual stack/banked capture, exception return, load or MMIO execution",
+    "Proposal own320B excludes caller/vector/IRQ/FPU nesting and is not an admitted production aggregate budget",
+    "176-byte retained layout and unexecuted code fixtures remain distinct images, not current capture identity"
+  ],
+  "next_safe_offline": "Prepare an isolated default-disabled COPY of the retained synchronous-vector source with an explicitly unbound integer-only capture-hook ABI for saved-SP and separately read banked context. Verify default-off object equivalence and unchanged FPU/prior-handler paths via S10. No hook definition, ELR/SPSR writes, real handler installation, load/MMIO execution or retained firmware edits."
+}

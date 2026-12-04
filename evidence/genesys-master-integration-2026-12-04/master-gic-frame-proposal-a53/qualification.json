@@ -1,0 +1,1047 @@
+{
+  "status": "A53_RAM_PROPOSAL_ORACLE_ABI_PASS",
+  "vectors": 11018,
+  "oracle_proposals": 3568,
+  "oracle_delegations": 7450,
+  "both_view_positive_seeds": true,
+  "runs": [
+    {
+      "mode": "enabled",
+      "exit_code": 0,
+      "vectors": 11018,
+      "proposals": 3568,
+      "elf_sha256": "044e2647998eda2003ec4f85fd16cd9b74cba92f269554cbb5b31ea891c11847",
+      "output_sha256": "1198c9dc07c9d1adbe8e6258acd9624083b6a0d15ae57fd7580c3cc403768a70"
+    },
+    {
+      "mode": "default",
+      "exit_code": 0,
+      "vectors": 11018,
+      "proposals": 0,
+      "elf_sha256": "e23b07b1a8a1c6a63b63ad84f3b517b528c68eb49c0bbf7e2977cac0b8fc7440",
+      "output_sha256": "f05fa8a9ca7ec383c5bcdf22fd3196de506f73cfd6640722d72636cf8613eaed"
+    },
+    {
+      "mode": "zero",
+      "exit_code": 0,
+      "vectors": 11018,
+      "proposals": 0,
+      "elf_sha256": "e23b07b1a8a1c6a63b63ad84f3b517b528c68eb49c0bbf7e2977cac0b8fc7440",
+      "output_sha256": "f05fa8a9ca7ec383c5bcdf22fd3196de506f73cfd6640722d72636cf8613eaed"
+    },
+    {
+      "mode": "no-decoder",
+      "exit_code": 0,
+      "vectors": 11018,
+      "proposals": 0,
+      "elf_sha256": "c197693931ff9c189790cff6264cc09bc11f4681f5dea283a6317a13b34bdc95",
+      "output_sha256": "f05fa8a9ca7ec383c5bcdf22fd3196de506f73cfd6640722d72636cf8613eaed"
+    },
+    {
+      "mode": "negative",
+      "exit_code": 99,
+      "vectors": 0,
+      "proposals": 0,
+      "elf_sha256": "1cb75071ff2cf2d19af5b5736583f35dbc7a1719a0d63c2f1f0ef8f726dd7dec",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "frames_bytes": {
+    "enabled": {
+      "gic_frame_proposal_ram": {
+        "gfp_evaluate": 320
+      },
+      "gic_frame_view_ram": {
+        "gfv_decode": 0,
+        "gfv_slot_for_register": 0
+      },
+      "test_gic_frame_proposal_a53": {
+        "main": 144
+      },
+      "gic_frame_proposal_a53_support": {
+        "gfp_test_check": 0,
+        "memset": 16,
+        "memcpy": 16,
+        "memcmp": 16,
+        "gfp_test_read": 16,
+        "gfp_test_emit": 32,
+        "gfp_test_done": 32
+      }
+    },
+    "default": {
+      "gic_frame_proposal_ram": {
+        "gfp_evaluate": 0
+      },
+      "gic_frame_view_ram": {
+        "gfv_decode": 0,
+        "gfv_slot_for_register": 0
+      },
+      "test_gic_frame_proposal_a53": {
+        "main": 112
+      },
+      "gic_frame_proposal_a53_support": {
+        "gfp_test_check": 0,
+        "memset": 16,
+        "memcpy": 16,
+        "memcmp": 16,
+        "gfp_test_read": 16,
+        "gfp_test_emit": 32,
+        "gfp_test_done": 32
+      }
+    },
+    "zero": {
+      "gic_frame_proposal_ram": {
+        "gfp_evaluate": 0
+      },
+      "gic_frame_view_ram": {
+        "gfv_decode": 0,
+        "gfv_slot_for_register": 0
+      },
+      "test_gic_frame_proposal_a53": {
+        "main": 112
+      },
+      "gic_frame_proposal_a53_support": {
+        "gfp_test_check": 0,
+        "memset": 16,
+        "memcpy": 16,
+        "memcmp": 16,
+        "gfp_test_read": 16,
+        "gfp_test_emit": 32,
+        "gfp_test_done": 32
+      }
+    },
+    "no-decoder": {
+      "gic_frame_proposal_ram": {
+        "gfp_evaluate": 320
+      },
+      "gic_frame_view_ram": {
+        "gfv_decode": 0,
+        "gfv_slot_for_register": 0
+      },
+      "test_gic_frame_proposal_a53": {
+        "main": 144
+      },
+      "gic_frame_proposal_a53_support": {
+        "gfp_test_check": 0,
+        "memset": 16,
+        "memcpy": 16,
+        "memcmp": 16,
+        "gfp_test_read": 16,
+        "gfp_test_emit": 32,
+        "gfp_test_done": 32
+      }
+    },
+    "negative": {
+      "gic_frame_proposal_ram": {
+        "gfp_evaluate": 320
+      },
+      "gic_frame_view_ram": {
+        "gfv_decode": 0,
+        "gfv_slot_for_register": 0
+      },
+      "test_gic_frame_proposal_a53": {
+        "main": 144
+      },
+      "gic_frame_proposal_a53_support": {
+        "gfp_test_check": 0,
+        "memset": 16,
+        "memcpy": 16,
+        "memcmp": 16,
+        "gfp_test_read": 16,
+        "gfp_test_emit": 32,
+        "gfp_test_done": 32
+      }
+    }
+  },
+  "layouts": {
+    "enabled": [
+      688,
+      240,
+      104,
+      72,
+      416,
+      624,
+      656,
+      672,
+      680,
+      32,
+      4
+    ],
+    "default": [
+      688,
+      240,
+      104,
+      72,
+      416,
+      624,
+      656,
+      672,
+      680,
+      32,
+      4
+    ],
+    "zero": [
+      688,
+      240,
+      104,
+      72,
+      416,
+      624,
+      656,
+      672,
+      680,
+      32,
+      4
+    ],
+    "no-decoder": [
+      688,
+      240,
+      104,
+      72,
+      416,
+      624,
+      656,
+      672,
+      680,
+      32,
+      4
+    ],
+    "negative": [
+      688,
+      240,
+      104,
+      72,
+      416,
+      624,
+      656,
+      672,
+      680,
+      32,
+      4
+    ]
+  },
+  "commands": [
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-std=c11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-mcpu=cortex-a53",
+      "-mgeneral-regs-only",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-fno-tree-loop-distribute-patterns",
+      "-fstack-usage",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input",
+      "-DGFP_ENABLE_RAM_ONLY=1",
+      "-DGFV_ENABLE_RAM_ONLY=1",
+      "-c",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input/gic_frame_proposal_ram.c",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/enabled-gic_frame_proposal_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-S",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/enabled-gic_frame_proposal_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-u",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/enabled-gic_frame_proposal_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objdump",
+      "-d",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/enabled-gic_frame_proposal_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objcopy",
+      "-O",
+      "binary",
+      "--only-section=.text",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/enabled-gic_frame_proposal_ram.o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/enabled-gic_frame_proposal_ram.text"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-std=c11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-mcpu=cortex-a53",
+      "-mgeneral-regs-only",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-fno-tree-loop-distribute-patterns",
+      "-fstack-usage",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input",
+      "-DGFP_ENABLE_RAM_ONLY=1",
+      "-DGFV_ENABLE_RAM_ONLY=1",
+      "-c",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input/gic_frame_view_ram.c",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/enabled-gic_frame_view_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-S",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/enabled-gic_frame_view_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-u",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/enabled-gic_frame_view_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objdump",
+      "-d",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/enabled-gic_frame_view_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objcopy",
+      "-O",
+      "binary",
+      "--only-section=.text",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/enabled-gic_frame_view_ram.o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/enabled-gic_frame_view_ram.text"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-std=c11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-mcpu=cortex-a53",
+      "-mgeneral-regs-only",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-fno-tree-loop-distribute-patterns",
+      "-fstack-usage",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input",
+      "-DGFP_ENABLE_RAM_ONLY=1",
+      "-DGFV_ENABLE_RAM_ONLY=1",
+      "-c",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input/test_gic_frame_proposal_a53.c",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/enabled-test_gic_frame_proposal_a53.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-std=c11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-mcpu=cortex-a53",
+      "-mgeneral-regs-only",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-fno-tree-loop-distribute-patterns",
+      "-fstack-usage",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input",
+      "-DGFP_ENABLE_RAM_ONLY=1",
+      "-DGFV_ENABLE_RAM_ONLY=1",
+      "-c",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input/gic_frame_proposal_a53_support.c",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/enabled-gic_frame_proposal_a53_support.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-nostdlib",
+      "-static",
+      "-Wl,-e,_start",
+      "-Wl,--build-id=none",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/enabled-gic_frame_proposal_ram.o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/enabled-gic_frame_view_ram.o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/enabled-test_gic_frame_proposal_a53.o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/enabled-gic_frame_proposal_a53_support.o",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/enabled.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-u",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/enabled.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-S",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/enabled.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objdump",
+      "-d",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/enabled.elf"
+    ],
+    [
+      "qemu-aarch64",
+      "-cpu",
+      "cortex-a53",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/enabled.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-std=c11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-mcpu=cortex-a53",
+      "-mgeneral-regs-only",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-fno-tree-loop-distribute-patterns",
+      "-fstack-usage",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input",
+      "-c",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input/gic_frame_proposal_ram.c",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/default-gic_frame_proposal_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-S",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/default-gic_frame_proposal_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-u",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/default-gic_frame_proposal_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objdump",
+      "-d",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/default-gic_frame_proposal_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objcopy",
+      "-O",
+      "binary",
+      "--only-section=.text",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/default-gic_frame_proposal_ram.o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/default-gic_frame_proposal_ram.text"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-std=c11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-mcpu=cortex-a53",
+      "-mgeneral-regs-only",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-fno-tree-loop-distribute-patterns",
+      "-fstack-usage",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input",
+      "-c",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input/gic_frame_view_ram.c",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/default-gic_frame_view_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-S",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/default-gic_frame_view_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-u",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/default-gic_frame_view_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objdump",
+      "-d",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/default-gic_frame_view_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objcopy",
+      "-O",
+      "binary",
+      "--only-section=.text",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/default-gic_frame_view_ram.o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/default-gic_frame_view_ram.text"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-std=c11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-mcpu=cortex-a53",
+      "-mgeneral-regs-only",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-fno-tree-loop-distribute-patterns",
+      "-fstack-usage",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input",
+      "-c",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input/test_gic_frame_proposal_a53.c",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/default-test_gic_frame_proposal_a53.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-std=c11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-mcpu=cortex-a53",
+      "-mgeneral-regs-only",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-fno-tree-loop-distribute-patterns",
+      "-fstack-usage",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input",
+      "-c",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input/gic_frame_proposal_a53_support.c",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/default-gic_frame_proposal_a53_support.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-nostdlib",
+      "-static",
+      "-Wl,-e,_start",
+      "-Wl,--build-id=none",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/default-gic_frame_proposal_ram.o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/default-gic_frame_view_ram.o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/default-test_gic_frame_proposal_a53.o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/default-gic_frame_proposal_a53_support.o",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/default.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-u",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/default.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-S",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/default.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objdump",
+      "-d",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/default.elf"
+    ],
+    [
+      "qemu-aarch64",
+      "-cpu",
+      "cortex-a53",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/default.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-std=c11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-mcpu=cortex-a53",
+      "-mgeneral-regs-only",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-fno-tree-loop-distribute-patterns",
+      "-fstack-usage",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input",
+      "-DGFP_ENABLE_RAM_ONLY=0",
+      "-DGFV_ENABLE_RAM_ONLY=0",
+      "-c",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input/gic_frame_proposal_ram.c",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/zero-gic_frame_proposal_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-S",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/zero-gic_frame_proposal_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-u",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/zero-gic_frame_proposal_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objdump",
+      "-d",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/zero-gic_frame_proposal_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objcopy",
+      "-O",
+      "binary",
+      "--only-section=.text",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/zero-gic_frame_proposal_ram.o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/zero-gic_frame_proposal_ram.text"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-std=c11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-mcpu=cortex-a53",
+      "-mgeneral-regs-only",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-fno-tree-loop-distribute-patterns",
+      "-fstack-usage",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input",
+      "-DGFP_ENABLE_RAM_ONLY=0",
+      "-DGFV_ENABLE_RAM_ONLY=0",
+      "-c",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input/gic_frame_view_ram.c",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/zero-gic_frame_view_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-S",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/zero-gic_frame_view_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-u",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/zero-gic_frame_view_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objdump",
+      "-d",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/zero-gic_frame_view_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objcopy",
+      "-O",
+      "binary",
+      "--only-section=.text",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/zero-gic_frame_view_ram.o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/zero-gic_frame_view_ram.text"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-std=c11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-mcpu=cortex-a53",
+      "-mgeneral-regs-only",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-fno-tree-loop-distribute-patterns",
+      "-fstack-usage",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input",
+      "-DGFP_ENABLE_RAM_ONLY=0",
+      "-DGFV_ENABLE_RAM_ONLY=0",
+      "-c",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input/test_gic_frame_proposal_a53.c",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/zero-test_gic_frame_proposal_a53.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-std=c11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-mcpu=cortex-a53",
+      "-mgeneral-regs-only",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-fno-tree-loop-distribute-patterns",
+      "-fstack-usage",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input",
+      "-DGFP_ENABLE_RAM_ONLY=0",
+      "-DGFV_ENABLE_RAM_ONLY=0",
+      "-c",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input/gic_frame_proposal_a53_support.c",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/zero-gic_frame_proposal_a53_support.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-nostdlib",
+      "-static",
+      "-Wl,-e,_start",
+      "-Wl,--build-id=none",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/zero-gic_frame_proposal_ram.o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/zero-gic_frame_view_ram.o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/zero-test_gic_frame_proposal_a53.o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/zero-gic_frame_proposal_a53_support.o",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/zero.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-u",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/zero.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-S",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/zero.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objdump",
+      "-d",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/zero.elf"
+    ],
+    [
+      "qemu-aarch64",
+      "-cpu",
+      "cortex-a53",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/zero.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-std=c11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-mcpu=cortex-a53",
+      "-mgeneral-regs-only",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-fno-tree-loop-distribute-patterns",
+      "-fstack-usage",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input",
+      "-DGFP_ENABLE_RAM_ONLY=1",
+      "-c",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input/gic_frame_proposal_ram.c",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/no-decoder-gic_frame_proposal_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-S",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/no-decoder-gic_frame_proposal_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-u",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/no-decoder-gic_frame_proposal_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objdump",
+      "-d",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/no-decoder-gic_frame_proposal_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objcopy",
+      "-O",
+      "binary",
+      "--only-section=.text",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/no-decoder-gic_frame_proposal_ram.o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/no-decoder-gic_frame_proposal_ram.text"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-std=c11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-mcpu=cortex-a53",
+      "-mgeneral-regs-only",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-fno-tree-loop-distribute-patterns",
+      "-fstack-usage",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input",
+      "-DGFP_ENABLE_RAM_ONLY=1",
+      "-c",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input/gic_frame_view_ram.c",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/no-decoder-gic_frame_view_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-S",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/no-decoder-gic_frame_view_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-u",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/no-decoder-gic_frame_view_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objdump",
+      "-d",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/no-decoder-gic_frame_view_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objcopy",
+      "-O",
+      "binary",
+      "--only-section=.text",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/no-decoder-gic_frame_view_ram.o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/no-decoder-gic_frame_view_ram.text"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-std=c11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-mcpu=cortex-a53",
+      "-mgeneral-regs-only",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-fno-tree-loop-distribute-patterns",
+      "-fstack-usage",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input",
+      "-DGFP_ENABLE_RAM_ONLY=1",
+      "-c",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input/test_gic_frame_proposal_a53.c",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/no-decoder-test_gic_frame_proposal_a53.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-std=c11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-mcpu=cortex-a53",
+      "-mgeneral-regs-only",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-fno-tree-loop-distribute-patterns",
+      "-fstack-usage",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input",
+      "-DGFP_ENABLE_RAM_ONLY=1",
+      "-c",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input/gic_frame_proposal_a53_support.c",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/no-decoder-gic_frame_proposal_a53_support.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-nostdlib",
+      "-static",
+      "-Wl,-e,_start",
+      "-Wl,--build-id=none",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/no-decoder-gic_frame_proposal_ram.o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/no-decoder-gic_frame_view_ram.o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/no-decoder-test_gic_frame_proposal_a53.o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/no-decoder-gic_frame_proposal_a53_support.o",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/no-decoder.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-u",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/no-decoder.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-S",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/no-decoder.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objdump",
+      "-d",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/no-decoder.elf"
+    ],
+    [
+      "qemu-aarch64",
+      "-cpu",
+      "cortex-a53",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/no-decoder.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-std=c11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-mcpu=cortex-a53",
+      "-mgeneral-regs-only",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-fno-tree-loop-distribute-patterns",
+      "-fstack-usage",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input",
+      "-DGFP_ENABLE_RAM_ONLY=1",
+      "-DGFV_ENABLE_RAM_ONLY=1",
+      "-DGFP_FORCE_FAILURE",
+      "-c",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input/gic_frame_proposal_ram.c",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/negative-gic_frame_proposal_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-S",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/negative-gic_frame_proposal_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-u",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/negative-gic_frame_proposal_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objdump",
+      "-d",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/negative-gic_frame_proposal_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objcopy",
+      "-O",
+      "binary",
+      "--only-section=.text",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/negative-gic_frame_proposal_ram.o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/negative-gic_frame_proposal_ram.text"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-std=c11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-mcpu=cortex-a53",
+      "-mgeneral-regs-only",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-fno-tree-loop-distribute-patterns",
+      "-fstack-usage",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input",
+      "-DGFP_ENABLE_RAM_ONLY=1",
+      "-DGFV_ENABLE_RAM_ONLY=1",
+      "-DGFP_FORCE_FAILURE",
+      "-c",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input/gic_frame_view_ram.c",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/negative-gic_frame_view_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-S",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/negative-gic_frame_view_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-u",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/negative-gic_frame_view_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objdump",
+      "-d",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/negative-gic_frame_view_ram.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objcopy",
+      "-O",
+      "binary",
+      "--only-section=.text",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/negative-gic_frame_view_ram.o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/negative-gic_frame_view_ram.text"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-std=c11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-mcpu=cortex-a53",
+      "-mgeneral-regs-only",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-fno-tree-loop-distribute-patterns",
+      "-fstack-usage",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input",
+      "-DGFP_ENABLE_RAM_ONLY=1",
+      "-DGFV_ENABLE_RAM_ONLY=1",
+      "-DGFP_FORCE_FAILURE",
+      "-c",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input/test_gic_frame_proposal_a53.c",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/negative-test_gic_frame_proposal_a53.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-std=c11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-mcpu=cortex-a53",
+      "-mgeneral-regs-only",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-fno-tree-loop-distribute-patterns",
+      "-fstack-usage",
+      "-I/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input",
+      "-DGFP_ENABLE_RAM_ONLY=1",
+      "-DGFV_ENABLE_RAM_ONLY=1",
+      "-DGFP_FORCE_FAILURE",
+      "-c",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/input/gic_frame_proposal_a53_support.c",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/negative-gic_frame_proposal_a53_support.o"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-gcc",
+      "-nostdlib",
+      "-static",
+      "-Wl,-e,_start",
+      "-Wl,--build-id=none",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/negative-gic_frame_proposal_ram.o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/negative-gic_frame_view_ram.o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/negative-test_gic_frame_proposal_a53.o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/negative-gic_frame_proposal_a53_support.o",
+      "-o",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/negative.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-u",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/negative.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-nm",
+      "-S",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/negative.elf"
+    ],
+    [
+      "/home/gkasprowicz/graviq-worker/toolchains/arm-gnu/arm-gnu-toolchain-13.2.Rel1-x86_64-aarch64-none-elf/bin/aarch64-none-elf-objdump",
+      "-d",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/negative.elf"
+    ],
+    [
+      "qemu-aarch64",
+      "-cpu",
+      "cortex-a53",
+      "/home/gkasprowicz/graviq-worker/jobs/20261204T163748Z-0479b8a9/artifacts/negative.elf"
+    ]
+  ],
+  "hardware_accessed": false,
+  "runtime_admitted": false,
+  "physical_complete": false,
+  "recovery_performed": false,
+  "handler_installed": false,
+  "limits": [
+    "A53 Linux-user synthetic RAM packets only, test support syscalls not firmware",
+    "Static frames reported per unit including parts; no production aggregate/bus-time bound",
+    "No actual stack/banked capture, exception return, load or MMIO execution"
+  ]
+}
