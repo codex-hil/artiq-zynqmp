@@ -1,0 +1,68 @@
+{
+  "status": "VALID_UNVERIFIED_MANIFEST",
+  "kind": "synthetic",
+  "bookends_equal": true,
+  "summaries": {
+    "before": [
+      {
+        "view": "secure",
+        "geometry_slots": 224,
+        "states": {
+          "measured": 146,
+          "unavailable": 0,
+          "filtered": 0,
+          "aliased": 1
+        },
+        "declared_context": true,
+        "unverified": true
+      },
+      {
+        "view": "nonsecure",
+        "geometry_slots": 224,
+        "states": {
+          "measured": 145,
+          "unavailable": 1,
+          "filtered": 1,
+          "aliased": 0
+        },
+        "declared_context": true,
+        "unverified": true
+      }
+    ],
+    "after": [
+      {
+        "view": "secure",
+        "geometry_slots": 224,
+        "states": {
+          "measured": 146,
+          "unavailable": 0,
+          "filtered": 0,
+          "aliased": 1
+        },
+        "declared_context": true,
+        "unverified": true
+      },
+      {
+        "view": "nonsecure",
+        "geometry_slots": 224,
+        "states": {
+          "measured": 145,
+          "unavailable": 1,
+          "filtered": 1,
+          "aliased": 0
+        },
+        "declared_context": true,
+        "unverified": true
+      }
+    ]
+  },
+  "hardware_admitted": false,
+  "runtime_admitted": false,
+  "physical_complete": false,
+  "limitations": [
+    "File validation cannot authenticate caller-supplied image/context/lease/transport claims",
+    "Filtered, aliased or unavailable data is not direct observation of another bank",
+    "Matching bookends do not exclude ABA; unequal bookends remain unstable evidence",
+    "No live backend, current image proof, IRQ nesting or recovery admission"
+  ]
+}
