@@ -1,0 +1,46 @@
+{
+  "status": "SYNTHETIC_DECLARATION_MATCH_MODEL_164_CASES_PASS",
+  "job_id": "20261204T152947Z-441568f5",
+  "project_task": "GRAVIQ-ARTIQ-GENESYS-GIC-FAULT-MODEL-001",
+  "collected_utc": "2026-12-04T15:31:37.948421+00:00",
+  "accounting": {
+    "job_id": "20261204T152947Z-441568f5",
+    "project_task": "GRAVIQ-ARTIQ-GENESYS-GIC-FAULT-MODEL-001",
+    "started": "2026-12-04T15:29:52.862015+00:00",
+    "ended": "2026-12-04T15:29:52.990504+00:00",
+    "elapsed_seconds": 0.12848260253667831,
+    "exit_code": 0,
+    "error": null,
+    "cpu_seconds": 0.127703,
+    "cpu_hours": 3.5473055555555555e-05,
+    "largest_process_peak_rss_kib": 16320,
+    "cgroup_memory_peak_bytes": 19685376,
+    "gpu_hours": null,
+    "gpu_reason": "No compute GPU detected",
+    "inputs": {
+      "gic_fault_admission_model.py": "3f64c9cdb72e3390c4ed9236d9b629e5f9936f5b350fc826cb61865b9159b15a",
+      "test_gic_fault_admission_model.py": "9ee44d66c0c4b4d783cc2136c54b5d641cca46f0aee0a12136c68739ff7606f5",
+      "s10-gic-fault-model.py": "f06ce0b8ac3fa6ce4be2958cffcccbb877a0cd8c87d91e8116cba5cfdd65e428"
+    }
+  },
+  "cases": 164,
+  "input_hashes_verified": true,
+  "hardware_accessed": false,
+  "runtime_admitted": false,
+  "physical_complete": false,
+  "recovery_performed": false,
+  "artifact_root": "/srv/codex-hil-nvme/gic-fault-model-s10-20261204-v1",
+  "limits": [
+    "No handler, instruction/ESR capture, MMIO or fault injection",
+    "Matching synthetic labels cannot authenticate recovery safety",
+    "All ambiguous/unrelated inputs delegated; delegation is a decision label, not an installed handler",
+    "Exact fixture match produces MOCK_MATCH_ONLY, no recovery target/action or CPU frame mutation",
+    "Recoverability/image/view labels are synthetic claims, not authentication",
+    "No generic syndrome decoder or proof a synchronous external abort is recoverable"
+  ],
+  "sources": [
+    "https://documentation-service.arm.com/static/61fbeef72dd99944d05149a2#page=31",
+    "https://documentation-service.arm.com/static/5e9075f9c8052b1608761519#page=166"
+  ],
+  "next_safe_offline": "Prepare a compile-only, default-disabled A53 load/recovery ABI contract with exact instruction/symbol and continuation bounds, explicit saved-state ownership and no runtime hook or exception-handler installation. Qualify through S10 without executing MMIO. Retain all live identity/platform recoverability/bus completion/coexistence gates."
+}
