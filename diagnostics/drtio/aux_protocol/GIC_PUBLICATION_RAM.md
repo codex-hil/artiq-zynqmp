@@ -1,3 +1,20 @@
+2026-12-04 A53 qualification: S10 job `20261204T213040Z-36d26317`
+PASS7210 using the exact hash-bound native model vector header, default/zero,
+constructor-off, consumer-off and negative assertion exit99/empty output.
+Twelve inputs/six ELF hashes and outputs verified. Slot ABI344B/align8,
+state0/owner8/record16, diagnostic280B, all19 layout/enum values match.
+Adapter has no mutable module data, privileged/FP/indirect-call instructions;
+only undefined dependencies are gcr_build/grd_decode. Default/zero text identical.
+Own frames: begin/fail0B, finish/take32B; constructor/decoder0B; test main2016B,
+helpers separate. These are not a production aggregate or nesting budget.
+Workload exit0; wall3.179052s, CPU0.0008875125h,
+process peakRSS36800KiB, cgroup peak28594176B. Actual accounting/artifacts
+retained. Test source adds conditional Linux-user support/pass reporting only;
+product unchanged. Prior native evidence binds the original test source hash.
+No hook, atomics, actual exception capture, live retrieval or hardware admission.
+Next safe step: read-only retained image RAM placement/cache-visibility review
+for a potential diagnostic slot; no linker/runtime/hardware changes.
+
 2026-12-04 qualification update: S10 job
 `20261204T211714Z-7d5dbe8a` PASS7210 under native ASan/UBSan.
 2401 histories x3 transitions plus7 direct boundary checks; default/zero,

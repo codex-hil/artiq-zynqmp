@@ -1,11 +1,15 @@
 /* SPDX-License-Identifier: LGPL-3.0-or-later */
 #define _GNU_SOURCE
 #include "gic_publication_ram.h"
+#ifdef GPR_TEST_A53
+#include "gic_capture_record_a53_support.h"
+#else
 #include <assert.h>
 #include <stdio.h>
 #include <string.h>
 #include <sys/mman.h>
 #include <unistd.h>
+#endif
 #include "publication-vectors.h"
 static unsigned count;
 static uint8_t raw[176];
@@ -72,6 +76,12 @@ int main(void) {
  assert(gpr_take(&both.s,sizeof both.s,&both.v,sizeof both.v)==GPR_INVALID);assert(!memcmp(backup,&both,sizeof both));count++;
  long page=sysconf(_SC_PAGESIZE);void *guard=mmap(0,(size_t)page,PROT_NONE,MAP_PRIVATE|MAP_ANONYMOUS,-1,0);assert(guard!=MAP_FAILED);
  assert(gpr_begin(guard,0,1)==GPR_INVALID);assert(gpr_take(&s,sizeof s,guard,0)==GPR_INVALID);assert(!munmap(guard,(size_t)page));count+=2;
- printf("GPR_RAM_PASS %u\n",count);return 0;
+
+#ifdef GPR_TEST_A53
+ gcr_a53_pass(count);
+#else
+ printf("GPR_RAM_PASS %u\n",count);
+#endif
+ return 0;
 #endif
 }
