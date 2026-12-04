@@ -1,3 +1,15 @@
+2026-12-04 qualification update: S10 job
+`20261204T211714Z-7d5dbe8a` PASS7210 under native ASan/UBSan.
+2401 histories x3 transitions plus7 direct boundary checks; default/zero,
+constructor-off, consumer-off and forced assertion controls passed. Nine inputs,
+six binaries, mode outputs and generated vector-header hash verified. Workload
+exit0; wall4.288142s, CPU0.0008457064h, process peakRSS36480KiB,
+cgroup peak32878592B. Full logs/vectors/binaries retained on NVMe with hashes
+and actual queue accounting. No A53, concurrency or hardware claim.
+Next separate-unit A53 ABI/instruction/stack qualification against the same
+model vectors, keeping the production hook and physical backend absent.
+Preparation details below describe the tested scope.
+
 # Default-off serialized RAM publication adapter — preparation
 
 S10 job `20261204T211714Z-7d5dbe8a` QUEUED behind an existing task.
