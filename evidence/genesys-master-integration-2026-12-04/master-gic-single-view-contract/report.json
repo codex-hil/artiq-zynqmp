@@ -1,0 +1,61 @@
+{
+  "schema": "gic-single-view-contract-draft-v1",
+  "status": "CONTRACT_ONLY_NOT_IMPLEMENTED",
+  "owner_cpu": 0,
+  "selected_view": "EXACTLY_ONE_IMMUTABLE_SECURE_OR_NONSECURE",
+  "other_view": "UNAVAILABLE_NULL_TYPER_UNKNOWN_GEOMETRY_NO_CALLBACK",
+  "bookends": 2,
+  "context_callbacks_per_bookend": 2,
+  "max_payload_words_per_bookend": 645,
+  "max_register_callbacks_total": 1292,
+  "max_context_callbacks_total": 4,
+  "nonsecure_payload_omissions": [
+    "GICC_ABPR"
+  ],
+  "forbidden_operations": [
+    "security/MMU/IRQ configuration changes",
+    "CPU halt/reset or power switching",
+    "acknowledgement/EOI/deactivate access",
+    "other-view fallback",
+    "retry/rearm",
+    "live transport binding"
+  ],
+  "max_clear_bytes_per_turn": 64,
+  "max_callbacks_per_turn": 1,
+  "hardware_accessed": false,
+  "runtime_admitted": false,
+  "new_build_submitted": false,
+  "open_changes": [
+    "Single-view address dispatch and explicit alias/unavailable classification",
+    "Begin/end context plus tagged TYPER recheck trace",
+    "Semantic payload equality distinct from provenance/time fields",
+    "Versioned acquisition envelope and real identity/view/timeout evidence"
+  ],
+  "bindings": [
+    {
+      "path": "diagnostics/drtio/aux_protocol/gic_observer_cursor_mock.h",
+      "sha256": "36faf96863bfa08561e7837a70badb7088f6aa396fd0d82d5f0ac389dd1f472f"
+    },
+    {
+      "path": "diagnostics/drtio/aux_protocol/gic_foreground_ram_adapter.c",
+      "sha256": "8ec2f2a395cb3ef4bce4a32b6652b4c2f3d886e36f82343070d388477cbc759e"
+    },
+    {
+      "path": "diagnostics/drtio/aux_protocol/validate-gic-manifest-v2.py",
+      "sha256": "a26cb4bbba6fab54b6136b23e2f2dbc8f659a3457e061ff25a4c2c39551c6f39"
+    },
+    {
+      "path": "diagnostics/drtio/aux_protocol/GIC_SINGLE_VIEW_CONTRACT.md",
+      "sha256": "5da127bb67c0b7f51505505160ebbb3d578a964443949727590e5db97b0b1ed2"
+    },
+    {
+      "path": "evidence/genesys-master-integration-2026-12-04/master-gic-physical-admission/report.json",
+      "sha256": "b988b3fd9ad627db5df1a1648ecfa2c40b889af5eb37b40c4e331a19aae388bd"
+    },
+    {
+      "path": "evidence/genesys-master-integration-2026-12-04/master-gic-s10-composition/report.json",
+      "sha256": "a63f149ea2a686f7405e5f95b53c4c0762a1e678f63e28a3aa82678220ee5134"
+    }
+  ],
+  "next_safe_offline": "Synthetic-only single-view address/trace planner and semantic payload comparison, no MMIO/backend or deployment"
+}
