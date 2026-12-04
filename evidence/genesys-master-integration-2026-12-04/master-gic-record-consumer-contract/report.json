@@ -1,0 +1,23 @@
+{
+  "status": "READ_ONLY_CONTRACT_REVIEW_COMPLETE_NOT_IMPLEMENTED",
+  "source_sha256": {
+    "gic_capture_record_ram.h": "a9c685c16218338d657f299bf30fa977e6fe2a2112766b9c56368201f64d051e",
+    "gic_capture_record_ram.c": "b7263a34dccb9c2b23a7c860744dc2c8e6a3e3d1d43c5ea2c30e1400839afbf8",
+    "gic_frame_view_ram.h": "d0ce4432b3c66cf183fa3efc77f6b377dec0e3d2eeca22c1c974b332722f4a68",
+    "gic_frame_proposal_ram.h": "1be6b62a6b1813f2d0f68c4d7eb3d234f88a118d721303921841b26b9c149f56",
+    "gic_frame_proposal_ram.c": "c507a2b0a979942c0f4f85b70cff7f963d9ae6d212a9b5d6f6edfe7ed8a8e654",
+    "gic_vector_capture_record_test.c": "4ce93747f4956a31b4aec99debcc0e1159d54351950c1970bc4aaab290a056fc"
+  },
+  "findings": [
+    "Current constructor returns COPIED_UNVERIFIED only; flags zero are declarations, not authentication.",
+    "Owned record has no saved_sp field; original SP cannot be reconstructed from its address or raw register values.",
+    "Proposal API requires additional binding/event/banked/layout/saved-SP evidence absent from owned record.",
+    "Current private harness checks fresh status and ready, including alternating stale-record refusals."
+  ],
+  "hardware_access": false,
+  "build_run": false,
+  "consumer_implemented": false,
+  "production_hook_defined": false,
+  "recovery_admitted": false,
+  "next_safe_offline": "Default-off RAM-only diagnostic consumer exposing integer slots without banked/provenance admission; test stale status, forged flags, missing SP and input preservation on S10."
+}
