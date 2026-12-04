@@ -57,7 +57,7 @@
     "/srv/codex-hil-data/artiq-zynqmp/work/kasli-master/artiq/gateware/targets/kasli.py": "4abb4c8c27c8192fa8f919988486ea9bace401401e6726374e63e5766bc3b1b7",
     "/srv/codex-hil-data/artiq-zynqmp/work/kasli-master/artiq/gateware/drtio/core.py": "12ed3fee864879c4dba4e1302f8f8ebf0d116376bc87e3ff099780104f0deb1d"
   },
-  "next_safe_offline": "Review retained-runtime diagnostic transport and exact live GIC capture prerequisites offline: bank/context provenance, current image identity, board lease, restoration and read side effects. Do not bind a live backend or claim hardware admission.",
+  "next_safe_offline": "Default-disabled bounded observer interface design with explicit unavailable-view result; no deployment",
   "hardware_accessed": false,
   "isolated_master_backend": {
     "status": "THREE_SIMULATION_TESTS_PASS",
@@ -910,5 +910,44 @@
     "limitations": "Mock only; identical bookends do not exclude ABA; no real backend, timestamps, context authentication or lease acquisition",
     "evidence": "evidence/genesys-master-integration-2026-12-04/master-gic-bookends/report.json",
     "reader_regression_checks": 6567
+  },
+  "master_gic_transport_review_20261204": {
+    "status": "OFFLINE_TRANSPORT_REVIEW_COMPLETE_LIVE_CAPTURE_NOT_ADMITTED",
+    "hardware_accessed": false,
+    "runtime_admitted": false,
+    "live_backend_selected": false,
+    "source_bindings": [
+      {
+        "path": "boards/genesys_zu-5ev/2_firmware_a53/src/lib.rs",
+        "sha256": "4b22ab93de985e36241536a874f39738d2922245798d3def728a112697ae36a7"
+      },
+      {
+        "path": "scripts/probe_a53_register_definitions.tcl",
+        "sha256": "8025c3eecf610ae7dd8c2e1324a7d423ad34bcb2edd1f38d7443a453f23357fa"
+      },
+      {
+        "path": "scripts/probe_apu_reset_state.tcl",
+        "sha256": "f98765ac685fc42b029c3ac909266775f3c5789f96693ca0fd201f14b74e645c"
+      },
+      {
+        "path": "scripts/probe_ethernet_counters_jtag.tcl",
+        "sha256": "51610429da408444700f8c28bb185856650543198e5808d89bc3aec943a4b51d"
+      },
+      {
+        "path": "scripts/probe_rtio_jtag.tcl",
+        "sha256": "aae4f66dd7d813711d50ff84953fbd5ad1abead88eeadcad7a1c658eaa953fbe"
+      },
+      {
+        "path": "scripts/run_a53_runtime.tcl",
+        "sha256": "dbc8490b9809a6bd285564d674286773d8505d34093b89fa40e59bca318b6eee"
+      },
+      {
+        "path": "diagnostics/drtio/aux_protocol/GIC_CAPTURE_REVIEW.md",
+        "sha256": "fac75462580bc6f41e146726747047eaafcf88d789b53e6608e7712cbfbc6ce5"
+      }
+    ],
+    "reason": "No inspected transport proves live CPU0 context and both security views without unqualified interference",
+    "next": "Default-disabled bounded observer interface design with explicit unavailable-view result; no deployment",
+    "evidence": "evidence/genesys-master-integration-2026-12-04/master-gic-transport-review/report.json"
   }
 }

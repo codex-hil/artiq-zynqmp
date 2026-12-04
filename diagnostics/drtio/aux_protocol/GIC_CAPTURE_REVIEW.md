@@ -1,0 +1,54 @@
+# GIC capture transport review — 2026-12-04
+
+Status: OFFLINE REVIEW; no live collector selected or admitted.
+
+The mock reader and bookend orchestrator return synthetic snapshots only. Their
+fixed mock timestamps, declared security labels and supplied image digest must
+never be reused as evidence of a physical capture. Matching bookends cannot
+exclude changes and restoration between samples (ABA), IRQ preemption or an
+incorrect address-space/security-bank mapping.
+
+## Existing transport findings
+
+| Source inspected | Actual scope | Why it does not supply the required capture |
+| --- | --- | --- |
+| `boards/genesys_zu-5ev/2_firmware_a53/src/lib.rs`, management configuration dispatch | IP/MAC/board/runtime mode/kernel state/RTIO counter; unknown key returns error | No GIC dump, current EL/DAIF or running-image digest endpoint |
+| `scripts/probe_a53_register_definitions.tcl` | Cable-filtered CPU0, `rrd -defs` metadata | Register definitions are not live register values or security-view provenance |
+| `scripts/probe_apu_reset_state.tcl` | Cable-filtered PSU/AP0 reads of reset control | No proof that AP0 selects CPU0 GIC bank/security view or current CPU context |
+| `scripts/probe_ethernet_counters_jtag.tcl` | GEM statistics, explicitly clear-on-read | Reads alter counters; not an acceptable GIC capture fallback |
+| `scripts/probe_rtio_jtag.tcl` | Stops four cores, modifies PS/PL controls and schedules events | Disruptive bring-up test, not a read-only runtime observer |
+| `scripts/run_a53_runtime.tcl` | CPU0 stop/reset/download/start | Runtime replacement, not an attach-only capture |
+
+These are source observations, not proof of what is currently loaded. Existing
+Tcl scripts rely on parent lease ownership; none is permission to bypass the
+canonical Genesys lease. No script above was executed during this review.
+
+## Prerequisites before any live binding
+
+1. Reconcile current board identity, runtime ELF/PL hashes and restoration recipe
+   with the actual owning thread. A retained file hash is not current-image proof.
+2. Hold `/home/codex-hil/.cache/genesys-210383B7F02DA.lock` throughout every
+   JTAG/UART/network/reset access, validation and any approved restoration.
+3. Establish an evidenced access path for CPU0 and the actual security view.
+   Reading the same addresses twice with different labels is not two views.
+   Do not change SCR/security state, halt CPU or mask IRQs merely to satisfy a
+   schema. If only one view is accessible, report incomplete evidence.
+4. Capture current EL/DAIF at the point of observation; account for sampling
+   interference. A foreground callback context does not describe IRQ entry.
+5. Independently review every register's access semantics against applicable
+   architecture/vendor documentation before implementing MMIO. The mock
+   allowlist is not a hardware side-effect certification. Exclude acknowledge,
+   EOI/deactivate, writes, pending clearing and force-memory-access modes.
+6. Use bounded storage, reads and transport timeouts; no retry after first read
+   failure, no partial-success publication. Record real times and provenance.
+7. Keep structural completeness separate from IRQ nesting/FPU/stack, worker
+   ownership, clock/link, management availability and recovery qualification.
+
+## Concrete next offline work
+
+Design a standalone, default-disabled observer interface with explicit register
+and context callbacks, bounded output storage and a typed INCOMPLETE result for
+unavailable views. It must not add an unrestricted network memory-read endpoint
+or silently patch retained BSP/firmware. First qualify its memory layout and
+callback-failure behavior offline. Actual bank semantics and deployment remain
+separate gates; do not generate or run a live collector from mock code.
