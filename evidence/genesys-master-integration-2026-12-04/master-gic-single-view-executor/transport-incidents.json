@@ -1,0 +1,20 @@
+[
+  {
+    "phase": "queue pre-dispatch",
+    "operation": "loginctl show-user on S10",
+    "result": "SSH subprocess TimeoutExpired after30seconds",
+    "subsequent_action": "same queued job dispatched on next tick, no second submission"
+  },
+  {
+    "phase": "post-dispatch monitoring",
+    "operation": "systemctl --user show existing S10 unit",
+    "result": "SSH subprocess TimeoutExpired after30seconds",
+    "subsequent_action": "leave existing running unit unchanged, no fallback duplication"
+  },
+  {
+    "phase": "bounded reachability check",
+    "operation": "SSH to S10 via HP",
+    "result": "Connection to10.140.0.147 port22 timed out",
+    "scope": "transport/monitoring failure; not a research test failure or compute accounting"
+  }
+]
