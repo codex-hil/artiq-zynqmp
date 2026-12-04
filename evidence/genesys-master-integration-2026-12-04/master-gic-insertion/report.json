@@ -1,0 +1,82 @@
+{
+  "status": "SOURCE_ONLY_INSERTION_REVIEW_COMPLETE_NOT_INTEGRATED",
+  "main_loop_lines": {
+    "tcp_fasttmr();": 253,
+    "tcp_slowtmr();": 257,
+    "xemacif_input(echo_netif);": 260,
+    "transfer_data();": 261,
+    "genesys_kernel_poll();": 262
+  },
+  "candidate_after_line": 262,
+  "source_comparisons": [
+    {
+      "name": "management_lwip.c",
+      "same_bytes_as_retained": false
+    },
+    {
+      "name": "kernel_lwip.c",
+      "same_bytes_as_retained": false
+    },
+    {
+      "name": "debug_lwip.c",
+      "same_bytes_as_retained": true
+    }
+  ],
+  "bindings": [
+    {
+      "path": "/srv/codex-hil-data/artiq-zynqmp/build-vivado/debug-services-2026-10-09/amd/app/src/main.c",
+      "sha256": "a8bc1f8eaf6b058cc5556957f1f0618cfd39ec46b56f72aa74309a8a329b86b6"
+    },
+    {
+      "path": "/srv/codex-hil-data/artiq-zynqmp/build-vivado/debug-services-2026-10-09/amd/app/src/platform.c",
+      "sha256": "81893476eef28a1b9f27f64ddbd4c6ad03243b6e2c2261497f63ad60c5e1c8ea"
+    },
+    {
+      "path": "/srv/codex-hil-data/artiq-zynqmp/build-vivado/debug-services-2026-10-09/amd/app/src/management_lwip.c",
+      "sha256": "10b6a45f4f7a252fa16f3b0c234b23acb07ff100c3d6fcd105b672fc7608414f"
+    },
+    {
+      "path": "/srv/codex-hil-data/artiq-zynqmp/build-vivado/debug-services-2026-10-09/amd/app/src/kernel_lwip.c",
+      "sha256": "c0da107f4b2f2806e4b179b8605c9a9dddbd2795d9e1426447bd02e484200666"
+    },
+    {
+      "path": "/srv/codex-hil-data/artiq-zynqmp/build-vivado/debug-services-2026-10-09/amd/app/src/debug_lwip.c",
+      "sha256": "783ffc48c61dc446404edd97a11e77d0e2d3d456aca1d73c08eaf25d60ab313f"
+    },
+    {
+      "path": "/srv/codex-hil-nvme/artiq-zynqmp/work/artiq-new-wip/boards/genesys_zu-5ev/2_firmware_a53/c/management_lwip.c",
+      "sha256": "589548dcf099944135866eac09176ec4f6108f4a5a67d47818c238345fb44b2c"
+    },
+    {
+      "path": "/srv/codex-hil-nvme/artiq-zynqmp/work/artiq-new-wip/boards/genesys_zu-5ev/2_firmware_a53/c/kernel_lwip.c",
+      "sha256": "57c9d2eb4438f4a92f63ce477b2444866ad1a8a781d1a455b6cdc7d0b83c4cac"
+    },
+    {
+      "path": "/srv/codex-hil-nvme/artiq-zynqmp/work/artiq-new-wip/boards/genesys_zu-5ev/2_firmware_a53/c/debug_lwip.c",
+      "sha256": "783ffc48c61dc446404edd97a11e77d0e2d3d456aca1d73c08eaf25d60ab313f"
+    },
+    {
+      "path": "/srv/codex-hil-data/artiq-zynqmp/build-vivado/debug-services-2026-10-09/amd/app/build/lwip_echo_server.elf",
+      "sha256": "29f9a64abeb88ab724ca8e6d372d5f7f0cf51080e3790efbcf1040201e8947c3"
+    }
+  ],
+  "decision": "Candidate after existing network/worker service, one bounded cursor operation per eligible turn; never call full synchronous gmo_observe from main loop or network/IRQ callbacks",
+  "required_design": [
+    "Default-disabled compile path emits no observer code/BSS/calls",
+    "Foreground-only single-use cursor; no synchronous 1290-read dump or full-buffer clear per turn",
+    "Kernel busy/dead/recovering gates optional work only, never skips network/worker service",
+    "No lwIP/RTIO/mailbox calls from observer callback; no reentry, auto-rearm or new network endpoint",
+    "Read-count cap is not wall-time control; prove callback timeout before any real backend",
+    "Identity/security bank/current runtime and complete stack/IRQ/recovery gates remain open"
+  ],
+  "hardware_accessed": false,
+  "runtime_modified": false,
+  "runtime_admitted": false,
+  "limits": [
+    "Lexical source anchors, not control-flow or timing proof",
+    "Retained file hash does not prove current physical image",
+    "Current checkout sources differ; no automatic replacement or ABI transfer"
+  ],
+  "review_sha256": "441ea67bbbc459f23329ab17c5891ff1ea22e7b69376bfce2af4934481c0d212",
+  "reviewer_sha256": "534ad8edf28d1f3efc7e0f412c2162db2176ab2e2d7ade0ede35a8c68f0bf93e"
+}
