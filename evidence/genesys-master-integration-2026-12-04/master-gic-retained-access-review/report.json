@@ -1,0 +1,103 @@
+{
+  "status": "RETAINED_FILE_REVIEW_COMPLETE_LIVE_CALLBACK_NOT_ADMITTED",
+  "retained_elf": "/srv/codex-hil-data/artiq-zynqmp/build-vivado/debug-services-2026-10-09/amd/app/build/lwip_echo_server.elf",
+  "retained_elf_sha256": "29f9a64abeb88ab724ca8e6d372d5f7f0cf51080e3790efbcf1040201e8947c3",
+  "source_sha256": {
+    "app/src/main.c": "a8bc1f8eaf6b058cc5556957f1f0618cfd39ec46b56f72aa74309a8a329b86b6",
+    "app/src/platform_zynqmp.c": "76830b48abe799d5804526bef485635fd1c8a1ba668bf2940df0b4fedd91033c",
+    "app/src/lscript.ld": "dd2fa4ae6e8af2488b93f9d67b01b9f2b014a7b07bc596712ff4e269d8859e75",
+    "bsp/include/xparameters.h": "1a5614ef0da7a439c8c12d2810a548235b73c4fdc28e626b8348bbb39dc94034",
+    "bsp/libsrc/standalone/src/arm/ARMv8/64bit/platform/ZynqMP/gcc/translation_table.S": "d1a443413137d6b3196ca169a1a9dc3939cdaf97bd4e4fc194376ea75989cdb2",
+    "bsp/libsrc/standalone/src/arm/ARMv8/64bit/gcc/boot.S": "6cc5576d746903aafee717d2f37c506132d602e6f4743b90ee3ac75d15f1d568",
+    "bsp/libsrc/standalone/src/arm/ARMv8/64bit/gcc/asm_vectors.S": "077d75537b9acd54e8a0691868e24641e59f1d7979dc603290b16bbb2346c5ba",
+    "bsp/libsrc/standalone/src/arm/common/xil_exception.c": "7b3a87a2589165beda4e4ccc9462f22c5f179190084511652535622b60db3dbf",
+    "bsp/libsrc/standalone/src/arm/common/vectors.c": "b3dd15d02311df89d98b5d105ea5c2c12dba9248239886cf92129d4e4c9431f3"
+  },
+  "gic_static_walks": {
+    "0xf9010000": {
+      "walk": [
+        {
+          "shift": 39,
+          "table": "0x5d000",
+          "index": 0,
+          "entry": "0x5d000",
+          "descriptor": "0x5e003"
+        },
+        {
+          "shift": 30,
+          "table": "0x5e000",
+          "index": 3,
+          "entry": "0x5e018",
+          "descriptor": "0x63003"
+        },
+        {
+          "shift": 21,
+          "table": "0x63000",
+          "index": 456,
+          "entry": "0x63e40",
+          "descriptor": "0x600000f9000409"
+        }
+      ],
+      "identity_block_base": "0xf9000000",
+      "block_bytes": 2097152,
+      "attribute_index": 2,
+      "nonsecure_descriptor_bit": 0,
+      "pxn": 1,
+      "uxn": 1
+    },
+    "0xf9020000": {
+      "walk": [
+        {
+          "shift": 39,
+          "table": "0x5d000",
+          "index": 0,
+          "entry": "0x5d000",
+          "descriptor": "0x5e003"
+        },
+        {
+          "shift": 30,
+          "table": "0x5e000",
+          "index": 3,
+          "entry": "0x5e018",
+          "descriptor": "0x63003"
+        },
+        {
+          "shift": 21,
+          "table": "0x63000",
+          "index": 456,
+          "entry": "0x63e40",
+          "descriptor": "0x600000f9000409"
+        }
+      ],
+      "identity_block_base": "0xf9000000",
+      "block_bytes": 2097152,
+      "attribute_index": 2,
+      "nonsecure_descriptor_bit": 0,
+      "pxn": 1,
+      "uxn": 1
+    }
+  },
+  "boot_ttbr0_el3_literal": "0x5d000",
+  "boot_mair_el3_literal": "0xbb0400ff44",
+  "boot_el1_entry": "branches to error self-loop; linked startup configured for EL3",
+  "sync_handler_pointer": "0x5474",
+  "sync_handler_loop_pc": "0x5478",
+  "serror_handler_loop_pc": "0x5480",
+  "el3_stack_bytes": 40960,
+  "hardware_accessed": false,
+  "runtime_admitted": false,
+  "physical_complete": false,
+  "findings": [
+    "ELF static tables cover both GIC bases in one 2MiB identity Device block, AttrIndx2; MAIR byte2 zero",
+    "Linked sync vector reads ESR_EL3, dispatches through table slot1 to a nonreturning default handler for non-FPU exceptions",
+    "A raw failing load cannot become the RAM callback error code under this unchanged handler",
+    "No finite completion time for a stalled device load is established by mapping or callback-count limits",
+    "ELF startup/security configuration is not proof of currently loaded image/current EL/DAIF or transaction provenance",
+    "EL3 stack reservation is not runtime headroom or IRQ/FPU nesting proof"
+  ],
+  "next_safe_offline": "Specify and model a narrowly scoped synchronous-fault recovery admission predicate using exact load PC, fault kind/address and active observation state; unrelated exceptions must retain prior behavior. This is a RAM-only design step, not authorization to install a handler or issue MMIO.",
+  "documented_utc": "2026-12-04T15:25:59.484581+00:00",
+  "review_script_sha256": "dad3d271720d6d6bae5eb56384307fa3ecdc2ceee6b095ace2eb41db03f6cf0e",
+  "computation_category": "local_read_only_file_analysis_no_build_or_regression",
+  "new_s10_job": false
+}

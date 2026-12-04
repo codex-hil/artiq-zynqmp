@@ -1,0 +1,84 @@
+
+/srv/codex-hil-data/artiq-zynqmp/build-vivado/debug-services-2026-10-09/amd/app/build/lwip_echo_server.elf:     file format elf64-littleaarch64
+
+
+Disassembly of section .text:
+
+0000000000000384 <SynchronousInterruptHandler>:
+     384:	a9bf07e0 	stp	x0, x1, [sp, #-16]!
+     388:	a9bf0fe2 	stp	x2, x3, [sp, #-16]!
+     38c:	a9bf17e4 	stp	x4, x5, [sp, #-16]!
+     390:	a9bf1fe6 	stp	x6, x7, [sp, #-16]!
+     394:	a9bf27e8 	stp	x8, x9, [sp, #-16]!
+     398:	a9bf2fea 	stp	x10, x11, [sp, #-16]!
+     39c:	a9bf37ec 	stp	x12, x13, [sp, #-16]!
+     3a0:	a9bf3fee 	stp	x14, x15, [sp, #-16]!
+     3a4:	a9bf47f0 	stp	x16, x17, [sp, #-16]!
+     3a8:	a9bf4ff2 	stp	x18, x19, [sp, #-16]!
+     3ac:	a9bf7bfd 	stp	x29, x30, [sp, #-16]!
+     3b0:	d53e5200 	mrs	x0, esr_el3
+     3b4:	92661400 	and	x0, x0, #0xfc000000
+     3b8:	d2a38001 	mov	x1, #0x1c000000            	// #469762048
+     3bc:	eb01001f 	cmp	x0, x1
+     3c0:	540004a1 	b.ne	454 <synchronoushandler>  // b.any
+     3c4:	d53e1141 	mrs	x1, cptr_el3
+     3c8:	9275f821 	and	x1, x1, #0xfffffffffffffbff
+     3cc:	d51e1141 	msr	cptr_el3, x1
+     3d0:	d5033fdf 	isb
+     3d4:	58002a60 	ldr	x0, 920 <FPUStatus+0x8>
+     3d8:	39400001 	ldrb	w1, [x0]
+     3dc:	350000e1 	cbnz	w1, 3f8 <storefloat>
+     3e0:	52800021 	mov	w1, #0x1                   	// #1
+     3e4:	39000001 	strb	w1, [x0]
+     3e8:	58002a00 	ldr	x0, 928 <FPUStatus+0x10>
+     3ec:	58002a21 	ldr	x1, 930 <FPUStatus+0x18>
+     3f0:	f9000020 	str	x0, [x1]
+     3f4:	14000019 	b	458 <restorecontext>
+
+00000000000003f8 <storefloat>:
+     3f8:	580029c1 	ldr	x1, 930 <FPUStatus+0x18>
+     3fc:	f9400020 	ldr	x0, [x1]
+     400:	ac810400 	stp	q0, q1, [x0], #32
+     404:	ac810c02 	stp	q2, q3, [x0], #32
+     408:	ac811404 	stp	q4, q5, [x0], #32
+     40c:	ac811c06 	stp	q6, q7, [x0], #32
+     410:	ac812408 	stp	q8, q9, [x0], #32
+     414:	ac812c0a 	stp	q10, q11, [x0], #32
+     418:	ac81340c 	stp	q12, q13, [x0], #32
+     41c:	ac813c0e 	stp	q14, q15, [x0], #32
+     420:	ac814410 	stp	q16, q17, [x0], #32
+     424:	ac814c12 	stp	q18, q19, [x0], #32
+     428:	ac815414 	stp	q20, q21, [x0], #32
+     42c:	ac815c16 	stp	q22, q23, [x0], #32
+     430:	ac816418 	stp	q24, q25, [x0], #32
+     434:	ac816c1a 	stp	q26, q27, [x0], #32
+     438:	ac81741c 	stp	q28, q29, [x0], #32
+     43c:	ac817c1e 	stp	q30, q31, [x0], #32
+     440:	d53b4402 	mrs	x2, fpcr
+     444:	d53b4423 	mrs	x3, fpsr
+     448:	a8810c02 	stp	x2, x3, [x0], #16
+     44c:	f9000020 	str	x0, [x1]
+     450:	14000002 	b	458 <restorecontext>
+
+0000000000000454 <synchronoushandler>:
+     454:	940013fb 	bl	5440 <SynchronousInterrupt>
+
+0000000000000458 <restorecontext>:
+     458:	a8c17bfd 	ldp	x29, x30, [sp], #16
+     45c:	a8c14ff2 	ldp	x18, x19, [sp], #16
+     460:	a8c147f0 	ldp	x16, x17, [sp], #16
+     464:	a8c13fee 	ldp	x14, x15, [sp], #16
+     468:	a8c137ec 	ldp	x12, x13, [sp], #16
+     46c:	a8c12fea 	ldp	x10, x11, [sp], #16
+     470:	a8c127e8 	ldp	x8, x9, [sp], #16
+     474:	a8c11fe6 	ldp	x6, x7, [sp], #16
+     478:	a8c117e4 	ldp	x4, x5, [sp], #16
+     47c:	a8c10fe2 	ldp	x2, x3, [sp], #16
+     480:	a8c107e0 	ldp	x0, x1, [sp], #16
+     484:	d69f03e0 	eret
+
+0000000000000488 <IRQInterruptHandler>:
+     488:	a9bf07e0 	stp	x0, x1, [sp, #-16]!
+     48c:	a9bf0fe2 	stp	x2, x3, [sp, #-16]!
+     490:	a9bf17e4 	stp	x4, x5, [sp, #-16]!
+     494:	a9bf1fe6 	stp	x6, x7, [sp, #-16]!

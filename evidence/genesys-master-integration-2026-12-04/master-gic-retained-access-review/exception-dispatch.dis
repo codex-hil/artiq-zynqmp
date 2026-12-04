@@ -1,0 +1,46 @@
+
+/srv/codex-hil-data/artiq-zynqmp/build-vivado/debug-services-2026-10-09/amd/app/build/lwip_echo_server.elf:     file format elf64-littleaarch64
+
+
+Disassembly of section .text:
+
+0000000000005440 <SynchronousInterrupt>:
+    5440:	d00002a0 	adrp	x0, 5b000 <_ZN4core7unicode12unicode_data9uppercase14BITSET_MAPPING17h0a76e49749514c5aE+0x5d90>
+    5444:	91142000 	add	x0, x0, #0x508
+    5448:	a9410001 	ldp	x1, x0, [x0, #16]
+    544c:	aa0103f0 	mov	x16, x1
+    5450:	d61f0200 	br	x16
+
+0000000000005454 <SErrorInterrupt>:
+    5454:	d00002a0 	adrp	x0, 5b000 <_ZN4core7unicode12unicode_data9uppercase14BITSET_MAPPING17h0a76e49749514c5aE+0x5d90>
+    5458:	91142000 	add	x0, x0, #0x508
+    545c:	a9440001 	ldp	x1, x0, [x0, #64]
+    5460:	aa0103f0 	mov	x16, x1
+    5464:	d61f0200 	br	x16
+	...
+
+0000000000005470 <Xil_ExceptionNullHandler>:
+    5470:	14000000 	b	5470 <Xil_ExceptionNullHandler>
+
+0000000000005474 <Xil_SyncErrorHandler>:
+    5474:	d503201f 	nop
+    5478:	14000000 	b	5478 <Xil_SyncErrorHandler+0x4>
+    547c:	d503201f 	nop
+
+0000000000005480 <Xil_SErrorHandler>:
+    5480:	14000000 	b	5480 <Xil_SErrorHandler>
+
+0000000000005484 <Xil_ExceptionInit>:
+    5484:	d65f03c0 	ret
+    5488:	d503201f 	nop
+    548c:	d503201f 	nop
+
+0000000000005490 <Xil_ExceptionRegisterHandler>:
+    5490:	d37c7c00 	ubfiz	x0, x0, #4, #32
+    5494:	d00002a3 	adrp	x3, 5b000 <_ZN4core7unicode12unicode_data9uppercase14BITSET_MAPPING17h0a76e49749514c5aE+0x5d90>
+    5498:	91142063 	add	x3, x3, #0x508
+    549c:	8b000064 	add	x4, x3, x0
+    54a0:	f8206861 	str	x1, [x3, x0]
+    54a4:	f9000482 	str	x2, [x4, #8]
+    54a8:	d65f03c0 	ret
+    54ac:	d503201f 	nop

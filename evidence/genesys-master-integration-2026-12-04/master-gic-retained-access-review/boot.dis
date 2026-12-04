@@ -1,0 +1,80 @@
+
+/srv/codex-hil-data/artiq-zynqmp/build-vivado/debug-services-2026-10-09/amd/app/build/lwip_echo_server.elf:     file format elf64-littleaarch64
+
+
+Disassembly of section .text:
+
+00000000000009b4 <OKToRun>:
+     9b4:	d5384240 	mrs	x0, currentel
+     9b8:	f100301f 	cmp	x0, #0xc
+     9bc:	54000080 	b.eq	9cc <InitEL3>  // b.none
+     9c0:	f100101f 	cmp	x0, #0x4
+     9c4:	540007a0 	b.eq	ab8 <InitEL1>  // b.none
+     9c8:	1400003d 	b	abc <error>
+
+00000000000009cc <InitEL3>:
+     9cc:	58000c21 	ldr	x1, b50 <invalidateCaches_end+0x8>
+     9d0:	d51ec001 	msr	vbar_el3, x1
+     9d4:	d53800a0 	mrs	x0, mpidr_el1
+     9d8:	92401c00 	and	x0, x0, #0xff
+     9dc:	2a0003e0 	mov	w0, w0
+     9e0:	18000b62 	ldr	w2, b4c <invalidateCaches_end+0x4>
+     9e4:	52800103 	mov	w3, #0x8                   	// #8
+     9e8:	1b037c00 	mul	w0, w0, w3
+     9ec:	0b000042 	add	w2, w2, w0
+     9f0:	f9000041 	str	x1, [x2]
+     9f4:	58000b22 	ldr	x2, b58 <invalidateCaches_end+0x10>
+     9f8:	9100005f 	mov	sp, x2
+     9fc:	d2800000 	mov	x0, #0x0                   	// #0
+     a00:	b2760000 	orr	x0, x0, #0x400
+     a04:	d51e1140 	msr	cptr_el3, x0
+     a08:	d5033fdf 	isb
+     a0c:	58000aa0 	ldr	x0, b60 <invalidateCaches_end+0x18>
+     a10:	f900001f 	str	xzr, [x0]
+     a14:	52800001 	mov	w1, #0x0                   	// #0
+     a18:	32150021 	orr	w1, w1, #0x800
+     a1c:	32160021 	orr	w1, w1, #0x400
+     a20:	321d0021 	orr	w1, w1, #0x8
+     a24:	321e0021 	orr	w1, w1, #0x4
+     a28:	321f0021 	orr	w1, w1, #0x2
+     a2c:	d51e1101 	msr	scr_el3, x1
+     a30:	580009c0 	ldr	x0, b68 <invalidateCaches_end+0x20>
+     a34:	b2540000 	orr	x0, x0, #0x100000000000
+     a38:	d519f200 	msr	s3_1_c15_c2_0, x0
+     a3c:	580009a0 	ldr	x0, b70 <invalidateCaches_end+0x28>
+     a40:	f9400001 	ldr	x1, [x0]
+     a44:	d51be001 	msr	cntfrq_el0, x1
+     a48:	d539f220 	mrs	x0, s3_1_c15_c2_1
+     a4c:	b27a0000 	orr	x0, x0, #0x40
+     a50:	d519f220 	msr	s3_1_c15_c2_1, x0
+     a54:	d5033fdf 	isb
+     a58:	d50e871f 	tlbi	alle3
+     a5c:	d508751f 	ic	iallu
+     a60:	94000018 	bl	ac0 <invalidate_dcaches>
+     a64:	d5033f9f 	dsb	sy
+     a68:	d5033fdf 	isb
+     a6c:	58000861 	ldr	x1, b78 <invalidateCaches_end+0x30>
+     a70:	d51e2001 	msr	ttbr0_el3, x1
+     a74:	58000861 	ldr	x1, b80 <invalidateCaches_end+0x38>
+     a78:	d51ea201 	msr	mair_el3, x1
+     a7c:	58000861 	ldr	x1, b88 <invalidateCaches_end+0x40>
+     a80:	d51e2041 	msr	tcr_el3, x1
+     a84:	d5033fdf 	isb
+     a88:	d53b4221 	mrs	x1, daif
+     a8c:	9277f821 	and	x1, x1, #0xfffffffffffffeff
+     a90:	d51b4221 	msr	daif, x1
+     a94:	d2800001 	mov	x1, #0x0                   	// #0
+     a98:	b2740021 	orr	x1, x1, #0x1000
+     a9c:	b27d0021 	orr	x1, x1, #0x8
+     aa0:	b27e0021 	orr	x1, x1, #0x4
+     aa4:	b2400021 	orr	x1, x1, #0x1
+     aa8:	d51e1001 	msr	sctlr_el3, x1
+     aac:	d5033f9f 	dsb	sy
+     ab0:	d5033fdf 	isb
+     ab4:	14001299 	b	5518 <_startup>
+
+0000000000000ab8 <InitEL1>:
+     ab8:	14000001 	b	abc <error>
+
+0000000000000abc <error>:
+     abc:	14000000 	b	abc <error>
