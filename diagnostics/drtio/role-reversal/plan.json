@@ -4211,5 +4211,136 @@
       "Initial real failed research-software attempt retained separately; queue completed state is not itself a PASS"
     ],
     "next_safe_offline": "Port the qualified synthetic continuation predicate to an isolated default-disabled C RAM-only proposal layer over this decoder. Match code/binding/event and real-slot guard data, consume attempts once, leave frame/banked/output inputs unchanged, return only unbound target data. Test against the Python oracle on S10; no handler installation/capture/register write/MMIO."
+  },
+  "frame_proposal_ram_20261204": {
+    "status": "NATIVE_RAM_PROPOSAL_ORACLE_PASS",
+    "job_id": "20261204T162520Z-8c532297",
+    "project_task": "GRAVIQ-ARTIQ-GENESYS-GIC-FRAME-PROPOSAL-FIX1",
+    "collected_utc": "2026-12-04T16:27:13.757058+00:00",
+    "accounting": {
+      "job_id": "20261204T162520Z-8c532297",
+      "project_task": "GRAVIQ-ARTIQ-GENESYS-GIC-FRAME-PROPOSAL-FIX1",
+      "started": "2026-12-04T16:25:26.581114+00:00",
+      "ended": "2026-12-04T16:25:28.747668+00:00",
+      "elapsed_seconds": 2.166551675647497,
+      "exit_code": 0,
+      "error": null,
+      "cpu_seconds": 2.172827,
+      "cpu_hours": 0.0006035630555555555,
+      "largest_process_peak_rss_kib": 33404,
+      "cgroup_memory_peak_bytes": 38404096,
+      "gpu_hours": null,
+      "gpu_reason": "No compute GPU detected",
+      "inputs": {
+        "gic_frame_proposal_ram.c": "c507a2b0a979942c0f4f85b70cff7f963d9ae6d212a9b5d6f6edfe7ed8a8e654",
+        "gic_frame_proposal_ram.h": "1be6b62a6b1813f2d0f68c4d7eb3d234f88a118d721303921841b26b9c149f56",
+        "test_gic_frame_proposal_ram.c": "6ca7baa4979f6aba91b175bb0f7fd6a04a1e8c867b11c7a9a1a7c92d0dd974c4",
+        "gic_frame_view_ram.c": "5603a7f61fe8e86872ce2ee3798b6e2bc40c3ccac869aecca16c4806435980a7",
+        "gic_frame_view_ram.h": "d0ce4432b3c66cf183fa3efc77f6b377dec0e3d2eeca22c1c974b332722f4a68",
+        "s10-gic-frame-proposal.py": "483308398278894cf52b4b0e86a9e8c60c6b54a17ed4190bb0974d46c8c6c35e",
+        "gic_fault_admission_model.py": "3f64c9cdb72e3390c4ed9236d9b629e5f9936f5b350fc826cb61865b9159b15a",
+        "gic_saved_frame_model.py": "a367f80a927dce129c415a2234db56ce5080062d7a273ca5f4499dfdeceb9d17",
+        "gic_frame_view_model.py": "f2ed9b24a0d1807e4f4302def6d22d59684dc7b56f235123ae9813a707fa271d",
+        "load-abi-fixture.json": "d35ad34501f242a5e706850d856c8109d1506a7a27b3f588faad87bc69d21e9a",
+        "vector-frame-fixture.json": "b7f1d6301e7506eb7389e9db0a1b333aceba5539a14eb0fb61fb3d572abc74e6"
+      }
+    },
+    "failed_attempt": {
+      "job_id": "20261204T162306Z-0e3b8642",
+      "accounting": {
+        "job_id": "20261204T162306Z-0e3b8642",
+        "project_task": "GRAVIQ-ARTIQ-GENESYS-GIC-FRAME-PROPOSAL-001",
+        "started": "2026-12-04T16:23:12.332799+00:00",
+        "ended": "2026-12-04T16:23:13.482201+00:00",
+        "elapsed_seconds": 1.1493988744914532,
+        "exit_code": 1,
+        "error": null,
+        "cpu_seconds": 1.1500299999999999,
+        "cpu_hours": 0.00031945277777777775,
+        "largest_process_peak_rss_kib": 33280,
+        "cgroup_memory_peak_bytes": 35074048,
+        "gpu_hours": null,
+        "gpu_reason": "No compute GPU detected",
+        "inputs": {
+          "gic_frame_proposal_ram.c": "c507a2b0a979942c0f4f85b70cff7f963d9ae6d212a9b5d6f6edfe7ed8a8e654",
+          "gic_frame_proposal_ram.h": "1be6b62a6b1813f2d0f68c4d7eb3d234f88a118d721303921841b26b9c149f56",
+          "test_gic_frame_proposal_ram.c": "6ca7baa4979f6aba91b175bb0f7fd6a04a1e8c867b11c7a9a1a7c92d0dd974c4",
+          "gic_frame_view_ram.c": "5603a7f61fe8e86872ce2ee3798b6e2bc40c3ccac869aecca16c4806435980a7",
+          "gic_frame_view_ram.h": "d0ce4432b3c66cf183fa3efc77f6b377dec0e3d2eeca22c1c974b332722f4a68",
+          "s10-gic-frame-proposal.py": "5aad99e3beb18365364dbd7dff39ea9aca1c2d44a8456ecffde6763dd98c4638",
+          "gic_fault_admission_model.py": "3f64c9cdb72e3390c4ed9236d9b629e5f9936f5b350fc826cb61865b9159b15a",
+          "gic_saved_frame_model.py": "a367f80a927dce129c415a2234db56ce5080062d7a273ca5f4499dfdeceb9d17",
+          "gic_frame_view_model.py": "f2ed9b24a0d1807e4f4302def6d22d59684dc7b56f235123ae9813a707fa271d",
+          "load-abi-fixture.json": "d35ad34501f242a5e706850d856c8109d1506a7a27b3f588faad87bc69d21e9a",
+          "vector-frame-fixture.json": "b7f1d6301e7506eb7389e9db0a1b333aceba5539a14eb0fb61fb3d572abc74e6"
+        }
+      },
+      "reason": "Native helper allowlist omitted GCC stack protector __stack_chk_fail. Enabled oracle comparisons had completed, but overall qualification failed at object dependency check. Retry verifies stack-canary access/failure relocation without disabling protection; no proposal/decoder/harness source change."
+    },
+    "vectors": 5505,
+    "oracle_proposals": 1784,
+    "oracle_delegations": 3721,
+    "runs": [
+      {
+        "mode": "enabled",
+        "vectors": 5505,
+        "matches": 1784
+      },
+      {
+        "mode": "default",
+        "vectors": 5505,
+        "matches": 0
+      },
+      {
+        "mode": "zero",
+        "vectors": 5505,
+        "matches": 0
+      },
+      {
+        "mode": "no-decoder",
+        "vectors": 5505,
+        "matches": 0
+      }
+    ],
+    "input_layout": [
+      688,
+      240,
+      104,
+      72,
+      416,
+      624,
+      656,
+      672,
+      680
+    ],
+    "native_runtime_helpers": {
+      "enabled": [
+        "__stack_chk_fail",
+        "gfv_decode"
+      ],
+      "default": [],
+      "zero": [],
+      "no-decoder": [
+        "__stack_chk_fail",
+        "gfv_decode"
+      ]
+    },
+    "input_hashes_verified_both_attempts": true,
+    "disabled_zero_text_identical": true,
+    "artifact_root": "/srv/codex-hil-nvme/gic-frame-proposal-s10-20261204-v2",
+    "hardware_accessed": false,
+    "runtime_admitted": false,
+    "physical_complete": false,
+    "recovery_performed": false,
+    "handler_installed": false,
+    "limits": [
+      "Native synthetic RAM packet only, not a handler or captured exception frame",
+      "Preflight buffer-contract failures leave state/result unchanged; valid calls consume once",
+      "All logical decisions compared against Python model across every input packet bit",
+      "No A53 proposal-layer ABI/time/atomicity or platform recovery qualification",
+      "Native host stack protector runtime dependency is explicitly retained/verified, not freestanding qualification",
+      "C input packet688B is a synthetic container, not the176B actual exception-stack layout"
+    ],
+    "next_safe_offline": "Qualify the isolated separately compiled C proposal layer on A53 with a RAM-only harness: native-oracle vectors for both fixed views and boundary cases, ABI sizes/offsets/static frames including parts, strict dependencies/instructions/default-off/disabled-decoder controls via S10. No real capture, exception-table installation, banked-register writes or load/MMIO execution."
   }
 }

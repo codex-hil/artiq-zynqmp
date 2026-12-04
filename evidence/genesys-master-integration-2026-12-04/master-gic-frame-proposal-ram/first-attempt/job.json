@@ -1,0 +1,39 @@
+{
+  "project_task": "GRAVIQ-ARTIQ-GENESYS-GIC-FRAME-PROPOSAL-001",
+  "source": "/home/codex-hil/graviq-plock/tasks/gic-frame-proposal-20261204-v1",
+  "files": [
+    "gic_frame_proposal_ram.c",
+    "gic_frame_proposal_ram.h",
+    "test_gic_frame_proposal_ram.c",
+    "gic_frame_view_ram.c",
+    "gic_frame_view_ram.h",
+    "s10-gic-frame-proposal.py",
+    "gic_fault_admission_model.py",
+    "gic_saved_frame_model.py",
+    "gic_frame_view_model.py",
+    "load-abi-fixture.json",
+    "vector-frame-fixture.json"
+  ],
+  "command": [
+    "python3",
+    "s10-gic-frame-proposal.py"
+  ],
+  "cpus": 2,
+  "memory_mib": 512,
+  "memory_swap_mib": 0,
+  "seconds": 180,
+  "id": "20261204T162306Z-0e3b8642",
+  "inputs": {
+    "gic_frame_proposal_ram.c": "c507a2b0a979942c0f4f85b70cff7f963d9ae6d212a9b5d6f6edfe7ed8a8e654",
+    "gic_frame_proposal_ram.h": "1be6b62a6b1813f2d0f68c4d7eb3d234f88a118d721303921841b26b9c149f56",
+    "test_gic_frame_proposal_ram.c": "6ca7baa4979f6aba91b175bb0f7fd6a04a1e8c867b11c7a9a1a7c92d0dd974c4",
+    "gic_frame_view_ram.c": "5603a7f61fe8e86872ce2ee3798b6e2bc40c3ccac869aecca16c4806435980a7",
+    "gic_frame_view_ram.h": "d0ce4432b3c66cf183fa3efc77f6b377dec0e3d2eeca22c1c974b332722f4a68",
+    "s10-gic-frame-proposal.py": "5aad99e3beb18365364dbd7dff39ea9aca1c2d44a8456ecffde6763dd98c4638",
+    "gic_fault_admission_model.py": "3f64c9cdb72e3390c4ed9236d9b629e5f9936f5b350fc826cb61865b9159b15a",
+    "gic_saved_frame_model.py": "a367f80a927dce129c415a2234db56ce5080062d7a273ca5f4499dfdeceb9d17",
+    "gic_frame_view_model.py": "f2ed9b24a0d1807e4f4302def6d22d59684dc7b56f235123ae9813a707fa271d",
+    "load-abi-fixture.json": "d35ad34501f242a5e706850d856c8109d1506a7a27b3f588faad87bc69d21e9a",
+    "vector-frame-fixture.json": "b7f1d6301e7506eb7389e9db0a1b333aceba5539a14eb0fb61fb3d572abc74e6"
+  }
+}
