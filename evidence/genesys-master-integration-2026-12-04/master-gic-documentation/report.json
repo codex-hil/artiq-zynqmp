@@ -1,0 +1,36 @@
+{
+  "status": "PRIMARY_SOURCE_REVIEW_COMPLETE_LIVE_BACKEND_NOT_ADMITTED",
+  "hardware_accessed": false,
+  "runtime_admitted": false,
+  "documentation": "diagnostics/drtio/aux_protocol/GIC_ACCESS_SEMANTICS.md",
+  "explicit_forbidden_added": [
+    "0xf9020024",
+    "0xf9030000"
+  ],
+  "allowlist_changed": false,
+  "findings": [
+    "AMD physical DIR address differs from generic CPU-relative offset",
+    "RO IAR/AIAR reads acknowledge interrupts",
+    "CPU/security-bank provenance unresolved; ABPR is not a second independently captured view",
+    "Security-filtered zeros and raw priorities cannot prove absence or equal preemption"
+  ],
+  "next": "Separate capture-v2 manifest with measured/unavailable/filtered/alias distinctions; no live backend",
+  "bindings": [
+    {
+      "path": "diagnostics/drtio/aux_protocol/GIC_ACCESS_SEMANTICS.md",
+      "sha256": "ff2a3ecee8fe335c30d7a90f528d44134fd5bf02b9ec8552131eae5c9708e0b2"
+    },
+    {
+      "path": "diagnostics/drtio/aux_protocol/validate-gic-snapshot.py",
+      "sha256": "006e90da858caa24c173ac0ea368853eeaa308e5831265bcf0d85bf2578b00d5"
+    },
+    {
+      "path": "diagnostics/drtio/aux_protocol/test-gic-snapshot-validator.py",
+      "sha256": "a130e5e1a777aab4bee5165df3aa744342e169482eecb720bf4e5abedf98760b"
+    }
+  ],
+  "validation": {
+    "validator_controls": 36,
+    "reader_regression": 6567
+  }
+}

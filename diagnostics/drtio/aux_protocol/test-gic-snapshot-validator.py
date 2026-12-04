@@ -36,6 +36,8 @@ mutations={
  'timezone-missing':lambda f:f.update(started_utc='2026-11-26T00:00:00'),
  'changed-bookend':lambda f:f['after']['banks'][0].update(pmr=128),
  'acknowledge-read':lambda f:f['before']['banks'][0]['read_addresses'].append(m.CPU+12),
+ 'aliased-eoi-read':lambda f:f['before']['banks'][0]['read_addresses'].append(m.CPU+0x24),
+ 'amd-deactivate-read':lambda f:f['before']['banks'][0]['read_addresses'].append(0xf9030000),
  'extra-register':lambda f:f['before']['banks'][0]['read_addresses'].append(m.DIST+0x180),
  'duplicate-read':lambda f:f['before']['banks'][0]['read_addresses'].append(m.CPU),
  'typer-array-mismatch':lambda f:f['before']['banks'][0]['distributor'].update(typer=7),

@@ -7,7 +7,8 @@ from pathlib import Path
 # Geometry follows the GICv2 Linux driver; source is reference, not board state.
 GEOMETRY_REFERENCE='https://raw.githubusercontent.com/torvalds/linux/master/drivers/irqchip/irq-gic.c'
 DIST=0xf9010000;CPU=0xf9020000
-FORBIDDEN={CPU+0xc,CPU+0x10,CPU+0x20,CPU+0x1000} # acknowledge/EOI/deactivate
+# AMD UG1087 maps DIR at F9030000; retain generic Arm offset exclusion too.
+FORBIDDEN={CPU+0xc,CPU+0x10,CPU+0x20,CPU+0x24,CPU+0x1000,0xf9030000}
 
 def require(condition,message):
  if not condition:raise ValueError(message)

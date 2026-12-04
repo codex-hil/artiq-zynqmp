@@ -108,3 +108,12 @@ The only SVCs are Linux-user test write/exit; no GIC/MMIO instructions execute.
 Mock qualification is complete at this scope. Next review primary vendor/Arm
 documentation for register read side effects and security/CPU bank selection;
 no live collector follows automatically from these tests.
+
+## Primary documentation follow-up
+
+See [GIC_ACCESS_SEMANTICS.md](GIC_ACCESS_SEMANTICS.md) for cited Arm/AMD
+findings and project decisions. Explicit forbidden-address metadata now also
+contains AMD DIR0xF9030000 and AEOIR0xF9020024; the exact read allowlist already
+excluded both. Validator36 controls and reader6567 regression pass. Live
+backend remains unadmitted. Next is a separate provenance-aware capture-v2
+manifest; the existing mock-v1 format is retained as synthetic qualification.
