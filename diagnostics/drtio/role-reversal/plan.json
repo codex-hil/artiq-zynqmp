@@ -57,7 +57,7 @@
     "/srv/codex-hil-data/artiq-zynqmp/work/kasli-master/artiq/gateware/targets/kasli.py": "4abb4c8c27c8192fa8f919988486ea9bace401401e6726374e63e5766bc3b1b7",
     "/srv/codex-hil-data/artiq-zynqmp/work/kasli-master/artiq/gateware/drtio/core.py": "12ed3fee864879c4dba4e1302f8f8ebf0d116376bc87e3ff099780104f0deb1d"
   },
-  "next_safe_offline": "Consolidate physical-observation admission evidence: exact current-image/restoration identity, canonical lease, available CPU/security view and unresolved gates. RAM composition is qualified only at mock scope; no automatic live binding or deployment.",
+  "next_safe_offline": "Single-view CPU0-executed observer contract with unavailable other view; no live MMIO/backend or deployment",
   "hardware_accessed": false,
   "isolated_master_backend": {
     "status": "THREE_SIMULATION_TESTS_PASS",
@@ -3238,5 +3238,67 @@
       }
     ],
     "evidence": "evidence/genesys-master-integration-2026-12-04/master-gic-s10-composition/report.json"
+  },
+  "master_gic_physical_admission_20261204": {
+    "status": "GIC_PHYSICAL_ADMISSION_EVIDENCE_CONSOLIDATED_NOT_READY",
+    "hardware_accessed": false,
+    "lease_acquired": false,
+    "lease_availability": "NOT_OBSERVED",
+    "current_image_verified": false,
+    "live_backend_qualified": false,
+    "restore_file_bindings_match": true,
+    "restore_file_count": 7,
+    "restoration_executed": false,
+    "storage_status": "STORAGE_ADMISSION_PASS",
+    "restore_reserve_allocated": false,
+    "physical_observation_ready": false,
+    "runtime_admitted": false,
+    "open_observation_gates": [
+      "CURRENT_IMAGE_BOARD_TRANSPORT",
+      "CPU0_BANK_SECURITY_ATTRIBUTES",
+      "LIVE_CONTEXT_SAMPLING",
+      "ACCESS_TIMEOUT_BUS_BEHAVIOR",
+      "PHYSICAL_SERVICE_COEXISTENCE"
+    ],
+    "broader_role_gates_not_applied_to_genesys_only_read": [
+      "Kasli physical cable/port and own lease if untouched",
+      "Two-board runtime/clock/GT/timing qualification"
+    ],
+    "bindings": [
+      {
+        "path": "evidence/genesys-master-integration-2026-12-04/master-gic-s10-composition/report.json",
+        "sha256": "a63f149ea2a686f7405e5f95b53c4c0762a1e678f63e28a3aa82678220ee5134"
+      },
+      {
+        "path": "evidence/fsbl-sys-definitions-hardware-2026-10-22/results.json",
+        "sha256": "c48cb47dffdba4842ef446fe9c17e65862ddc24cb528de9d941e58cfb4d41444"
+      },
+      {
+        "path": "evidence/genesys-master-integration-2026-11-17/startup-recovery-review/report.json",
+        "sha256": "007e369b129ad82b2b533fc839ef96eac893ad087664d24c0a24ddd35a2a99ea"
+      },
+      {
+        "path": "scripts/load_rtio_runtime.py",
+        "sha256": "9172a0bc1183a218064d6333d86e45130db89cad73809d7245989eda6dcb45e7"
+      },
+      {
+        "path": "scripts/test_candidate_runtime_hw.py",
+        "sha256": "2f21f117667846f44a745afcfb4b9bc894710d061418a3398a5145eab88cb0bc"
+      },
+      {
+        "path": "scripts/check_hw_storage.py",
+        "sha256": "86ae50d19a33ad75038144d67a95fdce0c92b58e6d381825463b9c6f4c819aeb"
+      },
+      {
+        "path": "diagnostics/drtio/aux_protocol/GIC_ACCESS_SEMANTICS.md",
+        "sha256": "ff2a3ecee8fe335c30d7a90f528d44134fd5bf02b9ec8552131eae5c9708e0b2"
+      },
+      {
+        "path": "diagnostics/drtio/aux_protocol/GIC_PHYSICAL_ADMISSION.md",
+        "sha256": "bca08cba59579a990cbd25b514c950f752f1ff1b79fee711736d3f56efa7e4ac"
+      }
+    ],
+    "next_safe_offline": "Single-view CPU0-executed observer contract with unavailable other view; no live MMIO/backend or deployment",
+    "evidence": "evidence/genesys-master-integration-2026-12-04/master-gic-physical-admission/report.json"
   }
 }
