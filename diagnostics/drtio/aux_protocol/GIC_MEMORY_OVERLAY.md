@@ -1,3 +1,11 @@
+2026-12-05 qualification update: S10 job `20261205T204840Z-4cfef35a`
+PASS1211 controls, eleven actual-inventory rows checked at known occupied
+locations, forced failure correctly rejected. Five input hashes/mode outputs
+verified. Workload exit0; wall0.642624s, CPU0.0001782236h,
+process peakRSS31040KiB, cgroup peak30064640B. Logs/accounting retained.
+No free-region search, allocation authority or hardware action. Preparation
+notes below retain the original tested scope.
+
 # Partial memory interval overlay — preparation, 2026-12-05
 
 S10 job `20261205T204840Z-4cfef35a` queued behind one existing job;

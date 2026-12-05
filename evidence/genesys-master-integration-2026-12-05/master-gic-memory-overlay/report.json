@@ -1,9 +1,14 @@
 {
-  "status": "IMPLEMENTED_NOT_QUALIFIED_JOB_QUEUED",
-  "job_id": "20261205T204840Z-4cfef35a",
-  "inputs_verified": 5,
-  "hardware_access": false,
+  "status": "PARTIAL_MEMORY_OVERLAY_PASS",
+  "controls": 1211,
+  "actual_inventory_rows": 11,
   "allocation_admitted": false,
+  "hardware_access": false,
   "free_regions_searched": false,
-  "next": "Collect existing job20261205T204840Z-4cfef35a; inspect actual workload outcome, preserve provenance and incomplete-inventory refusal."
+  "evidence_classes_preserved": true,
+  "limits": [
+    "Single explicit candidate, partial inventory only",
+    "Actual inventory probes target occupied ranges only; no allocation selected"
+  ],
+  "forced_failure_refused": true
 }
