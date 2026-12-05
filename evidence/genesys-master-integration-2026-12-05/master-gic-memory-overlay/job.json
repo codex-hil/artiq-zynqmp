@@ -1,0 +1,29 @@
+{
+  "project_task": "GRAVIQ-ARTIQ-GENESYS-GIC-MEMORY-OVERLAY-001",
+  "activity_category": "research",
+  "activity_description": "Qualify partial interval overlay with cache footprints and provenance classes, synthetic boundaries and known occupied retained CPU/DMA/restore ranges; no free-region search.",
+  "source": "/home/codex-hil/graviq-plock/tasks/gic-memory-overlay-20261205-v1",
+  "files": [
+    "gic_memory_overlay.py",
+    "test_gic_memory_overlay.py",
+    "s10-gic-memory-overlay.py",
+    "exclusions.json",
+    "exclusions-binding.json"
+  ],
+  "command": [
+    "python3",
+    "s10-gic-memory-overlay.py"
+  ],
+  "cpus": 2,
+  "memory_mib": 512,
+  "memory_swap_mib": 0,
+  "seconds": 180,
+  "id": "20261205T204840Z-4cfef35a",
+  "inputs": {
+    "gic_memory_overlay.py": "1ec289b9e724f3f41fee26a8907cd7d65337187da95a6ef5214b4efbdf86838b",
+    "test_gic_memory_overlay.py": "c40fe02955d8ec0492b52c5d2e7deaac74235026cad96272d7508f8281ca93f4",
+    "s10-gic-memory-overlay.py": "6f1545a1b5dd2754007879a11f1c3661a86dad9305495080e8339b7f3f52e829",
+    "exclusions.json": "78ff87731268d29d8b6d4a61f25063984c8f611b4688aabedbe6cb59970df4fb",
+    "exclusions-binding.json": "a0e274e17e724f1694773b2175037a70f82bc6ac92e9074cc363debdb026db47"
+  }
+}
