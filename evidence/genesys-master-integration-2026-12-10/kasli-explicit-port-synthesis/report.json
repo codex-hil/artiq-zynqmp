@@ -1,5 +1,5 @@
 {
-  "status": "32G_SYNTHESIS_V1_RUNNING_V2_QUEUED_OUTPUT_REVIEWER_PREPARED",
+  "status": "V1_TOOL_SYNTHESIS_MESSAGE_SEEN_JOB_STILL_ACTIVE_FINAL_REPORTS_PENDING",
   "jobs": [
     {
       "revision_fixture": "v1.1",
@@ -183,5 +183,14 @@
     "sha256": "bf8df4514627992bcc45daff67ea66834c09a417cbcf72cfc9535887c45592d8",
     "complete": false,
     "warning": "Vivado12-3521 bootstrap generated clocks specified in more than one group at top.xdc350; requires review after completion, no blanket waiver."
+  },
+  "partial_synthesis_observation": {
+    "job_id": "6f7f8ac7c9794db2a9ee8ff7514c2b16",
+    "tool_message": "Synthesis finished with 0 errors, 0 critical warnings and 200 warnings.",
+    "job_terminal": false,
+    "complete_artifacts_available": false,
+    "log_path": "/srv/codex-hil-nvme/kasli-port-synthesis-20261210-state/v1.1-post-synth-live.log",
+    "log_sha256": "e714248443e3a999507011fcbd34137aaadb8e7261168e89c9ea524144823335",
+    "observation": "Log does not yet advance beyond synthesis report; worker remains active. Read-only inspection of local worker logging code found no pipe buffering or fixed log truncation. No asserted cause, no job interruption/retry. Existing 40min execution bound retained."
   }
 }
