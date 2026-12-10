@@ -1,0 +1,87 @@
+{
+  "server": "s10",
+  "cpu_count": 40,
+  "cpu_budget": 20,
+  "memory_budget_mib": 108544,
+  "reserved_cpus": 4,
+  "reserved_memory_mib": 32768,
+  "memory_available_mib": 113756,
+  "disk_free_bytes": 556905943040,
+  "max_parallel": 2,
+  "running": 1,
+  "queued": 1,
+  "toolchains": {
+    "native-c": {
+      "validated": true,
+      "available": true,
+      "version": "gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+      "validation_reference": "/home/gkasprowicz/lab-build-worker/evidence/native-c-qualification.json",
+      "license_status": "not_required",
+      "license_checked": null
+    },
+    "native-cpp": {
+      "validated": true,
+      "available": true,
+      "version": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+      "validation_reference": "/home/gkasprowicz/lab-build-worker/evidence/native-cpp-qualification.json",
+      "license_status": "not_required",
+      "license_checked": null
+    },
+    "rust": {
+      "validated": true,
+      "available": true,
+      "version": "{\"rustc\": \"rustc 1.75.0 (82e1608df 2023-12-21) (built from a source tarball)\", \"cargo\": \"cargo 1.75.0\"}",
+      "validation_reference": "/home/gkasprowicz/lab-build-worker/evidence/s10-rust-qualification.json",
+      "license_status": "not_required",
+      "license_checked": null
+    },
+    "vivado": {
+      "validated": true,
+      "available": true,
+      "version": "2025.2",
+      "validation_reference": "/home/gkasprowicz/lab-build-worker/evidence/s10-vivado-profile-qualification.json",
+      "license_status": "available",
+      "license_checked": "2026-12-10T14:30:34.155754+00:00"
+    },
+    "quartus": {
+      "validated": true,
+      "available": true,
+      "version": "25.1std",
+      "validation_reference": "/home/gkasprowicz/lab-build-worker/evidence/s10-quartus-profile-qualification.json",
+      "license_status": "not_required",
+      "license_checked": null
+    },
+    "gowin": {
+      "validated": false,
+      "available": false,
+      "version": null,
+      "validation_reference": null,
+      "license_status": "unknown",
+      "license_checked": "2026-12-10T14:30:34.205703+00:00"
+    },
+    "litex": {
+      "validated": false,
+      "available": false,
+      "version": null,
+      "validation_reference": null,
+      "license_status": "not_required",
+      "license_checked": null
+    },
+    "open-eda": {
+      "validated": true,
+      "available": true,
+      "version": "{\"ghdl\": \"GHDL 4.1.0 (Ubuntu 4.1.0+dfsg-0ubuntu2.1) [Dunoon edition]\", \"verilator\": \"Verilator 5.020 2024-01-01 rev (Debian 5.020-1)\", \"yosys\": \"Yosys 0.33 (git sha1 2584903a060)\", \"iverilog\": \"Icarus Verilog version 12.0 (stable) ()\", \"ngspice\": \"******\"}",
+      "validation_reference": "/home/gkasprowicz/lab-build-worker/evidence/s10-open-eda-qualification.json",
+      "license_status": "not_required",
+      "license_checked": null
+    },
+    "arm-none-eabi": {
+      "validated": true,
+      "available": true,
+      "version": "arm-none-eabi-gcc (15:13.2.rel1-2) 13.2.1 20231009",
+      "validation_reference": "/home/gkasprowicz/lab-build-worker/evidence/s10-arm-none-eabi-qualification.json",
+      "license_status": "not_required",
+      "license_checked": null
+    }
+  }
+}
