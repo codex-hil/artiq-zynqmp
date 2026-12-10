@@ -1,10 +1,10 @@
 {
-  "status": "V1_TOOL_SYNTHESIS_MESSAGE_SEEN_JOB_STILL_ACTIVE_FINAL_REPORTS_PENDING",
+  "status": "V1_32G_TIMEOUT_NO_DCP_V2_RUNNING_BOUNDED_DIAGNOSTIC_QUEUED",
   "jobs": [
     {
       "revision_fixture": "v1.1",
       "job_id": "6f7f8ac7c9794db2a9ee8ff7514c2b16",
-      "observed_state": "running",
+      "observed_state": "timeout",
       "input_hashes": {
         "VexRiscv_IMA.v": "ef0365e425cd94a16d359522fd1a2c2a40815bf412e5bea87bfe311a8dcd4e2f",
         "en_replaces_rom.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
@@ -29,7 +29,7 @@
     {
       "revision_fixture": "v2.1",
       "job_id": "67980cdc7ec64cde9a6dcaa2ea33a6dd",
-      "observed_state": "queued",
+      "observed_state": "running",
       "input_hashes": {
         "VexRiscv_G.v": "e22021ca03f21e5b4c2d3126e89c30e17664b47085e769fc061c51d81f8d1b9f",
         "VexRiscv_IMA_wide.v": "bdfaf9e20e34ad64f2fe5767e37b525e6d5be52010d7bc2d1b4ce95e8cf75b18",
@@ -156,7 +156,7 @@
     "Firmware initialization is unchanged generated fixture data; not a qualified boot package.",
     "Original XDC retained; mr_ff matching audit is pending actual synthesized objects."
   ],
-  "next_safe_offline": "Monitor/collect existing 32GiB synthesis attempts 6f7f8ac7c9794db2a9ee8ff7514c2b16 and 67980cdc7ec64cde9a6dcaa2ea33a6dd via HP buildctl REST. Verify final exit/checkpoint and mapped GTP/clock/mr_ff objects; no blind retry or duplicate build.",
+  "next_safe_offline": "Collect existing v2.1 job67980cdc7ec64cde9a6dcaa2ea33a6dd and diagnostic f2c64d51f3d648cca4c664c1fde3fb88 via HP REST; diagnose stage/process observations before any further synthesis retry.",
   "initial_synthesis_attempts": [
     {
       "revision": "v1.1",
@@ -192,5 +192,50 @@
     "log_path": "/srv/codex-hil-nvme/kasli-port-synthesis-20261210-state/v1.1-post-synth-live.log",
     "log_sha256": "e714248443e3a999507011fcbd34137aaadb8e7261168e89c9ea524144823335",
     "observation": "Log does not yet advance beyond synthesis report; worker remains active. Read-only inspection of local worker logging code found no pipe buffering or fixed log truncation. No asserted cause, no job interruption/retry. Existing 40min execution bound retained."
+  },
+  "v1_32g_terminal": {
+    "state": "timeout",
+    "job_id": "6f7f8ac7c9794db2a9ee8ff7514c2b16",
+    "checkpoint_present": false,
+    "artifacts_directory_present": false,
+    "console_path": "/srv/codex-hil-nvme/kasli-port-synth-explicit-v1.1-20261210-v2/collected/console.log",
+    "console_sha256": "e714248443e3a999507011fcbd34137aaadb8e7261168e89c9ea524144823335",
+    "result": {
+      "cpu_seconds": 884.861126,
+      "cpu_hours": 0.24579475722222222,
+      "memory_peak_bytes": 9102184448.0,
+      "systemd": {
+        "RuntimeMaxUSec": "40min",
+        "Result": "timeout",
+        "ExecMainStatus": "15",
+        "ControlGroup": "",
+        "MemoryPeak": "9102184448",
+        "CPUUsageNSec": "884861126000",
+        "CPUQuotaPerSecUSec": "4s",
+        "MemoryMax": "34359738368",
+        "MemorySwapMax": "0",
+        "LoadState": "loaded",
+        "ActiveState": "failed",
+        "SubState": "failed"
+      },
+      "execution_started": "2026-12-10T15:34:28.253086857+01:00",
+      "execution_ended": "2026-12-10T16:14:28.122884024+01:00",
+      "container_oom_killed": false,
+      "container_exit_code": 1,
+      "compiler_cpu_seconds": 878.497114,
+      "compiler_cpu_hours": 0.24402697611111113,
+      "compiler_memory_peak_bytes": 9083625472,
+      "compiler_accounting_scope": "Last live container cgroup sample; not an exact final total"
+    },
+    "actual_wall_limit_seconds": 2400,
+    "diagnosis": "Tool printed synthesis summary but command did not return before runtime bound; no DCP/reports produced. Exact blocking point remains unknown."
+  },
+  "diagnostic_job": {
+    "job_id": "f2c64d51f3d648cca4c664c1fde3fb88",
+    "state": "queued",
+    "bounded_seconds": 900,
+    "worker_bound_seconds": 960,
+    "purpose": "Observe exact command begin/end and own process-tree state; identical HDL/XDC, observability-only Tcl.",
+    "result": "PENDING"
   }
 }
