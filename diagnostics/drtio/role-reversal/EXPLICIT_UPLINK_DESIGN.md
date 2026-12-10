@@ -1,0 +1,50 @@
+2026-12-10 source-copy qualification: REST S10 job
+`24950cea205548f18d36a77770382770` PASS48 controls/38 ordered cases,
+forced failure refused. Four submitted hashes, outputs and two local candidate
+copy digests matched collected mapping evidence. Defaults exact-byte unchanged;
+master/standalone and non-constructor methods unchanged by AST. Isolated guards,
+fake-pad/control requests and physical LED pairing checked. Clock/recovery tail
+remains byte-identical; this does not establish its correctness on another lane.
+No Migen elaboration, synthesis, timing, actual revision/port identity or HIL.
+Test-only v1.1(1,2) and v2.1(1,2,3) copies are retained on NVMe; neither selected
+as actual KASLI04. HP collected actual REST result/accounting automatically.
+Wall3.571597s; cgroup CPU0.0011667194h/peak44818432B, compiler-container
+CPU0.0010206511h/peak25329664B; scopes are distinct and not additive work hours.
+
+# Explicit Kasli satellite uplink — copy-only candidate
+
+The unmodified SatelliteBase selects logical channel0 as upstream, AUX0,
+rtio_rx0, receive synchronizer, WRPLL reference and first GTP TX clock. Its
+pad list starts at SFP0, which conflicts with the owner's Ethernet-connected
+port. Excluding SFP0 is required; swapping0/1 would make Ethernet-facing SFP0
+an active DRTIO repeater and is not acceptable.
+
+The text-only generator takes a supported explicit board revision and ordered
+unique SFP tuple that excludes0. First tuple entry becomes channel0/upstream;
+remaining entries retain the upstream code's repeater/AUX numbering by logical
+index. Physical controls are requested for exactly those selected ports and
+virtual LEDs follow physical port indices. Explicit mode refuses SATA and
+revision mismatch before BaseSoC construction. Defaults return the original
+source byte-for-byte; the actual upstream file is not edited.
+
+Example design fixture: v1.1 ports(1,2), or v2.1 ports(1,2,3). These are separate
+synthetic revision cases, not a selection of actual KASLI04 revision or connector.
+The earlier JSON hw_rev v2.1 remains unverified. No JSON-only field remaps the
+stock target. The generated source is not installed or selected by a launcher.
+
+All downstream uses of channel0 remain mechanically unchanged, so their source
+intent follows the first selected pad. This is not proof of GTP placement,
+clock/Si5324 routing, recovered-clock behavior, reset/CDC/timing or actual CSR
+layout. Those require elaboration and subsequent build qualification on S10.
+No clock chip, firmware, flash or installed board state is changed.
+
+An excluded Ethernet port does not implement a MAC or preserve the stock
+Ethernet service in a satellite image. Existing live Ethernet management must
+not be interrupted by loading this candidate on the basis of source checks.
+Before compilation bind actual board revision and connector mapping; separately
+resolve whether active Kasli Ethernet management must coexist with satellite
+operation. Preserve current cables and running configurations.
+
+Next test the text generator on S10: unchanged defaults, rejected Ethernet0/
+duplicate/invalid/SATA/revision cases, exact ordered requests/control/LED maps,
+and unchanged master/standalone/FPU-unrelated source. No elaboration/HIL claim.

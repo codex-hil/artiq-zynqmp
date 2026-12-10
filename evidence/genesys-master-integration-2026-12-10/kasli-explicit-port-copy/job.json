@@ -1,0 +1,91 @@
+{
+  "id": "24950cea205548f18d36a77770382770",
+  "project": "graviq",
+  "owner": "controller",
+  "state": "completed",
+  "priority": 0,
+  "created": "2026-12-10T13:35:04.665530+00:00",
+  "started": "2026-12-10T13:35:05.230950+00:00",
+  "ended": "2026-12-10T13:35:09.574835+00:00",
+  "spec": {
+    "activity_category": "research",
+    "activity_description": "Qualify text-only Kasli satellite explicit-uplink copy transformation with fake pads and AST controls, excluding Ethernet port; no gateware elaboration or hardware.",
+    "command": [
+      "python3",
+      "run_satellite_port_copy_tests.py"
+    ],
+    "cpus": 1,
+    "inputs": {
+      "kasli-target.py": "227542f02c72cd5861889d6a6a0b0eecef25a8454468b2b1a80cb60e0f64c0a2",
+      "prepare_satellite_port_copy.py": "948b4a28e6f865068970a08af89a0de4175db7589240b465f8272a95b204e760",
+      "run_satellite_port_copy_tests.py": "c3369807f13165ce4177102cef16be933a868e17b43cc8fa2c12a478e6885dff",
+      "test_satellite_port_copy.py": "def609fe289d31411ff29c7b9294d9e03793f414700465ed26b5751e93a012b7"
+    },
+    "memory_mib": 512,
+    "priority": 0,
+    "project": "graviq",
+    "project_task": "GRAVIQ-ARTIQ-KASLI-EXPLICIT-PORT-COPY-001",
+    "seconds": 180,
+    "source_version": null,
+    "toolchain": "native-c"
+  },
+  "result": {
+    "id": "24950cea205548f18d36a77770382770",
+    "started": "2026-12-10T13:35:06.003207+00:00",
+    "ended": "2026-12-10T13:35:09.574835+00:00",
+    "elapsed_seconds": 3.571596819907427,
+    "exit_code": 0,
+    "error": null,
+    "process_cpu_seconds": 3.542725,
+    "largest_process_peak_rss_kib": 22744,
+    "inputs": {
+      "kasli-target.py": "227542f02c72cd5861889d6a6a0b0eecef25a8454468b2b1a80cb60e0f64c0a2",
+      "prepare_satellite_port_copy.py": "948b4a28e6f865068970a08af89a0de4175db7589240b465f8272a95b204e760",
+      "run_satellite_port_copy_tests.py": "c3369807f13165ce4177102cef16be933a868e17b43cc8fa2c12a478e6885dff",
+      "test_satellite_port_copy.py": "def609fe289d31411ff29c7b9294d9e03793f414700465ed26b5751e93a012b7"
+    },
+    "source_version": null,
+    "activity_description": "Qualify text-only Kasli satellite explicit-uplink copy transformation with fake pads and AST controls, excluding Ethernet port; no gateware elaboration or hardware.",
+    "activity_category": "research",
+    "compiler_cpu_seconds": 3.674344,
+    "compiler_cpu_hours": 0.001020651111111111,
+    "compiler_memory_peak_bytes": 25329664,
+    "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+    "compiler_memory_events": {
+      "low": 0,
+      "high": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_kill": 0,
+      "oom_group_kill": 0
+    },
+    "container_exit_code": 0,
+    "engine_reported_oom": false,
+    "container_oom_killed": false,
+    "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+    "container_started": "2026-12-10T14:35:05.950184065+01:00",
+    "container_finished": "2026-12-10T14:35:09.582245092+01:00",
+    "cpu_seconds": 4.20019,
+    "cpu_hours": 0.0011667194444444444,
+    "memory_peak_bytes": 44818432.0,
+    "systemd": {
+      "RuntimeMaxUSec": "3min",
+      "Result": "success",
+      "ExecMainStatus": "0",
+      "ControlGroup": "",
+      "MemoryPeak": "44818432",
+      "CPUUsageNSec": "4200190000",
+      "CPUQuotaPerSecUSec": "1s",
+      "MemoryMax": "536870912",
+      "MemorySwapMax": "0",
+      "LoadState": "loaded",
+      "ActiveState": "active",
+      "SubState": "exited"
+    },
+    "execution_started": "2026-12-10T14:35:05.950184065+01:00",
+    "execution_ended": "2026-12-10T14:35:09.582245092+01:00"
+  },
+  "unit": "lab-job-24950cea205548f18d36a77770382770.service",
+  "cancel_requested": 0,
+  "request_key": "bb5832693467494a8a1e1e829486711a"
+}

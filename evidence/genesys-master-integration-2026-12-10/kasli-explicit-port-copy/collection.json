@@ -1,0 +1,38 @@
+{
+  "status": "FOUR_INPUT_HASHES_REPORTS_COPY_DIGESTS_VERIFIED",
+  "transport": "S10 REST/buildctl via HP; no direct S10 SSH",
+  "local_artifacts": "/srv/codex-hil-nvme/kasli-explicit-ports-20261210-v1/collected",
+  "artifact_sha256": {
+    "enabled.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "enabled.stdout": "592bb422f56c0e466f9996adfb0fd7c9779fd906b47a3ff010b8cf5b0e91b1ab",
+    "negative.stderr": "ec27452b826d359cdb29e9fd681281878e780b75328cfb78320bd1c6fab0945e",
+    "negative.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "port-copy-report.json": "b407d68a3ef6b0a5edd822a1bb85d7f67306cb9b0b7a07ca4d0ebbde0b515093",
+    "port-mappings.json": "f6c7651cc56e1176c7354cf35f33d79943fc5f3d4a053ed02a8e624173b816d3",
+    "report.json": "0be8a815bb228a9333d91264285e699a922e7a4030efaee1be2b7d19c5cdd5fa"
+  },
+  "candidate_copies": [
+    {
+      "path": "/srv/codex-hil-nvme/kasli-explicit-ports-20261210-v1/kasli-explicit-ports-v1.1.py",
+      "sha256": "b036d3ed0fa0d34392f74360cb0020649275e18b3e79e81b79eece16ed2c8e35",
+      "hw_rev_fixture": "v1.1",
+      "ports": [
+        1,
+        2
+      ],
+      "actual_board_selection": false
+    },
+    {
+      "path": "/srv/codex-hil-nvme/kasli-explicit-ports-20261210-v1/kasli-explicit-ports-v2.1.py",
+      "sha256": "25e992c25bbbc60d84c214f6b17e5533f2d522fe2c901bb69136249d3e0c80ef",
+      "hw_rev_fixture": "v2.1",
+      "ports": [
+        1,
+        2,
+        3
+      ],
+      "actual_board_selection": false
+    }
+  ],
+  "hardware_admitted": false
+}
