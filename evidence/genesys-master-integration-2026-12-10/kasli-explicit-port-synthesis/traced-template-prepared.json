@@ -1,0 +1,20 @@
+{
+  "status": "PREPARED_NOT_SUBMITTED",
+  "original_sha256": "42d66199b90e19540aa0fb5cfe50050502086ff7f26448115c0dd10b8321882e",
+  "traced_sha256": "6cfb7262d212095512e35fafb408c1f87c53c22e24da0c133f2128e97ba1616d",
+  "commands_identical_after_removing_observability": true,
+  "tracked_commands": [
+    "read_xdc",
+    "synth_design",
+    "write_checkpoint",
+    "report_utilization",
+    "report_timing_summary",
+    "report_clocks",
+    "report_cdc",
+    "write_xdc"
+  ],
+  "purpose": "Identify whether synth_design returned, checkpoint write started/finished, or a specific report hangs; separate append-only stage artifact and flushed console. Does not change constraints or synthesis options.",
+  "submission_gate": "Wait for terminal state and collect current job; inspect evidence before any retry.",
+  "hardware_access": false,
+  "vivado_executed": false
+}
