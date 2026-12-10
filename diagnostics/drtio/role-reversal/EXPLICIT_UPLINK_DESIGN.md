@@ -1,3 +1,5 @@
+2026-12-10: Actual generated Verilog/XDC and emitted GTPE2 pad/8ns RX-clock binding PASS on S10 REST job56da71ee3f9d4896974ade74f0c5e95d (stock v2.1 plus explicit v1.1/v2.1). All7 inputs and generated-file hashes verified; SFP1 pins D5/C5 TX and D11/C11 RX, explicit SFP0 absent. Source platform maps only; board revision/connector unverified. No synthesis/place/CDC/timing/HW. Existing upstream mr_ff get_nets false-path effectiveness remains UNQUALIFIED before timing signoff. HP automatic collection and actual accounting retained. Next synthesis-only source closure and mapped-XDC/clock review on S10, no physical board selection. Evidence evidence/genesys-master-integration-2026-12-10/kasli-explicit-port-verilog/report.json.
+
 2026-12-10 actual Migen qualification: REST S10 job
 `dee68cbae2d8421db2359ff684affa3a` construction/finalization/fragment PASS
 for stock v2.1 and separate explicit v1.1(1,2), v2.1(1,2,3) fixtures.

@@ -1,0 +1,227 @@
+{
+  "status": "GENERATED_VERILOG_XDC_AND_EMITTED_GTP_PIN_CLOCK_REVIEW_PASS",
+  "job_id": "56da71ee3f9d4896974ade74f0c5e95d",
+  "inputs_verified": {
+    "description.json": "50c22779b30fca53a2d20a3e2d76256cbde518d64feb5aec17a276d56bb844bb",
+    "numpy-1.26.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "ffa75af20b44f8dba823498024771d5ac50620e6915abac414251bd971b4529f",
+    "prepare_satellite_port_copy.py": "948b4a28e6f865068970a08af89a0de4175db7589240b465f8272a95b204e760",
+    "run_satellite_port_verilog.py": "b5b857774ed63598d7af1bf89eff0a66162ef1d0cccddce4c167d411fba4f50b",
+    "source-manifest.json": "a4cdc9cdd4e97af49dd8cdb6f76360bbc3af7c4ede444cc4f6cb341ed69ebdf5",
+    "sources.tar.gz": "efaad87e04cc90dc9a6df06a18942db0a0a980b91c5f58f547cc401599bd4612",
+    "wheel-binding.json": "db6b948f9a8359f8901518825bd7c52aa3fea3d1e9cda7a01624f4042b2b1d22"
+  },
+  "artifact_directory": "/srv/codex-hil-nvme/kasli-port-verilog-20261210-v1/collected/artifacts",
+  "hp_artifact_directory": "/srv/hp-data/lab-build-artifacts/s10/56da71ee3f9d4896974ade74f0c5e95d",
+  "review": [
+    {
+      "mode": "default-v2.1",
+      "channels": [
+        {
+          "instance": "GTPE2_CHANNEL",
+          "physical_sfp": 0,
+          "emitted_ports": {
+            "GTPTXP": "sfp_txp",
+            "GTPTXN": "sfp_txn",
+            "GTPRXP": "sfp_rxp",
+            "GTPRXN": "sfp_rxn",
+            "RXOUTCLK": "genericsatellite_gtp58_rxoutclk"
+          },
+          "rx_clock_period_ns": 8
+        },
+        {
+          "instance": "GTPE2_CHANNEL_1",
+          "physical_sfp": 1,
+          "emitted_ports": {
+            "GTPTXP": "sfp_txp_1",
+            "GTPTXN": "sfp_txn_1",
+            "GTPRXP": "sfp_rxp_1",
+            "GTPRXN": "sfp_rxn_1",
+            "RXOUTCLK": "genericsatellite_gtp215_rxoutclk"
+          },
+          "rx_clock_period_ns": 8
+        },
+        {
+          "instance": "GTPE2_CHANNEL_2",
+          "physical_sfp": 2,
+          "emitted_ports": {
+            "GTPTXP": "sfp_txp_2",
+            "GTPTXN": "sfp_txn_2",
+            "GTPRXP": "sfp_rxp_2",
+            "GTPRXN": "sfp_rxn_2",
+            "RXOUTCLK": "genericsatellite_gtp372_rxoutclk"
+          },
+          "rx_clock_period_ns": 8
+        },
+        {
+          "instance": "GTPE2_CHANNEL_3",
+          "physical_sfp": 3,
+          "emitted_ports": {
+            "GTPTXP": "sfp_txp_3",
+            "GTPTXN": "sfp_txn_3",
+            "GTPRXP": "sfp_rxp_3",
+            "GTPRXN": "sfp_rxn_3",
+            "RXOUTCLK": "genericsatellite_gtp529_rxoutclk"
+          },
+          "rx_clock_period_ns": 8
+        }
+      ],
+      "selected_ports": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "source_pin_binding_only": true
+    },
+    {
+      "mode": "explicit-v1.1",
+      "channels": [
+        {
+          "instance": "GTPE2_CHANNEL",
+          "physical_sfp": 1,
+          "emitted_ports": {
+            "GTPTXP": "sfp_txp",
+            "GTPTXN": "sfp_txn",
+            "GTPRXP": "sfp_rxp",
+            "GTPRXN": "sfp_rxn",
+            "RXOUTCLK": "gtp58_rxoutclk"
+          },
+          "rx_clock_period_ns": 8
+        },
+        {
+          "instance": "GTPE2_CHANNEL_1",
+          "physical_sfp": 2,
+          "emitted_ports": {
+            "GTPTXP": "sfp_txp_1",
+            "GTPTXN": "sfp_txn_1",
+            "GTPRXP": "sfp_rxp_1",
+            "GTPRXN": "sfp_rxn_1",
+            "RXOUTCLK": "gtp215_rxoutclk"
+          },
+          "rx_clock_period_ns": 8
+        }
+      ],
+      "selected_ports": [
+        1,
+        2
+      ],
+      "source_pin_binding_only": true
+    },
+    {
+      "mode": "explicit-v2.1",
+      "channels": [
+        {
+          "instance": "GTPE2_CHANNEL",
+          "physical_sfp": 1,
+          "emitted_ports": {
+            "GTPTXP": "sfp_txp",
+            "GTPTXN": "sfp_txn",
+            "GTPRXP": "sfp_rxp",
+            "GTPRXN": "sfp_rxn",
+            "RXOUTCLK": "genericsatellite_gtp58_rxoutclk"
+          },
+          "rx_clock_period_ns": 8
+        },
+        {
+          "instance": "GTPE2_CHANNEL_1",
+          "physical_sfp": 2,
+          "emitted_ports": {
+            "GTPTXP": "sfp_txp_1",
+            "GTPTXN": "sfp_txn_1",
+            "GTPRXP": "sfp_rxp_1",
+            "GTPRXN": "sfp_rxn_1",
+            "RXOUTCLK": "genericsatellite_gtp215_rxoutclk"
+          },
+          "rx_clock_period_ns": 8
+        },
+        {
+          "instance": "GTPE2_CHANNEL_2",
+          "physical_sfp": 3,
+          "emitted_ports": {
+            "GTPTXP": "sfp_txp_2",
+            "GTPTXN": "sfp_txn_2",
+            "GTPRXP": "sfp_rxp_2",
+            "GTPRXN": "sfp_rxn_2",
+            "RXOUTCLK": "genericsatellite_gtp372_rxoutclk"
+          },
+          "rx_clock_period_ns": 8
+        }
+      ],
+      "selected_ports": [
+        1,
+        2,
+        3
+      ],
+      "source_pin_binding_only": true
+    }
+  ],
+  "accounting": {
+    "id": "56da71ee3f9d4896974ade74f0c5e95d",
+    "started": "2026-12-10T13:57:56.945254+00:00",
+    "ended": "2026-12-10T13:58:07.382376+00:00",
+    "elapsed_seconds": 10.43711093813181,
+    "exit_code": 0,
+    "error": null,
+    "process_cpu_seconds": 10.138269,
+    "largest_process_peak_rss_kib": 117176,
+    "inputs": {
+      "description.json": "50c22779b30fca53a2d20a3e2d76256cbde518d64feb5aec17a276d56bb844bb",
+      "numpy-1.26.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "ffa75af20b44f8dba823498024771d5ac50620e6915abac414251bd971b4529f",
+      "prepare_satellite_port_copy.py": "948b4a28e6f865068970a08af89a0de4175db7589240b465f8272a95b204e760",
+      "run_satellite_port_verilog.py": "b5b857774ed63598d7af1bf89eff0a66162ef1d0cccddce4c167d411fba4f50b",
+      "source-manifest.json": "a4cdc9cdd4e97af49dd8cdb6f76360bbc3af7c4ede444cc4f6cb341ed69ebdf5",
+      "sources.tar.gz": "efaad87e04cc90dc9a6df06a18942db0a0a980b91c5f58f547cc401599bd4612",
+      "wheel-binding.json": "db6b948f9a8359f8901518825bd7c52aa3fea3d1e9cda7a01624f4042b2b1d22"
+    },
+    "source_version": null,
+    "activity_description": "Generate actual Migen Verilog and Vivado XDC for stock and two explicit-port Kasli satellite revision fixtures; verify generated pin bindings and GTP counts. No external synthesis or hardware.",
+    "activity_category": "research",
+    "compiler_cpu_seconds": 10.276861,
+    "compiler_cpu_hours": 0.002854683611111111,
+    "compiler_memory_peak_bytes": 210739200,
+    "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+    "compiler_memory_events": {
+      "low": 0,
+      "high": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_kill": 0,
+      "oom_group_kill": 0
+    },
+    "container_exit_code": 0,
+    "engine_reported_oom": false,
+    "container_oom_killed": false,
+    "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+    "container_started": "2026-12-10T14:57:56.898344657+01:00",
+    "container_finished": "2026-12-10T14:58:07.392322953+01:00",
+    "cpu_seconds": 10.848942,
+    "cpu_hours": 0.003013595,
+    "memory_peak_bytes": 229408768.0,
+    "systemd": {
+      "RuntimeMaxUSec": "10min",
+      "Result": "success",
+      "ExecMainStatus": "0",
+      "ControlGroup": "",
+      "MemoryPeak": "229408768",
+      "CPUUsageNSec": "10848942000",
+      "CPUQuotaPerSecUSec": "1s",
+      "MemoryMax": "4294967296",
+      "MemorySwapMax": "0",
+      "LoadState": "loaded",
+      "ActiveState": "active",
+      "SubState": "exited"
+    },
+    "execution_started": "2026-12-10T14:57:56.898344657+01:00",
+    "execution_ended": "2026-12-10T14:58:07.392322953+01:00"
+  },
+  "limitations": [
+    "Source platform pin maps only; actual board revision and physical connector index remain unverified.",
+    "No synthesis, placement, CDC resolution, timing, bitstream or hardware access.",
+    "Existing upstream mr_ff false-path targets get_nets; actual synthesized matching/effectiveness remains unqualified and must be audited before timing signoff.",
+    "No Ethernet MAC implemented for satellite.",
+    "Si5324/recovered-clock hardware routing and restoration remain separate gates."
+  ],
+  "next_safe_offline": "Prepare a source-bound synthesis-only fixture job on S10, including required RTL source closure; inspect synthesis/XDC matching and GTP placement constraints for both revisions without selecting or programming a physical board.",
+  "hardware_access": false,
+  "actual_revision_selected": false
+}

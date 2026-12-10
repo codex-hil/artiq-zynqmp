@@ -1,0 +1,818 @@
+{
+  "status": "MIGEN_VERILOG_XDC_GENERATION_PASS",
+  "cases": [
+    {
+      "status": "GENERATED_VERILOG_XDC_PIN_BINDING_PASS",
+      "mode": "default-v2.1",
+      "hw_rev_fixture": "v2.1",
+      "selected_ports": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "gtpe2_instances": 4,
+      "gtp_pad_identity_checked": [
+        {
+          "logical_channel": 0,
+          "physical_sfp": 0,
+          "role": "upstream",
+          "rx_domain": "rtio_rx0"
+        },
+        {
+          "logical_channel": 1,
+          "physical_sfp": 1,
+          "role": "repeater",
+          "rx_domain": "rtio_rx1"
+        },
+        {
+          "logical_channel": 2,
+          "physical_sfp": 2,
+          "role": "repeater",
+          "rx_domain": "rtio_rx2"
+        },
+        {
+          "logical_channel": 3,
+          "physical_sfp": 3,
+          "role": "repeater",
+          "rx_domain": "rtio_rx3"
+        }
+      ],
+      "physical_control_ports": [],
+      "channel0_rx_clock_first_gtp": true,
+      "aux_memory_regions": [
+        [
+          "drtioaux0_mem",
+          3489660928,
+          16384
+        ],
+        [
+          "drtioaux1_mem",
+          3489677312,
+          16384
+        ],
+        [
+          "drtioaux2_mem",
+          3489693696,
+          16384
+        ],
+        [
+          "drtioaux3_mem",
+          3489710080,
+          16384
+        ]
+      ],
+      "csr_regions": [
+        [
+          "rtio",
+          2684354560,
+          32
+        ],
+        [
+          "crg",
+          3758108672,
+          8
+        ],
+        [
+          "cri_con",
+          3758149632,
+          8
+        ],
+        [
+          "ddrphy",
+          3758110720,
+          8
+        ],
+        [
+          "dfii",
+          3758104576,
+          8
+        ],
+        [
+          "drtioaux0",
+          3758127104,
+          8
+        ],
+        [
+          "drtioaux1",
+          3758131200,
+          8
+        ],
+        [
+          "drtioaux2",
+          3758135296,
+          8
+        ],
+        [
+          "drtioaux3",
+          3758139392,
+          8
+        ],
+        [
+          "drtiorep0",
+          3758129152,
+          8
+        ],
+        [
+          "drtiorep1",
+          3758133248,
+          8
+        ],
+        [
+          "drtiorep2",
+          3758137344,
+          8
+        ],
+        [
+          "drtiosat",
+          3758125056,
+          8
+        ],
+        [
+          "error_led",
+          3758120960,
+          8
+        ],
+        [
+          "gt_drtio",
+          3758123008,
+          8
+        ],
+        [
+          "i2c",
+          3758141440,
+          8
+        ],
+        [
+          "icap",
+          3758116864,
+          8
+        ],
+        [
+          "identifier",
+          3758100480,
+          8
+        ],
+        [
+          "kernel_cpu",
+          3758118912,
+          8
+        ],
+        [
+          "routing_table",
+          3758151680,
+          8
+        ],
+        [
+          "rtio_analyzer",
+          3758153728,
+          8
+        ],
+        [
+          "rtio_dma",
+          3758147584,
+          8
+        ],
+        [
+          "rtio_moninj",
+          3758145536,
+          8
+        ],
+        [
+          "siphaser",
+          3758143488,
+          8
+        ],
+        [
+          "spiflash",
+          3758114816,
+          8
+        ],
+        [
+          "timer0",
+          3758102528,
+          8
+        ],
+        [
+          "uart",
+          3758098432,
+          8
+        ],
+        [
+          "uart_phy",
+          3758096384,
+          8
+        ],
+        [
+          "virtual_leds",
+          3758112768,
+          8
+        ]
+      ],
+      "fragment_special_count": 622,
+      "copy_sha256": "227542f02c72cd5861889d6a6a0b0eecef25a8454468b2b1a80cb60e0f64c0a2",
+      "actual_revision_selected": false,
+      "hardware_access": false,
+      "synthesis_run": false,
+      "generated_files": {
+        "top.v": "218ca392d354abafd78f169f47ec3a52440ada4a2398ab1c31404b939ea19f9c",
+        "top.xdc": "f59234be57cce9c457e31bf62c035e58ae805d7d41e94fcae0d38f6e7a27a0e1"
+      },
+      "pin_bindings": [
+        {
+          "sfp": 0,
+          "field": "txp",
+          "signal": "sfp_txp",
+          "package_pin": "B4"
+        },
+        {
+          "sfp": 0,
+          "field": "txn",
+          "signal": "sfp_txn",
+          "package_pin": "A4"
+        },
+        {
+          "sfp": 0,
+          "field": "rxp",
+          "signal": "sfp_rxp",
+          "package_pin": "B8"
+        },
+        {
+          "sfp": 0,
+          "field": "rxn",
+          "signal": "sfp_rxn",
+          "package_pin": "A8"
+        },
+        {
+          "sfp": 1,
+          "field": "txp",
+          "signal": "sfp_txp_1",
+          "package_pin": "D5"
+        },
+        {
+          "sfp": 1,
+          "field": "txn",
+          "signal": "sfp_txn_1",
+          "package_pin": "C5"
+        },
+        {
+          "sfp": 1,
+          "field": "rxp",
+          "signal": "sfp_rxp_1",
+          "package_pin": "D11"
+        },
+        {
+          "sfp": 1,
+          "field": "rxn",
+          "signal": "sfp_rxn_1",
+          "package_pin": "C11"
+        },
+        {
+          "sfp": 2,
+          "field": "txp",
+          "signal": "sfp_txp_2",
+          "package_pin": "B6"
+        },
+        {
+          "sfp": 2,
+          "field": "txn",
+          "signal": "sfp_txn_2",
+          "package_pin": "A6"
+        },
+        {
+          "sfp": 2,
+          "field": "rxp",
+          "signal": "sfp_rxp_2",
+          "package_pin": "B10"
+        },
+        {
+          "sfp": 2,
+          "field": "rxn",
+          "signal": "sfp_rxn_2",
+          "package_pin": "A10"
+        },
+        {
+          "sfp": 3,
+          "field": "txp",
+          "signal": "sfp_txp_3",
+          "package_pin": "D7"
+        },
+        {
+          "sfp": 3,
+          "field": "txn",
+          "signal": "sfp_txn_3",
+          "package_pin": "C7"
+        },
+        {
+          "sfp": 3,
+          "field": "rxp",
+          "signal": "sfp_rxp_3",
+          "package_pin": "D9"
+        },
+        {
+          "sfp": 3,
+          "field": "rxn",
+          "signal": "sfp_rxn_3",
+          "package_pin": "C9"
+        }
+      ],
+      "verilog_xdc_generated": true
+    },
+    {
+      "status": "GENERATED_VERILOG_XDC_PIN_BINDING_PASS",
+      "mode": "explicit-v1.1",
+      "hw_rev_fixture": "v1.1",
+      "selected_ports": [
+        1,
+        2
+      ],
+      "gtpe2_instances": 2,
+      "gtp_pad_identity_checked": [
+        {
+          "logical_channel": 0,
+          "physical_sfp": 1,
+          "role": "upstream",
+          "rx_domain": "rtio_rx0"
+        },
+        {
+          "logical_channel": 1,
+          "physical_sfp": 2,
+          "role": "repeater",
+          "rx_domain": "rtio_rx1"
+        }
+      ],
+      "physical_control_ports": [
+        1,
+        2
+      ],
+      "channel0_rx_clock_first_gtp": true,
+      "aux_memory_regions": [
+        [
+          "drtioaux0_mem",
+          3489660928,
+          16384
+        ],
+        [
+          "drtioaux1_mem",
+          3489677312,
+          16384
+        ]
+      ],
+      "csr_regions": [
+        [
+          "rtio",
+          2684354560,
+          32
+        ],
+        [
+          "crg",
+          3758108672,
+          8
+        ],
+        [
+          "cri_con",
+          3758137344,
+          8
+        ],
+        [
+          "ddrphy",
+          3758110720,
+          8
+        ],
+        [
+          "dfii",
+          3758104576,
+          8
+        ],
+        [
+          "drtioaux0",
+          3758123008,
+          8
+        ],
+        [
+          "drtioaux1",
+          3758127104,
+          8
+        ],
+        [
+          "drtiorep0",
+          3758125056,
+          8
+        ],
+        [
+          "drtiosat",
+          3758120960,
+          8
+        ],
+        [
+          "gt_drtio",
+          3758118912,
+          8
+        ],
+        [
+          "i2c",
+          3758129152,
+          8
+        ],
+        [
+          "icap",
+          3758114816,
+          8
+        ],
+        [
+          "identifier",
+          3758100480,
+          8
+        ],
+        [
+          "kernel_cpu",
+          3758116864,
+          8
+        ],
+        [
+          "routing_table",
+          3758139392,
+          8
+        ],
+        [
+          "rtio_analyzer",
+          3758141440,
+          8
+        ],
+        [
+          "rtio_dma",
+          3758135296,
+          8
+        ],
+        [
+          "rtio_moninj",
+          3758133248,
+          8
+        ],
+        [
+          "siphaser",
+          3758131200,
+          8
+        ],
+        [
+          "spiflash",
+          3758112768,
+          8
+        ],
+        [
+          "timer0",
+          3758102528,
+          8
+        ],
+        [
+          "uart",
+          3758098432,
+          8
+        ],
+        [
+          "uart_phy",
+          3758096384,
+          8
+        ]
+      ],
+      "fragment_special_count": 402,
+      "copy_sha256": "b036d3ed0fa0d34392f74360cb0020649275e18b3e79e81b79eece16ed2c8e35",
+      "actual_revision_selected": false,
+      "hardware_access": false,
+      "synthesis_run": false,
+      "generated_files": {
+        "top.v": "3e37cfc6a76d7ea10c35c3c8c885bda240fa5a98028cd68cbf43bcf470821b63",
+        "top.xdc": "f055e9379813a813c5765745ffcf91ab3274188c9d7c728943de0bdddc19fd88"
+      },
+      "pin_bindings": [
+        {
+          "sfp": 1,
+          "field": "txp",
+          "signal": "sfp_txp",
+          "package_pin": "D5"
+        },
+        {
+          "sfp": 1,
+          "field": "txn",
+          "signal": "sfp_txn",
+          "package_pin": "C5"
+        },
+        {
+          "sfp": 1,
+          "field": "rxp",
+          "signal": "sfp_rxp",
+          "package_pin": "D11"
+        },
+        {
+          "sfp": 1,
+          "field": "rxn",
+          "signal": "sfp_rxn",
+          "package_pin": "C11"
+        },
+        {
+          "sfp": 2,
+          "field": "txp",
+          "signal": "sfp_txp_1",
+          "package_pin": "B6"
+        },
+        {
+          "sfp": 2,
+          "field": "txn",
+          "signal": "sfp_txn_1",
+          "package_pin": "A6"
+        },
+        {
+          "sfp": 2,
+          "field": "rxp",
+          "signal": "sfp_rxp_1",
+          "package_pin": "B10"
+        },
+        {
+          "sfp": 2,
+          "field": "rxn",
+          "signal": "sfp_rxn_1",
+          "package_pin": "A10"
+        }
+      ],
+      "verilog_xdc_generated": true
+    },
+    {
+      "status": "GENERATED_VERILOG_XDC_PIN_BINDING_PASS",
+      "mode": "explicit-v2.1",
+      "hw_rev_fixture": "v2.1",
+      "selected_ports": [
+        1,
+        2,
+        3
+      ],
+      "gtpe2_instances": 3,
+      "gtp_pad_identity_checked": [
+        {
+          "logical_channel": 0,
+          "physical_sfp": 1,
+          "role": "upstream",
+          "rx_domain": "rtio_rx0"
+        },
+        {
+          "logical_channel": 1,
+          "physical_sfp": 2,
+          "role": "repeater",
+          "rx_domain": "rtio_rx1"
+        },
+        {
+          "logical_channel": 2,
+          "physical_sfp": 3,
+          "role": "repeater",
+          "rx_domain": "rtio_rx2"
+        }
+      ],
+      "physical_control_ports": [],
+      "channel0_rx_clock_first_gtp": true,
+      "aux_memory_regions": [
+        [
+          "drtioaux0_mem",
+          3489660928,
+          16384
+        ],
+        [
+          "drtioaux1_mem",
+          3489677312,
+          16384
+        ],
+        [
+          "drtioaux2_mem",
+          3489693696,
+          16384
+        ]
+      ],
+      "csr_regions": [
+        [
+          "rtio",
+          2684354560,
+          32
+        ],
+        [
+          "crg",
+          3758108672,
+          8
+        ],
+        [
+          "cri_con",
+          3758145536,
+          8
+        ],
+        [
+          "ddrphy",
+          3758110720,
+          8
+        ],
+        [
+          "dfii",
+          3758104576,
+          8
+        ],
+        [
+          "drtioaux0",
+          3758127104,
+          8
+        ],
+        [
+          "drtioaux1",
+          3758131200,
+          8
+        ],
+        [
+          "drtioaux2",
+          3758135296,
+          8
+        ],
+        [
+          "drtiorep0",
+          3758129152,
+          8
+        ],
+        [
+          "drtiorep1",
+          3758133248,
+          8
+        ],
+        [
+          "drtiosat",
+          3758125056,
+          8
+        ],
+        [
+          "error_led",
+          3758120960,
+          8
+        ],
+        [
+          "gt_drtio",
+          3758123008,
+          8
+        ],
+        [
+          "i2c",
+          3758137344,
+          8
+        ],
+        [
+          "icap",
+          3758116864,
+          8
+        ],
+        [
+          "identifier",
+          3758100480,
+          8
+        ],
+        [
+          "kernel_cpu",
+          3758118912,
+          8
+        ],
+        [
+          "routing_table",
+          3758147584,
+          8
+        ],
+        [
+          "rtio_analyzer",
+          3758149632,
+          8
+        ],
+        [
+          "rtio_dma",
+          3758143488,
+          8
+        ],
+        [
+          "rtio_moninj",
+          3758141440,
+          8
+        ],
+        [
+          "siphaser",
+          3758139392,
+          8
+        ],
+        [
+          "spiflash",
+          3758114816,
+          8
+        ],
+        [
+          "timer0",
+          3758102528,
+          8
+        ],
+        [
+          "uart",
+          3758098432,
+          8
+        ],
+        [
+          "uart_phy",
+          3758096384,
+          8
+        ],
+        [
+          "virtual_leds",
+          3758112768,
+          8
+        ]
+      ],
+      "fragment_special_count": 536,
+      "copy_sha256": "25e992c25bbbc60d84c214f6b17e5533f2d522fe2c901bb69136249d3e0c80ef",
+      "actual_revision_selected": false,
+      "hardware_access": false,
+      "synthesis_run": false,
+      "generated_files": {
+        "top.v": "29134cc3d6b4f79beb3afe56d4e36be858c7d9d74fa4067af941aa4c50564cba",
+        "top.xdc": "c6af5f6c1ad6e533112a172e398d3042bea5ddf14cc7d11e5a08fa1d35435ffb"
+      },
+      "pin_bindings": [
+        {
+          "sfp": 1,
+          "field": "txp",
+          "signal": "sfp_txp",
+          "package_pin": "D5"
+        },
+        {
+          "sfp": 1,
+          "field": "txn",
+          "signal": "sfp_txn",
+          "package_pin": "C5"
+        },
+        {
+          "sfp": 1,
+          "field": "rxp",
+          "signal": "sfp_rxp",
+          "package_pin": "D11"
+        },
+        {
+          "sfp": 1,
+          "field": "rxn",
+          "signal": "sfp_rxn",
+          "package_pin": "C11"
+        },
+        {
+          "sfp": 2,
+          "field": "txp",
+          "signal": "sfp_txp_1",
+          "package_pin": "B6"
+        },
+        {
+          "sfp": 2,
+          "field": "txn",
+          "signal": "sfp_txn_1",
+          "package_pin": "A6"
+        },
+        {
+          "sfp": 2,
+          "field": "rxp",
+          "signal": "sfp_rxp_1",
+          "package_pin": "B10"
+        },
+        {
+          "sfp": 2,
+          "field": "rxn",
+          "signal": "sfp_rxn_1",
+          "package_pin": "A10"
+        },
+        {
+          "sfp": 3,
+          "field": "txp",
+          "signal": "sfp_txp_2",
+          "package_pin": "D7"
+        },
+        {
+          "sfp": 3,
+          "field": "txn",
+          "signal": "sfp_txn_2",
+          "package_pin": "C7"
+        },
+        {
+          "sfp": 3,
+          "field": "rxp",
+          "signal": "sfp_rxp_2",
+          "package_pin": "D9"
+        },
+        {
+          "sfp": 3,
+          "field": "rxn",
+          "signal": "sfp_rxn_2",
+          "package_pin": "C9"
+        }
+      ],
+      "verilog_xdc_generated": true
+    }
+  ],
+  "source_files_verified": 1033,
+  "archive_sha256": "efaad87e04cc90dc9a6df06a18942db0a0a980b91c5f58f547cc401599bd4612",
+  "hardware_access": false,
+  "synthesis_run": false,
+  "timing_qualified": false,
+  "actual_board_revision_verified": false,
+  "ethernet_mac_implemented": false
+}
