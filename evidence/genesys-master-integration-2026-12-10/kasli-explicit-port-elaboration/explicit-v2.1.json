@@ -1,0 +1,192 @@
+{
+  "status": "ACTUAL_MIGEN_CONSTRUCTION_FRAGMENT_PASS",
+  "mode": "explicit-v2.1",
+  "hw_rev_fixture": "v2.1",
+  "selected_ports": [
+    1,
+    2,
+    3
+  ],
+  "gtpe2_instances": 3,
+  "gtp_pad_identity_checked": [
+    {
+      "logical_channel": 0,
+      "physical_sfp": 1,
+      "role": "upstream",
+      "rx_domain": "rtio_rx0"
+    },
+    {
+      "logical_channel": 1,
+      "physical_sfp": 2,
+      "role": "repeater",
+      "rx_domain": "rtio_rx1"
+    },
+    {
+      "logical_channel": 2,
+      "physical_sfp": 3,
+      "role": "repeater",
+      "rx_domain": "rtio_rx2"
+    }
+  ],
+  "physical_control_ports": [],
+  "channel0_rx_clock_first_gtp": true,
+  "aux_memory_regions": [
+    [
+      "drtioaux0_mem",
+      3489660928,
+      16384
+    ],
+    [
+      "drtioaux1_mem",
+      3489677312,
+      16384
+    ],
+    [
+      "drtioaux2_mem",
+      3489693696,
+      16384
+    ]
+  ],
+  "csr_regions": [
+    [
+      "rtio",
+      2684354560,
+      32
+    ],
+    [
+      "crg",
+      3758108672,
+      8
+    ],
+    [
+      "cri_con",
+      3758145536,
+      8
+    ],
+    [
+      "ddrphy",
+      3758110720,
+      8
+    ],
+    [
+      "dfii",
+      3758104576,
+      8
+    ],
+    [
+      "drtioaux0",
+      3758127104,
+      8
+    ],
+    [
+      "drtioaux1",
+      3758131200,
+      8
+    ],
+    [
+      "drtioaux2",
+      3758135296,
+      8
+    ],
+    [
+      "drtiorep0",
+      3758129152,
+      8
+    ],
+    [
+      "drtiorep1",
+      3758133248,
+      8
+    ],
+    [
+      "drtiosat",
+      3758125056,
+      8
+    ],
+    [
+      "error_led",
+      3758120960,
+      8
+    ],
+    [
+      "gt_drtio",
+      3758123008,
+      8
+    ],
+    [
+      "i2c",
+      3758137344,
+      8
+    ],
+    [
+      "icap",
+      3758116864,
+      8
+    ],
+    [
+      "identifier",
+      3758100480,
+      8
+    ],
+    [
+      "kernel_cpu",
+      3758118912,
+      8
+    ],
+    [
+      "routing_table",
+      3758147584,
+      8
+    ],
+    [
+      "rtio_analyzer",
+      3758149632,
+      8
+    ],
+    [
+      "rtio_dma",
+      3758143488,
+      8
+    ],
+    [
+      "rtio_moninj",
+      3758141440,
+      8
+    ],
+    [
+      "siphaser",
+      3758139392,
+      8
+    ],
+    [
+      "spiflash",
+      3758114816,
+      8
+    ],
+    [
+      "timer0",
+      3758102528,
+      8
+    ],
+    [
+      "uart",
+      3758098432,
+      8
+    ],
+    [
+      "uart_phy",
+      3758096384,
+      8
+    ],
+    [
+      "virtual_leds",
+      3758112768,
+      8
+    ]
+  ],
+  "fragment_special_count": 536,
+  "copy_sha256": "25e992c25bbbc60d84c214f6b17e5533f2d522fe2c901bb69136249d3e0c80ef",
+  "actual_revision_selected": false,
+  "hardware_access": false,
+  "synthesis_run": false
+}

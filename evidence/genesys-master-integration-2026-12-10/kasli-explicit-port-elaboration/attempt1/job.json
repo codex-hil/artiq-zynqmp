@@ -1,0 +1,93 @@
+{
+  "id": "9362b3c245ca499fa476eed6c41614fa",
+  "project": "graviq",
+  "owner": "controller",
+  "state": "failed",
+  "priority": 0,
+  "created": "2026-12-10T13:46:15.637004+00:00",
+  "started": "2026-12-10T13:46:16.270956+00:00",
+  "ended": "2026-12-10T13:46:17.969086+00:00",
+  "spec": {
+    "activity_category": "research",
+    "activity_description": "Actual Migen construction and fragment/CSR/pad/channel-clock checks for separate default and explicit Kasli satellite source copies; no synthesis or hardware.",
+    "command": [
+      "python3",
+      "run_satellite_port_elaboration.py"
+    ],
+    "cpus": 1,
+    "inputs": {
+      "description.json": "50c22779b30fca53a2d20a3e2d76256cbde518d64feb5aec17a276d56bb844bb",
+      "prepare_satellite_port_copy.py": "948b4a28e6f865068970a08af89a0de4175db7589240b465f8272a95b204e760",
+      "run_satellite_port_elaboration.py": "03efbf21bdeb2dfb19f7b09ffdf3482b208252cd0724111b796e0d43fcf0d59f",
+      "source-manifest.json": "3196ca2bd4b4656fa9b447185335f6e137006fe8ce2778cd87dd7256ae9e88a5",
+      "sources.tar.gz": "bcc1edcd16b449cec5308788f4def1556c82ed38f11996a2d5ec1196472d6fd3"
+    },
+    "memory_mib": 2048,
+    "priority": 0,
+    "project": "graviq",
+    "project_task": "GRAVIQ-ARTIQ-KASLI-EXPLICIT-PORT-ELABORATION-001",
+    "seconds": 300,
+    "source_version": null,
+    "toolchain": "native-c"
+  },
+  "result": {
+    "id": "9362b3c245ca499fa476eed6c41614fa",
+    "started": "2026-12-10T13:46:17.093438+00:00",
+    "ended": "2026-12-10T13:46:17.969086+00:00",
+    "elapsed_seconds": 0.8756428882479668,
+    "exit_code": 1,
+    "error": null,
+    "process_cpu_seconds": 0.7052539999999999,
+    "largest_process_peak_rss_kib": 18880,
+    "inputs": {
+      "description.json": "50c22779b30fca53a2d20a3e2d76256cbde518d64feb5aec17a276d56bb844bb",
+      "prepare_satellite_port_copy.py": "948b4a28e6f865068970a08af89a0de4175db7589240b465f8272a95b204e760",
+      "run_satellite_port_elaboration.py": "03efbf21bdeb2dfb19f7b09ffdf3482b208252cd0724111b796e0d43fcf0d59f",
+      "source-manifest.json": "3196ca2bd4b4656fa9b447185335f6e137006fe8ce2778cd87dd7256ae9e88a5",
+      "sources.tar.gz": "bcc1edcd16b449cec5308788f4def1556c82ed38f11996a2d5ec1196472d6fd3"
+    },
+    "source_version": null,
+    "activity_description": "Actual Migen construction and fragment/CSR/pad/channel-clock checks for separate default and explicit Kasli satellite source copies; no synthesis or hardware.",
+    "activity_category": "research",
+    "compiler_cpu_seconds": 0.860525,
+    "compiler_cpu_hours": 0.00023903472222222221,
+    "compiler_memory_peak_bytes": 39608320,
+    "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+    "compiler_memory_events": {
+      "low": 0,
+      "high": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_kill": 0,
+      "oom_group_kill": 0
+    },
+    "container_exit_code": 1,
+    "engine_reported_oom": false,
+    "container_oom_killed": false,
+    "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+    "container_started": "2026-12-10T14:46:17.041084445+01:00",
+    "container_finished": "2026-12-10T14:46:17.97811318+01:00",
+    "cpu_seconds": 1.528099,
+    "cpu_hours": 0.00042447194444444447,
+    "memory_peak_bytes": 58404864.0,
+    "systemd": {
+      "RuntimeMaxUSec": "5min",
+      "Result": "exit-code",
+      "ExecMainStatus": "1",
+      "ControlGroup": "",
+      "MemoryPeak": "58404864",
+      "CPUUsageNSec": "1528099000",
+      "CPUQuotaPerSecUSec": "1s",
+      "MemoryMax": "2147483648",
+      "MemorySwapMax": "0",
+      "LoadState": "loaded",
+      "ActiveState": "failed",
+      "SubState": "failed"
+    },
+    "execution_started": "2026-12-10T14:46:17.041084445+01:00",
+    "execution_ended": "2026-12-10T14:46:17.97811318+01:00"
+  },
+  "unit": "lab-job-9362b3c245ca499fa476eed6c41614fa.service",
+  "cancel_requested": 0,
+  "request_key": "852778a9b14c47f5a4398fa44c083bed"
+}

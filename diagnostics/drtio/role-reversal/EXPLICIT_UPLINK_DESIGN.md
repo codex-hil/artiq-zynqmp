@@ -1,3 +1,22 @@
+2026-12-10 actual Migen qualification: REST S10 job
+`dee68cbae2d8421db2359ff684affa3a` construction/finalization/fragment PASS
+for stock v2.1 and separate explicit v1.1(1,2), v2.1(1,2,3) fixtures.
+Actual GTPE2 pad signal identities match each selected physical resource;
+channel0 RX clock follows first GTP. AUX memory windows0xd0000000+0x4000*i,
+CSR/repeater groups and physical controls were checked after finalization.
+Port0 absent from explicit DRTIO requests. No Ethernet MAC is implemented.
+No external synthesis/firmware tool or hardware operation was invoked.
+
+Four earlier attempts failed at missing imports (NumPy/Jinja2/Sipyco keepalive/
+Sipyco pyon), before construction; all input hashes, failure logs and actual
+CPU/RAM accounting retained. Final snapshot includes1033 explicit source files,
+pure Python dependencies and an exact NumPy1.26.4 cp310 binary wheel extracted
+only inside the job. No stubs or platform-source workaround was used.
+All five attempts' submitted hashes and final copied-target hashes verified.
+Next emit and inspect generated Verilog/XDC for both revision fixtures on S10;
+GTP placement, CDC/reset/timing, recovered clock, actual revision and actual
+physical connector remain distinct qualification gates. No board image selected.
+
 2026-12-10 source-copy qualification: REST S10 job
 `24950cea205548f18d36a77770382770` PASS48 controls/38 ordered cases,
 forced failure refused. Four submitted hashes, outputs and two local candidate

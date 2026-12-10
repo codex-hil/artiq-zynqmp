@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/work/input/run_satellite_port_elaboration.py", line 44, in <module>
+    spec=importlib.util.spec_from_file_location('candidate_'+mode.replace('.','_').replace('-','_'),copy);module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/work/artifacts/default-v2.1-target.py", line 24, in <module>
+    from artiq.gateware import rtio, eem, eem_7series
+  File "/work/input/deps/artiq/gateware/eem.py", line 6, in <module>
+    from artiq.gateware.rtio.phy import spi2, ad53xx_monitor, dds, grabber
+  File "/work/input/deps/artiq/gateware/rtio/phy/ad53xx_monitor.py", line 3, in <module>
+    from artiq.coredevice.spi2 import SPI_CONFIG_ADDR, SPI_DATA_ADDR
+  File "/work/input/deps/artiq/coredevice/spi2.py", line 10, in <module>
+    from artiq.language.core import syscall, kernel, portable, delay_mu
+  File "/work/input/deps/artiq/language/__init__.py", line 1, in <module>
+    from artiq.language import core, types, environment, units, scan
+  File "/work/input/deps/artiq/language/environment.py", line 6, in <module>
+    from sipyco import pyon
+ImportError: cannot import name 'pyon' from 'sipyco' (/work/input/deps/sipyco/__init__.py)

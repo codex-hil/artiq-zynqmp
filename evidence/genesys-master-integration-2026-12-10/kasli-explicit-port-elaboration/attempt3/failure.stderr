@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/work/input/run_satellite_port_elaboration.py", line 44, in <module>
+    spec=importlib.util.spec_from_file_location('candidate_'+mode.replace('.','_').replace('-','_'),copy);module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/work/artifacts/default-v2.1-target.py", line 21, in <module>
+    from artiq.gateware import rtio
+  File "/work/input/deps/artiq/gateware/rtio/__init__.py", line 5, in <module>
+    from artiq.gateware.rtio.analyzer import Analyzer
+  File "/work/input/deps/artiq/gateware/rtio/analyzer.py", line 8, in <module>
+    from artiq.coredevice.comm_analyzer import MessageType, ExceptionType
+  File "/work/input/deps/artiq/coredevice/comm_analyzer.py", line 5, in <module>
+    from sipyco import keepalive
+ModuleNotFoundError: No module named 'sipyco'

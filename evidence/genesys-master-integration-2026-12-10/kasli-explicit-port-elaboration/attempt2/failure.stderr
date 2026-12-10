@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/work/input/run_satellite_port_elaboration.py", line 44, in <module>
+    spec=importlib.util.spec_from_file_location('candidate_'+mode.replace('.','_').replace('-','_'),copy);module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/work/artifacts/default-v2.1-target.py", line 15, in <module>
+    from misoc.targets.kasli import (
+  File "/work/input/deps/misoc/targets/kasli.py", line 17, in <module>
+    from misoc.integration.builder import *
+  File "/work/input/deps/misoc/integration/builder.py", line 6, in <module>
+    from misoc.integration import cpu_interface, soc_sdram, sdram_init
+  File "/work/input/deps/misoc/integration/sdram_init.py", line 1, in <module>
+    import jinja2
+ModuleNotFoundError: No module named 'jinja2'

@@ -63,7 +63,7 @@
     "/srv/codex-hil-data/artiq-zynqmp/work/kasli-master/artiq/gateware/targets/kasli.py": "4abb4c8c27c8192fa8f919988486ea9bace401401e6726374e63e5766bc3b1b7",
     "/srv/codex-hil-data/artiq-zynqmp/work/kasli-master/artiq/gateware/drtio/core.py": "12ed3fee864879c4dba4e1302f8f8ebf0d116376bc87e3ff099780104f0deb1d"
   },
-  "next_safe_offline": "Migen construction/CSR/channel/clock-reference checks for explicit-port copies on S10, across separate revision fixtures; no actual revision selection or HIL.",
+  "next_safe_offline": "Generate and inspect Verilog/XDC for separate explicit-port revision fixtures on S10; verify pad/clock/CSR bindings without selecting actual board revision or programming hardware.",
   "hardware_accessed": false,
   "isolated_master_backend": {
     "status": "THREE_SIMULATION_TESTS_PASS",
@@ -4922,5 +4922,6 @@
   "genesys_power_report": "evidence/genesys-master-integration-2026-12-10/power-on/report.json",
   "kasli_revision_status": "UNVERIFIED_CANDIDATE_V2_1_NOT_HARDWARE_IDENTITY",
   "kasli_port_role_review_report": "evidence/genesys-master-integration-2026-12-10/kasli-port-role-review/report.json",
-  "kasli_explicit_port_copy_report": "evidence/genesys-master-integration-2026-12-10/kasli-explicit-port-copy/report.json"
+  "kasli_explicit_port_copy_report": "evidence/genesys-master-integration-2026-12-10/kasli-explicit-port-copy/report.json",
+  "kasli_explicit_port_elaboration_report": "evidence/genesys-master-integration-2026-12-10/kasli-explicit-port-elaboration/report.json"
 }
