@@ -1,0 +1,23 @@
+{
+  "status": "SOURCE_ROLE_MISMATCH_FOUND_NO_DEPLOYMENT",
+  "owner_physical_report": "Top port Ethernet; second from top in dual cage DAC to Genesys ZU",
+  "sources_sha256": {
+    "/home/codex-hil/artiq-zynqmp/work/artiq-new-wip/common/artiq/artiq/gateware/targets/kasli.py": "227542f02c72cd5861889d6a6a0b0eecef25a8454468b2b1a80cb60e0f64c0a2",
+    "/home/codex-hil/artiq-zynqmp/work/artiq-new-wip/common/migen/migen/build/platforms/sinara/kasli.py": "70c86c4758593e56dfaa440b2f06faf736f4782aed04472ef1cca66656aa2718",
+    "/home/codex-hil/kasli-secure-link/sources/misoc/misoc/targets/kasli.py": "00e760c8eb40fd27077b5b1a2c83d830adbca5d7f0743f3054b26cd1d61cd4ea",
+    "/home/codex-hil/kasli-secure-link/docs/HARDWARE.md": "ecfe04aab9cdf82547708585c2ad3d836879ac0989b17de3da4cc469c9e4b1b6"
+  },
+  "source_facts": [
+    "MiSoC MiniSoC Ethernet requests logical sfp0",
+    "ARTIQ master excludes sfp0 from DRTIO list",
+    "ARTIQ SatelliteBase without SATA uses sfp0 first and binds DRTIOSatellite to channel0",
+    "Candidate hw_rev v2.1 is not fresh hardware revision evidence; other project documents v1.1 source scope only"
+  ],
+  "logical_dac_mapping": "SFP1 likely from reported physical position and historical LAN0/WAN1 setup, not independently verified silkscreen/connector mapping",
+  "candidate_stock_uplink": "SFP0",
+  "stock_candidate_deployable_with_reported_wiring": false,
+  "management_preserved": true,
+  "hardware_access": false,
+  "build_run": false,
+  "next_safe_offline": "Design explicit satellite upstream port selection and exclusion of Ethernet-connected sfp0; bind board revision before compilation. Do not equate excluding sfp0 with preserving an active Ethernet MAC in stock satellite firmware."
+}
