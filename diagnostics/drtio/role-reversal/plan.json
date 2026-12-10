@@ -11,9 +11,10 @@
     "genesys_port": "SFP+",
     "kasli_upstream_default": "SFP0",
     "old_port": "SFP1 on prior master, not equivalent after role reversal",
-    "current_cabling": "OWNER_REPORT_2026-12-07_UNCHANGED_SFP0_MAY_CONNECT_TO_ETHERNET_SWITCH_NOT_CONFIRMED",
-    "owner_report": "Owner changed nothing and is unsure whether KASLI SFP0 goes to Ethernet switch.",
-    "next_physical_step": "Trace existing KASLI04 SFP0 cable and identify both endpoints before any unplugging or role programming. Planned satellite uplink is direct Genesys ZU SFP+ to KASLI04 SFP0; preserve Ethernet management."
+    "current_cabling": "OWNER_CONFIRMED_2026-12-10_TOP_PORT_ETHERNET_SECOND_FROM_TOP_IN_DUAL_CAGE_DAC_TO_GENESYS_ZU",
+    "owner_report": "Top port Ethernet; second from top, in dual SFP cage, DAC to Genesys ZU. Logical SFP index still needs source/platform verification.",
+    "next_physical_step": "Preserve existing cables; verify physical-to-logical port mapping before satellite configuration. Owner confirmed DAC endpoint; no cable move requested.",
+    "logical_port_mapping_verified": false
   },
   "clock": {
     "nominal_rtio_hz": 125000000,
@@ -59,7 +60,7 @@
     "/srv/codex-hil-data/artiq-zynqmp/work/kasli-master/artiq/gateware/targets/kasli.py": "4abb4c8c27c8192fa8f919988486ea9bace401401e6726374e63e5766bc3b1b7",
     "/srv/codex-hil-data/artiq-zynqmp/work/kasli-master/artiq/gateware/drtio/core.py": "12ed3fee864879c4dba4e1302f8f8ebf0d116376bc87e3ff099780104f0deb1d"
   },
-  "next_safe_offline": "Physical role-test remains blocked on tracing actual SFP0 cable endpoints; no satellite programming or port reassignment based on assumed cabling.",
+  "next_safe_offline": "Verify physical second-from-top dual-cage port to logical SFP index using board/platform sources; preserve top Ethernet and existing DAC; no hardware reprogramming.",
   "hardware_accessed": false,
   "isolated_master_backend": {
     "status": "THREE_SIMULATION_TESTS_PASS",
@@ -4914,5 +4915,6 @@
   "gic_slot_layout_composition_report": "evidence/genesys-master-integration-2026-12-04/master-gic-slot-layout-composition/report.json",
   "gic_memory_exclusions_report": "evidence/genesys-master-integration-2026-12-04/master-gic-memory-exclusions/report.json",
   "gic_memory_overlay_report": "evidence/genesys-master-integration-2026-12-05/master-gic-memory-overlay/report.json",
-  "offline_readiness_report": "evidence/genesys-master-integration-2026-12-05/master-offline-readiness/report.json"
+  "offline_readiness_report": "evidence/genesys-master-integration-2026-12-05/master-offline-readiness/report.json",
+  "genesys_power_report": "evidence/genesys-master-integration-2026-12-10/power-on/report.json"
 }
