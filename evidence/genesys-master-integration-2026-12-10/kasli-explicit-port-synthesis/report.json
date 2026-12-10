@@ -1,10 +1,10 @@
 {
-  "status": "DIAGNOSED_8G_OOM_BOTH_FIXTURES_RETRY_32G_SUBMITTED",
+  "status": "32G_SYNTHESIS_V1_RUNNING_V2_QUEUED_OUTPUT_REVIEWER_PREPARED",
   "jobs": [
     {
       "revision_fixture": "v1.1",
       "job_id": "6f7f8ac7c9794db2a9ee8ff7514c2b16",
-      "observed_state": "queued",
+      "observed_state": "running",
       "input_hashes": {
         "VexRiscv_IMA.v": "ef0365e425cd94a16d359522fd1a2c2a40815bf412e5bea87bfe311a8dcd4e2f",
         "en_replaces_rom.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
@@ -170,5 +170,18 @@
       "status": "OOM",
       "report": "evidence/genesys-master-integration-2026-12-10/kasli-explicit-port-synthesis/v2.1-8g-oom/report.json"
     }
-  ]
+  ],
+  "prepared_output_reviewer": {
+    "path": "diagnostics/drtio/role-reversal/review_satellite_synthesis.py",
+    "sha256": "261262b846ee40525fdc10d2061adc6456f4c238d2814326a2b250789882f6f6",
+    "actual_oom_receipts_refused": 2,
+    "positive_completed_output_validation": "PENDING",
+    "claims": "Only pin/clock inventory; exception effectiveness, CDC, timing and physical admission stay unqualified."
+  },
+  "provisional_running_log": {
+    "path": "/srv/codex-hil-nvme/kasli-port-synthesis-20261210-state/v1.1-running.log",
+    "sha256": "bf8df4514627992bcc45daff67ea66834c09a417cbcf72cfc9535887c45592d8",
+    "complete": false,
+    "warning": "Vivado12-3521 bootstrap generated clocks specified in more than one group at top.xdc350; requires review after completion, no blanket waiver."
+  }
 }

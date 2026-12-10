@@ -1,0 +1,52 @@
+{
+  "id": "67980cdc7ec64cde9a6dcaa2ea33a6dd",
+  "project": "graviq",
+  "owner": "controller",
+  "state": "queued",
+  "priority": 0,
+  "created": "2026-12-10T14:31:06.390159+00:00",
+  "started": null,
+  "ended": null,
+  "spec": {
+    "activity_category": "research",
+    "activity_description": "Synthesis-only explicit-v2.1 Kasli satellite explicit SFP1 uplink fixture, source-bound to actual Migen generated RTL, initialization files and original XDC. Audit mapped GTP/clock/mr_ff exception objects. No implementation/bitstream/physical board selection/hardware. Diagnosed resource retry after exit137 and cgroup oom_kill=1 at 8GiB; exact same input hashes, 32GiB limit, no RTL/XDC changes.",
+    "command": [
+      "vivado",
+      "-mode",
+      "batch",
+      "-nojournal",
+      "-source",
+      "synthesize_fixture.tcl"
+    ],
+    "cpus": 4,
+    "inputs": {
+      "VexRiscv_G.v": "e22021ca03f21e5b4c2d3126e89c30e17664b47085e769fc061c51d81f8d1b9f",
+      "VexRiscv_IMA_wide.v": "bdfaf9e20e34ad64f2fe5767e37b525e6d5be52010d7bc2d1b4ce95e8cf75b18",
+      "en_replaces_rom.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_1.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_2.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_3.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_4.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_5.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_6.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_7.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "fixture-part.txt": "293301ae2dc0825768d0b422afc02f5447e2252fd8fd27eab330f66691ae2302",
+      "latency_compensation.init": "0ec7df93b0de9ba7dc71b802b1a4739f2e1e2a5a1c84680ef978dcf3ed8c9a41",
+      "source-closure.json": "2c19a4c0a01ac7705480372889cbd80408b80cb8cbe03b051e95806b61a2a593",
+      "synthesize_fixture.tcl": "42d66199b90e19540aa0fb5cfe50050502086ff7f26448115c0dd10b8321882e",
+      "top.v": "29134cc3d6b4f79beb3afe56d4e36be858c7d9d74fa4067af941aa4c50564cba",
+      "top.xdc": "c6af5f6c1ad6e533112a172e398d3042bea5ddf14cc7d11e5a08fa1d35435ffb"
+    },
+    "memory_mib": 32768,
+    "priority": 0,
+    "project": "graviq",
+    "project_task": "GRAVIQ-ARTIQ-KASLI-PORT-SYNTH-EXPLICIT-V2.1",
+    "seconds": 2400,
+    "source_version": null,
+    "toolchain": "vivado"
+  },
+  "result": null,
+  "unit": "lab-job-67980cdc7ec64cde9a6dcaa2ea33a6dd.service",
+  "cancel_requested": 0,
+  "request_key": "a4b3ea3644b4425392eeec45de498f9e"
+}
