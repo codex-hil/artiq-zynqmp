@@ -156,7 +156,7 @@
     "Firmware initialization is unchanged generated fixture data; not a qualified boot package.",
     "Original XDC retained; mr_ff matching audit is pending actual synthesized objects."
   ],
-  "next_safe_offline": "Collect installed Vivado help job8b10a26cda2b41358e4fc2374bed0ce4; identify supported no-parallel option before longer measured comparison. Preserve current sources and all failed/inconclusive evidence.",
+  "next_safe_offline": "Collect corrected help-only job0c800a0816cc498a977884482e4b8779 then choose supported diagnostic options before any further synthesis.",
   "initial_synthesis_attempts": [
     {
       "revision": "v1.1",
@@ -283,5 +283,19 @@
     "all_other_input_hashes_identical": true,
     "result": "PENDING"
   },
-  "single_thread_terminal_report": "evidence/genesys-master-integration-2026-12-10/kasli-explicit-port-synthesis/single-thread-terminal/report.json"
+  "single_thread_terminal_report": "evidence/genesys-master-integration-2026-12-10/kasli-explicit-port-synthesis/single-thread-terminal/report.json",
+  "tool_help_attempts": [
+    {
+      "job_id": "8b10a26cda2b41358e4fc2374bed0ce4",
+      "exit_code": 1,
+      "error": "Common17-170 unknown help option -return_string; before synthesis",
+      "log_path": "/srv/codex-hil-nvme/kasli-synth-help-20261215/collected/console.log",
+      "log_sha256": "19f6ec71bd025bb1c84a537a0f5cae6caf86ef2669054ba8b36cdff7ffc4649b"
+    },
+    {
+      "job_id": "0c800a0816cc498a977884482e4b8779",
+      "state": "queued",
+      "correction": "plain help synth_design; collected console is output"
+    }
+  ]
 }
