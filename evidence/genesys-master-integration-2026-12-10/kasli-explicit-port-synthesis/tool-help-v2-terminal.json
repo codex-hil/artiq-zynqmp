@@ -1,0 +1,89 @@
+{
+  "id": "0c800a0816cc498a977884482e4b8779",
+  "project": "graviq",
+  "owner": "controller",
+  "state": "failed",
+  "priority": 0,
+  "created": "2026-12-15T10:07:40.968921+00:00",
+  "started": "2026-12-15T10:11:27.815886+00:00",
+  "ended": "2026-12-15T10:11:40.520808+00:00",
+  "spec": {
+    "activity_category": "research",
+    "activity_description": "Read installed Vivado2025.2 synth_design command help to identify supported serial synthesis option after observed child parallel_synth process; no synthesis/hardware. Corrected after installed help rejected -return_string; print plain help to collected console.",
+    "command": [
+      "vivado",
+      "-mode",
+      "batch",
+      "-nojournal",
+      "-source",
+      "help.tcl"
+    ],
+    "cpus": 1,
+    "inputs": {
+      "help.tcl": "3a7a26f7614d53b331a25ed62e01e5a3c5d3e9c8ce6edb4b9d1dfee00015d62c"
+    },
+    "memory_mib": 2048,
+    "priority": 0,
+    "project": "graviq",
+    "project_task": "GRAVIQ-ARTIQ-VIVADO-SYNTH-HELP",
+    "seconds": 120,
+    "source_version": null,
+    "toolchain": "vivado"
+  },
+  "result": {
+    "id": "0c800a0816cc498a977884482e4b8779",
+    "started": "2026-12-15T10:11:28.712966+00:00",
+    "ended": "2026-12-15T10:11:40.520808+00:00",
+    "elapsed_seconds": 11.807855740189552,
+    "exit_code": 1,
+    "error": null,
+    "process_cpu_seconds": 11.728069999999999,
+    "largest_process_peak_rss_kib": 995300,
+    "inputs": {
+      "help.tcl": "3a7a26f7614d53b331a25ed62e01e5a3c5d3e9c8ce6edb4b9d1dfee00015d62c"
+    },
+    "source_version": null,
+    "activity_description": "Read installed Vivado2025.2 synth_design command help to identify supported serial synthesis option after observed child parallel_synth process; no synthesis/hardware. Corrected after installed help rejected -return_string; print plain help to collected console.",
+    "activity_category": "research",
+    "compiler_cpu_seconds": 11.853982,
+    "compiler_cpu_hours": 0.0032927727777777777,
+    "compiler_memory_peak_bytes": 469250048,
+    "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+    "compiler_memory_events": {
+      "low": 0,
+      "high": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_kill": 0,
+      "oom_group_kill": 0
+    },
+    "container_exit_code": 1,
+    "engine_reported_oom": false,
+    "container_oom_killed": false,
+    "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+    "container_started": "2026-12-15T11:11:28.66480587+01:00",
+    "container_finished": "2026-12-15T11:11:40.5303704+01:00",
+    "cpu_seconds": 12.841783,
+    "cpu_hours": 0.003567161944444444,
+    "memory_peak_bytes": 492810240.0,
+    "systemd": {
+      "RuntimeMaxUSec": "2min",
+      "Result": "exit-code",
+      "ExecMainStatus": "1",
+      "ControlGroup": "",
+      "MemoryPeak": "492810240",
+      "CPUUsageNSec": "12841783000",
+      "CPUQuotaPerSecUSec": "1s",
+      "MemoryMax": "2147483648",
+      "MemorySwapMax": "0",
+      "LoadState": "loaded",
+      "ActiveState": "failed",
+      "SubState": "failed"
+    },
+    "execution_started": "2026-12-15T11:11:28.66480587+01:00",
+    "execution_ended": "2026-12-15T11:11:40.5303704+01:00"
+  },
+  "unit": "lab-job-0c800a0816cc498a977884482e4b8779.service",
+  "cancel_requested": 0,
+  "request_key": "a21eb1fa2ccb42fb8a847cd588624663"
+}

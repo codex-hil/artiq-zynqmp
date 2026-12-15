@@ -1,0 +1,37 @@
+{
+  "id": "9bb9324e091649e6897447c50f7d2e90",
+  "project": "graviq",
+  "owner": "controller",
+  "state": "queued",
+  "priority": 0,
+  "created": "2026-12-15T10:13:23.081295+00:00",
+  "started": null,
+  "ended": null,
+  "spec": {
+    "activity_category": "research",
+    "activity_description": "Installed Vivado2025.2 synth_design -help after creating in-memory Artix7 project to load command context; diagnosed previous help topic absent in empty session. No RTL loaded or synthesis executed.",
+    "command": [
+      "vivado",
+      "-mode",
+      "batch",
+      "-nojournal",
+      "-source",
+      "help.tcl"
+    ],
+    "cpus": 1,
+    "inputs": {
+      "help.tcl": "b3deaaa956fecc6dfc6036d51b037e2fff78d41fe58882b1b3c451aaf3fef3e7"
+    },
+    "memory_mib": 4096,
+    "priority": 0,
+    "project": "graviq",
+    "project_task": "GRAVIQ-ARTIQ-VIVADO-SYNTH-HELP",
+    "seconds": 180,
+    "source_version": null,
+    "toolchain": "vivado"
+  },
+  "result": null,
+  "unit": "lab-job-9bb9324e091649e6897447c50f7d2e90.service",
+  "cancel_requested": 0,
+  "request_key": "60db2d2307914c649b67a0b0a33a5f0c"
+}

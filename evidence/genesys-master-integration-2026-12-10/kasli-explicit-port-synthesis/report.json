@@ -156,7 +156,7 @@
     "Firmware initialization is unchanged generated fixture data; not a qualified boot package.",
     "Original XDC retained; mr_ff matching audit is pending actual synthesized objects."
   ],
-  "next_safe_offline": "Collect corrected help-only job0c800a0816cc498a977884482e4b8779 then choose supported diagnostic options before any further synthesis.",
+  "next_safe_offline": "Collect context-initialized installed help job9bb9324e091649e6897447c50f7d2e90 via HP REST before selecting a further synthesis diagnostic setting.",
   "initial_synthesis_attempts": [
     {
       "revision": "v1.1",
@@ -295,7 +295,18 @@
     {
       "job_id": "0c800a0816cc498a977884482e4b8779",
       "state": "queued",
-      "correction": "plain help synth_design; collected console is output"
+      "correction": "plain help synth_design; collected console is output",
+      "exit_code": 1,
+      "error": "Common17-25 No topics matched synth_design in empty session",
+      "log_path": "/srv/codex-hil-nvme/kasli-synth-help-20261215-v2/collected/console.log",
+      "log_sha256": "17a5c93f7869e4a65d940d4b4d4f77692c43626b35860e7b33279d766862ff38"
+    },
+    {
+      "job_id": "9bb9324e091649e6897447c50f7d2e90",
+      "state": "queued",
+      "command": "create_project -in_memory -part xc7a100t-fgg484-2; synth_design -help; exit",
+      "scope": "No RTL read/synthesis; test initialized command context.",
+      "result": "PENDING"
     }
   ]
 }
