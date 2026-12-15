@@ -1,5 +1,5 @@
 {
-  "status": "BOTH_32G_SYNTHESIS_TIMEOUTS_DIAGNOSTIC_INSIDE_SYNTH_SINGLE_THREAD_COMPARISON_SUBMITTED",
+  "status": "BOUNDED15MIN_TIMEOUT_STILL_COMPUTING_COMPARISON_INCONCLUSIVE",
   "jobs": [
     {
       "revision_fixture": "v1.1",
@@ -156,7 +156,7 @@
     "Firmware initialization is unchanged generated fixture data; not a qualified boot package.",
     "Original XDC retained; mr_ff matching audit is pending actual synthesized objects."
   ],
-  "next_safe_offline": "Collect existing single-thread comparison job74256e1bdcd84a89a4a00fa630db9875 through HP REST; inspect stage return, process observations and artifacts before deciding further action. No duplicate job.",
+  "next_safe_offline": "Collect installed Vivado help job8b10a26cda2b41358e4fc2374bed0ce4; identify supported no-parallel option before longer measured comparison. Preserve current sources and all failed/inconclusive evidence.",
   "initial_synthesis_attempts": [
     {
       "revision": "v1.1",
@@ -282,5 +282,6 @@
     ],
     "all_other_input_hashes_identical": true,
     "result": "PENDING"
-  }
+  },
+  "single_thread_terminal_report": "evidence/genesys-master-integration-2026-12-10/kasli-explicit-port-synthesis/single-thread-terminal/report.json"
 }

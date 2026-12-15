@@ -1,0 +1,37 @@
+{
+  "id": "8b10a26cda2b41358e4fc2374bed0ce4",
+  "project": "graviq",
+  "owner": "controller",
+  "state": "queued",
+  "priority": 0,
+  "created": "2026-12-15T09:40:15.903177+00:00",
+  "started": null,
+  "ended": null,
+  "spec": {
+    "activity_category": "research",
+    "activity_description": "Read installed Vivado2025.2 synth_design command help to identify supported serial synthesis option after observed child parallel_synth process; no synthesis/hardware.",
+    "command": [
+      "vivado",
+      "-mode",
+      "batch",
+      "-nojournal",
+      "-source",
+      "help.tcl"
+    ],
+    "cpus": 1,
+    "inputs": {
+      "help.tcl": "8e9b0659963218a995dfead145539f7e7752332abbadec202e61f3f9b76fe497"
+    },
+    "memory_mib": 2048,
+    "priority": 0,
+    "project": "graviq",
+    "project_task": "GRAVIQ-ARTIQ-VIVADO-SYNTH-HELP",
+    "seconds": 120,
+    "source_version": null,
+    "toolchain": "vivado"
+  },
+  "result": null,
+  "unit": "lab-job-8b10a26cda2b41358e4fc2374bed0ce4.service",
+  "cancel_requested": 0,
+  "request_key": "06b2160cec2f41ad90fe97b65dcdfe8e"
+}
