@@ -1,0 +1,48 @@
+{
+  "status": "BOUNDED_DIAGNOSTIC_TIMEOUT_INSIDE_SYNTH_DESIGN",
+  "job_id": "f2c64d51f3d648cca4c664c1fde3fb88",
+  "exit_code": 124,
+  "last_stage": "BEGIN synth_design; no END",
+  "last_process_observation": {
+    "elapsed_seconds": 900.3411998152733,
+    "processes": [
+      {
+        "pid": 8,
+        "ppid": 7,
+        "state": "S",
+        "cpu_ticks": 1,
+        "rss_pages": 880,
+        "comm": "vivado",
+        "wchan": "do_wait"
+      },
+      {
+        "pid": 27,
+        "ppid": 8,
+        "state": "S",
+        "cpu_ticks": 1,
+        "rss_pages": 960,
+        "comm": "loader",
+        "wchan": "do_wait"
+      },
+      {
+        "pid": 56,
+        "ppid": 27,
+        "state": "S",
+        "cpu_ticks": 35386,
+        "rss_pages": 649136,
+        "comm": "vivado",
+        "wchan": "futex_wait_queue"
+      }
+    ]
+  },
+  "root_cause": "UNCONFIRMED; futex wait is an observation, not proof of deadlock origin.",
+  "all_collected_hashes": {
+    "console.log": "eecc6978a33dd9ddd980b61d081f10ffe3806c86a69b78c024040bc2a9872ece",
+    "job.json": "6db58fad5e2edfaf6a0c0c1182b1558b9dee4def9a97f12cd2dffacf48f67d3d",
+    "artifacts/stages.tsv": "dc4383ac7c41e44c7b7261065a1c9af3bb83295e73eaf1816a229a189afcbf0a",
+    "artifacts/diagnostic_result.json": "3087a66c13cfd63cd6aef3165c50e1caa3aacdae10f53dde4ba4a5090d3703a6",
+    "artifacts/process_samples.jsonl": "cc9512938a0798f30bfcc54794706fd28768eb794d6e18bdadada32a7b8803c5",
+    "artifacts/vivado.log": "f2097a8693b1777bc391e90817b3599f9a8dc198fbbb70696e94b0275de70e6c"
+  },
+  "artifact_directory": "/srv/codex-hil-nvme/kasli-port-synth-diagnostic-v1.1-20261210-v1/collected"
+}

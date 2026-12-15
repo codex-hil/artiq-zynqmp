@@ -1,0 +1,73 @@
+{
+  "id": "74256e1bdcd84a89a4a00fa630db9875",
+  "project": "graviq",
+  "owner": "controller",
+  "state": "running",
+  "priority": 0,
+  "created": "2026-12-15T09:12:07.733005+00:00",
+  "started": "2026-12-15T09:12:08.362615+00:00",
+  "ended": null,
+  "spec": {
+    "activity_category": "research",
+    "activity_description": "Single-thread diagnostic comparison after actual 4-thread synth_design nonreturn and sampled futex wait. Identical RTL/XDC/CPU/init and bounded observer; only Vivado maxThreads4to1 and CPUquota4to1 changed. No root cause or hardware qualification claim.",
+    "command": [
+      "python3",
+      "diagnose_satellite_synthesis.py"
+    ],
+    "cpus": 1,
+    "inputs": {
+      "VexRiscv_IMA.v": "ef0365e425cd94a16d359522fd1a2c2a40815bf412e5bea87bfe311a8dcd4e2f",
+      "diagnose_satellite_synthesis.py": "7e32006119e7ee9e2225d65288d34a46175b601043f10c418ac294cccd69cf94",
+      "en_replaces_rom.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_1.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_2.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_3.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_4.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_5.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_6.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_7.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "fixture-part.txt": "3bcb3999a0ffc48a6e47950aa5c88aec2e6e93b6b39d9b9547a1d6b73e6f47e0",
+      "latency_compensation.init": "0ec7df93b0de9ba7dc71b802b1a4739f2e1e2a5a1c84680ef978dcf3ed8c9a41",
+      "source-closure.json": "76747f798347cafb390480aee072ab988ccc04b12fbc66b8a132e37d00b7be74",
+      "synthesize_fixture_traced.tcl": "c0a43b905036c43352ef9b27b0707c0b45eada5a619c3c39250d0b5627f63d0b",
+      "top.v": "3e37cfc6a76d7ea10c35c3c8c885bda240fa5a98028cd68cbf43bcf470821b63",
+      "top.xdc": "f055e9379813a813c5765745ffcf91ab3274188c9d7c728943de0bdddc19fd88"
+    },
+    "memory_mib": 32768,
+    "priority": 0,
+    "project": "graviq",
+    "project_task": "GRAVIQ-ARTIQ-KASLI-SINGLE-THREAD-DIAG-001",
+    "seconds": 960,
+    "source_version": "c215b9c",
+    "toolchain": "vivado"
+  },
+  "result": {
+    "cpu_seconds": 37.039686,
+    "cpu_hours": 0.010288801666666668,
+    "memory_peak_bytes": 1004355584,
+    "systemd": {
+      "RuntimeMaxUSec": "16min",
+      "Result": "success",
+      "ExecMainStatus": "0",
+      "ControlGroup": "/user.slice/user-1019.slice/user@1019.service/app.slice/lab-job-74256e1bdcd84a89a4a00fa630db9875.service",
+      "MemoryPeak": "1003937792",
+      "CPUUsageNSec": "37039686000",
+      "CPUQuotaPerSecUSec": "1s",
+      "MemoryMax": "34359738368",
+      "MemorySwapMax": "0",
+      "LoadState": "loaded",
+      "ActiveState": "active",
+      "SubState": "running"
+    },
+    "execution_started": "2026-12-15T10:12:09.272094939+01:00",
+    "container_oom_killed": false,
+    "container_exit_code": 0,
+    "compiler_cpu_seconds": 36.620178,
+    "compiler_cpu_hours": 0.010172271666666668,
+    "compiler_memory_peak_bytes": 981237760,
+    "compiler_accounting_scope": "Last live container cgroup sample; not an exact final total"
+  },
+  "unit": "lab-job-74256e1bdcd84a89a4a00fa630db9875.service",
+  "cancel_requested": 0,
+  "request_key": "c3966226cabf4929bbbb9a559c6aebd9"
+}

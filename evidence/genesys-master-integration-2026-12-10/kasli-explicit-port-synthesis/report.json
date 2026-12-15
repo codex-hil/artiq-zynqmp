@@ -1,5 +1,5 @@
 {
-  "status": "V1_32G_TIMEOUT_NO_DCP_V2_RUNNING_BOUNDED_DIAGNOSTIC_QUEUED",
+  "status": "BOTH_32G_SYNTHESIS_TIMEOUTS_DIAGNOSTIC_INSIDE_SYNTH_SINGLE_THREAD_COMPARISON_SUBMITTED",
   "jobs": [
     {
       "revision_fixture": "v1.1",
@@ -156,7 +156,7 @@
     "Firmware initialization is unchanged generated fixture data; not a qualified boot package.",
     "Original XDC retained; mr_ff matching audit is pending actual synthesized objects."
   ],
-  "next_safe_offline": "Collect existing v2.1 job67980cdc7ec64cde9a6dcaa2ea33a6dd and diagnostic f2c64d51f3d648cca4c664c1fde3fb88 via HP REST; diagnose stage/process observations before any further synthesis retry.",
+  "next_safe_offline": "Collect existing single-thread comparison job74256e1bdcd84a89a4a00fa630db9875 through HP REST; inspect stage return, process observations and artifacts before deciding further action. No duplicate job.",
   "initial_synthesis_attempts": [
     {
       "revision": "v1.1",
@@ -236,6 +236,51 @@
     "bounded_seconds": 900,
     "worker_bound_seconds": 960,
     "purpose": "Observe exact command begin/end and own process-tree state; identical HDL/XDC, observability-only Tcl.",
+    "result": "PENDING"
+  },
+  "v2_32g_terminal": {
+    "state": "timeout",
+    "job_id": "67980cdc7ec64cde9a6dcaa2ea33a6dd",
+    "artifact_directory_present": false,
+    "console_sha256": "f3c7d93f53494bf79c118bc4e85c9a37b9589bc920d986f96214466753312d91",
+    "console_path": "/srv/codex-hil-nvme/kasli-port-synth-explicit-v2.1-20261210-v2/collected/console.log",
+    "result": {
+      "cpu_seconds": 1102.066499,
+      "cpu_hours": 0.30612958305555554,
+      "memory_peak_bytes": 9872191488.0,
+      "systemd": {
+        "RuntimeMaxUSec": "40min",
+        "Result": "timeout",
+        "ExecMainStatus": "15",
+        "ControlGroup": "",
+        "MemoryPeak": "9872191488",
+        "CPUUsageNSec": "1102066499000",
+        "CPUQuotaPerSecUSec": "4s",
+        "MemoryMax": "34359738368",
+        "MemorySwapMax": "0",
+        "LoadState": "loaded",
+        "ActiveState": "failed",
+        "SubState": "failed"
+      },
+      "execution_started": "2026-12-10T16:14:30.077365838+01:00",
+      "execution_ended": "2026-12-10T16:54:29.826893456+01:00",
+      "container_oom_killed": false,
+      "container_exit_code": 1,
+      "compiler_cpu_seconds": 1095.58621,
+      "compiler_cpu_hours": 0.30432950277777776,
+      "compiler_memory_peak_bytes": 9853382656,
+      "compiler_accounting_scope": "Last live container cgroup sample; not an exact final total"
+    }
+  },
+  "diagnostic_terminal_report": "evidence/genesys-master-integration-2026-12-10/kasli-explicit-port-synthesis/diagnostic-terminal/report.json",
+  "single_thread_job": {
+    "job_id": "74256e1bdcd84a89a4a00fa630db9875",
+    "state": "running",
+    "only_changes": [
+      "general.maxThreads4to1",
+      "CPUquota4to1"
+    ],
+    "all_other_input_hashes_identical": true,
     "result": "PENDING"
   }
 }
