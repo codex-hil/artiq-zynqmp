@@ -1,5 +1,5 @@
 {
-  "status": "DEEP_NONRETURN_CONFIRMED_INCREMENTAL_OFF_COMPARISON_SUBMITTED",
+  "status": "INCREMENTAL_OFF_NOT_EFFECTIVE_DISK_PROJECT_COMPARISON_SUBMITTED",
   "jobs": [
     {
       "revision_fixture": "v1.1",
@@ -156,7 +156,7 @@
     "Firmware initialization is unchanged generated fixture data; not a qualified boot package.",
     "Original XDC retained; mr_ff matching audit is pending actual synthesized objects."
   ],
-  "next_safe_offline": "Collect existing905c3c0a11e34a94bf4eee50128897f4 via HP REST; compare stage return/process observations/artifacts with hash-bound deep baseline. No parallel retries or hardware.",
+  "next_safe_offline": "Collect existing disk-project comparison099ed12c705343a694170e5695d0f29e via HP REST; verify stage return/checkpoint before further changes. No duplicate job.",
   "initial_synthesis_attempts": [
     {
       "revision": "v1.1",
@@ -335,6 +335,16 @@
     "job_id": "905c3c0a11e34a94bf4eee50128897f4",
     "state": "queued",
     "only_input_change": "synth_design -incremental_mode off; actual installed help lists off",
+    "result": "PENDING"
+  },
+  "no_incremental_terminal_report": "evidence/genesys-master-integration-2026-12-10/kasli-explicit-port-synthesis/no-incremental-terminal/report.json",
+  "disk_project_job": {
+    "job_id": "099ed12c705343a694170e5695d0f29e",
+    "state": "queued",
+    "comparison_baseline": "5304da1204dd4aa5890fae1d5aca14af",
+    "only_input_change": "create_project in_memory -> disk project matching Migen backend",
+    "migen_backend_sha256": "b2b9e1e68c88915bb93c27b9385e5ec9b3bfc209a28a2759b60f805ea7327dab",
+    "root_cause": "UNPROVEN",
     "result": "PENDING"
   }
 }
