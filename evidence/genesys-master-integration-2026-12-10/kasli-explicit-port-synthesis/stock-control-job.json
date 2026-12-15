@@ -1,0 +1,49 @@
+{
+  "id": "717e0af287234cf3876ec66010133e7c",
+  "project": "graviq",
+  "owner": "controller",
+  "state": "queued",
+  "priority": 0,
+  "created": "2026-12-15T17:59:35.225628+00:00",
+  "started": null,
+  "ended": null,
+  "spec": {
+    "activity_category": "research",
+    "activity_description": "Stock unmodified satellite v2.1 control (upstreamSFP0 plus3repeaters) from previously hash-bound actualMigen source closure, same disk-project diagnostic runner/synthesis options as modified-port fixtures. Isolates whether nonreturn also occurs without port-copy patch; offline only/no deployment, route or bitstream.",
+    "command": [
+      "python3",
+      "diagnose_satellite_synthesis.py"
+    ],
+    "cpus": 4,
+    "inputs": {
+      "VexRiscv_G.v": "e22021ca03f21e5b4c2d3126e89c30e17664b47085e769fc061c51d81f8d1b9f",
+      "VexRiscv_IMA_wide.v": "bdfaf9e20e34ad64f2fe5767e37b525e6d5be52010d7bc2d1b4ce95e8cf75b18",
+      "diagnose_satellite_synthesis.py": "936747691c78c850ec43887747e7b08465a8800de938b6d086d8e45ce202bb7f",
+      "en_replaces_rom.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_1.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_2.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_3.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_4.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_5.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_6.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_7.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "fixture-part.txt": "293301ae2dc0825768d0b422afc02f5447e2252fd8fd27eab330f66691ae2302",
+      "latency_compensation.init": "0ec7df93b0de9ba7dc71b802b1a4739f2e1e2a5a1c84680ef978dcf3ed8c9a41",
+      "source-closure.json": "2c19a4c0a01ac7705480372889cbd80408b80cb8cbe03b051e95806b61a2a593",
+      "synthesize_fixture_traced.tcl": "23210a8cd5f5c6fe7c24ece281a1e784b2df31a7a0b2ac3faa23a980e89c0208",
+      "top.v": "218ca392d354abafd78f169f47ec3a52440ada4a2398ab1c31404b939ea19f9c",
+      "top.xdc": "f59234be57cce9c457e31bf62c035e58ae805d7d41e94fcae0d38f6e7a27a0e1"
+    },
+    "memory_mib": 32768,
+    "priority": 0,
+    "project": "graviq",
+    "project_task": "GRAVIQ-ARTIQ-KASLI-STOCK-CONTROL-001",
+    "seconds": 960,
+    "source_version": "b537717",
+    "toolchain": "vivado"
+  },
+  "result": null,
+  "unit": "lab-job-717e0af287234cf3876ec66010133e7c.service",
+  "cancel_requested": 0,
+  "request_key": "aa1a9b4201b44f6691c91ba683144cdc"
+}

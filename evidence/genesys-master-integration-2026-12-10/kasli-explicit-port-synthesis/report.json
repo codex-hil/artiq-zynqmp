@@ -1,5 +1,5 @@
 {
-  "status": "INCREMENTAL_OFF_NOT_EFFECTIVE_DISK_PROJECT_COMPARISON_SUBMITTED",
+  "status": "DISK_MODE_NOT_EFFECTIVE_UNMODIFIED_STOCK_CONTROL_SUBMITTED",
   "jobs": [
     {
       "revision_fixture": "v1.1",
@@ -156,7 +156,7 @@
     "Firmware initialization is unchanged generated fixture data; not a qualified boot package.",
     "Original XDC retained; mr_ff matching audit is pending actual synthesized objects."
   ],
-  "next_safe_offline": "Collect existing disk-project comparison099ed12c705343a694170e5695d0f29e via HP REST; verify stage return/checkpoint before further changes. No duplicate job.",
+  "next_safe_offline": "Collect existing unmodified stock control717e0af287234cf3876ec66010133e7c via HP REST; compare command completion and artifacts with isolated port-remap fixtures before another change.",
   "initial_synthesis_attempts": [
     {
       "revision": "v1.1",
@@ -345,6 +345,21 @@
     "only_input_change": "create_project in_memory -> disk project matching Migen backend",
     "migen_backend_sha256": "b2b9e1e68c88915bb93c27b9385e5ec9b3bfc209a28a2759b60f805ea7327dab",
     "root_cause": "UNPROVEN",
+    "result": "PENDING"
+  },
+  "disk_project_terminal_report": "evidence/genesys-master-integration-2026-12-10/kasli-explicit-port-synthesis/disk-project-terminal/report.json",
+  "stock_control_job": {
+    "job_id": "717e0af287234cf3876ec66010133e7c",
+    "state": "queued",
+    "stock_upstream_sfp": 0,
+    "stock_repeater_sfPs": [
+      1,
+      2,
+      3
+    ],
+    "fixture_only_no_physical_selection": true,
+    "same_diagnostic_runner_tcl_as_disk_comparison": true,
+    "question": "Does unmodified upstream satellite also exhibit nonreturn?",
     "result": "PENDING"
   }
 }
