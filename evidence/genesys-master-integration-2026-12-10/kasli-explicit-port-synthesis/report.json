@@ -1,5 +1,5 @@
 {
-  "status": "MAXTHREADS_WORKAROUND_NOT_SUFFICIENT_DEEP_DIAGNOSTIC_SUBMITTED",
+  "status": "DEEP_NONRETURN_CONFIRMED_INCREMENTAL_OFF_COMPARISON_SUBMITTED",
   "jobs": [
     {
       "revision_fixture": "v1.1",
@@ -156,7 +156,7 @@
     "Firmware initialization is unchanged generated fixture data; not a qualified boot package.",
     "Original XDC retained; mr_ff matching audit is pending actual synthesized objects."
   ],
-  "next_safe_offline": "Collect existing deep diagnostic5304da1204dd4aa5890fae1d5aca14af through HP REST; inspect thread and intermediate evidence before further synthesis or workaround. No duplicate job.",
+  "next_safe_offline": "Collect existing905c3c0a11e34a94bf4eee50128897f4 via HP REST; compare stage return/process observations/artifacts with hash-bound deep baseline. No parallel retries or hardware.",
   "initial_synthesis_attempts": [
     {
       "revision": "v1.1",
@@ -328,6 +328,13 @@
     "supported_option": "-debug_log",
     "unchanged_hdl_xdc_cpu_init": true,
     "scope": "Own descendant thread states and bounded own.Xil logs/reports/netlists; no outside process/environment dump",
+    "result": "PENDING"
+  },
+  "deep_terminal_report": "evidence/genesys-master-integration-2026-12-10/kasli-explicit-port-synthesis/deep-terminal/report.json",
+  "no_incremental_job": {
+    "job_id": "905c3c0a11e34a94bf4eee50128897f4",
+    "state": "queued",
+    "only_input_change": "synth_design -incremental_mode off; actual installed help lists off",
     "result": "PENDING"
   }
 }

@@ -1,0 +1,48 @@
+{
+  "id": "905c3c0a11e34a94bf4eee50128897f4",
+  "project": "graviq",
+  "owner": "controller",
+  "state": "queued",
+  "priority": 0,
+  "created": "2026-12-15T11:43:29.005940+00:00",
+  "started": null,
+  "ended": null,
+  "spec": {
+    "activity_category": "research",
+    "activity_description": "Controlled synthesis diagnostic after debug evidence shows incrSyn intermediate tree and postsummary futex/sleep nonreturn: set installed-supported incremental_mode off only; same RTL/XDC/CPU/init/maxThreads1/CPU4/32GiB/bounded15min deep observer. Hypothesis only/no root cause, route, bitstream or hardware claim.",
+    "command": [
+      "python3",
+      "diagnose_satellite_synthesis.py"
+    ],
+    "cpus": 4,
+    "inputs": {
+      "VexRiscv_IMA.v": "ef0365e425cd94a16d359522fd1a2c2a40815bf412e5bea87bfe311a8dcd4e2f",
+      "diagnose_satellite_synthesis.py": "936747691c78c850ec43887747e7b08465a8800de938b6d086d8e45ce202bb7f",
+      "en_replaces_rom.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_1.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_2.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_3.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_4.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_5.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_6.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_7.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "fixture-part.txt": "3bcb3999a0ffc48a6e47950aa5c88aec2e6e93b6b39d9b9547a1d6b73e6f47e0",
+      "latency_compensation.init": "0ec7df93b0de9ba7dc71b802b1a4739f2e1e2a5a1c84680ef978dcf3ed8c9a41",
+      "source-closure.json": "76747f798347cafb390480aee072ab988ccc04b12fbc66b8a132e37d00b7be74",
+      "synthesize_fixture_traced.tcl": "0a7821e009e87354549eb128848063a855c51e294f8c132ca0cda868d3b5f83f",
+      "top.v": "3e37cfc6a76d7ea10c35c3c8c885bda240fa5a98028cd68cbf43bcf470821b63",
+      "top.xdc": "f055e9379813a813c5765745ffcf91ab3274188c9d7c728943de0bdddc19fd88"
+    },
+    "memory_mib": 32768,
+    "priority": 0,
+    "project": "graviq",
+    "project_task": "GRAVIQ-ARTIQ-KASLI-NO-INCREMENTAL-DIAG-001",
+    "seconds": 960,
+    "source_version": "b537717",
+    "toolchain": "vivado"
+  },
+  "result": null,
+  "unit": "lab-job-905c3c0a11e34a94bf4eee50128897f4.service",
+  "cancel_requested": 0,
+  "request_key": "bcda963cd735463b8560d461abd4c7f2"
+}
