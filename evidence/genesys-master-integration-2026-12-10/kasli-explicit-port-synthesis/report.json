@@ -1,5 +1,5 @@
 {
-  "status": "INSTALLED_HELP_PASS_THREAD1_CPU4_45MIN_COMPARISON_SUBMITTED",
+  "status": "MAXTHREADS_WORKAROUND_NOT_SUFFICIENT_DEEP_DIAGNOSTIC_SUBMITTED",
   "jobs": [
     {
       "revision_fixture": "v1.1",
@@ -156,7 +156,7 @@
     "Firmware initialization is unchanged generated fixture data; not a qualified boot package.",
     "Original XDC retained; mr_ff matching audit is pending actual synthesized objects."
   ],
-  "next_safe_offline": "Collect existing job11b99a1e2daa4001af4a0b88efb613c7 via HP REST, inspect stage return/CPU evolution/checkpoint/reports. No duplicate job or unsupported parallel flag.",
+  "next_safe_offline": "Collect existing deep diagnostic5304da1204dd4aa5890fae1d5aca14af through HP REST; inspect thread and intermediate evidence before further synthesis or workaround. No duplicate job.",
   "initial_synthesis_attempts": [
     {
       "revision": "v1.1",
@@ -319,6 +319,15 @@
     "diagnostic_seconds": 2700,
     "worker_seconds": 2760,
     "all_hdl_xdc_tcl_hashes_unchanged": true,
+    "result": "PENDING"
+  },
+  "thread1_cpu4_terminal_report": "evidence/genesys-master-integration-2026-12-10/kasli-explicit-port-synthesis/thread1-cpu4-terminal/report.json",
+  "deep_diagnostic_job": {
+    "job_id": "5304da1204dd4aa5890fae1d5aca14af",
+    "state": "queued",
+    "supported_option": "-debug_log",
+    "unchanged_hdl_xdc_cpu_init": true,
+    "scope": "Own descendant thread states and bounded own.Xil logs/reports/netlists; no outside process/environment dump",
     "result": "PENDING"
   }
 }

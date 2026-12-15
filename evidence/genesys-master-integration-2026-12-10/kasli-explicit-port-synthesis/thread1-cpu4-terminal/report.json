@@ -1,0 +1,50 @@
+{
+  "status": "MAXTHREADS1_CPU4_45MIN_TIMEOUT_INSIDE_SYNTH_DESIGN",
+  "job_id": "11b99a1e2daa4001af4a0b88efb613c7",
+  "last_stage": "synth_design BEGIN without END",
+  "checkpoint_present": false,
+  "last_window_seconds": 300.0286327563226,
+  "cpu_ticks_delta_in_window": 461,
+  "last_sample": {
+    "elapsed_seconds": 2700.2794147841632,
+    "processes": [
+      {
+        "pid": 9,
+        "ppid": 8,
+        "state": "S",
+        "cpu_ticks": 1,
+        "rss_pages": 880,
+        "comm": "vivado",
+        "wchan": "do_wait"
+      },
+      {
+        "pid": 28,
+        "ppid": 9,
+        "state": "S",
+        "cpu_ticks": 2,
+        "rss_pages": 960,
+        "comm": "loader",
+        "wchan": "do_wait"
+      },
+      {
+        "pid": 57,
+        "ppid": 28,
+        "state": "S",
+        "cpu_ticks": 42526,
+        "rss_pages": 648792,
+        "comm": "vivado",
+        "wchan": "futex_wait_queue"
+      }
+    ]
+  },
+  "diagnosis": "The supported maxThreads1 setting with restored CPU quota4 did not resolve command nonreturn in45min; futex waiting observed, underlying vendor/runtime cause unproven.",
+  "collected_artifact_hashes": {
+    "console.log": "492f48002f5d602f48351874176eddd7b29dd3aa58283f97859d3e24ba34335b",
+    "job.json": "38bb7a12fc977d400384af3e81ef0aff3f1cbb1866a4d2e249daa3c808f4a15c",
+    "artifacts/stages.tsv": "9ab7831af501d8fbeaf5d707b20e60b87658577f541f1f64355e7e973c2dbc53",
+    "artifacts/diagnostic_result.json": "dcc1295cd70201b03acb639149c380db4b7fc0fa14fed6b9cc957bb919d8429b",
+    "artifacts/process_samples.jsonl": "e8180c61cc66c560c2927c6fce61c78337a42e7e70d15fe0666678642cc1515d",
+    "artifacts/vivado.log": "12af54a647a818aaf65653b23862ea1bb39d45cd708b6a393fe9f643adcf1cb2"
+  },
+  "collected_directory": "/srv/codex-hil-nvme/kasli-port-synth-thread1-cpu4-20261215-v1/collected"
+}
