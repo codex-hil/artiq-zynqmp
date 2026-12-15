@@ -1,5 +1,5 @@
 {
-  "status": "BOUNDED15MIN_TIMEOUT_STILL_COMPUTING_COMPARISON_INCONCLUSIVE",
+  "status": "INSTALLED_HELP_PASS_THREAD1_CPU4_45MIN_COMPARISON_SUBMITTED",
   "jobs": [
     {
       "revision_fixture": "v1.1",
@@ -156,7 +156,7 @@
     "Firmware initialization is unchanged generated fixture data; not a qualified boot package.",
     "Original XDC retained; mr_ff matching audit is pending actual synthesized objects."
   ],
-  "next_safe_offline": "Collect context-initialized installed help job9bb9324e091649e6897447c50f7d2e90 via HP REST before selecting a further synthesis diagnostic setting.",
+  "next_safe_offline": "Collect existing job11b99a1e2daa4001af4a0b88efb613c7 via HP REST, inspect stage return/CPU evolution/checkpoint/reports. No duplicate job or unsupported parallel flag.",
   "initial_synthesis_attempts": [
     {
       "revision": "v1.1",
@@ -308,5 +308,17 @@
       "scope": "No RTL read/synthesis; test initialized command context.",
       "result": "PENDING"
     }
-  ]
+  ],
+  "installed_synthesis_options_report": "evidence/genesys-master-integration-2026-12-10/kasli-explicit-port-synthesis/installed-synthesis-options.json",
+  "thread1_cpu4_comparison": {
+    "job_id": "11b99a1e2daa4001af4a0b88efb613c7",
+    "state": "queued",
+    "maxThreads": 1,
+    "cpus": 4,
+    "memory_mib": 32768,
+    "diagnostic_seconds": 2700,
+    "worker_seconds": 2760,
+    "all_hdl_xdc_tcl_hashes_unchanged": true,
+    "result": "PENDING"
+  }
 }
