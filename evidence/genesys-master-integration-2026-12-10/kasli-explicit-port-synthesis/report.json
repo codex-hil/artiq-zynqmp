@@ -1,5 +1,5 @@
 {
-  "status": "DELL_STOCK_SYNTHESIS_PASS_EXPLICIT_FIXTURES_SUBMITTED",
+  "status": "EXPLICIT_DERIVATIVES_WAIT_CANONICAL_CAPACITY_NO_SOURCE_FAILURE",
   "jobs": [
     {
       "revision_fixture": "v1.1",
@@ -156,7 +156,7 @@
     "Firmware initialization is unchanged generated fixture data; not a qualified boot package.",
     "Original XDC retained; mr_ff matching audit is pending actual synthesized objects."
   ],
-  "next_safe_offline": "Collect existing Dell explicit v1.1/v2.1 units through their one-shot collectors; verify package-ball versus LOC-site audit, GTP clocks, reports and actual accounting. Audit original CDC/clock-group/exception findings before route/hardware.",
+  "next_safe_offline": "Collect existing capacity-wait controllers kasli-v11/v21-synth-20261216-v2; no duplicate builds/preemption. Review explicit DCPs and baseline missing mr_ff exception before constraints/route work.",
   "initial_synthesis_attempts": [
     {
       "revision": "v1.1",
@@ -419,5 +419,102 @@
       "state": "SUBMITTED",
       "result": "PENDING"
     }
-  ]
+  ],
+  "dell_capacity_refusals": [
+    {
+      "variant": "explicit-v1.1",
+      "exit_code": 75,
+      "classification": "CAPACITY_REFUSAL_BEFORE_VIVADO_NOT_SYNTHESIS_FAILURE",
+      "hp_collection": 0
+    },
+    {
+      "variant": "explicit-v2.1",
+      "exit_code": 75,
+      "classification": "CAPACITY_REFUSAL_BEFORE_VIVADO_NOT_SYNTHESIS_FAILURE",
+      "hp_collection": 0
+    }
+  ],
+  "explicit_dell_jobs_v2": [
+    {
+      "name": "kasli-explicit-v11-dell-20261216-v2",
+      "unit": "kasli-v11-synth-20261216-v2",
+      "manifest": {
+        "files": {
+          "diagnose_satellite_synthesis.py": "302e6f7d43d69d0d24e6aa22bf3eabbf2abb8e2ada951a90a9bbf5dce5661d36",
+          "en_replaces_rom_2.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+          "fixture-part.txt": "3bcb3999a0ffc48a6e47950aa5c88aec2e6e93b6b39d9b9547a1d6b73e6f47e0",
+          "en_replaces_rom_5.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+          "en_replaces_rom_7.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+          "en_replaces_rom.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+          "controller.py": "3f8233634297f37935ac4221eb7c40a5ff926f3cdf9aceaddc0be5c902c31676",
+          "source-closure.json": "76747f798347cafb390480aee072ab988ccc04b12fbc66b8a132e37d00b7be74",
+          "en_replaces_rom_4.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+          "payload.sh": "dc0860d44e36e996e7b9f0e44ce12219a828342b35565a80971bdddd2aef767b",
+          "latency_compensation.init": "0ec7df93b0de9ba7dc71b802b1a4739f2e1e2a5a1c84680ef978dcf3ed8c9a41",
+          "top.xdc": "f055e9379813a813c5765745ffcf91ab3274188c9d7c728943de0bdddc19fd88",
+          "en_replaces_rom_6.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+          "top.v": "3e37cfc6a76d7ea10c35c3c8c885bda240fa5a98028cd68cbf43bcf470821b63",
+          "VexRiscv_IMA.v": "ef0365e425cd94a16d359522fd1a2c2a40815bf412e5bea87bfe311a8dcd4e2f",
+          "en_replaces_rom_1.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+          "synthesize_fixture_traced.tcl": "7fe82a920b45d2ffdb2bd267bf8589954c2710c8e83f1ee137c5ceb7e6ddc877",
+          "en_replaces_rom_3.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4"
+        },
+        "source_fixture": "explicit-v1.1",
+        "hardware_access": false,
+        "actual_revision_selected": false,
+        "capacity_wait_seconds_max": 1800,
+        "compute_seconds_max": 900,
+        "capacity_failure_not_computation": true
+      },
+      "state": "CAPACITY_WAIT_OR_RUNNING_CHECK_REQUIRED",
+      "wait_limit_seconds": 1800,
+      "compute_limit_seconds": 900
+    },
+    {
+      "name": "kasli-explicit-v21-dell-20261216-v2",
+      "unit": "kasli-v21-synth-20261216-v2",
+      "manifest": {
+        "files": {
+          "diagnose_satellite_synthesis.py": "302e6f7d43d69d0d24e6aa22bf3eabbf2abb8e2ada951a90a9bbf5dce5661d36",
+          "en_replaces_rom_2.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+          "fixture-part.txt": "293301ae2dc0825768d0b422afc02f5447e2252fd8fd27eab330f66691ae2302",
+          "en_replaces_rom_5.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+          "en_replaces_rom_7.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+          "VexRiscv_G.v": "e22021ca03f21e5b4c2d3126e89c30e17664b47085e769fc061c51d81f8d1b9f",
+          "en_replaces_rom.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+          "controller.py": "3f8233634297f37935ac4221eb7c40a5ff926f3cdf9aceaddc0be5c902c31676",
+          "source-closure.json": "2c19a4c0a01ac7705480372889cbd80408b80cb8cbe03b051e95806b61a2a593",
+          "en_replaces_rom_4.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+          "payload.sh": "80edad17bd1677a95919d4630baa842d6df35437d9c3dd604364ef57aa9918f3",
+          "latency_compensation.init": "0ec7df93b0de9ba7dc71b802b1a4739f2e1e2a5a1c84680ef978dcf3ed8c9a41",
+          "top.xdc": "c6af5f6c1ad6e533112a172e398d3042bea5ddf14cc7d11e5a08fa1d35435ffb",
+          "en_replaces_rom_6.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+          "top.v": "29134cc3d6b4f79beb3afe56d4e36be858c7d9d74fa4067af941aa4c50564cba",
+          "VexRiscv_IMA_wide.v": "bdfaf9e20e34ad64f2fe5767e37b525e6d5be52010d7bc2d1b4ce95e8cf75b18",
+          "en_replaces_rom_1.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+          "synthesize_fixture_traced.tcl": "7fe82a920b45d2ffdb2bd267bf8589954c2710c8e83f1ee137c5ceb7e6ddc877",
+          "en_replaces_rom_3.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4"
+        },
+        "source_fixture": "explicit-v2.1",
+        "hardware_access": false,
+        "actual_revision_selected": false,
+        "capacity_wait_seconds_max": 1800,
+        "compute_seconds_max": 900,
+        "capacity_failure_not_computation": true
+      },
+      "state": "CAPACITY_WAIT_OR_RUNNING_CHECK_REQUIRED",
+      "wait_limit_seconds": 1800,
+      "compute_limit_seconds": 900
+    }
+  ],
+  "baseline_exception_audit": {
+    "mr_ff_net_count": 1482,
+    "mr_ff_cell_count": 1482,
+    "applied_xdc_mr_ff_text_count": 0,
+    "applied_xdc_false_path_command_count": 1,
+    "remaining_false_path": "Async reset PRE pins",
+    "report_exception_coverage": "Only reset false path present; mr_ff exception effectiveness NOT qualified.",
+    "next": "Use actual explicit derivative DCPs for read-only late-bound endpoint/clock audit, preserve original XDC until controlled review."
+  },
+  "local_verification_correction": "Initial local comparison used global -v2 replacement and mistakenly selected v11 input for v21. Corrected suffix-only attempt path; both actual same-variant input comparisons pass. No job files or source inputs changed."
 }
