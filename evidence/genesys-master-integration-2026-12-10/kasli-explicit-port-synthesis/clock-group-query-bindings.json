@@ -1,0 +1,45 @@
+{
+  "source_xdc_sha256": "c5df0f62dd72711e3a1e2c29d3270272cb0ec996bcdfba014b74c000edaf7111",
+  "groups": [
+    {
+      "id": 0,
+      "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks -of [get_nets bootstrap_clk]]"
+    },
+    {
+      "id": 1,
+      "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks -of [get_nets genericsatellite_genericsatellite_crg_pll_clk_bootstrap]]"
+    },
+    {
+      "id": 2,
+      "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks genericsatellite_gtp57_txoutclk]"
+    },
+    {
+      "id": 3,
+      "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks genericsatellite_gtp58_rxoutclk]"
+    },
+    {
+      "id": 4,
+      "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks genericsatellite_gtp215_rxoutclk]"
+    },
+    {
+      "id": 5,
+      "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks genericsatellite_gtp372_rxoutclk]"
+    },
+    {
+      "id": 6,
+      "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks genericsatellite_gtp529_rxoutclk]"
+    },
+    {
+      "id": 7,
+      "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks -of [get_nets genericsatellite_siphaser_mmcm_freerun_output_raw]]"
+    },
+    {
+      "id": 8,
+      "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks -of [get_nets bootstrap_clk]] -group [get_clocks -include_generated_clocks -of [get_nets genericsatellite_genericsatellite_crg_pll_clk_bootstrap]]"
+    },
+    {
+      "id": 9,
+      "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks genericsatellite_gtp57_txoutclk] -group [get_clocks -include_generated_clocks genericsatellite_gtp58_rxoutclk]"
+    }
+  ]
+}

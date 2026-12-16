@@ -1,0 +1,36 @@
+{
+  "id": "a382edfbb4ae4c80a3cc2026e914ec28",
+  "project": "graviq",
+  "owner": "controller",
+  "state": "queued",
+  "priority": 0,
+  "created": "2026-12-16T19:09:20.782962+00:00",
+  "started": null,
+  "ended": null,
+  "spec": {
+    "activity_category": "research",
+    "activity_description": "Read-only actual stock DCP clock/master/generated families and exact original async group membership/cut-set overlaps. Query expressions derived from bound XDC with strict get_clocks/get_nets grammar; no eval of constraint commands, no new exceptions/synthesis/route/HW.",
+    "command": [
+      "python3",
+      "run.py"
+    ],
+    "cpus": 1,
+    "inputs": {
+      "audit.tcl": "2b550bac1f0d244d564de32650d8a4cc011944f4990070c95cb63e6401ae6acf",
+      "group-bindings.json": "9927ebffddaa6b2a6b1e78945ebe8b1570a54341ad66e1ae546f4ce6d981a6b6",
+      "run.py": "ba784c33ced67ec3f8a9a18eaf086df9f7a09e1a61e6d68f4960fb13e5502521",
+      "synth.dcp": "0136e54246f8990957deacb1f2f236f355e80e221276b31a757db22cda607d0a"
+    },
+    "memory_mib": 8192,
+    "priority": 0,
+    "project": "graviq",
+    "project_task": "GRAVIQ-ARTIQ-KASLI-CLOCK-GROUPS-AUDIT-001",
+    "seconds": 240,
+    "source_version": null,
+    "toolchain": "vivado"
+  },
+  "result": null,
+  "unit": "lab-job-a382edfbb4ae4c80a3cc2026e914ec28.service",
+  "cancel_requested": 0,
+  "request_key": "c3434ccb7dc14e158f4dea9cd9684c36"
+}
