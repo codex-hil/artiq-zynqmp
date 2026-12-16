@@ -1,0 +1,26 @@
+{
+  "status": "DELL_COMPARATIVE_FALLBACK_RUNNING",
+  "reason": "Stock upstream and modified fixtures repeatedly fail to return from synth_design on S10; project/runtime-specific comparative fallback. No active job moved.",
+  "verified_host": {
+    "hostname": "codex-hil-Precision-5820-Tower-X-Series",
+    "mac": "e4:54:e8:65:f9:fa",
+    "pinned_key_alias": "192.168.2.7",
+    "address": "192.168.2.20",
+    "available_ram_mib_observed": 123707
+  },
+  "unit": "kasli-stock-env-comparison-20261216-v1.service",
+  "canonical_slot": "/home/codex-hil/.local/bin/dell-build-slot (three shared slots; no nested flock)",
+  "remote_directory": "/srv/nvme-fast-1/vivado-work/kasli-stock-dell-comparison-20261216-v1",
+  "local_directory": "/srv/codex-hil-nvme/kasli-stock-dell-comparison-20261216-v1",
+  "automatic_collection_unit": "kasli-stock-env-comparison-collect-20261216-v1.service",
+  "hp_output_directory": "/srv/hp-data/lab-build-artifacts/dell-fallback/kasli-stock-dell-comparison-20261216-v1",
+  "result": "PENDING",
+  "differences": [
+    "Existing Dell runtime/container/library environment",
+    "maxThreads4 required by Dell shared rules (S10 stock control1)",
+    "Only diagnostic resource-accounting fields added; HDL/XDC/init unchanged"
+  ],
+  "actual_license_checkout_observed": true,
+  "no_s10_ssh": true,
+  "hardware_access": false
+}

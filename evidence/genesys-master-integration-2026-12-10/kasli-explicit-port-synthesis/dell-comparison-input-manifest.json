@@ -1,0 +1,30 @@
+{
+  "files": {
+    "diagnose_satellite_synthesis.py": "302e6f7d43d69d0d24e6aa22bf3eabbf2abb8e2ada951a90a9bbf5dce5661d36",
+    "en_replaces_rom_2.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+    "fixture-part.txt": "293301ae2dc0825768d0b422afc02f5447e2252fd8fd27eab330f66691ae2302",
+    "en_replaces_rom_5.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+    "en_replaces_rom_7.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+    "VexRiscv_G.v": "e22021ca03f21e5b4c2d3126e89c30e17664b47085e769fc061c51d81f8d1b9f",
+    "en_replaces_rom.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+    "launch.sh": "e7e94f57eb4b90971bc6aff611488be353fa2d420a25ad47d2b8eb3034094a75",
+    "source-closure.json": "2c19a4c0a01ac7705480372889cbd80408b80cb8cbe03b051e95806b61a2a593",
+    "en_replaces_rom_4.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+    "latency_compensation.init": "0ec7df93b0de9ba7dc71b802b1a4739f2e1e2a5a1c84680ef978dcf3ed8c9a41",
+    "top.xdc": "f59234be57cce9c457e31bf62c035e58ae805d7d41e94fcae0d38f6e7a27a0e1",
+    "en_replaces_rom_6.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+    "top.v": "218ca392d354abafd78f169f47ec3a52440ada4a2398ab1c31404b939ea19f9c",
+    "VexRiscv_IMA_wide.v": "bdfaf9e20e34ad64f2fe5767e37b525e6d5be52010d7bc2d1b4ce95e8cf75b18",
+    "en_replaces_rom_1.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+    "synthesize_fixture_traced.tcl": "dc69bcee67bde39b4ae5e9cbcb4942be5b449c0a66335ea216f1eeba8bf4df6f",
+    "en_replaces_rom_3.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4"
+  },
+  "source_s10_control": "717e0af287234cf3876ec66010133e7c",
+  "reason": "Stock upstream and modified fixtures repeatedly fail to return from synth_design on S10; project/runtime-specific comparative fallback. No active job moved.",
+  "differences": [
+    "Existing Dell runtime/container/library environment",
+    "maxThreads4 required by Dell shared rules (S10 stock control1)",
+    "Only diagnostic resource-accounting fields added; HDL/XDC/init unchanged"
+  ],
+  "hardware_access": false
+}

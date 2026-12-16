@@ -1,5 +1,5 @@
 {
-  "status": "DISK_MODE_NOT_EFFECTIVE_UNMODIFIED_STOCK_CONTROL_SUBMITTED",
+  "status": "STOCK_S10_NONRETURN_REPRODUCED_EXISTING_DELL_RUNTIME_COMPARISON_RUNNING",
   "jobs": [
     {
       "revision_fixture": "v1.1",
@@ -156,7 +156,7 @@
     "Firmware initialization is unchanged generated fixture data; not a qualified boot package.",
     "Original XDC retained; mr_ff matching audit is pending actual synthesized objects."
   ],
-  "next_safe_offline": "Collect existing unmodified stock control717e0af287234cf3876ec66010133e7c via HP REST; compare command completion and artifacts with isolated port-remap fixtures before another change.",
+  "next_safe_offline": "Collect existing Dell unitkasli-stock-env-comparison-20261216-v1 via one-shot collector; inspect actual return/checkpoint/accounting and compare with stock S10 control. No duplicate job, model service changes or hardware.",
   "initial_synthesis_attempts": [
     {
       "revision": "v1.1",
@@ -361,5 +361,7 @@
     "same_diagnostic_runner_tcl_as_disk_comparison": true,
     "question": "Does unmodified upstream satellite also exhibit nonreturn?",
     "result": "PENDING"
-  }
+  },
+  "stock_control_terminal_report": "evidence/genesys-master-integration-2026-12-10/kasli-explicit-port-synthesis/stock-control-terminal/report.json",
+  "dell_comparison_report": "evidence/genesys-master-integration-2026-12-10/kasli-explicit-port-synthesis/dell-comparison.json"
 }
