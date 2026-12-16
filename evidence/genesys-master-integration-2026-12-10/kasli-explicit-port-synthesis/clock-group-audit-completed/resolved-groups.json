@@ -1,0 +1,268 @@
+{
+  "status": "READ_ONLY_CLOCK_GROUP_FAMILIES_RECORDED",
+  "groups": [
+    {
+      "id": 0,
+      "a": [
+        "icap_clk",
+        "sys_clk"
+      ],
+      "b": [
+        "genericsatellite_genericsatellite_crg_pll_clk_bootstrap",
+        "genericsatellite_mmcm_fb_out_1",
+        "genericsatellite_mmcm_sys4x_1",
+        "genericsatellite_mmcm_sys4x_dqs_1",
+        "genericsatellite_mmcm_sys_1"
+      ],
+      "self_overlap": [],
+      "cut_pair_count": 10
+    },
+    {
+      "id": 1,
+      "a": [
+        "icap_clk",
+        "sys_clk"
+      ],
+      "b": [
+        "genericsatellite_genericsatellite_crg_pll_clk_bootstrap",
+        "genericsatellite_mmcm_fb_out_1",
+        "genericsatellite_mmcm_sys4x_1",
+        "genericsatellite_mmcm_sys4x_dqs_1",
+        "genericsatellite_mmcm_sys_1"
+      ],
+      "self_overlap": [],
+      "cut_pair_count": 10
+    },
+    {
+      "id": 2,
+      "a": [
+        "icap_clk",
+        "sys_clk"
+      ],
+      "b": [
+        "genericsatellite_gtp57_txoutclk",
+        "genericsatellite_mmcm_fb_out",
+        "genericsatellite_mmcm_sys",
+        "genericsatellite_mmcm_sys4x",
+        "genericsatellite_mmcm_sys4x_dqs"
+      ],
+      "self_overlap": [],
+      "cut_pair_count": 10
+    },
+    {
+      "id": 3,
+      "a": [
+        "icap_clk",
+        "sys_clk"
+      ],
+      "b": [
+        "genericsatellite_gtp58_rxoutclk",
+        "genericsatellite_siphaser_mmcm_ps_fb",
+        "genericsatellite_siphaser_mmcm_ps_output"
+      ],
+      "self_overlap": [],
+      "cut_pair_count": 6
+    },
+    {
+      "id": 4,
+      "a": [
+        "icap_clk",
+        "sys_clk"
+      ],
+      "b": [
+        "genericsatellite_gtp215_rxoutclk"
+      ],
+      "self_overlap": [],
+      "cut_pair_count": 2
+    },
+    {
+      "id": 5,
+      "a": [
+        "icap_clk",
+        "sys_clk"
+      ],
+      "b": [
+        "genericsatellite_gtp372_rxoutclk"
+      ],
+      "self_overlap": [],
+      "cut_pair_count": 2
+    },
+    {
+      "id": 6,
+      "a": [
+        "icap_clk",
+        "sys_clk"
+      ],
+      "b": [
+        "genericsatellite_gtp529_rxoutclk"
+      ],
+      "self_overlap": [],
+      "cut_pair_count": 2
+    },
+    {
+      "id": 7,
+      "a": [
+        "icap_clk",
+        "sys_clk"
+      ],
+      "b": [
+        "genericsatellite_siphaser_mmcm_freerun_output_raw"
+      ],
+      "self_overlap": [],
+      "cut_pair_count": 2
+    },
+    {
+      "id": 8,
+      "a": [
+        "genericsatellite_genericsatellite_crg_pll_clk_bootstrap",
+        "genericsatellite_mmcm_fb_out_1",
+        "genericsatellite_mmcm_sys4x_1",
+        "genericsatellite_mmcm_sys4x_dqs_1",
+        "genericsatellite_mmcm_sys_1"
+      ],
+      "b": [
+        "genericsatellite_genericsatellite_crg_pll_clk_bootstrap",
+        "genericsatellite_mmcm_fb_out_1",
+        "genericsatellite_mmcm_sys4x_1",
+        "genericsatellite_mmcm_sys4x_dqs_1",
+        "genericsatellite_mmcm_sys_1"
+      ],
+      "self_overlap": [
+        "genericsatellite_genericsatellite_crg_pll_clk_bootstrap",
+        "genericsatellite_mmcm_fb_out_1",
+        "genericsatellite_mmcm_sys4x_1",
+        "genericsatellite_mmcm_sys4x_dqs_1",
+        "genericsatellite_mmcm_sys_1"
+      ],
+      "cut_pair_count": 10
+    },
+    {
+      "id": 9,
+      "a": [
+        "genericsatellite_gtp57_txoutclk",
+        "genericsatellite_mmcm_fb_out",
+        "genericsatellite_mmcm_sys",
+        "genericsatellite_mmcm_sys4x",
+        "genericsatellite_mmcm_sys4x_dqs"
+      ],
+      "b": [
+        "genericsatellite_gtp58_rxoutclk",
+        "genericsatellite_siphaser_mmcm_ps_fb",
+        "genericsatellite_siphaser_mmcm_ps_output"
+      ],
+      "self_overlap": [],
+      "cut_pair_count": 15
+    }
+  ],
+  "duplicate_cut_sets": [
+    [
+      0,
+      1
+    ]
+  ],
+  "edges_in_multiple_groups": [
+    {
+      "clocks": [
+        "genericsatellite_genericsatellite_crg_pll_clk_bootstrap",
+        "icap_clk"
+      ],
+      "groups": [
+        0,
+        1
+      ]
+    },
+    {
+      "clocks": [
+        "genericsatellite_genericsatellite_crg_pll_clk_bootstrap",
+        "sys_clk"
+      ],
+      "groups": [
+        0,
+        1
+      ]
+    },
+    {
+      "clocks": [
+        "genericsatellite_mmcm_fb_out_1",
+        "icap_clk"
+      ],
+      "groups": [
+        0,
+        1
+      ]
+    },
+    {
+      "clocks": [
+        "genericsatellite_mmcm_fb_out_1",
+        "sys_clk"
+      ],
+      "groups": [
+        0,
+        1
+      ]
+    },
+    {
+      "clocks": [
+        "genericsatellite_mmcm_sys4x_1",
+        "icap_clk"
+      ],
+      "groups": [
+        0,
+        1
+      ]
+    },
+    {
+      "clocks": [
+        "genericsatellite_mmcm_sys4x_1",
+        "sys_clk"
+      ],
+      "groups": [
+        0,
+        1
+      ]
+    },
+    {
+      "clocks": [
+        "genericsatellite_mmcm_sys4x_dqs_1",
+        "icap_clk"
+      ],
+      "groups": [
+        0,
+        1
+      ]
+    },
+    {
+      "clocks": [
+        "genericsatellite_mmcm_sys4x_dqs_1",
+        "sys_clk"
+      ],
+      "groups": [
+        0,
+        1
+      ]
+    },
+    {
+      "clocks": [
+        "genericsatellite_mmcm_sys_1",
+        "icap_clk"
+      ],
+      "groups": [
+        0,
+        1
+      ]
+    },
+    {
+      "clocks": [
+        "genericsatellite_mmcm_sys_1",
+        "sys_clk"
+      ],
+      "groups": [
+        0,
+        1
+      ]
+    }
+  ],
+  "constraint_changes": false,
+  "timing_qualified": false,
+  "hardware_access": false
+}

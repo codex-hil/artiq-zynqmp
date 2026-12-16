@@ -1,5 +1,5 @@
 {
-  "status": "MRFF_CANDIDATE_REVIEWED_READONLY_CLOCK_GROUP_AUDIT_SUBMITTED",
+  "status": "STOCK_MRFF_AND_CLOCK_CANDIDATES_REVIEWABLE_EXPLICIT_SYNTHESIS_BLOCKED_BY_MODEL_PRIORITY",
   "jobs": [
     {
       "revision_fixture": "v1.1",
@@ -156,7 +156,7 @@
     "Firmware initialization is unchanged generated fixture data; not a qualified boot package.",
     "Original XDC retained; mr_ff matching audit is pending actual synthesized objects."
   ],
-  "next_safe_offline": "Collect existing read-only clock group audit a382edfbb4ae4c80a3cc2026e914ec28 via HP REST; inspect duplicate/self-overlap and actual primary/master relationships before any clock constraint candidate. Dell model-priority decision remains pending.",
+  "next_safe_offline": "Owner priority decision required to release Dell exclusive qwen35-122b-local compute lease after active requests. Two explicit SFP1 source fixtures are prepared; stock-only constraint candidates are not deployed and must be qualified on their eventual DCPs. Do not preempt or blindly requeue.",
   "initial_synthesis_attempts": [
     {
       "revision": "v1.1",
@@ -565,5 +565,6 @@
     "source_xdc_sha256": "c5df0f62dd72711e3a1e2c29d3270272cb0ec996bcdfba014b74c000edaf7111",
     "scope": "Read-only exact group family membership, source/master clocks, duplicate cut sets and self-overlap; no original constraint commands executed or changed.",
     "result": "PENDING"
-  }
+  },
+  "clock_group_audit_completed_report": "evidence/genesys-master-integration-2026-12-10/kasli-explicit-port-synthesis/clock-group-audit-completed/report.json"
 }

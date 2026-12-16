@@ -1,0 +1,91 @@
+{
+  "id": "a382edfbb4ae4c80a3cc2026e914ec28",
+  "project": "graviq",
+  "owner": "controller",
+  "state": "completed",
+  "priority": 0,
+  "created": "2026-12-16T19:09:20.782962+00:00",
+  "started": "2026-12-16T19:37:15.511168+00:00",
+  "ended": "2026-12-16T19:39:16.728466+00:00",
+  "spec": {
+    "activity_category": "research",
+    "activity_description": "Read-only actual stock DCP clock/master/generated families and exact original async group membership/cut-set overlaps. Query expressions derived from bound XDC with strict get_clocks/get_nets grammar; no eval of constraint commands, no new exceptions/synthesis/route/HW.",
+    "command": [
+      "python3",
+      "run.py"
+    ],
+    "cpus": 1,
+    "inputs": {
+      "audit.tcl": "2b550bac1f0d244d564de32650d8a4cc011944f4990070c95cb63e6401ae6acf",
+      "group-bindings.json": "9927ebffddaa6b2a6b1e78945ebe8b1570a54341ad66e1ae546f4ce6d981a6b6",
+      "run.py": "ba784c33ced67ec3f8a9a18eaf086df9f7a09e1a61e6d68f4960fb13e5502521",
+      "synth.dcp": "0136e54246f8990957deacb1f2f236f355e80e221276b31a757db22cda607d0a"
+    },
+    "memory_mib": 8192,
+    "priority": 0,
+    "project": "graviq",
+    "project_task": "GRAVIQ-ARTIQ-KASLI-CLOCK-GROUPS-AUDIT-001",
+    "seconds": 240,
+    "source_version": null,
+    "toolchain": "vivado"
+  },
+  "result": {
+    "id": "a382edfbb4ae4c80a3cc2026e914ec28",
+    "started": "2026-12-16T19:37:16.485854+00:00",
+    "ended": "2026-12-16T19:39:16.728466+00:00",
+    "elapsed_seconds": 120.2426115386188,
+    "exit_code": 0,
+    "error": null,
+    "process_cpu_seconds": 119.596874,
+    "largest_process_peak_rss_kib": 2140836,
+    "inputs": {
+      "audit.tcl": "2b550bac1f0d244d564de32650d8a4cc011944f4990070c95cb63e6401ae6acf",
+      "group-bindings.json": "9927ebffddaa6b2a6b1e78945ebe8b1570a54341ad66e1ae546f4ce6d981a6b6",
+      "run.py": "ba784c33ced67ec3f8a9a18eaf086df9f7a09e1a61e6d68f4960fb13e5502521",
+      "synth.dcp": "0136e54246f8990957deacb1f2f236f355e80e221276b31a757db22cda607d0a"
+    },
+    "source_version": null,
+    "activity_description": "Read-only actual stock DCP clock/master/generated families and exact original async group membership/cut-set overlaps. Query expressions derived from bound XDC with strict get_clocks/get_nets grammar; no eval of constraint commands, no new exceptions/synthesis/route/HW.",
+    "activity_category": "research",
+    "compiler_cpu_seconds": 119.721607,
+    "compiler_cpu_hours": 0.03325600194444445,
+    "compiler_memory_peak_bytes": 1633193984,
+    "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+    "compiler_memory_events": {
+      "low": 0,
+      "high": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_kill": 0,
+      "oom_group_kill": 0
+    },
+    "container_exit_code": 0,
+    "engine_reported_oom": false,
+    "container_oom_killed": false,
+    "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+    "container_started": "2026-12-16T20:37:16.439318387+01:00",
+    "container_finished": "2026-12-16T20:39:16.737474489+01:00",
+    "cpu_seconds": 120.898216,
+    "cpu_hours": 0.03358283777777778,
+    "memory_peak_bytes": 1653878784.0,
+    "systemd": {
+      "RuntimeMaxUSec": "4min",
+      "Result": "success",
+      "ExecMainStatus": "0",
+      "ControlGroup": "",
+      "MemoryPeak": "1653878784",
+      "CPUUsageNSec": "120898216000",
+      "CPUQuotaPerSecUSec": "1s",
+      "MemoryMax": "8589934592",
+      "MemorySwapMax": "0",
+      "LoadState": "loaded",
+      "ActiveState": "active",
+      "SubState": "exited"
+    },
+    "execution_started": "2026-12-16T20:37:16.439318387+01:00",
+    "execution_ended": "2026-12-16T20:39:16.737474489+01:00"
+  },
+  "unit": "lab-job-a382edfbb4ae4c80a3cc2026e914ec28.service",
+  "cancel_requested": 0,
+  "request_key": "c3434ccb7dc14e158f4dea9cd9684c36"
+}

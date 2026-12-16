@@ -1,0 +1,59 @@
+{
+  "status": "ACTUAL_CLOCK_GROUP_DUPLICATE_AND_SELF_FAMILY_VERIFIED_CLEANUP_PREPARED",
+  "job_id": "a382edfbb4ae4c80a3cc2026e914ec28",
+  "duplicate_groups": [
+    0,
+    1
+  ],
+  "identical_cut_pairs": 10,
+  "self_overlap_group": 8,
+  "self_family_clock_count": 5,
+  "self_family_primary": [
+    "clk125_gtp_p"
+  ],
+  "cleanup_proof": {
+    "status": "BOUND_STOCK_CLOCK_CLEANUP_PREPARED_NOT_VENDOR_TESTED",
+    "removed_original_group_ids": {
+      "0": "Redundant cut set; retain later equivalent definition",
+      "8": "Identical clock set on both sides; do not treat as valid async cut"
+    },
+    "valid_async_clock_pairs_unchanged": 49,
+    "other_xdc_commands_changed": false,
+    "source_sha256": "c5df0f62dd72711e3a1e2c29d3270272cb0ec996bcdfba014b74c000edaf7111",
+    "candidate_sha256": "71c5e5834b7a4a4fda43976cb848c9cdcb0bda8d824ffebf1fa1644387feac7b",
+    "scope": "Stock fixture only; self-overlap excluded from valid-cut model. No claim about vendor acceptance or timing signoff.",
+    "hardware_access": false,
+    "deployment": false
+  },
+  "negative_controls": [
+    {
+      "case": "changed_source",
+      "refused": true
+    },
+    {
+      "case": "missing_group",
+      "refused": true
+    },
+    {
+      "case": "partial_self_overlap",
+      "refused": true
+    },
+    {
+      "case": "different_duplicate_family",
+      "refused": true
+    }
+  ],
+  "candidate_path": "/srv/codex-hil-nvme/kasli-stock-clock-groups-audit-20261216-v1/stock-cleanup.xdc",
+  "candidate_vendor_validation": false,
+  "artifact_directory": "/srv/codex-hil-nvme/kasli-stock-clock-groups-audit-20261216-v1/collected",
+  "artifact_hashes": {
+    "console.log": "b7f9b722e99ee7824c45fe0419282f321834a655f46787b93c96714a9c2634db",
+    "job.json": "f4d53a15b0e26aad1f88f9b8cfbbcad54dea14afe35e15bccf2b1a3260b81d0c",
+    "artifacts/original_ignored.rpt": "d9afce431d762e4452e605dd877ef4a4f6a19bb92682baef46b252ab3cf8d80b",
+    "artifacts/original_clocks.rpt": "b28e48f8c7f946877fd987c928f166013094f74ca9a523e02eedd4c253c6d1b9",
+    "artifacts/report.json": "eff295fd82d546e690a2d501c14ea2aba8bc16fe26beea6a5b374161988d0ee6",
+    "artifacts/clock_groups.tsv": "d4429d2d82ac037030e2bb63bdb1ba557c9dd080908ec7291a2454dc63b3c784",
+    "artifacts/clock_properties.tsv": "fd4d3d12b5c407542857743176a490d4a410f6c67d72e4303c2b2f58dc952589"
+  },
+  "hardware_access": false
+}
