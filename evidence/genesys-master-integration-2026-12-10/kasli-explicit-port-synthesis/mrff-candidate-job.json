@@ -1,0 +1,61 @@
+{
+  "id": "4806ae92681b4808a83c58155ac523e9",
+  "project": "graviq",
+  "owner": "controller",
+  "state": "running",
+  "priority": 0,
+  "created": "2026-12-16T18:51:45.640265+00:00",
+  "started": "2026-12-16T18:51:46.540686+00:00",
+  "ended": null,
+  "spec": {
+    "activity_category": "research",
+    "activity_description": "Controlled first-stage D false-path candidate in disposable stock DCP copy, bound1482 actual FDRE/ASYNC_REG endpoints,16 before/after timed interstage guard paths, unchanged other XDC commands. No synth_design/route/bit/HW, no broad CDC/timing signoff.",
+    "command": [
+      "python3",
+      "run.py"
+    ],
+    "cpus": 1,
+    "inputs": {
+      "candidate.tcl": "12cff756a3bfcfef7619317d1a9c8a784dd42eb8332781c7aeec5dd60d0c870e",
+      "inventory.tsv": "47e63ae03751fd2b19763e008d0144dd0ac9c6d87d4629acc9350fecdb9be8b3",
+      "run.py": "4cc8cc49494f89de373d5a7ec5fe6555da74973252c7c734e9d5188eb4c1fdfc",
+      "synth.dcp": "0136e54246f8990957deacb1f2f236f355e80e221276b31a757db22cda607d0a"
+    },
+    "memory_mib": 8192,
+    "priority": 0,
+    "project": "graviq",
+    "project_task": "GRAVIQ-ARTIQ-KASLI-MRFF-CANDIDATE-001",
+    "seconds": 360,
+    "source_version": null,
+    "toolchain": "vivado"
+  },
+  "result": {
+    "cpu_seconds": 75.577271,
+    "cpu_hours": 0.020993686388888887,
+    "memory_peak_bytes": 1475047424,
+    "systemd": {
+      "RuntimeMaxUSec": "6min",
+      "Result": "success",
+      "ExecMainStatus": "0",
+      "ControlGroup": "/user.slice/user-1019.slice/user@1019.service/app.slice/lab-job-4806ae92681b4808a83c58155ac523e9.service",
+      "MemoryPeak": "1475047424",
+      "CPUUsageNSec": "75577271000",
+      "CPUQuotaPerSecUSec": "1s",
+      "MemoryMax": "8589934592",
+      "MemorySwapMax": "0",
+      "LoadState": "loaded",
+      "ActiveState": "active",
+      "SubState": "running"
+    },
+    "execution_started": "2026-12-16T19:51:47.483154747+01:00",
+    "container_oom_killed": false,
+    "container_exit_code": 0,
+    "compiler_cpu_seconds": 75.059839,
+    "compiler_cpu_hours": 0.020849955277777776,
+    "compiler_memory_peak_bytes": 1450582016,
+    "compiler_accounting_scope": "Last live container cgroup sample; not an exact final total"
+  },
+  "unit": "lab-job-4806ae92681b4808a83c58155ac523e9.service",
+  "cancel_requested": 0,
+  "request_key": "be0e7fd7be6646949e5b7c8237839974"
+}

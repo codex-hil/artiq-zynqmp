@@ -1,5 +1,5 @@
 {
-  "status": "DELL_EXCLUSIVE_MODEL_LEASE_BLOCKS_SYNTHESIS_S10_READONLY_DCP_AUDIT_SUBMITTED",
+  "status": "FIRST_STAGE_Q_NET_MISMATCH_VERIFIED_D_ENDPOINT_CANDIDATE_SUBMITTED",
   "jobs": [
     {
       "revision_fixture": "v1.1",
@@ -156,7 +156,7 @@
     "Firmware initialization is unchanged generated fixture data; not a qualified boot package.",
     "Original XDC retained; mr_ff matching audit is pending actual synthesized objects."
   ],
-  "next_safe_offline": "Collect existing read-only S10 DCP audit a1f4fedf6bd5444c9ec7b34e3c84d906; review endpoints and original exceptions. Further Dell synthesis awaits authorized release of model exclusive compute lease; do not preempt or blindly requeue.",
+  "next_safe_offline": "Collect existing candidate4806ae92681b4808a83c58155ac523e9 through HP REST; inspect exact command delta,1482 endpoint binding and16 timed interstage guards. Dell model priority decision pending; do not stop service without explicit authorization.",
   "initial_synthesis_attempts": [
     {
       "revision": "v1.1",
@@ -548,6 +548,13 @@
     "state": "queued",
     "stock_checkpoint_sha256": "0136e54246f8990957deacb1f2f236f355e80e221276b31a757db22cda607d0a",
     "scope": "Read-only open_checkpoint, no synth_design; actual Dell stock DCP",
+    "result": "PENDING"
+  },
+  "mrff_audit_completed_report": "evidence/genesys-master-integration-2026-12-10/kasli-explicit-port-synthesis/mrff-audit-completed/report.json",
+  "mrff_candidate_job": {
+    "job_id": "4806ae92681b4808a83c58155ac523e9",
+    "state": "running",
+    "scope": "Disposable stock DCP copy, exactly1482 first-stage D endpoints,16 timed interstage before/after guards, single XDC command addition/no other removal. No deployment/signoff.",
     "result": "PENDING"
   }
 }

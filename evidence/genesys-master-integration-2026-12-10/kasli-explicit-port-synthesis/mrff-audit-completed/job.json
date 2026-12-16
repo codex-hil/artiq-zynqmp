@@ -1,0 +1,93 @@
+{
+  "id": "a1f4fedf6bd5444c9ec7b34e3c84d906",
+  "project": "graviq",
+  "owner": "controller",
+  "state": "completed",
+  "priority": 0,
+  "created": "2026-12-16T18:39:30.043993+00:00",
+  "started": "2026-12-16T18:40:58.614274+00:00",
+  "ended": "2026-12-16T18:43:16.765891+00:00",
+  "spec": {
+    "activity_category": "research",
+    "activity_description": "Read-only audit of actual successful Dell stock satellite DCP on S10: first-stage mr_ff net/cell/D-Q-C/clock inventories and original exception coverage; no synth_design, constraint edit, route/bit/hardware. Dell model service owns canonical compute lease, preserved.",
+    "command": [
+      "vivado",
+      "-mode",
+      "batch",
+      "-nojournal",
+      "-source",
+      "audit.tcl",
+      "-tclargs",
+      "synth.dcp"
+    ],
+    "cpus": 1,
+    "inputs": {
+      "audit.tcl": "09d152f5ab168e6ce4e1501b525fd3c4f9bbd9c55da25b05676c38bbf2d30565",
+      "synth.dcp": "0136e54246f8990957deacb1f2f236f355e80e221276b31a757db22cda607d0a"
+    },
+    "memory_mib": 8192,
+    "priority": 0,
+    "project": "graviq",
+    "project_task": "GRAVIQ-ARTIQ-KASLI-MRFF-DCP-AUDIT-001",
+    "seconds": 300,
+    "source_version": null,
+    "toolchain": "vivado"
+  },
+  "result": {
+    "id": "a1f4fedf6bd5444c9ec7b34e3c84d906",
+    "started": "2026-12-16T18:40:59.535379+00:00",
+    "ended": "2026-12-16T18:43:16.765891+00:00",
+    "elapsed_seconds": 137.2305006198585,
+    "exit_code": 0,
+    "error": null,
+    "process_cpu_seconds": 136.547304,
+    "largest_process_peak_rss_kib": 2141176,
+    "inputs": {
+      "audit.tcl": "09d152f5ab168e6ce4e1501b525fd3c4f9bbd9c55da25b05676c38bbf2d30565",
+      "synth.dcp": "0136e54246f8990957deacb1f2f236f355e80e221276b31a757db22cda607d0a"
+    },
+    "source_version": null,
+    "activity_description": "Read-only audit of actual successful Dell stock satellite DCP on S10: first-stage mr_ff net/cell/D-Q-C/clock inventories and original exception coverage; no synth_design, constraint edit, route/bit/hardware. Dell model service owns canonical compute lease, preserved.",
+    "activity_category": "research",
+    "compiler_cpu_seconds": 136.677257,
+    "compiler_cpu_hours": 0.03796590472222222,
+    "compiler_memory_peak_bytes": 1631645696,
+    "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+    "compiler_memory_events": {
+      "low": 0,
+      "high": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_kill": 0,
+      "oom_group_kill": 0
+    },
+    "container_exit_code": 0,
+    "engine_reported_oom": false,
+    "container_oom_killed": false,
+    "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+    "container_started": "2026-12-16T19:40:59.484269897+01:00",
+    "container_finished": "2026-12-16T19:43:16.77492028+01:00",
+    "cpu_seconds": 137.800966,
+    "cpu_hours": 0.03827804611111111,
+    "memory_peak_bytes": 1656393728.0,
+    "systemd": {
+      "RuntimeMaxUSec": "5min",
+      "Result": "success",
+      "ExecMainStatus": "0",
+      "ControlGroup": "",
+      "MemoryPeak": "1656393728",
+      "CPUUsageNSec": "137800966000",
+      "CPUQuotaPerSecUSec": "1s",
+      "MemoryMax": "8589934592",
+      "MemorySwapMax": "0",
+      "LoadState": "loaded",
+      "ActiveState": "active",
+      "SubState": "exited"
+    },
+    "execution_started": "2026-12-16T19:40:59.484269897+01:00",
+    "execution_ended": "2026-12-16T19:43:16.77492028+01:00"
+  },
+  "unit": "lab-job-a1f4fedf6bd5444c9ec7b34e3c84d906.service",
+  "cancel_requested": 0,
+  "request_key": "9e108429268c4ee5b81f47ab58e2ff84"
+}
