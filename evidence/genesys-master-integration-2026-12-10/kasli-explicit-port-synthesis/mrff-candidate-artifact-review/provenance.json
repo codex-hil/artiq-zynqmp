@@ -1,0 +1,32 @@
+{
+  "execution_job_id": "4806ae92681b4808a83c58155ac523e9",
+  "original_job_exit_code": 1,
+  "original_failure": "Python wrapper counted physical XDC lines instead of logical Tcl commands, after Vivado returned successfully. Original job remains failed; no vendor computation repeated.",
+  "review_status": "COLLECTED_STOCK_CANDIDATE_ARTIFACT_REVIEW_PASS",
+  "review_scope": "Actual stock DCP,1482 exact first-stage D pin targets;16 sampled timed guards in sys_clk only. Not exhaustive CDC/timing/deployment signoff.",
+  "parser_method": "Tcl info complete command grouping plus Tcl continuation folding and list parsing; no evaluation of artifact commands/variables.",
+  "guard_negative_controls": [
+    {
+      "mutation": "extra_clock",
+      "refused": true
+    },
+    {
+      "mutation": "removed_existing",
+      "refused": true
+    },
+    {
+      "mutation": "second_stage_endpoint",
+      "refused": true
+    },
+    {
+      "mutation": "changed_guard_slack",
+      "refused": true
+    }
+  ],
+  "observed_coverage_row": "1482 To pins /1481 Endpoints /98.04percent To coverage; not universal timing signoff.",
+  "source_hashes": {
+    "read_tcl_data.tcl": "8185462498e82562466e85c4ec30ccc79200b3acb7b1252a06c67c54bb40b524",
+    "review_satellite_mr_ff_candidate.py": "d6d9a8f65c0ca316f374980a31d471d02bd5afb6fd777573956afbf43b709f17"
+  },
+  "artifact_directory": "/srv/codex-hil-nvme/kasli-stock-mrff-candidate-20261216-v1/collected"
+}

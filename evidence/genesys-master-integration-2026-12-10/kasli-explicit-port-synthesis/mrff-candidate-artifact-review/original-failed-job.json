@@ -1,0 +1,91 @@
+{
+  "id": "4806ae92681b4808a83c58155ac523e9",
+  "project": "graviq",
+  "owner": "controller",
+  "state": "failed",
+  "priority": 0,
+  "created": "2026-12-16T18:51:45.640265+00:00",
+  "started": "2026-12-16T18:51:46.540686+00:00",
+  "ended": "2026-12-16T18:55:15.731308+00:00",
+  "spec": {
+    "activity_category": "research",
+    "activity_description": "Controlled first-stage D false-path candidate in disposable stock DCP copy, bound1482 actual FDRE/ASYNC_REG endpoints,16 before/after timed interstage guard paths, unchanged other XDC commands. No synth_design/route/bit/HW, no broad CDC/timing signoff.",
+    "command": [
+      "python3",
+      "run.py"
+    ],
+    "cpus": 1,
+    "inputs": {
+      "candidate.tcl": "12cff756a3bfcfef7619317d1a9c8a784dd42eb8332781c7aeec5dd60d0c870e",
+      "inventory.tsv": "47e63ae03751fd2b19763e008d0144dd0ac9c6d87d4629acc9350fecdb9be8b3",
+      "run.py": "4cc8cc49494f89de373d5a7ec5fe6555da74973252c7c734e9d5188eb4c1fdfc",
+      "synth.dcp": "0136e54246f8990957deacb1f2f236f355e80e221276b31a757db22cda607d0a"
+    },
+    "memory_mib": 8192,
+    "priority": 0,
+    "project": "graviq",
+    "project_task": "GRAVIQ-ARTIQ-KASLI-MRFF-CANDIDATE-001",
+    "seconds": 360,
+    "source_version": null,
+    "toolchain": "vivado"
+  },
+  "result": {
+    "id": "4806ae92681b4808a83c58155ac523e9",
+    "started": "2026-12-16T18:51:47.533727+00:00",
+    "ended": "2026-12-16T18:55:15.731308+00:00",
+    "elapsed_seconds": 208.1975731290877,
+    "exit_code": 1,
+    "error": null,
+    "process_cpu_seconds": 207.190302,
+    "largest_process_peak_rss_kib": 2144084,
+    "inputs": {
+      "candidate.tcl": "12cff756a3bfcfef7619317d1a9c8a784dd42eb8332781c7aeec5dd60d0c870e",
+      "inventory.tsv": "47e63ae03751fd2b19763e008d0144dd0ac9c6d87d4629acc9350fecdb9be8b3",
+      "run.py": "4cc8cc49494f89de373d5a7ec5fe6555da74973252c7c734e9d5188eb4c1fdfc",
+      "synth.dcp": "0136e54246f8990957deacb1f2f236f355e80e221276b31a757db22cda607d0a"
+    },
+    "source_version": null,
+    "activity_description": "Controlled first-stage D false-path candidate in disposable stock DCP copy, bound1482 actual FDRE/ASYNC_REG endpoints,16 before/after timed interstage guard paths, unchanged other XDC commands. No synth_design/route/bit/HW, no broad CDC/timing signoff.",
+    "activity_category": "research",
+    "compiler_cpu_seconds": 207.312686,
+    "compiler_cpu_hours": 0.057586857222222225,
+    "compiler_memory_peak_bytes": 1638211584,
+    "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+    "compiler_memory_events": {
+      "low": 0,
+      "high": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_kill": 0,
+      "oom_group_kill": 0
+    },
+    "container_exit_code": 1,
+    "engine_reported_oom": false,
+    "container_oom_killed": false,
+    "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+    "container_started": "2026-12-16T19:51:47.483154747+01:00",
+    "container_finished": "2026-12-16T19:55:15.740409493+01:00",
+    "cpu_seconds": 208.859924,
+    "cpu_hours": 0.05801664555555556,
+    "memory_peak_bytes": 1662214144.0,
+    "systemd": {
+      "RuntimeMaxUSec": "6min",
+      "Result": "exit-code",
+      "ExecMainStatus": "1",
+      "ControlGroup": "",
+      "MemoryPeak": "1662214144",
+      "CPUUsageNSec": "208859924000",
+      "CPUQuotaPerSecUSec": "1s",
+      "MemoryMax": "8589934592",
+      "MemorySwapMax": "0",
+      "LoadState": "loaded",
+      "ActiveState": "failed",
+      "SubState": "failed"
+    },
+    "execution_started": "2026-12-16T19:51:47.483154747+01:00",
+    "execution_ended": "2026-12-16T19:55:15.740409493+01:00"
+  },
+  "unit": "lab-job-4806ae92681b4808a83c58155ac523e9.service",
+  "cancel_requested": 0,
+  "request_key": "be0e7fd7be6646949e5b7c8237839974"
+}
