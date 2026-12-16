@@ -1,0 +1,19 @@
+{
+  "status": "READ_ONLY_CHECKPOINT_AUDIT_PREPARED_NOT_EXECUTED",
+  "script": "diagnostics/drtio/role-reversal/audit_satellite_mr_ff.tcl",
+  "sha256": "09d152f5ab168e6ce4e1501b525fd3c4f9bbd9c55da25b05676c38bbf2d30565",
+  "source_bindings": {
+    "/srv/codex-hil-data/artiq-zynqmp/reference/migen/migen/build/xilinx/common.py": "50f80a1534f5a14f2a6b20dc3897e29b515c5972e07c0886b85d0fc7baf7178b",
+    "/srv/codex-hil-data/artiq-zynqmp/reference/migen/migen/build/xilinx/vivado.py": "b2b9e1e68c88915bb93c27b9385e5ec9b3bfc209a28a2759b60f805ea7327dab"
+  },
+  "source_finding": "XilinxMultiRegImpl marks only regs[0] mr_ff and all stages async_reg; Vivado backend constrains get_nets mr_ff rather than explicit first-stage D pins.",
+  "planned_observations": [
+    "flat vs hierarchical mr_ff net matches",
+    "first-stage cell REF/ASYNC_REG/D/Q/C and clock bindings",
+    "mr_ff net drivers versus loads",
+    "unchanged original exception coverage and ignored paths"
+  ],
+  "baseline_evidence": "Actual baseline has1482 mr_ff nets/cells but appliedXDC has only reset PRE false path; this requires endpoint audit before any controlled constraint candidate.",
+  "validation": "Local info complete Tcl check only, no vendor command execution or behavioral proof",
+  "hardware_access": false
+}
