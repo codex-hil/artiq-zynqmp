@@ -1,0 +1,40 @@
+{
+  "id": "a1f4fedf6bd5444c9ec7b34e3c84d906",
+  "project": "graviq",
+  "owner": "controller",
+  "state": "queued",
+  "priority": 0,
+  "created": "2026-12-16T18:39:30.043993+00:00",
+  "started": null,
+  "ended": null,
+  "spec": {
+    "activity_category": "research",
+    "activity_description": "Read-only audit of actual successful Dell stock satellite DCP on S10: first-stage mr_ff net/cell/D-Q-C/clock inventories and original exception coverage; no synth_design, constraint edit, route/bit/hardware. Dell model service owns canonical compute lease, preserved.",
+    "command": [
+      "vivado",
+      "-mode",
+      "batch",
+      "-nojournal",
+      "-source",
+      "audit.tcl",
+      "-tclargs",
+      "synth.dcp"
+    ],
+    "cpus": 1,
+    "inputs": {
+      "audit.tcl": "09d152f5ab168e6ce4e1501b525fd3c4f9bbd9c55da25b05676c38bbf2d30565",
+      "synth.dcp": "0136e54246f8990957deacb1f2f236f355e80e221276b31a757db22cda607d0a"
+    },
+    "memory_mib": 8192,
+    "priority": 0,
+    "project": "graviq",
+    "project_task": "GRAVIQ-ARTIQ-KASLI-MRFF-DCP-AUDIT-001",
+    "seconds": 300,
+    "source_version": null,
+    "toolchain": "vivado"
+  },
+  "result": null,
+  "unit": "lab-job-a1f4fedf6bd5444c9ec7b34e3c84d906.service",
+  "cancel_requested": 0,
+  "request_key": "9e108429268c4ee5b81f47ab58e2ff84"
+}

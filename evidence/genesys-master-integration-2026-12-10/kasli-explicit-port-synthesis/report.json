@@ -1,5 +1,5 @@
 {
-  "status": "EXPLICIT_DERIVATIVES_WAIT_CANONICAL_CAPACITY_NO_SOURCE_FAILURE",
+  "status": "DELL_EXCLUSIVE_MODEL_LEASE_BLOCKS_SYNTHESIS_S10_READONLY_DCP_AUDIT_SUBMITTED",
   "jobs": [
     {
       "revision_fixture": "v1.1",
@@ -156,7 +156,7 @@
     "Firmware initialization is unchanged generated fixture data; not a qualified boot package.",
     "Original XDC retained; mr_ff matching audit is pending actual synthesized objects."
   ],
-  "next_safe_offline": "Collect existing capacity-wait controllers kasli-v11/v21-synth-20261216-v2; no duplicate builds/preemption. Review explicit DCPs and baseline missing mr_ff exception before constraints/route work.",
+  "next_safe_offline": "Collect existing read-only S10 DCP audit a1f4fedf6bd5444c9ec7b34e3c84d906; review endpoints and original exceptions. Further Dell synthesis awaits authorized release of model exclusive compute lease; do not preempt or blindly requeue.",
   "initial_synthesis_attempts": [
     {
       "revision": "v1.1",
@@ -516,5 +516,38 @@
     "report_exception_coverage": "Only reset false path present; mr_ff exception effectiveness NOT qualified.",
     "next": "Use actual explicit derivative DCPs for read-only late-bound endpoint/clock audit, preserve original XDC until controlled review."
   },
-  "local_verification_correction": "Initial local comparison used global -v2 replacement and mistakenly selected v11 input for v21. Corrected suffix-only attempt path; both actual same-variant input comparisons pass. No job files or source inputs changed."
+  "local_verification_correction": "Initial local comparison used global -v2 replacement and mistakenly selected v11 input for v21. Corrected suffix-only attempt path; both actual same-variant input comparisons pass. No job files or source inputs changed.",
+  "explicit_dell_capacity_wait_terminal": [
+    {
+      "variant": "v11",
+      "classification": "CAPACITY_WAIT_LIMIT_BEFORE_COMPUTE",
+      "exit_code": 75,
+      "capacity_wait_seconds": 1802.3628652499992,
+      "started_synthesis": false,
+      "hp_collection_exit": 0
+    },
+    {
+      "variant": "v21",
+      "classification": "CAPACITY_WAIT_LIMIT_BEFORE_COMPUTE",
+      "exit_code": 75,
+      "capacity_wait_seconds": 1802.3920160420012,
+      "started_synthesis": false,
+      "hp_collection_exit": 0
+    }
+  ],
+  "compute_blocker": {
+    "holder_pid": 39539,
+    "holder_command": "llama-server",
+    "unit": "qwen35-122b-local.service",
+    "lock": "/srv/nvme-fast-1/vivado-work/.vivado-build.lock",
+    "mode": "FLOCK WRITE exclusive",
+    "action": "Preserved; no preemption, no automatic requeue while model owns exclusive lease."
+  },
+  "mrff_s10_audit_job": {
+    "job_id": "a1f4fedf6bd5444c9ec7b34e3c84d906",
+    "state": "queued",
+    "stock_checkpoint_sha256": "0136e54246f8990957deacb1f2f236f355e80e221276b31a757db22cda607d0a",
+    "scope": "Read-only open_checkpoint, no synth_design; actual Dell stock DCP",
+    "result": "PENDING"
+  }
 }
