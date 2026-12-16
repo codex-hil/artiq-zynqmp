@@ -1,5 +1,5 @@
 {
-  "status": "STOCK_S10_NONRETURN_REPRODUCED_EXISTING_DELL_RUNTIME_COMPARISON_RUNNING",
+  "status": "DELL_STOCK_SYNTHESIS_PASS_EXPLICIT_FIXTURES_SUBMITTED",
   "jobs": [
     {
       "revision_fixture": "v1.1",
@@ -156,7 +156,7 @@
     "Firmware initialization is unchanged generated fixture data; not a qualified boot package.",
     "Original XDC retained; mr_ff matching audit is pending actual synthesized objects."
   ],
-  "next_safe_offline": "Collect existing Dell unitkasli-stock-env-comparison-20261216-v1 via one-shot collector; inspect actual return/checkpoint/accounting and compare with stock S10 control. No duplicate job, model service changes or hardware.",
+  "next_safe_offline": "Collect existing Dell explicit v1.1/v2.1 units through their one-shot collectors; verify package-ball versus LOC-site audit, GTP clocks, reports and actual accounting. Audit original CDC/clock-group/exception findings before route/hardware.",
   "initial_synthesis_attempts": [
     {
       "revision": "v1.1",
@@ -363,5 +363,61 @@
     "result": "PENDING"
   },
   "stock_control_terminal_report": "evidence/genesys-master-integration-2026-12-10/kasli-explicit-port-synthesis/stock-control-terminal/report.json",
-  "dell_comparison_report": "evidence/genesys-master-integration-2026-12-10/kasli-explicit-port-synthesis/dell-comparison.json"
+  "dell_comparison_report": "evidence/genesys-master-integration-2026-12-10/kasli-explicit-port-synthesis/dell-comparison.json",
+  "dell_stock_completed_report": "evidence/genesys-master-integration-2026-12-10/kasli-explicit-port-synthesis/dell-stock-completed/report.json",
+  "explicit_dell_jobs": [
+    {
+      "name": "kasli-explicit-v11-dell-20261216-v1",
+      "unit": "kasli-v11-synth-20261216-v1",
+      "inputs": {
+        "diagnose_satellite_synthesis.py": "302e6f7d43d69d0d24e6aa22bf3eabbf2abb8e2ada951a90a9bbf5dce5661d36",
+        "en_replaces_rom_2.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "fixture-part.txt": "3bcb3999a0ffc48a6e47950aa5c88aec2e6e93b6b39d9b9547a1d6b73e6f47e0",
+        "en_replaces_rom_5.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "en_replaces_rom_7.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "en_replaces_rom.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "launch.sh": "ae2a7e180d16e72ff16b125c0bd42bcbeaa843209cb24f5c533e0364055bd8ae",
+        "source-closure.json": "76747f798347cafb390480aee072ab988ccc04b12fbc66b8a132e37d00b7be74",
+        "en_replaces_rom_4.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "latency_compensation.init": "0ec7df93b0de9ba7dc71b802b1a4739f2e1e2a5a1c84680ef978dcf3ed8c9a41",
+        "top.xdc": "f055e9379813a813c5765745ffcf91ab3274188c9d7c728943de0bdddc19fd88",
+        "en_replaces_rom_6.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "top.v": "3e37cfc6a76d7ea10c35c3c8c885bda240fa5a98028cd68cbf43bcf470821b63",
+        "VexRiscv_IMA.v": "ef0365e425cd94a16d359522fd1a2c2a40815bf412e5bea87bfe311a8dcd4e2f",
+        "en_replaces_rom_1.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "synthesize_fixture_traced.tcl": "7fe82a920b45d2ffdb2bd267bf8589954c2710c8e83f1ee137c5ceb7e6ddc877",
+        "en_replaces_rom_3.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4"
+      },
+      "hp_output_directory": "/srv/hp-data/lab-build-artifacts/dell-fallback/kasli-explicit-v11-dell-20261216-v1",
+      "state": "SUBMITTED",
+      "result": "PENDING"
+    },
+    {
+      "name": "kasli-explicit-v21-dell-20261216-v1",
+      "unit": "kasli-v21-synth-20261216-v1",
+      "inputs": {
+        "diagnose_satellite_synthesis.py": "302e6f7d43d69d0d24e6aa22bf3eabbf2abb8e2ada951a90a9bbf5dce5661d36",
+        "en_replaces_rom_2.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "fixture-part.txt": "293301ae2dc0825768d0b422afc02f5447e2252fd8fd27eab330f66691ae2302",
+        "en_replaces_rom_5.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "en_replaces_rom_7.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "VexRiscv_G.v": "e22021ca03f21e5b4c2d3126e89c30e17664b47085e769fc061c51d81f8d1b9f",
+        "en_replaces_rom.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "launch.sh": "457de3e5ae1a76ae1488fe619ea45eefde6fd1e2a8b23dac1abe39341ce0404a",
+        "source-closure.json": "2c19a4c0a01ac7705480372889cbd80408b80cb8cbe03b051e95806b61a2a593",
+        "en_replaces_rom_4.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "latency_compensation.init": "0ec7df93b0de9ba7dc71b802b1a4739f2e1e2a5a1c84680ef978dcf3ed8c9a41",
+        "top.xdc": "c6af5f6c1ad6e533112a172e398d3042bea5ddf14cc7d11e5a08fa1d35435ffb",
+        "en_replaces_rom_6.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "top.v": "29134cc3d6b4f79beb3afe56d4e36be858c7d9d74fa4067af941aa4c50564cba",
+        "VexRiscv_IMA_wide.v": "bdfaf9e20e34ad64f2fe5767e37b525e6d5be52010d7bc2d1b4ce95e8cf75b18",
+        "en_replaces_rom_1.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "synthesize_fixture_traced.tcl": "7fe82a920b45d2ffdb2bd267bf8589954c2710c8e83f1ee137c5ceb7e6ddc877",
+        "en_replaces_rom_3.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4"
+      },
+      "hp_output_directory": "/srv/hp-data/lab-build-artifacts/dell-fallback/kasli-explicit-v21-dell-20261216-v1",
+      "state": "SUBMITTED",
+      "result": "PENDING"
+    }
+  ]
 }

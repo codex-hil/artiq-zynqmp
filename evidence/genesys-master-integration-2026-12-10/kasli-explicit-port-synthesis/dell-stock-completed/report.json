@@ -1,0 +1,66 @@
+{
+  "status": "STOCK_SATELLITE_SYNTHESIS_COMPLETE_DCP_REPORTS_PRESENT",
+  "source_s10_control": "717e0af287234cf3876ec66010133e7c",
+  "actual_accounting": {
+    "exit_code": 0,
+    "diagnostic_timeout": false,
+    "elapsed_seconds": 362.09192783399976,
+    "hardware_access": false,
+    "observation_scope": "Own launched Vivado process tree only; no environment or command-line secrets collected",
+    "compiler_cpu_seconds": 404.832417,
+    "compiler_cpu_hours": 0.11245344916666668,
+    "largest_child_peak_rss_kib": 3103368,
+    "accounting_scope": "Actual own Vivado descendant child resource usage; RSS is largest process, not sum"
+  },
+  "artifact_directory": "/srv/codex-hil-nvme/kasli-stock-dell-comparison-20261216-v1/collected",
+  "artifact_hashes": {
+    "console.log": "c3a9ef62905fbdfa9c45ae441712ae9d40b84e5a8c6c887ba9b6c8ab3bf1546c",
+    "finished.json": "75ac974bf0643567faceb200e0110a7bed4ec6564d062f7e50910ea791d06da6",
+    "systemd-final.txt": "3895fcf59d8c287a79e9b75ef958639041eecc720048ad9e9c7b93dd163824c0",
+    "input-manifest.json": "6c753173cfff92d9d7d524c49cf260e7ba12d58b9747bd18833b283f94fc165a",
+    "started.json": "5281b596721171434075b9f87afedbefeb2d8a2463d8cb555cef9e7cb3066c99",
+    "artifacts/exceptions_summary.rpt": "b5e0db5d9b37365882751d79edc80b50e22cb5c63a37bf1dd815a9e0100d772a",
+    "artifacts/constraint_objects.txt": "93a9bd46eb510fe76fb1986167fcdc0285a331001ed131ed034562908fc1c26b",
+    "artifacts/clocks.rpt": "4fa9112ef40fe50ab8e8c2e545651f2f1b3fe8eee95ccbd7ea182cb8b23e4b2e",
+    "artifacts/utilization.rpt": "c8d0ef43ec12399a1d51ae6fdcf308f350b4e86b23dd65165e788cdb839f6d6c",
+    "artifacts/applied.xdc": "c5df0f62dd72711e3a1e2c29d3270272cb0ec996bcdfba014b74c000edaf7111",
+    "artifacts/exceptions_coverage.rpt": "7eeb0d6d900afe034162ea43e3f67d1459ccf78c38e24076dcf572d1a98770ed",
+    "artifacts/exception_report_status.txt": "099b61316f0a92e4ef1c32980ba2571beb3dee124205b6c67958267a5dab64ed",
+    "artifacts/stages.tsv": "d84e78d3c9caf1a740f2061778a68c0fe416c7e7d608cdee9d28b3000fd6c385",
+    "artifacts/exceptions_ignored.rpt": "aefb8e8ed44a66408217526fb76e76adbfb951286c9966bbf548495b8936eb37",
+    "artifacts/timing_synth.rpt": "ca2e81eb31a2870eb452d933632cc8473dd2a8f847e89545308b341d65bb656a",
+    "artifacts/synthesis_done.txt": "606ff3248e9bc31780d1ad7776bd48964169e87b39eda9a48bbaf46d2f92bae2",
+    "artifacts/synth.dcp": "0136e54246f8990957deacb1f2f236f355e80e221276b31a757db22cda607d0a",
+    "artifacts/diagnostic_result.json": "d97ebbae071b4d795527e22ab3bec3c0f78226cd1a81efb19d93b7fa5dbc7b7b",
+    "artifacts/process_samples.jsonl": "a87c21c62442ba1098f058569e6ed98e5e63f6c4d82fad68fa80943529a94069",
+    "artifacts/cdc.rpt": "b91c8eeaba9ff023eef3ad7cce9a96667445247521b3d333a0e5bd27e07e24e6",
+    "artifacts/vivado.log": "bfb2534999f22b095530e2cea19b3b5a7f9a3cfb04bb568dfddac4f0d2048352"
+  },
+  "gtp_count": 4,
+  "mr_ff_nets": 1482,
+  "mr_ff_cells": 1482,
+  "resources": {
+    "LUT": 28025,
+    "FF": 28022,
+    "RAMB36": 57,
+    "RAMB18": 98,
+    "DSP": 17
+  },
+  "preplacement_timing": {
+    "wns_ns": 0.803,
+    "whs_ns": -0.388,
+    "signoff": false
+  },
+  "cdc_critical_counts": {
+    "CDC-1": 16,
+    "CDC-10": 5,
+    "CDC-13": 2
+  },
+  "limitations": [
+    "Synthesis success only; hold violation and CDC findings remain unqualified.",
+    "Baseline clock-group overlap and exception coverage require separate audit.",
+    "Runtime comparison does not pinpoint S10 vendor/library/driver cause.",
+    "Stock SFP0 fixture is not deployment candidate for owner-reported DAC cabling."
+  ],
+  "hardware_access": false
+}

@@ -12,7 +12,16 @@ def sha(path):
 
 
 def review(collection, inputs, revision):
-    job = json.loads((collection / 'job.json').read_text())
+    if (collection / 'job.json').is_file():
+        job = json.loads((collection / 'job.json').read_text())
+    else:
+        finished = json.loads((collection / 'finished.json').read_text())
+        measured = json.loads((collection / 'artifacts/diagnostic_result.json').read_text())
+        manifest = json.loads((collection / 'input-manifest.json').read_text())
+        if finished['exit_code'] != 0 or measured['exit_code'] != 0 or measured['diagnostic_timeout']:
+            raise ValueError('No completed exit0 synthesis to review')
+        job = {'id': inputs.name, 'state': 'completed', 'result': measured,
+               'spec': {'inputs': manifest['files']}}
     result = job.get('result') or {}
     if job['state'] != 'completed' or result.get('exit_code') != 0:
         raise ValueError('No completed exit0 synthesis to review')
@@ -42,7 +51,8 @@ def review(collection, inputs, revision):
     for i, pins in enumerate(expected_pins):
         for field, pin in zip(['txp', 'txn', 'rxp', 'rxn'], pins):
             name = 'sfp_' + field + ('_' + str(i) if i else '')
-            if not re.search(r'^PORT ' + name + ' LOC=' + pin + r'$', objects, re.M):
+            # After synthesis LOC can be an IPAD/OPAD site, not a package ball.
+            if not re.search(r'^PORT ' + name + r' LOC=\S+ PACKAGE_PIN=' + pin + r'$', objects, re.M):
                 raise ValueError('Mapped package pin mismatch: ' + name)
     rx = re.findall(r'^PIN .*?/RXOUTCLK NET=(.*?) CLOCK=(.*?)$', objects, re.M)
     if len(rx) != expected or any(not clock.strip() for net, clock in rx):
