@@ -1,0 +1,265 @@
+{
+  "job_id": "8fc4c69e2a4b4b969ec29705aa38e69f",
+  "state": "failed",
+  "result": {
+    "id": "8fc4c69e2a4b4b969ec29705aa38e69f",
+    "started": "2026-12-18T20:19:07.000896+00:00",
+    "ended": "2026-12-18T20:34:07.531684+00:00",
+    "elapsed_seconds": 900.5307829640806,
+    "exit_code": 124,
+    "error": null,
+    "process_cpu_seconds": 1.690502,
+    "largest_process_peak_rss_kib": 11520,
+    "inputs": {
+      "VexRiscv_IMA.v": "ef0365e425cd94a16d359522fd1a2c2a40815bf412e5bea87bfe311a8dcd4e2f",
+      "diagnose_satellite_synthesis.py": "302e6f7d43d69d0d24e6aa22bf3eabbf2abb8e2ada951a90a9bbf5dce5661d36",
+      "en_replaces_rom.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_1.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_2.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_3.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_4.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_5.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_6.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_7.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "fixture-part.txt": "3bcb3999a0ffc48a6e47950aa5c88aec2e6e93b6b39d9b9547a1d6b73e6f47e0",
+      "latency_compensation.init": "0ec7df93b0de9ba7dc71b802b1a4739f2e1e2a5a1c84680ef978dcf3ed8c9a41",
+      "source-closure.json": "76747f798347cafb390480aee072ab988ccc04b12fbc66b8a132e37d00b7be74",
+      "synthesize_fixture_traced.tcl": "7fe82a920b45d2ffdb2bd267bf8589954c2710c8e83f1ee137c5ceb7e6ddc877",
+      "top.v": "3e37cfc6a76d7ea10c35c3c8c885bda240fa5a98028cd68cbf43bcf470821b63",
+      "top.xdc": "f055e9379813a813c5765745ffcf91ab3274188c9d7c728943de0bdddc19fd88"
+    },
+    "source_version": "2b16da3",
+    "activity_description": "Owner reports S10 operational: one bounded explicit Kasli v1.1 SFP1 synthesis retry with byte-verified prepared fixture inputs and actual process diagnostics. Earlier nonreturn failures preserved; no presumed fix, no route/bitstream/hardware access.",
+    "activity_category": "research",
+    "compiler_cpu_seconds": 848.407976,
+    "compiler_cpu_hours": 0.2356688822222222,
+    "compiler_memory_peak_bytes": 9099059200,
+    "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+    "compiler_memory_events": {
+      "low": 0,
+      "high": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_kill": 0,
+      "oom_group_kill": 0
+    },
+    "container_exit_code": 124,
+    "engine_reported_oom": false,
+    "container_oom_killed": false,
+    "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+    "container_started": "2026-12-18T21:19:06.958484106+01:00",
+    "container_finished": "2026-12-18T21:34:07.779661096+01:00",
+    "cpu_seconds": 851.917384,
+    "cpu_hours": 0.23664371777777776,
+    "memory_peak_bytes": 9126830080.0,
+    "systemd": {
+      "RuntimeMaxUSec": "16min",
+      "Result": "exit-code",
+      "ExecMainStatus": "124",
+      "ControlGroup": "",
+      "MemoryPeak": "9126830080",
+      "CPUUsageNSec": "851917384000",
+      "CPUQuotaPerSecUSec": "4s",
+      "MemoryMax": "34359738368",
+      "MemorySwapMax": "0",
+      "LoadState": "loaded",
+      "ActiveState": "failed",
+      "SubState": "failed"
+    },
+    "execution_started": "2026-12-18T21:19:06.958484106+01:00",
+    "execution_ended": "2026-12-18T21:34:07.779661096+01:00"
+  },
+  "input_hashes_verified": true,
+  "checkpoint_present": false,
+  "stages": [
+    "1797625157\tBEGIN read_xdc",
+    "1797625157\tEND read_xdc",
+    "1797625157\tBEGIN synth_design"
+  ],
+  "last_approximately300s_cpu_ticks_delta": 540,
+  "last_processes": [
+    {
+      "pid": 8,
+      "ppid": 7,
+      "state": "S",
+      "cpu_ticks": 0,
+      "rss_pages": 880,
+      "comm": "vivado",
+      "wchan": "do_wait",
+      "threads": [
+        {
+          "tid": 8,
+          "state": "S",
+          "cpu_ticks": 0,
+          "wchan": "do_wait"
+        }
+      ]
+    },
+    {
+      "pid": 27,
+      "ppid": 8,
+      "state": "S",
+      "cpu_ticks": 1,
+      "rss_pages": 960,
+      "comm": "loader",
+      "wchan": "do_wait",
+      "threads": [
+        {
+          "tid": 27,
+          "state": "S",
+          "cpu_ticks": 1,
+          "wchan": "do_wait"
+        }
+      ]
+    },
+    {
+      "pid": 56,
+      "ppid": 27,
+      "state": "S",
+      "cpu_ticks": 36987,
+      "rss_pages": 650317,
+      "comm": "vivado",
+      "wchan": "futex_wait_queue",
+      "threads": [
+        {
+          "tid": 56,
+          "state": "S",
+          "cpu_ticks": 201,
+          "wchan": "futex_wait_queue"
+        },
+        {
+          "tid": 58,
+          "state": "S",
+          "cpu_ticks": 32223,
+          "wchan": "futex_wait_queue"
+        },
+        {
+          "tid": 66,
+          "state": "S",
+          "cpu_ticks": 2474,
+          "wchan": "hrtimer_nanosleep"
+        },
+        {
+          "tid": 115,
+          "state": "S",
+          "cpu_ticks": 147,
+          "wchan": "futex_wait_queue"
+        },
+        {
+          "tid": 116,
+          "state": "S",
+          "cpu_ticks": 131,
+          "wchan": "futex_wait_queue"
+        },
+        {
+          "tid": 117,
+          "state": "S",
+          "cpu_ticks": 141,
+          "wchan": "futex_wait_queue"
+        },
+        {
+          "tid": 118,
+          "state": "S",
+          "cpu_ticks": 138,
+          "wchan": "futex_wait_queue"
+        },
+        {
+          "tid": 119,
+          "state": "S",
+          "cpu_ticks": 22,
+          "wchan": "hrtimer_nanosleep"
+        },
+        {
+          "tid": 120,
+          "state": "S",
+          "cpu_ticks": 22,
+          "wchan": "hrtimer_nanosleep"
+        },
+        {
+          "tid": 121,
+          "state": "S",
+          "cpu_ticks": 22,
+          "wchan": "hrtimer_nanosleep"
+        },
+        {
+          "tid": 122,
+          "state": "S",
+          "cpu_ticks": 22,
+          "wchan": "hrtimer_nanosleep"
+        },
+        {
+          "tid": 332,
+          "state": "S",
+          "cpu_ticks": 0,
+          "wchan": "hrtimer_nanosleep"
+        }
+      ]
+    }
+  ],
+  "artifact_hashes": {
+    "console.log": "5dcf01527dc96877a4fd8fb4ae17fcd9d9f791d507c4085179b95f55bedc4aa9",
+    "job.json": "11373c54471a8611e031b2c24f955b0b92b40e67af452af73b3b9726a736f721",
+    "artifacts/stages.tsv": "79f56f571b6a1335beea9dca93feb61cd2db29bd3063a653245918b24eb0c7bb",
+    "artifacts/diagnostic_result.json": "2b0430b505dca41f16d562b5c2cfea168f4d7348be27b9e1550881c53b83746b",
+    "artifacts/process_samples.jsonl": "b1fb18ce7cb983f30c72314287b8a2464c52d17eac3ef7f35f908b4a9c863897",
+    "artifacts/intermediate-manifest.json": "974604c8c48e0fe8ce3e29dc6997cae306c465c4d97350128f2ce611fd329ba8",
+    "artifacts/vivado.log": "88fd58e943b4436e4054c2dafa8ff39a2efcb4766a2c054a45ee0d326b23dd47",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/realtime/dupFiles.rpt": "c603006dab6018f85c3a27188dab4001b553ff4a0220506dd68415825f2291e3",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/realtime/tmp/4DF24320.rtd.pb.log": "0c309623eeba44dc58243fe54061f6d361544640cb6ef0f73d62e050df22e7a4",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/realtime/tmp/4B82D880.rtd.pb.log": "d3469096dcd26ddf8197ec157bd4cf86fdde9aad49870461a2ed2db2ba84a075",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/realtime/tmp/4B216E20.rtd.pb.log": "7a90d5f80fdcdb9e8db08a30ae0243aa9bb4b6654158522c79fcd4eefb6e8e7b",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/realtime/tmp/4C1AE820.rtd.pb.log": "ee13cd60a675a03974e6bd9a4f3f38096a5ae5343fbe1d6690dedbd459668dc3",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/realtime/tmp/70214FA0.rtd.pb.log": "7c1264945ffe1fba1f507dd2755a5c0b63c5bcf6cb280bafc603d0f67393b44b",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/realtime/tmp/4E58DF00.rtd.pb.log": "e7c095051aa6d42b8f4f17022ac08b73eca3a96dcbcb3a95e5c0a90c3bd23a43",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/realtime/tmp/4D5A0B60.rtd.pb.log": "c27fb456b12c4027fe31c462a499b6e8399b4bbc9484aab68bf6d2ecb7dc0fab",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/realtime/tmp/62F48CC0.rtd.pb.log": "57fec932713cf15e611f9b9439575f43a694d35efb8c0293fa4ab10831aad0cf",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/realtime/tmp/6F24EDA0.rtd.pb.log": "7a90d5f80fdcdb9e8db08a30ae0243aa9bb4b6654158522c79fcd4eefb6e8e7b",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/realtime/tmp/6F24F620.rtd.pb.log": "7a90d5f80fdcdb9e8db08a30ae0243aa9bb4b6654158522c79fcd4eefb6e8e7b",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/realtime/tmp/4CD69B00.rtd.pb.log": "e052b76fd726b92b8bc9eef0f9da2b1f6c40fa920a45474b3fd92b76eb1e15a1",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/realtime/tmp/4B696D40.rtd.pb.log": "7a90d5f80fdcdb9e8db08a30ae0243aa9bb4b6654158522c79fcd4eefb6e8e7b",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/realtime/tmp/4F83C800.rtd.pb.log": "49361f12f4513cc1959ad3e75e6ff731dc8de0800e44f5befd0b147dce7dcc04",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/a/g/2879713.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/a/g/3469080193.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/a/g/3943672887.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/a/g/412882332.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/a/g/84004123.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/a/g/1913060749.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/a/g/1999421559.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/a/g/250640595.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/a/g/3885227494.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/a/g/2617810081.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/a/g/1926586157.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/a/g/3774749183.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/a/g/2124057692.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/a/g/2015481838.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/u/g/2879713.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/u/g/3469080193.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/u/g/3943672887.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/u/g/412882332.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/u/g/84004123.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/u/g/1913060749.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/u/g/1999421559.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/u/g/250640595.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/u/g/3885227494.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/u/g/2617810081.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/u/g/1926586157.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/u/g/3774749183.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/u/g/2124057692.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/u/g/2015481838.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/o/g/2879713.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/o/g/3469080193.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/o/g/3943672887.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/o/g/412882332.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/o/g/84004123.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/o/g/250640595.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/o/g/3885227494.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/o/g/1926586157.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/o/g/3774749183.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/o/g/257114943.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/o/g/2124057692.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/o/g/2609797707.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts/intermediate/.Xil/Vivado-56-b24f1fff85fa/incrSyn/517545930/o/g/2015481838.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "conclusion": "Repeated synth_design nonreturn after vendor summary; no OOM. Root cause unconfirmed. Do not submit v2.1 or blind synthesis retry.",
+  "next": "Inspect exact S10 runtime libraries/preload against historical Dell working runtime using a short REST-only diagnostic; no shared modifications or hardware."
+}
