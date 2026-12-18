@@ -602,5 +602,41 @@
     "dell_model": "preserved; no service or lock changes",
     "collection": "Canonical HP buildctl automatic collection",
     "next": "Collect existing job; verify exit, checkpoint and actual package pins before v2.1 submission."
+  },
+  "s10_retry_20261218_live": {
+    "job_id": "8fc4c69e2a4b4b969ec29705aa38e69f",
+    "state": "running",
+    "started": "2026-12-18T20:19:06.180285+00:00",
+    "live_accounting": {
+      "cpu_seconds": 280.007419,
+      "cpu_hours": 0.07777983861111112,
+      "memory_peak_bytes": 5887422464,
+      "systemd": {
+        "RuntimeMaxUSec": "16min",
+        "Result": "success",
+        "ExecMainStatus": "0",
+        "ControlGroup": "/user.slice/user-1019.slice/user@1019.service/app.slice/lab-job-8fc4c69e2a4b4b969ec29705aa38e69f.service",
+        "MemoryPeak": "5887422464",
+        "CPUUsageNSec": "280007419000",
+        "CPUQuotaPerSecUSec": "4s",
+        "MemoryMax": "34359738368",
+        "MemorySwapMax": "0",
+        "LoadState": "loaded",
+        "ActiveState": "active",
+        "SubState": "running"
+      },
+      "execution_started": "2026-12-18T21:19:06.958484106+01:00",
+      "container_oom_killed": false,
+      "container_exit_code": 0,
+      "compiler_cpu_seconds": 279.534894,
+      "compiler_cpu_hours": 0.07764858166666667,
+      "compiler_memory_peak_bytes": 5859794944,
+      "compiler_accounting_scope": "Last live container cgroup sample; not an exact final total"
+    },
+    "stage_observed": "Cross Boundary and Area Optimization",
+    "final_result": false,
+    "next": "Collect existing terminal receipt; live ExecMainStatus=0 is not completed synthesis. Verify DCP/package pins before v2.1 submission.",
+    "v21_prepared": "/srv/codex-hil-nvme/kasli-explicit-v21-s10-20261218-v1;17 inputs verified, not submitted",
+    "hardware_access": false
   }
 }
