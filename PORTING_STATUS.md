@@ -1,3 +1,5 @@
+2026-12-18: One read-only runtime metadata REST probe724d4d53389f45d1987e5796cb9163ee queued, freshVivado/licenseavailable. Bounded1CPU/1GiB/60s; OS/library/launcher hashes and explicitLD_PRELOAD only; noVivado execution/license-environmentdump/sharedinstall/HW. Collect before deciding controlled runtime comparison; repeated synthtimeout8fc4 retained/no new synthesis.
+
 2026-12-18: S10 SFP1 v1.1 retry8fc4c69e TERMINAL124 after900.53s/noDCP/no END synth_design; vendor0errors summary was NOT completion. Actual compilerCPU848.4s/peak9.10GB/noOOM. Collected HP+NVMe/all16inputsSHAverified; finalVivado futexwait. v2.1 remains deferred/no blindretry. Next exactruntime/preload/library comparison via shortRESTdiagnostic, no shared changes/HW.
 
 2026-12-18: S10 explicit-v1.1 SFP1 retry 8fc4c69e2a4b4b969ec29705aa38e69f now RUNNING since20:19:06UTC. Log reaches Cross Boundary and Area Optimization; live CPU280s/peak5.89GB are nonfinal, no synthesis PASS/DCP result yet. Explicit-v2.1 offline17input package verified/prepared, NOT submitted pending actual v1.1 result. No hardware/Dell model changes. Next collect existing terminal result and verify checkpoint/package pins.

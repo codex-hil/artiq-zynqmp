@@ -903,5 +903,19 @@
     },
     "conclusion": "Repeated synth_design nonreturn after vendor summary; no OOM. Root cause unconfirmed. Do not submit v2.1 or blind synthesis retry.",
     "next": "Inspect exact S10 runtime libraries/preload against historical Dell working runtime using a short REST-only diagnostic; no shared modifications or hardware."
+  },
+  "runtime_probe_20261218": {
+    "job_id": "724d4d53389f45d1987e5796cb9163ee",
+    "request_id": "70e02d5a3b99444bbe9e94a9c2701e49",
+    "state": "queued",
+    "input_sha256": "e38c8228c3bc0aad43e516019344f48d83d45955364e41864f07ef1392b65657",
+    "scope": "OS release, launcher/libudev/libc/libstdc++ hashes, LD_PRELOAD and ldd of exact Vivado binary if found. No Vivado process or environment-secret dump.",
+    "limits": {
+      "cpus": 1,
+      "memory_mib": 1024,
+      "seconds": 60
+    },
+    "hardware_access": false,
+    "next": "Collect runtime metadata and compare against preserved Dell successful launch; do not infer cause from difference alone."
   }
 }
