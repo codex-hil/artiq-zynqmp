@@ -917,5 +917,115 @@
     },
     "hardware_access": false,
     "next": "Collect runtime metadata and compare against preserved Dell successful launch; do not infer cause from difference alone."
+  },
+  "runtime_probe_completed_20261219": {
+    "job_id": "724d4d53389f45d1987e5796cb9163ee",
+    "status": "METADATA_COLLECTED_EXIT0",
+    "input_sha256_verified": true,
+    "metadata": {
+      "os_release": "PRETTY_NAME=\"Ubuntu 22.04.5 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"22.04\"\nVERSION=\"22.04.5 LTS (Jammy Jellyfish)\"\nVERSION_CODENAME=jammy\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=jammy\n",
+      "vivado_launcher": {
+        "path": "/opt/amd/Vivado/bin/vivado",
+        "resolved": "/opt/amd/Vivado/bin/vivado",
+        "size": 1196,
+        "sha256": "3b15c02533ef5b5bab4a09617086bd431b14aa296e6ea5a29811fe269cf8deb5"
+      },
+      "LD_PRELOAD": "/lib/x86_64-linux-gnu/libudev.so.1",
+      "libraries": [
+        {
+          "path": "/lib/x86_64-linux-gnu/libudev.so.1",
+          "resolved": "/usr/lib/x86_64-linux-gnu/libudev.so.1.7.2",
+          "size": 166240,
+          "sha256": "08b989e58a49b85468db9be8f5f915d756ae70865a291bb524bc87d9fedf6dda"
+        },
+        {
+          "path": "/lib/x86_64-linux-gnu/libc.so.6",
+          "resolved": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+          "size": 2220400,
+          "sha256": "4ebb1967c395ca547dcfeaeeab7a2819724604a331aede44e8a749a7e1a4628e"
+        },
+        {
+          "path": "/usr/lib/x86_64-linux-gnu/libstdc++.so.6",
+          "resolved": "/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30",
+          "size": 2260296,
+          "sha256": "ff0825e113603c3866680d5d52216bc6d8eedf3a59f52a0aef67ff01994db128"
+        }
+      ],
+      "hardware_access": false,
+      "vivado_started": false,
+      "binary_checks": [
+        {
+          "path": "/opt/amd/Vivado/bin/unwrapped/lnx64.o/vivado",
+          "resolved": "/opt/amd/Vivado/bin/unwrapped/lnx64.o/vivado",
+          "size": 22200,
+          "sha256": "f980a3b48ea9935ef54970fb9a2763915430abd0f202b4fc150028283f745749",
+          "ldd": "\tlinux-vdso.so.1 (0x00007fff40d18000)\n\t/lib/x86_64-linux-gnu/libudev.so.1 (0x0000769557897000)\n\tlibxv_commonmain.so => not found\n\tlibxv_commonversion.so => not found\n\tlibxv_crashreporter.so => not found\n\tlibxv_common.so => not found\n\tlibboost_graph.so.1.72.0 => not found\n\tlibxv_commonxillic.so => not found\n\tlibxv_isl_sysinfo.so => not found\n\tlibboost_program_options.so.1.72.0 => not found\n\tlibxv_isl_iostreams.so => not found\n\tlibxv_isl_iosutils.so => not found\n\tlibboost_coroutine.so.1.72.0 => not found\n\tlibboost_thread.so.1.72.0 => not found\n\tlibxv_boost_xilinx.so => not found\n\tlibboost_date_time.so.1.72.0 => not found\n\tlibboost_serialization.so.1.72.0 => not found\n\tlibboost_filesystem.so.1.72.0 => not found\n\tlibboost_iostreams.so.1.72.0 => not found\n\tlibboost_unit_test_framework.so.1.72.0 => not found\n\tlibboost_math_c99.so.1.72.0 => not found\n\tlibboost_regex.so.1.72.0 => not found\n\tlibxv_common_protobuf.so => not found\n\tlibboost_chrono.so.1.72.0 => not found\n\tlibboost_context.so.1.72.0 => not found\n\tlibxv_curl.so => not found\n\tlibprotobuf.so.32 => not found\n\tlibprotoc.so.32 => not found\n\tlibtcl8.6.so => not found\n\tlibtcmalloc.so.4 => not found\n\tlibpython3.13.so.1.0 => not found\n\tlibrdiconfig.so => not found\n\tlibxv_hdxml.so => not found\n\tlibgurobi90.so => not found\n\tlibrui_5.6.0.x64.so => not found\n\tlibxv_lmx.so => not found\n\tlibrdizstd.so => not found\n\tlibonnxruntime.so.1.17.0 => not found\n\tlibboost_system.so.1.72.0 => not found\n\tlibhdlpsolve.so => not found\n\tlibrdizlib.so => not found\n\tlibxerces-c-3.3.so => not found\n\tlibxv_COIN-all.so => not found\n\tlibprofiler.so.0 => not found\n\tlibXil_lmgr11.so => not found\n\tlibssl.so.10 => not found\n\tlibcrypto.so.10 => not found\n\tlibstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6 (0x0000769557654000)\n\tlibgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x0000769557634000)\n\tlibc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x000076955740b000)\n\t/lib64/ld-linux-x86-64.so.2 (0x00007695578c3000)\n\tlibm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x0000769557324000)\n",
+          "ldd_stderr": "",
+          "ldd_exit": 0
+        }
+      ]
+    },
+    "artifact_sha256": "f280611898574926934437e407957c6d53069352645e03906a35a0b8be203190",
+    "result": {
+      "id": "724d4d53389f45d1987e5796cb9163ee",
+      "started": "2026-12-18T21:10:14.884309+00:00",
+      "ended": "2026-12-18T21:10:15.005215+00:00",
+      "elapsed_seconds": 0.1209041029214859,
+      "exit_code": 0,
+      "error": null,
+      "process_cpu_seconds": 0.092772,
+      "largest_process_peak_rss_kib": 16704,
+      "inputs": {
+        "run.py": "e38c8228c3bc0aad43e516019344f48d83d45955364e41864f07ef1392b65657"
+      },
+      "source_version": null,
+      "activity_description": "Read-only exact Vivado runtime OS, launcher/library hashes and LD_PRELOAD after repeated full synthesis nonreturn. No Vivado execution, license secrets, install changes, synthesis or hardware access.",
+      "activity_category": "research",
+      "compiler_cpu_seconds": 0.235709,
+      "compiler_cpu_hours": 6.547472222222222e-05,
+      "compiler_memory_peak_bytes": 14569472,
+      "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+      "compiler_memory_events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0
+      },
+      "container_exit_code": 0,
+      "engine_reported_oom": false,
+      "container_oom_killed": false,
+      "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+      "container_started": "2026-12-18T22:10:14.828713109+01:00",
+      "container_finished": "2026-12-18T22:10:15.014695985+01:00",
+      "cpu_seconds": 1.11916,
+      "cpu_hours": 0.00031087777777777777,
+      "memory_peak_bytes": 50540544.0,
+      "systemd": {
+        "RuntimeMaxUSec": "1min",
+        "Result": "success",
+        "ExecMainStatus": "0",
+        "ControlGroup": "",
+        "MemoryPeak": "50540544",
+        "CPUUsageNSec": "1119160000",
+        "CPUQuotaPerSecUSec": "1s",
+        "MemoryMax": "1073741824",
+        "MemorySwapMax": "0",
+        "LoadState": "loaded",
+        "ActiveState": "active",
+        "SubState": "exited"
+      },
+      "execution_started": "2026-12-18T22:10:14.828713109+01:00",
+      "execution_ended": "2026-12-18T22:10:15.014695985+01:00"
+    },
+    "comparison": {
+      "dell_preserved_launcher": "Ubuntu22.04 container; LD_PRELOAD=/lib/x86_64-linux-gnu/libudev.so.1",
+      "same_os_major_and_preload": true,
+      "preload_missing_hypothesis": "REFUTED by actual S10 metadata",
+      "ldd_limit": "Unwrapped executable queried outside Vivado launcher library environment; not-found entries do not establish broken runtime. Do not install/replace libraries from this result."
+    },
+    "next": "Bounded no-synthesis Vivado self-process loaded-library map and runtime limits through REST; inspect actual loader context before choosing a controlled change.",
+    "hardware_access": false
   }
 }
