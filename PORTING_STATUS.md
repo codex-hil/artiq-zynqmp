@@ -1,3 +1,5 @@
+2026-12-19: Submitted boundedno-synthesisVivado processprobe89a38efcff9b4162a493ee7186ce4756 throughfreshqualifiedREST. Own/proc/self maps/limits/status+version/threadparameter andshm/tmp/work capacities;1CPU/4GiB/120s, Vivado90s. No project/synthesis/sharedconfiguration/HW. Collect actual loadedlibrarycontext; no fullsynthesis success inferred fromstartup.
+
 2026-12-19: Runtimeprobe724d4d53 completed0/inputSHAverified/HP+NVMe collected. ActualS10 Ubuntu22.04.5 and LD_PRELOAD=/lib/x86_64-linux-gnu/libudev.so.1 MATCH preserved Dell launch; missingpreload hypothesis REFUTED. Rawldd unwrapped executable lacks launcherLD_LIBRARY_PATH, not evidence missinginstalledlibs; no installs/sharedchanges. Next boundedno-synthesisVivado ownloadedlibrarymap/runtime limits viaREST; no blindfullretry/v2.1/HW.
 
 2026-12-18: One read-only runtime metadata REST probe724d4d53389f45d1987e5796cb9163ee queued, freshVivado/licenseavailable. Bounded1CPU/1GiB/60s; OS/library/launcher hashes and explicitLD_PRELOAD only; noVivado execution/license-environmentdump/sharedinstall/HW. Collect before deciding controlled runtime comparison; repeated synthtimeout8fc4 retained/no new synthesis.
