@@ -1,0 +1,195 @@
+{
+  "sampling": "Approximately30s intervals, transient events can be missed; not continuous syscall trace",
+  "threads": [
+    {
+      "tid": 56,
+      "first_seen_seconds": 30.02934169396758,
+      "last_seen_seconds": 901.4910657256842,
+      "cpu_ticks_first": 204,
+      "cpu_ticks_last": 204,
+      "signature_counts": {
+        "[\"202\", [\"0x7163ac5158d0\", \"0x109\", \"0x3a\"]]": 30
+      },
+      "last_changes": [
+        {
+          "seconds": 30.02934169396758,
+          "syscall_signature": [
+            "202",
+            [
+              "0x7163ac5158d0",
+              "0x109",
+              "0x3a"
+            ]
+          ],
+          "cpu_ticks": 204
+        }
+      ]
+    },
+    {
+      "tid": 58,
+      "first_seen_seconds": 30.02934169396758,
+      "last_seen_seconds": 901.4910657256842,
+      "cpu_ticks_first": 2204,
+      "cpu_ticks_last": 31605,
+      "signature_counts": {
+        "[\"running\", []]": 12,
+        "[\"202\", [\"0x7163691f48d0\", \"0x109\", \"0x14c\"]]": 18
+      },
+      "last_changes": [
+        {
+          "seconds": 30.02934169396758,
+          "syscall_signature": [
+            "running",
+            []
+          ],
+          "cpu_ticks": 2204
+        },
+        {
+          "seconds": 391.24210146814585,
+          "syscall_signature": [
+            "202",
+            [
+              "0x7163691f48d0",
+              "0x109",
+              "0x14c"
+            ]
+          ],
+          "cpu_ticks": 31605
+        }
+      ]
+    },
+    {
+      "tid": 66,
+      "first_seen_seconds": 30.02934169396758,
+      "last_seen_seconds": 901.4910657256842,
+      "cpu_ticks_first": 10,
+      "cpu_ticks_last": 1963,
+      "signature_counts": {
+        "[\"230\", [\"0x0\", \"0x0\", \"0x71636d1fb4f0\"]]": 27,
+        "[\"running\", []]": 3
+      },
+      "last_changes": [
+        {
+          "seconds": 30.02934169396758,
+          "syscall_signature": [
+            "230",
+            [
+              "0x0",
+              "0x0",
+              "0x71636d1fb4f0"
+            ]
+          ],
+          "cpu_ticks": 10
+        },
+        {
+          "seconds": 120.21067766100168,
+          "syscall_signature": [
+            "running",
+            []
+          ],
+          "cpu_ticks": 246
+        },
+        {
+          "seconds": 150.24551739916205,
+          "syscall_signature": [
+            "230",
+            [
+              "0x0",
+              "0x0",
+              "0x71636d1fb4f0"
+            ]
+          ],
+          "cpu_ticks": 361
+        },
+        {
+          "seconds": 180.97753810882568,
+          "syscall_signature": [
+            "running",
+            []
+          ],
+          "cpu_ticks": 500
+        },
+        {
+          "seconds": 211.0164147466421,
+          "syscall_signature": [
+            "230",
+            [
+              "0x0",
+              "0x0",
+              "0x71636d1fb4f0"
+            ]
+          ],
+          "cpu_ticks": 598
+        },
+        {
+          "seconds": 361.22795103117824,
+          "syscall_signature": [
+            "running",
+            []
+          ],
+          "cpu_ticks": 1161
+        },
+        {
+          "seconds": 391.24210146814585,
+          "syscall_signature": [
+            "230",
+            [
+              "0x0",
+              "0x0",
+              "0x71636d1fb4f0"
+            ]
+          ],
+          "cpu_ticks": 1264
+        }
+      ]
+    },
+    {
+      "tid": 115,
+      "first_seen_seconds": 60.09003823623061,
+      "last_seen_seconds": 901.4910657256842,
+      "cpu_ticks_first": 141,
+      "cpu_ticks_last": 141,
+      "signature_counts": {
+        "[\"202\", [\"0x72cefc18\", \"0x189\", \"0x0\"]]": 29
+      },
+      "last_changes": [
+        {
+          "seconds": 60.09003823623061,
+          "syscall_signature": [
+            "202",
+            [
+              "0x72cefc18",
+              "0x189",
+              "0x0"
+            ]
+          ],
+          "cpu_ticks": 141
+        }
+      ]
+    },
+    {
+      "tid": 332,
+      "first_seen_seconds": 90.13240627199411,
+      "last_seen_seconds": 901.4910657256842,
+      "cpu_ticks_first": 0,
+      "cpu_ticks_last": 0,
+      "signature_counts": {
+        "[\"230\", [\"0x0\", \"0x0\", \"0x7163691f3530\"]]": 28
+      },
+      "last_changes": [
+        {
+          "seconds": 90.13240627199411,
+          "syscall_signature": [
+            "230",
+            [
+              "0x0",
+              "0x0",
+              "0x7163691f3530"
+            ]
+          ],
+          "cpu_ticks": 0
+        }
+      ]
+    }
+  ]
+}
