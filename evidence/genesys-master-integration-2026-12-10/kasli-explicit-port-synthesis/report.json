@@ -1497,5 +1497,34 @@
     "corrected_conclusion": "Timeout persists. Baseline TMPDIR was already /work/input/.tmp on disk. Earlier framing as disk vs64MiB /tmp was incorrect; actual comparison changed only private disk directory. No evidence that temp disk capacity causes nonreturn.",
     "next": "Static review of actual runner environment and preserved synthesis evidence before choosing another controlled diagnostic; no blind rebuild or shared runtime change.",
     "hardware_access": false
+  },
+  "thread_env_comparison_20261220": {
+    "job_id": "7f02c6b0874045b4bf7053aaf3dc4277",
+    "request_id": "8f1da175e888425cb89fcc8b21ea8b10",
+    "state": "submitted",
+    "baseline": "8fc4c69e2a4b4b969ec29705aa38e69f",
+    "evidence": "Local and HP runner hash bff948cd9d5da120612aba1e94befecb7926b79746c3e2166ec616b97190f20d; forces3 math threadvars. Pinned Dell image ff1a775b36fe615844671d51211a59bbbf3086220255f7b89deddfd57fe33b6b Config.Env has none; preserved launcher also sets none. This is not a capture of historical live process environment.",
+    "change": "Remove only3 runner math threadvars in own process; unchanged16baseline inputs/Tcl/4CPU32GiB900s observer. Shared runner unchanged.",
+    "inputs": {
+      "diagnose_satellite_synthesis.py": "302e6f7d43d69d0d24e6aa22bf3eabbf2abb8e2ada951a90a9bbf5dce5661d36",
+      "en_replaces_rom_2.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "fixture-part.txt": "3bcb3999a0ffc48a6e47950aa5c88aec2e6e93b6b39d9b9547a1d6b73e6f47e0",
+      "en_replaces_rom_5.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_7.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "source-closure.json": "76747f798347cafb390480aee072ab988ccc04b12fbc66b8a132e37d00b7be74",
+      "en_replaces_rom_4.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "latency_compensation.init": "0ec7df93b0de9ba7dc71b802b1a4739f2e1e2a5a1c84680ef978dcf3ed8c9a41",
+      "top.xdc": "f055e9379813a813c5765745ffcf91ab3274188c9d7c728943de0bdddc19fd88",
+      "en_replaces_rom_6.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "top.v": "3e37cfc6a76d7ea10c35c3c8c885bda240fa5a98028cd68cbf43bcf470821b63",
+      "VexRiscv_IMA.v": "ef0365e425cd94a16d359522fd1a2c2a40815bf412e5bea87bfe311a8dcd4e2f",
+      "en_replaces_rom_1.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "synthesize_fixture_traced.tcl": "7fe82a920b45d2ffdb2bd267bf8589954c2710c8e83f1ee137c5ceb7e6ddc877",
+      "en_replaces_rom_3.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "run.py": "a89c32d4a558d4a35eeb6885bb466e202aa54cf8920bb07867d251a6b9e5184c"
+    },
+    "hardware_access": false,
+    "next": "Collect existing terminal receipt and actual removed-variable metadata; verify synth return/checkpoint before further synthesis."
   }
 }
