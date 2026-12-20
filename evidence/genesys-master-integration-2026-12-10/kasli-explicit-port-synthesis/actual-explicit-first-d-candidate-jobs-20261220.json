@@ -1,0 +1,35 @@
+{
+  "audits": "Both actual explicit DCP audits completed0/inputhash verified. v11 836 andv21 1159 first-stage FDRE ASYNC1; all markednets firstQ/zero firstDloads.",
+  "candidate_jobs": [
+    {
+      "revision": "v1.1",
+      "receipt": "{\n  \"id\": \"64b6a0fa90be49488bf8fe413c7c6b4b\",\n  \"server\": \"s10\",\n  \"transfer\": {\n    \"files\": 3,\n    \"uploaded_blobs\": 2,\n    \"uploaded_bytes\": 230826\n  }\n}\n",
+      "request": "request_id=d046a54cd19247e3b3007d1146eb0c08\n",
+      "input_hashes": {
+        "synth.dcp": "d2094b96dd5b5e66e6e132986e70b3d1ddd7b62c8a4c6e462eaad86047d85add",
+        "inventory.tsv": "4cf5431c6b65dcf91d49eb21f7237cae625bee0297164f9005c3955df40be576",
+        "candidate.tcl": "f9a88b40f2f1360782ac8d90859aa67d1d0e530b1fe433d66ac9d041280704f0"
+      },
+      "inventory_cells": 836,
+      "source_audit_job": "801beabcb9a94ef3abcdc0c500336167",
+      "job_id": "64b6a0fa90be49488bf8fe413c7c6b4b"
+    },
+    {
+      "revision": "v2.1",
+      "receipt": "{\n  \"id\": \"d7dcd92d2dec424aa1dfe308a816279f\",\n  \"server\": \"s10\",\n  \"transfer\": {\n    \"files\": 3,\n    \"uploaded_blobs\": 1,\n    \"uploaded_bytes\": 317688\n  }\n}\n",
+      "request": "request_id=1acce1712ded4246aee573bedf059a60\n",
+      "input_hashes": {
+        "synth.dcp": "53595b77b791e7b9a325a4306a53e1463e77ce2544d8b72cf6f8ae3f35454ddf",
+        "inventory.tsv": "8e7f045162f06b99885dd24759fd3fc2cc274df21761a2e0a2fdf2ee6468d5f8",
+        "candidate.tcl": "f9a88b40f2f1360782ac8d90859aa67d1d0e530b1fe433d66ac9d041280704f0"
+      },
+      "inventory_cells": 1159,
+      "source_audit_job": "ee873b2f513441fb8df21ab25fded1ce",
+      "job_id": "d7dcd92d2dec424aa1dfe308a816279f"
+    }
+  ],
+  "scope": "Candidate exceptions only in memory copy, strict fixture count/part/cell-D bindings,16timedinterstage Q-D guards unchanged required. Source installations/originalDCPs untouched.",
+  "reviewer": "New explicit-fixture data-only Tcl reviewer; stock1482 scripts preserved unchanged. No candidate PASS before actual results.",
+  "next": "Collect both candidate receipts and independently verify only one logical first-D exception added, all other XDC commands unchanged and all16guard timings preserved; test refusal controls.",
+  "hardware_access": false
+}
