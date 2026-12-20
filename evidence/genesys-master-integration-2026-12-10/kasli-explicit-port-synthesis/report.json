@@ -1526,5 +1526,280 @@
     },
     "hardware_access": false,
     "next": "Collect existing terminal receipt and actual removed-variable metadata; verify synth return/checkpoint before further synthesis."
+  },
+  "thread_env_terminal_20261220": {
+    "job_id": "7f02c6b0874045b4bf7053aaf3dc4277",
+    "status": "TIMEOUT124_NO_CHECKPOINT",
+    "result": {
+      "id": "7f02c6b0874045b4bf7053aaf3dc4277",
+      "started": "2026-12-20T08:14:19.409666+00:00",
+      "ended": "2026-12-20T08:29:20.256928+00:00",
+      "elapsed_seconds": 900.8472500480711,
+      "exit_code": 124,
+      "error": null,
+      "process_cpu_seconds": 1.7960280000000002,
+      "largest_process_peak_rss_kib": 11840,
+      "inputs": {
+        "VexRiscv_IMA.v": "ef0365e425cd94a16d359522fd1a2c2a40815bf412e5bea87bfe311a8dcd4e2f",
+        "diagnose_satellite_synthesis.py": "302e6f7d43d69d0d24e6aa22bf3eabbf2abb8e2ada951a90a9bbf5dce5661d36",
+        "en_replaces_rom.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "en_replaces_rom_1.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "en_replaces_rom_2.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "en_replaces_rom_3.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "en_replaces_rom_4.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "en_replaces_rom_5.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "en_replaces_rom_6.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "en_replaces_rom_7.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "fixture-part.txt": "3bcb3999a0ffc48a6e47950aa5c88aec2e6e93b6b39d9b9547a1d6b73e6f47e0",
+        "latency_compensation.init": "0ec7df93b0de9ba7dc71b802b1a4739f2e1e2a5a1c84680ef978dcf3ed8c9a41",
+        "run.py": "a89c32d4a558d4a35eeb6885bb466e202aa54cf8920bb07867d251a6b9e5184c",
+        "source-closure.json": "76747f798347cafb390480aee072ab988ccc04b12fbc66b8a132e37d00b7be74",
+        "synthesize_fixture_traced.tcl": "7fe82a920b45d2ffdb2bd267bf8589954c2710c8e83f1ee137c5ceb7e6ddc877",
+        "top.v": "3e37cfc6a76d7ea10c35c3c8c885bda240fa5a98028cd68cbf43bcf470821b63",
+        "top.xdc": "f055e9379813a813c5765745ffcf91ab3274188c9d7c728943de0bdddc19fd88"
+      },
+      "source_version": "23adbae",
+      "activity_description": "Controlled job-only removal of runner-forced OMP_NUM_THREADS/OPENBLAS_NUM_THREADS/MKL_NUM_THREADS, absent in successful Dell image and launcher. Exact16baseline inputs/4CPU32GiB900s observer unchanged, no shared config/HDL/XDC/HW changes; hypothesis not confirmed.",
+      "activity_category": "research",
+      "compiler_cpu_seconds": 894.831191,
+      "compiler_cpu_hours": 0.24856421972222223,
+      "compiler_memory_peak_bytes": 9104412672,
+      "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+      "compiler_memory_events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0
+      },
+      "container_exit_code": 124,
+      "engine_reported_oom": false,
+      "container_oom_killed": false,
+      "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+      "container_started": "2026-12-20T09:14:19.354533673+01:00",
+      "container_finished": "2026-12-20T09:29:20.52344784+01:00",
+      "cpu_seconds": 898.758694,
+      "cpu_hours": 0.24965519277777778,
+      "memory_peak_bytes": 9132343296.0,
+      "systemd": {
+        "RuntimeMaxUSec": "16min",
+        "Result": "exit-code",
+        "ExecMainStatus": "124",
+        "ControlGroup": "",
+        "MemoryPeak": "9132343296",
+        "CPUUsageNSec": "898758694000",
+        "CPUQuotaPerSecUSec": "4s",
+        "MemoryMax": "34359738368",
+        "MemorySwapMax": "0",
+        "LoadState": "loaded",
+        "ActiveState": "failed",
+        "SubState": "failed"
+      },
+      "execution_started": "2026-12-20T09:14:19.354533673+01:00",
+      "execution_ended": "2026-12-20T09:29:20.52344784+01:00"
+    },
+    "inputs_verified": true,
+    "environment": {
+      "removed": {
+        "OMP_NUM_THREADS": "4",
+        "OPENBLAS_NUM_THREADS": "4",
+        "MKL_NUM_THREADS": "4"
+      },
+      "scope": "Own child environment only; shared runner unchanged"
+    },
+    "stages": [
+      "1797754469\tBEGIN read_xdc",
+      "1797754469\tEND read_xdc",
+      "1797754469\tBEGIN synth_design"
+    ],
+    "checkpoint_present": false,
+    "final_processes": [
+      {
+        "pid": 9,
+        "ppid": 8,
+        "state": "S",
+        "cpu_ticks": 0,
+        "rss_pages": 800,
+        "comm": "vivado",
+        "wchan": "do_wait",
+        "threads": [
+          {
+            "tid": 9,
+            "state": "S",
+            "cpu_ticks": 0,
+            "wchan": "do_wait"
+          }
+        ]
+      },
+      {
+        "pid": 28,
+        "ppid": 9,
+        "state": "S",
+        "cpu_ticks": 0,
+        "rss_pages": 960,
+        "comm": "loader",
+        "wchan": "do_wait",
+        "threads": [
+          {
+            "tid": 28,
+            "state": "S",
+            "cpu_ticks": 0,
+            "wchan": "do_wait"
+          }
+        ]
+      },
+      {
+        "pid": 57,
+        "ppid": 28,
+        "state": "S",
+        "cpu_ticks": 36798,
+        "rss_pages": 649767,
+        "comm": "vivado",
+        "wchan": "futex_wait_queue",
+        "threads": [
+          {
+            "tid": 57,
+            "state": "S",
+            "cpu_ticks": 188,
+            "wchan": "futex_wait_queue"
+          },
+          {
+            "tid": 59,
+            "state": "S",
+            "cpu_ticks": 32387,
+            "wchan": "futex_wait_queue"
+          },
+          {
+            "tid": 67,
+            "state": "R",
+            "cpu_ticks": 1937,
+            "wchan": "0"
+          },
+          {
+            "tid": 116,
+            "state": "S",
+            "cpu_ticks": 159,
+            "wchan": "futex_wait_queue"
+          },
+          {
+            "tid": 117,
+            "state": "S",
+            "cpu_ticks": 158,
+            "wchan": "futex_wait_queue"
+          },
+          {
+            "tid": 118,
+            "state": "S",
+            "cpu_ticks": 162,
+            "wchan": "futex_wait_queue"
+          },
+          {
+            "tid": 119,
+            "state": "S",
+            "cpu_ticks": 157,
+            "wchan": "futex_wait_queue"
+          },
+          {
+            "tid": 120,
+            "state": "S",
+            "cpu_ticks": 28,
+            "wchan": "hrtimer_nanosleep"
+          },
+          {
+            "tid": 121,
+            "state": "S",
+            "cpu_ticks": 27,
+            "wchan": "hrtimer_nanosleep"
+          },
+          {
+            "tid": 122,
+            "state": "S",
+            "cpu_ticks": 28,
+            "wchan": "hrtimer_nanosleep"
+          },
+          {
+            "tid": 123,
+            "state": "S",
+            "cpu_ticks": 28,
+            "wchan": "hrtimer_nanosleep"
+          },
+          {
+            "tid": 333,
+            "state": "S",
+            "cpu_ticks": 0,
+            "wchan": "hrtimer_nanosleep"
+          }
+        ]
+      }
+    ],
+    "artifact_hashes": {
+      "console.log": "439d2ae13d2ad8150ab42c0511509f564e3e55f25d233b511eda51f9e5391a50",
+      "job.json": "531c20abdc43950507b277baeec6d351d75e301a02e265433aa22611f6f231c8",
+      "artifacts/stages.tsv": "dedb6bce2dbe678183b81408d84dd6f6ed0629c1e67822add0be9ff19d9d69db",
+      "artifacts/diagnostic_result.json": "9bb563cd5e165f6f3bb3c00ca378bd612540ddaf723dec21d38a59155188ecfe",
+      "artifacts/process_samples.jsonl": "92f6a0fc6bd30b7862ad071f669ad33dd2696a2ff2a51588f18c115b360e0a70",
+      "artifacts/intermediate-manifest.json": "b0524beafeb1782cc17c57dcb223fa85bb517bcd53fbb2e593f04fe075d7c7c1",
+      "artifacts/thread-env-comparison.json": "170f0bbf9e368a7c62743deb5cab01352556d2bc6fd54ab079c723593f076573",
+      "artifacts/vivado.log": "4faeb50304f2957e9846cb9aff46958262dd34ddeebd48ffd9bdc63b53dbf349",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/realtime/dupFiles.rpt": "1f65e703bbf230c3c6885f52683c634a1676eaf7e92f51baa0122b424bcab5e1",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/realtime/tmp/5B311600.rtd.pb.log": "fdd9ac116e02d8602238eee44fd9934b11bb7aed957bf063e612e89fffc8d317",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/realtime/tmp/80AFBDC0.rtd.pb.log": "7a90d5f80fdcdb9e8db08a30ae0243aa9bb4b6654158522c79fcd4eefb6e8e7b",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/realtime/tmp/5A293620.rtd.pb.log": "e052b76fd726b92b8bc9eef0f9da2b1f6c40fa920a45474b3fd92b76eb1e15a1",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/realtime/tmp/7E5B3D40.rtd.pb.log": "c27fb456b12c4027fe31c462a499b6e8399b4bbc9484aab68bf6d2ecb7dc0fab",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/realtime/tmp/9B9329A0.rtd.pb.log": "7a90d5f80fdcdb9e8db08a30ae0243aa9bb4b6654158522c79fcd4eefb6e8e7b",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/realtime/tmp/71A97640.rtd.pb.log": "57fec932713cf15e611f9b9439575f43a694d35efb8c0293fa4ab10831aad0cf",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/realtime/tmp/7E62B620.rtd.pb.log": "7c1264945ffe1fba1f507dd2755a5c0b63c5bcf6cb280bafc603d0f67393b44b",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/realtime/tmp/7E6FA3A0.rtd.pb.log": "ee13cd60a675a03974e6bd9a4f3f38096a5ae5343fbe1d6690dedbd459668dc3",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/realtime/tmp/80AFB200.rtd.pb.log": "7a90d5f80fdcdb9e8db08a30ae0243aa9bb4b6654158522c79fcd4eefb6e8e7b",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/realtime/tmp/5F8292E0.rtd.pb.log": "7a90d5f80fdcdb9e8db08a30ae0243aa9bb4b6654158522c79fcd4eefb6e8e7b",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/realtime/tmp/5C373040.rtd.pb.log": "d3469096dcd26ddf8197ec157bd4cf86fdde9aad49870461a2ed2db2ba84a075",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/realtime/tmp/7E79BAE0.rtd.pb.log": "0c309623eeba44dc58243fe54061f6d361544640cb6ef0f73d62e050df22e7a4",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/realtime/tmp/70AADDA0.rtd.pb.log": "49361f12f4513cc1959ad3e75e6ff731dc8de0800e44f5befd0b147dce7dcc04",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/a/g/2879713.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/a/g/3469080193.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/a/g/3943672887.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/a/g/412882332.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/a/g/84004123.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/a/g/1913060749.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/a/g/1999421559.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/a/g/250640595.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/a/g/3885227494.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/a/g/2617810081.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/a/g/1926586157.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/a/g/3774749183.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/a/g/2124057692.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/a/g/2015481838.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/u/g/2879713.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/u/g/3469080193.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/u/g/3943672887.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/u/g/412882332.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/u/g/84004123.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/u/g/1913060749.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/u/g/1999421559.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/u/g/250640595.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/u/g/3885227494.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/u/g/2617810081.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/u/g/1926586157.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/u/g/3774749183.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/u/g/2124057692.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/u/g/2015481838.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/o/g/2879713.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/o/g/3469080193.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/o/g/3943672887.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/o/g/412882332.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/o/g/84004123.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/o/g/250640595.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/o/g/3885227494.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/o/g/1926586157.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/o/g/3774749183.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/o/g/257114943.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/o/g/2124057692.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/o/g/2609797707.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts/intermediate/.Xil/Vivado-57-7ef0bb8be1f7/incrSyn/517545930/o/g/2015481838.rtd.straps.rtd.pb.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "conclusion": "Removing3forcedmaththreadvars did not resolve synth_design nonreturn. No OOM. No causal fix established.",
+    "next": "Prepare bounded own-process syscall/stack diagnostic after checking available tracing tools and runtime permissions; no further speculative synthesis variants or shared runtime changes.",
+    "hardware_access": false
   }
 }
