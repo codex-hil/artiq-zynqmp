@@ -2925,5 +2925,91 @@
     "dell_priority_question": "Await explicit owner choice before stopping active qwen25-coder32-q6-local holding canonical compute lease. Prior go does not authorize preemption.",
     "next": "Prepare bounded non-invasive sleep-duration/caller evidence offline while waiting for owner priority choice; preserve Dell active model.",
     "hardware_access": false
+  },
+  "dell_authorized_syntheses_20261220": {
+    "date": "2026-12-20",
+    "authorization": "Owner answered Tak to prioritizing two Kasli syntheses by stopping idle qwen25 model",
+    "model_release": {
+      "date_utc": "2026-12-20T20:23:43.769443+00:00",
+      "authorization": "Owner explicitly approved prioritizing two Kasli syntheses over model; stop only after idle request check",
+      "idle_slots_verified": true,
+      "service": "qwen25-coder32-q6-local",
+      "final_state": "ActiveState=inactive\nMainPID=0\n",
+      "model_files_preserved": true,
+      "restart_automatic": false
+    },
+    "fallback_reason": "Repeated S10 actual full-project synth_design nonreturn, no DCP, qualified tool but project-level operation failed; no running jobs moved. Earlier Dell stock comparison passed.",
+    "host": "Pinned Dell.20 hostname/MACe4:54:e8:65:f9:fa verified",
+    "jobs": [
+      {
+        "revision_fixture": "v11",
+        "unit": "kasli-v11-synth-20261220-v1",
+        "state_observed": "running",
+        "stage": "synth_design license Synthesis/xc7a100t acquired",
+        "input_manifest": {
+          "files": {
+            "diagnose_satellite_synthesis.py": "302e6f7d43d69d0d24e6aa22bf3eabbf2abb8e2ada951a90a9bbf5dce5661d36",
+            "en_replaces_rom_2.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+            "fixture-part.txt": "3bcb3999a0ffc48a6e47950aa5c88aec2e6e93b6b39d9b9547a1d6b73e6f47e0",
+            "en_replaces_rom_5.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+            "en_replaces_rom_7.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+            "en_replaces_rom.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+            "source-closure.json": "76747f798347cafb390480aee072ab988ccc04b12fbc66b8a132e37d00b7be74",
+            "en_replaces_rom_4.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+            "latency_compensation.init": "0ec7df93b0de9ba7dc71b802b1a4739f2e1e2a5a1c84680ef978dcf3ed8c9a41",
+            "top.xdc": "f055e9379813a813c5765745ffcf91ab3274188c9d7c728943de0bdddc19fd88",
+            "en_replaces_rom_6.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+            "top.v": "3e37cfc6a76d7ea10c35c3c8c885bda240fa5a98028cd68cbf43bcf470821b63",
+            "VexRiscv_IMA.v": "ef0365e425cd94a16d359522fd1a2c2a40815bf412e5bea87bfe311a8dcd4e2f",
+            "en_replaces_rom_1.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+            "synthesize_fixture_traced.tcl": "7fe82a920b45d2ffdb2bd267bf8589954c2710c8e83f1ee137c5ceb7e6ddc877",
+            "en_replaces_rom_3.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+            "launch.sh": "13750b5164e0a9eff7b4acf6a5179625185ed36cd3bb8d8d827e6294a8e2a500"
+          },
+          "source_fixture": "explicit-v1.1",
+          "source_closure_job": "80c11ccacf594c3d847602bf22ae9c40",
+          "authorization": "Explicit owner approval to stop idle Dell model for these two syntheses; S10 full synthesis repeatedly nonreturn"
+        },
+        "collector": "kasli-v11-dell-collector-20261220-v1.service",
+        "destination_hp": "/srv/hp-data/lab-build-artifacts/dell-fallback/kasli-explicit-v11-dell-20261220-v1"
+      },
+      {
+        "revision_fixture": "v21",
+        "unit": "kasli-v21-synth-20261220-v1",
+        "state_observed": "running",
+        "stage": "synth_design license Synthesis/xc7a100t acquired",
+        "input_manifest": {
+          "files": {
+            "diagnose_satellite_synthesis.py": "302e6f7d43d69d0d24e6aa22bf3eabbf2abb8e2ada951a90a9bbf5dce5661d36",
+            "en_replaces_rom_2.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+            "fixture-part.txt": "293301ae2dc0825768d0b422afc02f5447e2252fd8fd27eab330f66691ae2302",
+            "en_replaces_rom_5.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+            "en_replaces_rom_7.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+            "VexRiscv_G.v": "e22021ca03f21e5b4c2d3126e89c30e17664b47085e769fc061c51d81f8d1b9f",
+            "en_replaces_rom.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+            "source-closure.json": "2c19a4c0a01ac7705480372889cbd80408b80cb8cbe03b051e95806b61a2a593",
+            "en_replaces_rom_4.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+            "latency_compensation.init": "0ec7df93b0de9ba7dc71b802b1a4739f2e1e2a5a1c84680ef978dcf3ed8c9a41",
+            "top.xdc": "c6af5f6c1ad6e533112a172e398d3042bea5ddf14cc7d11e5a08fa1d35435ffb",
+            "en_replaces_rom_6.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+            "top.v": "29134cc3d6b4f79beb3afe56d4e36be858c7d9d74fa4067af941aa4c50564cba",
+            "VexRiscv_IMA_wide.v": "bdfaf9e20e34ad64f2fe5767e37b525e6d5be52010d7bc2d1b4ce95e8cf75b18",
+            "en_replaces_rom_1.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+            "synthesize_fixture_traced.tcl": "7fe82a920b45d2ffdb2bd267bf8589954c2710c8e83f1ee137c5ceb7e6ddc877",
+            "en_replaces_rom_3.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+            "launch.sh": "134c3ea208c2a472e6090c3fc5f58b621a11c425b4d78d4f719486d41b6ab42e"
+          },
+          "source_fixture": "explicit-v2.1",
+          "source_closure_job": "80c11ccacf594c3d847602bf22ae9c40",
+          "authorization": "Explicit owner approval to stop idle Dell model for these two syntheses; S10 full synthesis repeatedly nonreturn"
+        },
+        "collector": "kasli-v21-dell-collector-20261220-v1.service",
+        "destination_hp": "/srv/hp-data/lab-build-artifacts/dell-fallback/kasli-explicit-v21-dell-20261220-v1"
+      }
+    ],
+    "resource_scope": "Both through canonical dell-build-slot, no nested slot. Same original source inputs and maxThreads4, bounded900s observer/1100s unit.",
+    "physical_revision_selected": false,
+    "hardware_access": false,
+    "next": "Collect both existing Dell results automatically to NVMe and HP; run actual DCP/package pin/clock reviewer; model remains stopped unless explicitly reprioritized."
   }
 }
