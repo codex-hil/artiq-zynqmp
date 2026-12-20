@@ -3250,5 +3250,29 @@
     "model_state": "qwen25-coder32-q6-local left stopped after explicit owner prioritization; no automatic restart",
     "next": "Run read-only exception/CDC and clock-family audits against actual explicit v1.1/v2.1 DCPs on HP/S10; do not program hardware or choose physical revision from fixtures.",
     "hardware_access": false
+  },
+  "actual_explicit_mrff_audits_20261220": {
+    "staging_attempt_1": "EXDEV before any submission, then explicit copy+SHA verification",
+    "jobs": [
+      {
+        "revision": "v11",
+        "dcp_sha256": "d2094b96dd5b5e66e6e132986e70b3d1ddd7b62c8a4c6e462eaad86047d85add",
+        "task": "/home/codex-hil/graviq-plock/tasks/kasli-v11-actual-mrff-audit-20261220-v1",
+        "receipt": "{\n  \"id\": \"801beabcb9a94ef3abcdc0c500336167\",\n  \"server\": \"s10\",\n  \"transfer\": {\n    \"files\": 2,\n    \"uploaded_blobs\": 1,\n    \"uploaded_bytes\": 32910694\n  }\n}\n",
+        "request": "request_id=29ef293551e149e3831deca3eb859500\n",
+        "job_id": "801beabcb9a94ef3abcdc0c500336167"
+      },
+      {
+        "revision": "v21",
+        "dcp_sha256": "53595b77b791e7b9a325a4306a53e1463e77ce2544d8b72cf6f8ae3f35454ddf",
+        "task": "/home/codex-hil/graviq-plock/tasks/kasli-v21-actual-mrff-audit-20261220-v1",
+        "receipt": "{\n  \"id\": \"ee873b2f513441fb8df21ab25fded1ce\",\n  \"server\": \"s10\",\n  \"transfer\": {\n    \"files\": 2,\n    \"uploaded_blobs\": 1,\n    \"uploaded_bytes\": 41573875\n  }\n}\n",
+        "request": "request_id=ee291405d19e4e45a84d7957be257ad3\n",
+        "job_id": "ee873b2f513441fb8df21ab25fded1ce"
+      }
+    ],
+    "scope": "Read-only actual explicit DCP first-stage mr_ff and original exception inventory; no constraint edits or implementation",
+    "next": "Collect actual audits from S10 to HP, verify input/artifact hashes, review D/Q binding and original exception coverage independently per fixture.",
+    "hardware_access": false
   }
 }
