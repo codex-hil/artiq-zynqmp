@@ -1312,5 +1312,35 @@
     "interpretation": "Actual vendor libraries and libudev are loaded; raw unwrapped ldd missing entries are not proof of missing libraries. Startup is qualified only. Small shm/tmp is an unproven hypothesis, no configuration changed.",
     "next": "Inspect isolated runtime filesystem/IPC constraints against working Dell evidence; design a job-local controlled comparison only after concrete evidence. No blind full synth, no hardware.",
     "hardware_access": false
+  },
+  "disk_tmp_comparison_20261220": {
+    "job_id": "0a36120b21a14413b36531214d1d5f3b",
+    "request_id": "e7bf3d86785841bfa58f0fd870f2002d",
+    "state": "submitted",
+    "baseline_job": "8fc4c69e2a4b4b969ec29705aa38e69f",
+    "comparison": "Only TMPDIR redirected to private directory under own BUILD_ARTIFACTS; same16 baseline inputs, Tcl,4CPU/32GiB/960s/900s observer.",
+    "evidence": "Pinned Dell hostname/MACe4:54:e8:65:f9:fa verified; actual vivado-container sets TMPDIR=/srv/nvme-fast-1/vivado-tmp. S10 actual /tmp64MiB. No proven causal claim.",
+    "input_hashes": {
+      "diagnose_satellite_synthesis.py": "302e6f7d43d69d0d24e6aa22bf3eabbf2abb8e2ada951a90a9bbf5dce5661d36",
+      "en_replaces_rom_2.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "fixture-part.txt": "3bcb3999a0ffc48a6e47950aa5c88aec2e6e93b6b39d9b9547a1d6b73e6f47e0",
+      "en_replaces_rom_5.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom_7.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "en_replaces_rom.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "source-closure.json": "76747f798347cafb390480aee072ab988ccc04b12fbc66b8a132e37d00b7be74",
+      "en_replaces_rom_4.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "latency_compensation.init": "0ec7df93b0de9ba7dc71b802b1a4739f2e1e2a5a1c84680ef978dcf3ed8c9a41",
+      "top.xdc": "f055e9379813a813c5765745ffcf91ab3274188c9d7c728943de0bdddc19fd88",
+      "en_replaces_rom_6.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "top.v": "3e37cfc6a76d7ea10c35c3c8c885bda240fa5a98028cd68cbf43bcf470821b63",
+      "VexRiscv_IMA.v": "ef0365e425cd94a16d359522fd1a2c2a40815bf412e5bea87bfe311a8dcd4e2f",
+      "en_replaces_rom_1.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "synthesize_fixture_traced.tcl": "7fe82a920b45d2ffdb2bd267bf8589954c2710c8e83f1ee137c5ceb7e6ddc877",
+      "en_replaces_rom_3.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+      "run_disk_tmp.py": "cb4162c703b47834e1af54301c22fa765d9d19ad6514691056e02fcb0739327c"
+    },
+    "hardware_access": false,
+    "shared_config_modified": false,
+    "next": "Collect existing controlled comparison and inspect tmpdir metadata, synth_design return and checkpoint before any further synthesis."
   }
 }
