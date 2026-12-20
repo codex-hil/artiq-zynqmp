@@ -1,3 +1,5 @@
+2026-12-20: Noninvasivec0009578 TERMINAL124/901.60s/noDCP/noOOM; inputsSHA+HP/NVMeverified/syscallmapsreads succeeded/no ptrace. FinalTID56futexWAITvalue58,58WAITvalue332,332clock_nanosleep; fourworkers sharefutex; IPslibc0x91037/0xe5738. Tail~300s449ticks~4.49CPUsof100Hz, mostlywaiting. Join-styleconsistentNOTstack/rootcauseproof. Nextofflinetemporal/symbolreview/no speculativefullretry; Dellmodel/leasesuntouched.
+
 2026-12-20: Ownprocqualification69d98f2e COMPLETED0/SYSCALL_MAPS_PASS; stackEACCES13 recorded/no bypass. SubmittedONEactualnon-invasiveVivadosnapshotc00095781a9a49c2a18498308b8df1fd freshqualifiedREST: observeronlyownthreadsyscall/mapsreads, same15RTL/XDC/Tcl/init inputs+900s4CPU32GiB. No ptrace/kernelstack/global/HWchanges. Collectactualterminal+maps/syscalls then decodewaitingaddresses.
 
 2026-12-20: Submittednon-invasiveownchild/procqualification69d98f2eb0f3432d9362508264b751be freshqualifiedREST,1CPU/1GiB/60s. Readownsyscall/maps/limits/stack/wchan ONLY; permissiondenialrecorded/no bypass. No ptrace/strace/Vivado/HW. CollectbeforeactualVivadosnapshotdiagnostic; Dellmodel/leasespreserved.
