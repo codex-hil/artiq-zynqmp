@@ -1,3 +1,5 @@
+2026-12-20: Prepared privateUbuntu22.04 strace5.16/libunwind/liblzma officialarchive packages/indexSHAverified, extractedONLYownNVMedirectory/no install. Submitted14inputRESTqualification05b0c054ed494fa3bceafa9c0b6abc8f,1CPU/1GiB/60s, tracer--version+own/bin/true only. Loader--library-path appliestraceronly/no LD_LIBRARY_PATH change toVivado. RequireactualPASSbeforediagnosingVivado; no sharedimage/security/HWchanges.
+
 2026-12-20: Tracequalificationf7d00b6d COMPLETED0/inputSHAverified+HP/NVMe collected. Ownforkedchild PTRACE_TRACEME PASS underexistingseccomp/NoNewPrivs/no capabilities; PATHstrace/gdb/pstack/eu-stack ALLabsent. No isolationchange. Next isolatedcompatiblejob-inputtracer+trivialownchildqualification BEFORE anyVivadosynthesis; no sharedpackageinstall/HW.
 
 2026-12-20: Submitted shortRESTtracequalificationf7d00b6dce3443799505277353dd0cfa, freshVivadoqualified/licensed. Toolpaths+securitymetadata+PTRACE_TRACEME ownforkedchild ONLY,1CPU/1GiB/60s. No externalPIDattach/privilegechange/Vivado/synthesis/HW. Collect availability/permission before choosing boundeddiagnostic; no securitypolicybypass.
