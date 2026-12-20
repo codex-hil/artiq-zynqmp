@@ -1,3 +1,5 @@
+2026-12-20: Submittednon-invasiveownchild/procqualification69d98f2eb0f3432d9362508264b751be freshqualifiedREST,1CPU/1GiB/60s. Readownsyscall/maps/limits/stack/wchan ONLY; permissiondenialrecorded/no bypass. No ptrace/strace/Vivado/HW. CollectbeforeactualVivadosnapshotdiagnostic; Dellmodel/leasespreserved.
+
 2026-12-20: Pairedstartupf29b470c COMPLETEDreceipt0 butactualcontrol0/TRACED139; no project. MethodUNQUALIFIED, no originalnonreturnrootcause. Crashdigestpreserved/nativeframes0/rawnotexported. PinnedDellliveverified: qwen35inactive butPID107949 llama-server/qwen25-coder32-q6-local holdsBOTHcanonicalcomputelock+LLMlock. No preemption/fallbacklaunch. Nextnon-invasiveown/proc syscall+mapdiagnostic withoutptrace; no shared/HWchanges.
 
 2026-12-20: Submittedpairedno-projectstartupf29b470c3ca84f8192799cad133d18ff viafreshqualifiedREST. OrdinaryVivado vsfilteredprivatestrace60seach/180sjob1CPU4GiB; actualexits/logs+boundednativeaddresscrashsummary/digest, rawenvironmentNOTexported. No synthesis/HW/sharedchanges. Collectbeforemethodqualification/rootcauseconclusions.
