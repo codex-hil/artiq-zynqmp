@@ -1815,5 +1815,88 @@
     },
     "hardware_access": false,
     "next": "Collect actual tool availability and permission result; choose own-process diagnostic compatible with existing isolation, no security-policy bypass."
+  },
+  "trace_tools_completed_20261220": {
+    "job_id": "f7d00b6dce3443799505277353dd0cfa",
+    "status": "OWN_CHILD_PTRACE_PASS_TOOLS_ABSENT",
+    "metadata": {
+      "tools": {
+        "strace": null,
+        "gdb": null,
+        "pstack": null,
+        "eu-stack": null
+      },
+      "hardware_access": false,
+      "vivado_started": false,
+      "ptrace_scope": "1",
+      "security": [
+        "CapEff:\t0000000000000000",
+        "NoNewPrivs:\t1",
+        "Seccomp:\t2",
+        "Seccomp_filters:\t1"
+      ],
+      "own_child_ptrace": "PASS"
+    },
+    "result": {
+      "id": "f7d00b6dce3443799505277353dd0cfa",
+      "started": "2026-12-20T14:42:29.503748+00:00",
+      "ended": "2026-12-20T14:42:29.564663+00:00",
+      "elapsed_seconds": 0.06090051680803299,
+      "exit_code": 0,
+      "error": null,
+      "process_cpu_seconds": 0.060418,
+      "largest_process_peak_rss_kib": 11840,
+      "inputs": {
+        "run.py": "b9802f12943c03156c109be773a42174c47b0242b517e682cfb50ce6cc3f95fc"
+      },
+      "source_version": null,
+      "activity_description": "Read-only available tracing tools and own forked child PTRACE_TRACEME permission check before diagnosing Vivado nonreturn. No other PID attach, privilege changes, Vivado/synthesis, secrets or hardware.",
+      "activity_category": "research",
+      "compiler_cpu_seconds": 0.186444,
+      "compiler_cpu_hours": 5.179e-05,
+      "compiler_memory_peak_bytes": 12951552,
+      "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+      "compiler_memory_events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0
+      },
+      "container_exit_code": 0,
+      "engine_reported_oom": false,
+      "container_oom_killed": false,
+      "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+      "container_started": "2026-12-20T15:42:29.456473839+01:00",
+      "container_finished": "2026-12-20T15:42:29.571399269+01:00",
+      "cpu_seconds": 1.207914,
+      "cpu_hours": 0.00033553166666666666,
+      "memory_peak_bytes": 52293632.0,
+      "systemd": {
+        "RuntimeMaxUSec": "1min",
+        "Result": "success",
+        "ExecMainStatus": "0",
+        "ControlGroup": "",
+        "MemoryPeak": "52293632",
+        "CPUUsageNSec": "1207914000",
+        "CPUQuotaPerSecUSec": "1s",
+        "MemoryMax": "1073741824",
+        "MemorySwapMax": "0",
+        "LoadState": "loaded",
+        "ActiveState": "active",
+        "SubState": "exited"
+      },
+      "execution_started": "2026-12-20T15:42:29.456473839+01:00",
+      "execution_ended": "2026-12-20T15:42:29.571399269+01:00"
+    },
+    "input_hash_verified": true,
+    "artifact_hashes": {
+      "console.log": "a479e78f89e4fc3fc6321d480df91a3cdbb1d97e8b31ed129333e3c764c1a51c",
+      "job.json": "6fa15bdbbe52297ef54154f0a705b8252c7a6adb647e82a69762d9bc2c204f1e",
+      "artifacts/trace-tools.json": "f5efd09ecccc79d5f7456a3b44ca44804c3881af46ad0530477215aac656c77c"
+    },
+    "next": "Prepare isolated compatible tracer in job inputs and qualify it on a trivial own process before any Vivado run; no shared package installation or change to isolation.",
+    "hardware_access": false
   }
 }

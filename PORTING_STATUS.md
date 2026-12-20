@@ -1,3 +1,5 @@
+2026-12-20: Tracequalificationf7d00b6d COMPLETED0/inputSHAverified+HP/NVMe collected. Ownforkedchild PTRACE_TRACEME PASS underexistingseccomp/NoNewPrivs/no capabilities; PATHstrace/gdb/pstack/eu-stack ALLabsent. No isolationchange. Next isolatedcompatiblejob-inputtracer+trivialownchildqualification BEFORE anyVivadosynthesis; no sharedpackageinstall/HW.
+
 2026-12-20: Submitted shortRESTtracequalificationf7d00b6dce3443799505277353dd0cfa, freshVivadoqualified/licensed. Toolpaths+securitymetadata+PTRACE_TRACEME ownforkedchild ONLY,1CPU/1GiB/60s. No externalPIDattach/privilegechange/Vivado/synthesis/HW. Collect availability/permission before choosing boundeddiagnostic; no securitypolicybypass.
 
 2026-12-20: Threadenvcomparison7f02c6b0 TERMINAL124/900.85s/noDCP/no ENDsynth/noOOM. ActualremovedOMP/OPENBLAS/MKL=4each confirmed, exact17inputSHAverified+HP/NVMeartifacts. Removingforcedthreadvars didNOTresolve nonreturn. No further speculative synthesis variants. Next qualifyavailableown-process tracingtools/permissions thenboundedstack/syscalldiagnostic, no sharedruntime/HW changes.
