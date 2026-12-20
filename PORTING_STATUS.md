@@ -1,3 +1,5 @@
+2026-12-20: Ownprocqualification69d98f2e COMPLETED0/SYSCALL_MAPS_PASS; stackEACCES13 recorded/no bypass. SubmittedONEactualnon-invasiveVivadosnapshotc00095781a9a49c2a18498308b8df1fd freshqualifiedREST: observeronlyownthreadsyscall/mapsreads, same15RTL/XDC/Tcl/init inputs+900s4CPU32GiB. No ptrace/kernelstack/global/HWchanges. Collectactualterminal+maps/syscalls then decodewaitingaddresses.
+
 2026-12-20: Submittednon-invasiveownchild/procqualification69d98f2eb0f3432d9362508264b751be freshqualifiedREST,1CPU/1GiB/60s. Readownsyscall/maps/limits/stack/wchan ONLY; permissiondenialrecorded/no bypass. No ptrace/strace/Vivado/HW. CollectbeforeactualVivadosnapshotdiagnostic; Dellmodel/leasespreserved.
 
 2026-12-20: Pairedstartupf29b470c COMPLETEDreceipt0 butactualcontrol0/TRACED139; no project. MethodUNQUALIFIED, no originalnonreturnrootcause. Crashdigestpreserved/nativeframes0/rawnotexported. PinnedDellliveverified: qwen35inactive butPID107949 llama-server/qwen25-coder32-q6-local holdsBOTHcanonicalcomputelock+LLMlock. No preemption/fallbacklaunch. Nextnon-invasiveown/proc syscall+mapdiagnostic withoutptrace; no shared/HWchanges.
