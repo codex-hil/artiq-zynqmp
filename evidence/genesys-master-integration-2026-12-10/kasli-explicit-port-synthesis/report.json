@@ -2203,5 +2203,114 @@
     "scope": "Two no-project/startup-only Vivado invocations, control and filtered private-strace;60s each/180s job/1CPU4GiB. Actual codes and native-address crash summary/digest, no raw crash environment export.",
     "next": "Collect paired startup exits and crash summaries; do not infer original synthesis root cause or repeat full traced synthesis before method qualified.",
     "hardware_access": false
+  },
+  "traced_startup_completed_20261220": {
+    "job_id": "f29b470c3ca84f8192799cad133d18ff",
+    "status": "CONTROL0_TRACED139_METHOD_UNQUALIFIED",
+    "comparison": {
+      "hardware_access": false,
+      "project_created": false,
+      "synthesis_started": false,
+      "runs": [
+        {
+          "label": "control",
+          "exit_code": 0,
+          "crash_summaries": []
+        },
+        {
+          "label": "traced",
+          "exit_code": 139,
+          "crash_summaries": [
+            {
+              "filename": "hs_err_pid112.log",
+              "size": 2056,
+              "sha256": "75fae526b2b49e16ad82a91f4f3d3c2f61791db5408c7e1f36e4492d07878075",
+              "native_address_frames": [],
+              "raw_exported": false
+            }
+          ]
+        }
+      ],
+      "status": "DIAGNOSTIC_RECEIPTS_ONLY"
+    },
+    "result": {
+      "id": "f29b470c3ca84f8192799cad133d18ff",
+      "started": "2026-12-20T15:19:19.696269+00:00",
+      "ended": "2026-12-20T15:19:34.640906+00:00",
+      "elapsed_seconds": 14.94464185833931,
+      "exit_code": 0,
+      "error": null,
+      "process_cpu_seconds": 14.831164999999999,
+      "largest_process_peak_rss_kib": 1001960,
+      "inputs": {
+        "run.py": "f00a0ba37539828d403f71c83245fc5cc9d07f2cdf92164d7f83d56fb30a7321",
+        "startup.tcl": "a491f20e0878b9b792758e2a936d47856f6347df58712cdb12ad957f6df30012",
+        "strace": "38a5c75cb29dd85ddd7780d54f5bf595554d7a1b5c42524b23065f5dc4c4b01d",
+        "trace-libs/liblzma.so.5": "493cb401ab4aa3bba611ca464d12996afb3b327940d29476f535f999e167439b",
+        "trace-libs/liblzma.so.5.2.5": "493cb401ab4aa3bba611ca464d12996afb3b327940d29476f535f999e167439b",
+        "trace-libs/libunwind-coredump.so.0": "beae8c88cbd5d6815a7ce76164ee0b66df780158be98a7cbdc02d471e963bcf8",
+        "trace-libs/libunwind-coredump.so.0.0.0": "beae8c88cbd5d6815a7ce76164ee0b66df780158be98a7cbdc02d471e963bcf8",
+        "trace-libs/libunwind-ptrace.so.0": "9ce98f5511eccd210304dd391e0ba7df6f75366ff342161f1763dadc0ed67eb2",
+        "trace-libs/libunwind-ptrace.so.0.0.0": "9ce98f5511eccd210304dd391e0ba7df6f75366ff342161f1763dadc0ed67eb2",
+        "trace-libs/libunwind-x86_64.so.8": "48aa979a0a4e89a405b13cb3fa324389bd55cf43ee25ac42512d11a2f92162fe",
+        "trace-libs/libunwind-x86_64.so.8.0.1": "48aa979a0a4e89a405b13cb3fa324389bd55cf43ee25ac42512d11a2f92162fe",
+        "trace-libs/libunwind.so.8": "aec41d4f43b3f9b6ec1d5f7c69cd2c1a7a8766346e107087df8d94fb9ebcd1ee",
+        "trace-libs/libunwind.so.8.0.1": "aec41d4f43b3f9b6ec1d5f7c69cd2c1a7a8766346e107087df8d94fb9ebcd1ee"
+      },
+      "source_version": null,
+      "activity_description": "Paired short no-project Vivado startup untraced vs qualified private strace. Preserve actual exits/logs and bounded native address crash frames plus digest, no raw environment dump. No synthesis/global install/security changes/HW.",
+      "activity_category": "research",
+      "compiler_cpu_seconds": 14.968233,
+      "compiler_cpu_hours": 0.0041578425,
+      "compiler_memory_peak_bytes": 480915456,
+      "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+      "compiler_memory_events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0
+      },
+      "container_exit_code": 0,
+      "engine_reported_oom": false,
+      "container_oom_killed": false,
+      "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+      "container_started": "2026-12-20T16:19:19.648162529+01:00",
+      "container_finished": "2026-12-20T16:19:34.649951102+01:00",
+      "cpu_seconds": 15.99815,
+      "cpu_hours": 0.004443930555555556,
+      "memory_peak_bytes": 509145088.0,
+      "systemd": {
+        "RuntimeMaxUSec": "3min",
+        "Result": "success",
+        "ExecMainStatus": "0",
+        "ControlGroup": "",
+        "MemoryPeak": "509145088",
+        "CPUUsageNSec": "15998150000",
+        "CPUQuotaPerSecUSec": "1s",
+        "MemoryMax": "4294967296",
+        "MemorySwapMax": "0",
+        "LoadState": "loaded",
+        "ActiveState": "active",
+        "SubState": "exited"
+      },
+      "execution_started": "2026-12-20T16:19:19.648162529+01:00",
+      "execution_ended": "2026-12-20T16:19:34.649951102+01:00"
+    },
+    "input_hashes_verified": true,
+    "artifact_hashes": {
+      "console.log": "66850d856d4cfaf33d5ffc3b94e2e07b9b421845b0ea619024358e222a2d17b0",
+      "job.json": "e33e91e10d12b106a13bd5ada4a649e5f9a12be8faddccb3c7ca201d866bbdf1",
+      "artifacts/control-vivado.log": "1939f22365c24644dcb59ac9b42717297c191bf2579aaf22f6c3cc0c9223b45f",
+      "artifacts/startup-waits.log": "dc58bcf6ad766d41f062b0fc4778608620a588dee1a33c36f8ba7511d8078604",
+      "artifacts/startup-comparison.json": "287d8bd7d10084eaf62353e1989346ba1f88aad2e4981583ced1bcbefddf36fa",
+      "artifacts/traced-console.log": "5034033bd404902e05eb62b48dd8f9f164c738cbcf5a6c86ce73a8605f83c608",
+      "artifacts/control-console.log": "7c57c9284625a6d6d9147bfe3c64d06a0c0cadc972305ac56eaca92cda292632"
+    },
+    "limitation": "Receipt job exit0 means diagnostic collection succeeded, traced Vivado failed. Native frame extractor returned0frames; raw crash not exported. No original synthesis root cause identified.",
+    "dell_live_fallback": "Pinned hostname/MAC verified; qwen35 inactive but different llama-server PID107949/qwen25-coder32-q6-local.service holds canonical exclusive .vivado-build.lock and LLM service.lock. Do not start build/stop model/bypass lock.",
+    "next": "Prepare non-invasive own descendant /proc syscall+map snapshots without ptrace for original synthesis diagnostic; preserve Dell active model and existing leases.",
+    "hardware_access": false
   }
 }

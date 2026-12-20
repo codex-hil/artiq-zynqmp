@@ -1,3 +1,5 @@
+2026-12-20: Pairedstartupf29b470c COMPLETEDreceipt0 butactualcontrol0/TRACED139; no project. MethodUNQUALIFIED, no originalnonreturnrootcause. Crashdigestpreserved/nativeframes0/rawnotexported. PinnedDellliveverified: qwen35inactive butPID107949 llama-server/qwen25-coder32-q6-local holdsBOTHcanonicalcomputelock+LLMlock. No preemption/fallbacklaunch. Nextnon-invasiveown/proc syscall+mapdiagnostic withoutptrace; no shared/HWchanges.
+
 2026-12-20: Submittedpairedno-projectstartupf29b470c3ca84f8192799cad133d18ff viafreshqualifiedREST. OrdinaryVivado vsfilteredprivatestrace60seach/180sjob1CPU4GiB; actualexits/logs+boundednativeaddresscrashsummary/digest, rawenvironmentNOTexported. No synthesis/HW/sharedchanges. Collectbeforemethodqualification/rootcauseconclusions.
 
 2026-12-20: Waittrace61bc8fd5 TERMINAL139/SIGSEGV after2.75s BEFOREstage/Tcl/project/synthesis; exact29inputsSHAverified+HP/NVMeactualtrace. Instrumentationstartupfailure is NOToriginalnonreturndiagnosis. Consolehs_err_pid59.log ininputnotexported/no claimedcrashreport. Stopfulltracedbuilds; nextshortno-projectinstrumentedstartup+owncrashpreservation toqualifymethod. NoHW/globalchanges.
