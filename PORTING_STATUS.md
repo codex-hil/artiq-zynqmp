@@ -1,3 +1,5 @@
+2026-12-20: Submitted shortRESTtracequalificationf7d00b6dce3443799505277353dd0cfa, freshVivadoqualified/licensed. Toolpaths+securitymetadata+PTRACE_TRACEME ownforkedchild ONLY,1CPU/1GiB/60s. No externalPIDattach/privilegechange/Vivado/synthesis/HW. Collect availability/permission before choosing boundeddiagnostic; no securitypolicybypass.
+
 2026-12-20: Threadenvcomparison7f02c6b0 TERMINAL124/900.85s/noDCP/no ENDsynth/noOOM. ActualremovedOMP/OPENBLAS/MKL=4each confirmed, exact17inputSHAverified+HP/NVMeartifacts. Removingforcedthreadvars didNOTresolve nonreturn. No further speculative synthesis variants. Next qualifyavailableown-process tracingtools/permissions thenboundedstack/syscalldiagnostic, no sharedruntime/HW changes.
 
 2026-12-20: Staticrunnerreview+HPmatchinghash found3forcedmaththreadvars; pinnedDellimageConfig.Env+launcher doNOTsetthem (not historical liveenvproof). SubmittedONEjob-onlyremoval comparison7f02c6b0874045b4bf7053aaf3dc4277 freshqualifiedREST; exact16baselineinputs/Tcl/4CPU32GiB900sobserver unchanged. No globalrunnerchange/rootcauseclaim/HW. Collect actualremovedvalues+terminal/DCP beforefurtherbuild.

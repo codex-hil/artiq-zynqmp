@@ -1801,5 +1801,19 @@
     "conclusion": "Removing3forcedmaththreadvars did not resolve synth_design nonreturn. No OOM. No causal fix established.",
     "next": "Prepare bounded own-process syscall/stack diagnostic after checking available tracing tools and runtime permissions; no further speculative synthesis variants or shared runtime changes.",
     "hardware_access": false
+  },
+  "trace_tools_20261220": {
+    "job_id": "f7d00b6dce3443799505277353dd0cfa",
+    "request_id": "c993fbc6aac24ce7babb1a39ded0d0b1",
+    "state": "submitted",
+    "input_sha256": "b9802f12943c03156c109be773a42174c47b0242b517e682cfb50ce6cc3f95fc",
+    "scope": "Find strace/gdb/pstack/eu-stack; read runtime security metadata; PTRACE_TRACEME only on own forked child. No external PID, privilege change or Vivado.",
+    "limits": {
+      "cpus": 1,
+      "memory_mib": 1024,
+      "seconds": 60
+    },
+    "hardware_access": false,
+    "next": "Collect actual tool availability and permission result; choose own-process diagnostic compatible with existing isolation, no security-policy bypass."
   }
 }
