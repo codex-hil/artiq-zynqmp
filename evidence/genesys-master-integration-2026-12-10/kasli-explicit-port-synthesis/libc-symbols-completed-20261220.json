@@ -1,0 +1,74 @@
+{
+  "job_id": "02fa4d4dd3994aefbb742b17aa7443f0",
+  "status": "EXACT_LIBC_HASH_BOUND_OFFLINE_REVIEW",
+  "libc": {
+    "source": "/usr/lib/x86_64-linux-gnu/libc.so.6",
+    "sha256": "4ebb1967c395ca547dcfeaeeab7a2819724604a331aede44e8a749a7e1a4628e",
+    "bytes": 2220400,
+    "scope": "Installed public system library only; no process memory/environment",
+    "hardware_access": false
+  },
+  "input_verified": true,
+  "result": {
+    "id": "02fa4d4dd3994aefbb742b17aa7443f0",
+    "started": "2026-12-20T16:20:06.479760+00:00",
+    "ended": "2026-12-20T16:20:06.551489+00:00",
+    "elapsed_seconds": 0.07170995324850082,
+    "exit_code": 0,
+    "error": null,
+    "process_cpu_seconds": 0.066032,
+    "largest_process_peak_rss_kib": 16000,
+    "inputs": {
+      "run.py": "c897334477fed9c24411c3df37fc550b161c576f94d9ccd2d142cd8c5f44c20a"
+    },
+    "source_version": null,
+    "activity_description": "Copy exact public Ubuntu system libc from same Vivado runtime to artifacts for offline attribution of observed wait instruction offsets. No process memory/secret export, Vivado run, synthesis, shared changes or HW.",
+    "activity_category": "research",
+    "compiler_cpu_seconds": 0.215326,
+    "compiler_cpu_hours": 5.981277777777778e-05,
+    "compiler_memory_peak_bytes": 15892480,
+    "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+    "compiler_memory_events": {
+      "low": 0,
+      "high": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_kill": 0,
+      "oom_group_kill": 0
+    },
+    "container_exit_code": 0,
+    "engine_reported_oom": false,
+    "container_oom_killed": false,
+    "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+    "container_started": "2026-12-20T17:20:06.412528644+01:00",
+    "container_finished": "2026-12-20T17:20:06.560548131+01:00",
+    "cpu_seconds": 1.135762,
+    "cpu_hours": 0.0003154894444444444,
+    "memory_peak_bytes": 52752384.0,
+    "systemd": {
+      "RuntimeMaxUSec": "1min",
+      "Result": "success",
+      "ExecMainStatus": "0",
+      "ControlGroup": "",
+      "MemoryPeak": "52752384",
+      "CPUUsageNSec": "1135762000",
+      "CPUQuotaPerSecUSec": "1s",
+      "MemoryMax": "1073741824",
+      "MemorySwapMax": "0",
+      "LoadState": "loaded",
+      "ActiveState": "active",
+      "SubState": "exited"
+    },
+    "execution_started": "2026-12-20T17:20:06.412528644+01:00",
+    "execution_ended": "2026-12-20T17:20:06.560548131+01:00"
+  },
+  "findings": {
+    "wait_IP_0x91037": "Immediately after futex syscall202 in internal cancelable wait routine; not a unique caller symbol",
+    "sleep_IP_0xe5738": "clock_nanosleep +0xc8; immediately after syscall230",
+    "pthread_join": "Export at0x963d0 jumps to0x96410; shared helper call0x90f50 at0x9653f reaches observed futex instruction. This proves join can use this helper, not that vendor callstack is pthread_join."
+  },
+  "limitations": "No vendor-native caller stack, no rootcause/fix claimed. Public system library only exported.",
+  "dell_priority_question": "Await explicit owner choice before stopping active qwen25-coder32-q6-local holding canonical compute lease. Prior go does not authorize preemption.",
+  "next": "Prepare bounded non-invasive sleep-duration/caller evidence offline while waiting for owner priority choice; preserve Dell active model.",
+  "hardware_access": false
+}
