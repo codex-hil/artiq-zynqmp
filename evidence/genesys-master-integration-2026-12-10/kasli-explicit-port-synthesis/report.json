@@ -3274,5 +3274,39 @@
     "scope": "Read-only actual explicit DCP first-stage mr_ff and original exception inventory; no constraint edits or implementation",
     "next": "Collect actual audits from S10 to HP, verify input/artifact hashes, review D/Q binding and original exception coverage independently per fixture.",
     "hardware_access": false
+  },
+  "actual_explicit_mrff_v11_reviewed_20261220": {
+    "reviews": [
+      {
+        "fixture": "v11",
+        "job_id": "801beabcb9a94ef3abcdc0c500336167",
+        "status": "READ_ONLY_INVENTORY_REVIEWED_NOT_CDC_SIGNOFF",
+        "cells": 836,
+        "first_stage_fdre_async1": 836,
+        "mr_ff_nets_driven_by_first_Q": 836,
+        "mr_ff_nets_loading_first_D": 0,
+        "original_false_path_lines": [
+          "set_false_path -to [get_pins -filter {REF_PIN_NAME == PRE} -of [get_cells -filter {ars_ff1 == TRUE || ars_ff2 == TRUE}]] -quiet"
+        ],
+        "coverage_report": "Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.\n---------------------------------------------------------------------------------------------------------------------------------------------\n| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025\n| Date         : Sun Dec 20 21:09:34 2026\n| Host         : b0711108a9a2 running 64-bit Ubuntu\"\nVERSION_ID=\"22.04 22.04.5 LTS (Jammy Jellyfish)\"\nVERSION_CODENAME=jammy\n| Command      : report_exceptions -coverage -file /work/artifacts/original_exception_coverage.rpt\n| Design       : top\n| Device       : 7a100t-fgg484\n| Speed File   : -2  PRODUCTION 1.23 2018-06-13\n| Design State : Synthesized\n---------------------------------------------------------------------------------------------------------------------------------------------\n\nExceptions Report\n\nPosition  Type        Setup  Hold   From    Through  To       Endpoints  From (%)  Through (%)  To (%)\n--------  ----------  -----  -----  ------  -------  -------  ---------  --------  -----------  ------\n16        False Path  false  false                   12 pins  10                                83.33\n17        Max Delay   max=2  -      6 pins           6 pins   6          100.00                 100.00\n\n",
+        "artifact_hashes": {
+          "original_exception_ignored.rpt": "5483500beeb08a0241d34735c1bf51bef3a9bf17e2cda70bb545e00b84b70614",
+          "original_clocks.rpt": "5fe6e172f85e9e043d7a7ae2bd8806aeb6cf806534aa3f887053d9ca29e5bce5",
+          "original_exception_coverage.rpt": "c28f9b7e2960ec76c3b188025d772c35d50fda04b23206bc001ddd014be585c3",
+          "audit_scope.txt": "4f802b72173fa3790b743242b5863b710bc60271848b13af2802f62ddaf0e11b",
+          "mr_ff_inventory.tsv": "4cf5431c6b65dcf91d49eb21f7237cae625bee0297164f9005c3955df40be576"
+        },
+        "input_hashes": {
+          "audit.tcl": "09d152f5ab168e6ce4e1501b525fd3c4f9bbd9c55da25b05676c38bbf2d30565",
+          "synth.dcp": "d2094b96dd5b5e66e6e132986e70b3d1ddd7b62c8a4c6e462eaad86047d85add"
+        },
+        "hardware_access": false,
+        "next": "Qualify first-D exception candidate against this exact fixture checkpoint with interstage timing guards; no global broad false paths."
+      }
+    ],
+    "v21": "running at latest REST read; no result claimed",
+    "finding": "Actual v1.1 836 FDRE ASYNC_REG first stages, all836 mr_ff nets driven by their Q; none load first D. Applied XDC only PRE reset false path, no first-D exception. Synthesis success is not CDC signoff.",
+    "next": "Collect/review existing v2.1 audit; prepare per-fixture first-D exception candidate with exact original constraints and interstage timing guards before any deployment.",
+    "hardware_access": false
   }
 }
