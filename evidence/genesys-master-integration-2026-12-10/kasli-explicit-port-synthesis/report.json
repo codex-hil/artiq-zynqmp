@@ -2180,5 +2180,28 @@
     "limitation": "Instrumented process crashed before project/synthesis. Does not explain original untraced nonreturn. Console references hs_err_pid59.log under input, not exported by this observer. No claim crash report collected.",
     "next": "No further full traced synthesis. Qualify short no-project Vivado startup with instrumentation and preserve own hs_err diagnostics before choosing next method.",
     "hardware_access": false
+  },
+  "traced_startup_20261220": {
+    "job_id": "f29b470c3ca84f8192799cad133d18ff",
+    "request_id": "3bb91cc5dd5e4a219ceb3f44e0109457",
+    "state": "submitted",
+    "inputs": {
+      "run.py": "f00a0ba37539828d403f71c83245fc5cc9d07f2cdf92164d7f83d56fb30a7321",
+      "startup.tcl": "a491f20e0878b9b792758e2a936d47856f6347df58712cdb12ad957f6df30012",
+      "strace": "38a5c75cb29dd85ddd7780d54f5bf595554d7a1b5c42524b23065f5dc4c4b01d",
+      "trace-libs/libunwind-coredump.so.0.0.0": "beae8c88cbd5d6815a7ce76164ee0b66df780158be98a7cbdc02d471e963bcf8",
+      "trace-libs/libunwind-x86_64.so.8.0.1": "48aa979a0a4e89a405b13cb3fa324389bd55cf43ee25ac42512d11a2f92162fe",
+      "trace-libs/liblzma.so.5": "493cb401ab4aa3bba611ca464d12996afb3b327940d29476f535f999e167439b",
+      "trace-libs/libunwind-coredump.so.0": "beae8c88cbd5d6815a7ce76164ee0b66df780158be98a7cbdc02d471e963bcf8",
+      "trace-libs/libunwind-ptrace.so.0.0.0": "9ce98f5511eccd210304dd391e0ba7df6f75366ff342161f1763dadc0ed67eb2",
+      "trace-libs/libunwind.so.8": "aec41d4f43b3f9b6ec1d5f7c69cd2c1a7a8766346e107087df8d94fb9ebcd1ee",
+      "trace-libs/libunwind-x86_64.so.8": "48aa979a0a4e89a405b13cb3fa324389bd55cf43ee25ac42512d11a2f92162fe",
+      "trace-libs/liblzma.so.5.2.5": "493cb401ab4aa3bba611ca464d12996afb3b327940d29476f535f999e167439b",
+      "trace-libs/libunwind.so.8.0.1": "aec41d4f43b3f9b6ec1d5f7c69cd2c1a7a8766346e107087df8d94fb9ebcd1ee",
+      "trace-libs/libunwind-ptrace.so.0": "9ce98f5511eccd210304dd391e0ba7df6f75366ff342161f1763dadc0ed67eb2"
+    },
+    "scope": "Two no-project/startup-only Vivado invocations, control and filtered private-strace;60s each/180s job/1CPU4GiB. Actual codes and native-address crash summary/digest, no raw crash environment export.",
+    "next": "Collect paired startup exits and crash summaries; do not infer original synthesis root cause or repeat full traced synthesis before method qualified.",
+    "hardware_access": false
   }
 }

@@ -1,3 +1,5 @@
+2026-12-20: Submittedpairedno-projectstartupf29b470c3ca84f8192799cad133d18ff viafreshqualifiedREST. OrdinaryVivado vsfilteredprivatestrace60seach/180sjob1CPU4GiB; actualexits/logs+boundednativeaddresscrashsummary/digest, rawenvironmentNOTexported. No synthesis/HW/sharedchanges. Collectbeforemethodqualification/rootcauseconclusions.
+
 2026-12-20: Waittrace61bc8fd5 TERMINAL139/SIGSEGV after2.75s BEFOREstage/Tcl/project/synthesis; exact29inputsSHAverified+HP/NVMeactualtrace. Instrumentationstartupfailure is NOToriginalnonreturndiagnosis. Consolehs_err_pid59.log ininputnotexported/no claimedcrashreport. Stopfulltracedbuilds; nextshortno-projectinstrumentedstartup+owncrashpreservation toqualifymethod. NoHW/globalchanges.
 
 2026-12-20: Privatestracequalification05b0c054 COMPLETED0/inputSHAverified/PASS owntrue trace. SubmittedONEactualwaittrace61bc8fd57fe1433998c29ca4a2bfff23 freshqualifiedREST; exact16baselineinputs/900sobserver/4CPU32GiB, ownVivado descendants filteredfutex/wait/sleep only/no payloads. Tracing maychange scheduling, no stackedtrace/rootcauseclaim. Collectactualterminal+trace beforefurtherchanges; no sharedimage/security/HWchanges.
