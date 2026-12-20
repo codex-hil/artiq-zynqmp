@@ -1,0 +1,239 @@
+{
+  "status": "BOTH_EXPLICIT_FIXTURE_SYNTHESES_EXIT0_DCP_PIN_CLOCK_REVIEW_PASS",
+  "results": [
+    {
+      "fixture": "v11",
+      "review": {
+        "status": "SYNTHESIS_OUTPUT_PIN_CLOCK_INVENTORY_CHECKED",
+        "job_id": "inputs",
+        "revision_fixture": "v1.1",
+        "input_hashes": {
+          "diagnose_satellite_synthesis.py": "302e6f7d43d69d0d24e6aa22bf3eabbf2abb8e2ada951a90a9bbf5dce5661d36",
+          "en_replaces_rom_2.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+          "fixture-part.txt": "3bcb3999a0ffc48a6e47950aa5c88aec2e6e93b6b39d9b9547a1d6b73e6f47e0",
+          "en_replaces_rom_5.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+          "en_replaces_rom_7.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+          "en_replaces_rom.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+          "source-closure.json": "76747f798347cafb390480aee072ab988ccc04b12fbc66b8a132e37d00b7be74",
+          "en_replaces_rom_4.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+          "latency_compensation.init": "0ec7df93b0de9ba7dc71b802b1a4739f2e1e2a5a1c84680ef978dcf3ed8c9a41",
+          "top.xdc": "f055e9379813a813c5765745ffcf91ab3274188c9d7c728943de0bdddc19fd88",
+          "en_replaces_rom_6.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+          "top.v": "3e37cfc6a76d7ea10c35c3c8c885bda240fa5a98028cd68cbf43bcf470821b63",
+          "VexRiscv_IMA.v": "ef0365e425cd94a16d359522fd1a2c2a40815bf412e5bea87bfe311a8dcd4e2f",
+          "en_replaces_rom_1.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+          "synthesize_fixture_traced.tcl": "7fe82a920b45d2ffdb2bd267bf8589954c2710c8e83f1ee137c5ceb7e6ddc877",
+          "en_replaces_rom_3.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+          "launch.sh": "13750b5164e0a9eff7b4acf6a5179625185ed36cd3bb8d8d827e6294a8e2a500"
+        },
+        "gtp_count": 2,
+        "rx_clock_bindings": [
+          [
+            "gtp58_rxoutclk",
+            "gtp58_rxoutclk"
+          ],
+          [
+            "gtp215_rxoutclk",
+            "gtp215_rxoutclk"
+          ]
+        ],
+        "mr_ff_net_count": 836,
+        "mr_ff_cell_count": 836,
+        "mr_ff_exception_effectiveness": "REQUIRES_EXCEPTION_COVERAGE_REVIEW",
+        "artifact_hashes": {
+          "clocks.rpt": "80f3baaf2b4116a1f2be346d3b4e368aa826101a178aafee3fbbf1911f74eff5",
+          "exception_report_status.txt": "099b61316f0a92e4ef1c32980ba2571beb3dee124205b6c67958267a5dab64ed",
+          "diagnostic_result.json": "cc0b85c62f6f072511f7fd77f8d17e5b41b89502dafa6a9b39711191bdea3152",
+          "vivado.log": "7e3c66619dad45c877b5cecde1352fa12b3a9d28c82cfd1a0c248a6a67910abc",
+          "synthesis_done.txt": "606ff3248e9bc31780d1ad7776bd48964169e87b39eda9a48bbaf46d2f92bae2",
+          "applied.xdc": "40ccfcc1662ea1acc710778b7381e7cde81dffebdefe7ec736c335713590a3f4",
+          "utilization.rpt": "4e91c99a6cf661584290569131d3e4d0c7d34222367a8a7ca4f8882245d26e5b",
+          "process_samples.jsonl": "79879451d505c26e8128bcc5854172c2c54a67c4dee8e2f686d5f37c02a30b0c",
+          "stages.tsv": "f3271a33bdbd7f11ce8ecb83b7f1fd62c9a4ec6cde16922d902401a3b304c4be",
+          "cdc.rpt": "511f8eadd083555733b1e2a2bbe691318b66c7541394535b77cdcfe7719249c9",
+          "timing_synth.rpt": "cc11113665b14101888cc877570a4d61f60cc15d37b85258deba217875c0e304",
+          "synth.dcp": "d2094b96dd5b5e66e6e132986e70b3d1ddd7b62c8a4c6e462eaad86047d85add",
+          "exceptions_ignored.rpt": "8d79a3b20795976b69f3eeae94738e40a49b897be4b9e134c0ce316b87acc422",
+          "constraint_objects.txt": "7139b7f44620899b8742febd0f92d020ad73e556f5e1c37df58992ac87878244",
+          "exceptions_summary.rpt": "c7b4fafeddb983f378b75a608747adca77cb9dcaa75e4140e26238543a2afba9",
+          "exceptions_coverage.rpt": "5c3f2974835e22bb7ed04e5c51aab032fbe7cbd3d271c12c8d5abffa205c79d5"
+        },
+        "accounting": {
+          "exit_code": 0,
+          "diagnostic_timeout": false,
+          "elapsed_seconds": 263.03117150999606,
+          "hardware_access": false,
+          "observation_scope": "Own launched Vivado process tree only; no environment or command-line secrets collected",
+          "compiler_cpu_seconds": 288.756985,
+          "compiler_cpu_hours": 0.0802102736111111,
+          "largest_child_peak_rss_kib": 2906632,
+          "accounting_scope": "Actual own Vivado descendant child resource usage; RSS is largest process, not sum"
+        },
+        "timing_qualified": false,
+        "cdc_qualified": false,
+        "physical_board_selected": false,
+        "hardware_access": false
+      },
+      "failed_initial_collection": {
+        "artifacts": {
+          "exit_code": 1,
+          "stderr": "scp: write local \"/srv/codex-hil-nvme/kasli-explicit-v11-dell-20261220-v1/collected/artifacts/synth.dcp\": No space left on device\nscp: Download of file /srv/nvme-fast-1/vivado-work/kasli-explicit-v11-dell-20261220-v1/artifacts/synth.dcp to /srv/codex-hil-nvme/kasli-explicit-v11-dell-20261220-v1/collected/artifacts/synth.dcp failed\n"
+        },
+        "console.log": {
+          "exit_code": 1,
+          "stderr": "scp: write local \"/srv/codex-hil-nvme/kasli-explicit-v11-dell-20261220-v1/collected/console.log\": No space left on device\n"
+        },
+        "finished.json": {
+          "exit_code": 0,
+          "stderr": ""
+        },
+        "started.json": {
+          "exit_code": 0,
+          "stderr": ""
+        },
+        "input-manifest.json": {
+          "exit_code": 0,
+          "stderr": ""
+        },
+        "hp_copy": {
+          "exit_code": 0,
+          "stderr": ""
+        },
+        "collected_at": "2026-12-20T20:28:56.451400+00:00"
+      },
+      "authoritative_complete_artifacts": "/srv/hp-data/lab-build-artifacts/dell-fallback/kasli-explicit-v11-dell-20261220-v1/direct-recovery/collected"
+    },
+    {
+      "fixture": "v21",
+      "review": {
+        "status": "SYNTHESIS_OUTPUT_PIN_CLOCK_INVENTORY_CHECKED",
+        "job_id": "inputs",
+        "revision_fixture": "v2.1",
+        "input_hashes": {
+          "diagnose_satellite_synthesis.py": "302e6f7d43d69d0d24e6aa22bf3eabbf2abb8e2ada951a90a9bbf5dce5661d36",
+          "en_replaces_rom_2.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+          "fixture-part.txt": "293301ae2dc0825768d0b422afc02f5447e2252fd8fd27eab330f66691ae2302",
+          "en_replaces_rom_5.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+          "en_replaces_rom_7.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+          "VexRiscv_G.v": "e22021ca03f21e5b4c2d3126e89c30e17664b47085e769fc061c51d81f8d1b9f",
+          "en_replaces_rom.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+          "source-closure.json": "2c19a4c0a01ac7705480372889cbd80408b80cb8cbe03b051e95806b61a2a593",
+          "en_replaces_rom_4.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+          "latency_compensation.init": "0ec7df93b0de9ba7dc71b802b1a4739f2e1e2a5a1c84680ef978dcf3ed8c9a41",
+          "top.xdc": "c6af5f6c1ad6e533112a172e398d3042bea5ddf14cc7d11e5a08fa1d35435ffb",
+          "en_replaces_rom_6.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+          "top.v": "29134cc3d6b4f79beb3afe56d4e36be858c7d9d74fa4067af941aa4c50564cba",
+          "VexRiscv_IMA_wide.v": "bdfaf9e20e34ad64f2fe5767e37b525e6d5be52010d7bc2d1b4ce95e8cf75b18",
+          "en_replaces_rom_1.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+          "synthesize_fixture_traced.tcl": "7fe82a920b45d2ffdb2bd267bf8589954c2710c8e83f1ee137c5ceb7e6ddc877",
+          "en_replaces_rom_3.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+          "launch.sh": "134c3ea208c2a472e6090c3fc5f58b621a11c425b4d78d4f719486d41b6ab42e"
+        },
+        "gtp_count": 3,
+        "rx_clock_bindings": [
+          [
+            "genericsatellite_gtp58_rxoutclk",
+            "genericsatellite_gtp58_rxoutclk"
+          ],
+          [
+            "genericsatellite_gtp215_rxoutclk",
+            "genericsatellite_gtp215_rxoutclk"
+          ],
+          [
+            "genericsatellite_gtp372_rxoutclk",
+            "genericsatellite_gtp372_rxoutclk"
+          ]
+        ],
+        "mr_ff_net_count": 1159,
+        "mr_ff_cell_count": 1159,
+        "mr_ff_exception_effectiveness": "REQUIRES_EXCEPTION_COVERAGE_REVIEW",
+        "artifact_hashes": {
+          "clocks.rpt": "2d0979a60031ddd2e1694fcf3ebd2d7e18b5866fdef4391ebfec82b9fb6e7ffe",
+          "exception_report_status.txt": "099b61316f0a92e4ef1c32980ba2571beb3dee124205b6c67958267a5dab64ed",
+          "diagnostic_result.json": "814288e5d5fff26aa31d715d2fd31f10568a7d30edf27bca3cffb273d759adf3",
+          "vivado.log": "b17cad9c0f4e3e688546992b0eb52c24b5ae44249027dd2e4415080299d9962c",
+          "synthesis_done.txt": "606ff3248e9bc31780d1ad7776bd48964169e87b39eda9a48bbaf46d2f92bae2",
+          "applied.xdc": "5618dd3812ed501751af7bc865fcc632b4a25e5ffbd49ce764cf52817e2c4c51",
+          "utilization.rpt": "f14161cd4391ba24c387f02295746519e03768aed00d1194716df11edb6c066b",
+          "process_samples.jsonl": "87c7e852bc8e68e2f9316a649569ecc548b0765298def8e1a023f02d11e88fa1",
+          "stages.tsv": "1a38fdcc0da276190d45a0c42698b48301007db502073c5f977dffa80807c7ce",
+          "cdc.rpt": "2ceb1ba1c3a755d9dbdab721a058e157b1a86ad22261aaecac029b1e8a9f490e",
+          "timing_synth.rpt": "95a517643e9eaac61d8a0a4b189437c726ae8f9357c39b321cc41a242c8e0c38",
+          "synth.dcp": "53595b77b791e7b9a325a4306a53e1463e77ce2544d8b72cf6f8ae3f35454ddf",
+          "exceptions_ignored.rpt": "cec93386e64430a6776c0acc485761faaa76cca6fb82407743c68a9685de2d1a",
+          "constraint_objects.txt": "d0f69e7ef23dfdb3c4b803663c513dbda030f7e41e1e0af7bca2182924c3e7c7",
+          "exceptions_summary.rpt": "9b7c3fa40be4907a36460982f2b8ffe443466c26d872c9a155c6f06b13579a79",
+          "exceptions_coverage.rpt": "b79d2db16fa25fd15ef9629dfe404cd9d132a14fdb96a28f8844124fe57465b8"
+        },
+        "accounting": {
+          "exit_code": 0,
+          "diagnostic_timeout": false,
+          "elapsed_seconds": 331.7799803079688,
+          "hardware_access": false,
+          "observation_scope": "Own launched Vivado process tree only; no environment or command-line secrets collected",
+          "compiler_cpu_seconds": 364.206661,
+          "compiler_cpu_hours": 0.10116851694444444,
+          "largest_child_peak_rss_kib": 3040424,
+          "accounting_scope": "Actual own Vivado descendant child resource usage; RSS is largest process, not sum"
+        },
+        "timing_qualified": false,
+        "cdc_qualified": false,
+        "physical_board_selected": false,
+        "hardware_access": false
+      },
+      "failed_initial_collection": {
+        "artifacts": {
+          "exit_code": 1,
+          "stderr": "ted/artifacts/constraint_objects.txt\": No space left on device\nscp: Download of file /srv/nvme-fast-1/vivado-work/kasli-explicit-v21-dell-20261220-v1/artifacts/constraint_objects.txt to /srv/codex-hil-nvme/kasli-explicit-v21-dell-20261220-v1/collected/artifacts/constraint_objects.txt failed\nscp: write local \"/srv/codex-hil-nvme/kasli-explicit-v21-dell-20261220-v1/collected/artifacts/clocks.rpt\": No space left on device\nscp: Download of file /srv/nvme-fast-1/vivado-work/kasli-explicit-v21-dell-20261220-v1/artifacts/clocks.rpt to /srv/codex-hil-nvme/kasli-explicit-v21-dell-20261220-v1/collected/artifacts/clocks.rpt failed\nscp: write local \"/srv/codex-hil-nvme/kasli-explicit-v21-dell-20261220-v1/collected/artifacts/exceptions_ignored.rpt\": No space left on device\nscp: Download of file /srv/nvme-fast-1/vivado-work/kasli-explicit-v21-dell-20261220-v1/artifacts/exceptions_ignored.rpt to /srv/codex-hil-nvme/kasli-explicit-v21-dell-20261220-v1/collected/artifacts/exceptions_ignored.rpt failed\n"
+        },
+        "console.log": {
+          "exit_code": 1,
+          "stderr": "scp: write local \"/srv/codex-hil-nvme/kasli-explicit-v21-dell-20261220-v1/collected/console.log\": No space left on device\n"
+        },
+        "finished.json": {
+          "exit_code": 1,
+          "stderr": "scp: write local \"/srv/codex-hil-nvme/kasli-explicit-v21-dell-20261220-v1/collected/finished.json\": No space left on device\n"
+        },
+        "started.json": {
+          "exit_code": 1,
+          "stderr": "scp: write local \"/srv/codex-hil-nvme/kasli-explicit-v21-dell-20261220-v1/collected/started.json\": No space left on device\n"
+        },
+        "input-manifest.json": {
+          "exit_code": 1,
+          "stderr": "scp: write local \"/srv/codex-hil-nvme/kasli-explicit-v21-dell-20261220-v1/collected/input-manifest.json\": No space left on device\n"
+        },
+        "hp_copy": {
+          "exit_code": 0,
+          "stderr": ""
+        },
+        "collected_at": "2026-12-20T20:29:58.335182+00:00"
+      },
+      "authoritative_complete_artifacts": "/srv/hp-data/lab-build-artifacts/dell-fallback/kasli-explicit-v21-dell-20261220-v1/direct-recovery/collected"
+    }
+  ],
+  "scope": "Synthesis outputs only; no route, bitstream, CDC/timing signoff or physical board revision selection",
+  "measured_resources": {
+    "v11": {
+      "LUT": 20538,
+      "FF": 17373,
+      "RAMB36": 54,
+      "RAMB18": 42,
+      "DSP": 8,
+      "preplace_WNS_ns": 0.231,
+      "preplace_WHS_ns": -0.33
+    },
+    "v21": {
+      "LUT": 26306,
+      "FF": 24451,
+      "RAMB36": 57,
+      "RAMB18": 82,
+      "DSP": 17,
+      "preplace_WNS_ns": 1.088,
+      "preplace_WHS_ns": -0.388
+    }
+  },
+  "storage": "Optiplex NVMe full caused initial incomplete copies and local review output ENOSPC; original Dell files preserved. HP direct recovery complete and reviewed. Initial hp_copy exit0 did NOT prove original copy completeness. Dedup122ownsealedidenticalinputs reclaimed18636800B/contentpathsretained; originals/reports not deleted. Use HP for further results.",
+  "model_state": "qwen25-coder32-q6-local left stopped after explicit owner prioritization; no automatic restart",
+  "next": "Run read-only exception/CDC and clock-family audits against actual explicit v1.1/v2.1 DCPs on HP/S10; do not program hardware or choose physical revision from fixtures.",
+  "hardware_access": false
+}
