@@ -1,0 +1,268 @@
+{
+  "status": "BOTH_FULL_CLOCKMUX_SOURCE_SYNTHESES_REVIEWED",
+  "canonical_hp_evidence": "/srv/hp-data/lab-build-artifacts/dell-fallback/clockmux-full-source-reviews-20261221.json",
+  "reviews": [
+    {
+      "status": "SYNTHESIS_OUTPUT_PIN_CLOCK_INVENTORY_CHECKED",
+      "job_id": "inputs",
+      "revision_fixture": "v1.1",
+      "input_hashes": {
+        "diagnose_satellite_synthesis.py": "302e6f7d43d69d0d24e6aa22bf3eabbf2abb8e2ada951a90a9bbf5dce5661d36",
+        "en_replaces_rom_2.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "fixture-part.txt": "3bcb3999a0ffc48a6e47950aa5c88aec2e6e93b6b39d9b9547a1d6b73e6f47e0",
+        "en_replaces_rom_5.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "en_replaces_rom_7.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "en_replaces_rom.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "source-closure.json": "76747f798347cafb390480aee072ab988ccc04b12fbc66b8a132e37d00b7be74",
+        "en_replaces_rom_4.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "latency_compensation.init": "0ec7df93b0de9ba7dc71b802b1a4739f2e1e2a5a1c84680ef978dcf3ed8c9a41",
+        "top.xdc": "f055e9379813a813c5765745ffcf91ab3274188c9d7c728943de0bdddc19fd88",
+        "en_replaces_rom_6.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "top.v": "97c86762c610a4553179251def7cb8e96d7f819a96240fdb104b26833e7359b2",
+        "VexRiscv_IMA.v": "ef0365e425cd94a16d359522fd1a2c2a40815bf412e5bea87bfe311a8dcd4e2f",
+        "en_replaces_rom_1.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "synthesize_fixture_traced.tcl": "7fe82a920b45d2ffdb2bd267bf8589954c2710c8e83f1ee137c5ceb7e6ddc877",
+        "en_replaces_rom_3.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "launch.sh": "5160af5792852f94ba37178d4429f59b1c37d18ec621cf7f984e3559600b1bcd",
+        "activity.json": "67fb7266f6067e47bd87203984eb3074c8ffbe0e492b110638a7734a1808212f",
+        "candidate-binding.json": "6a3f0b8b6aaf6eaf6318b477b23a1a12df74af8896076f34a1632e593d20109c"
+      },
+      "gtp_count": 2,
+      "rx_clock_bindings": [
+        [
+          "gtp58_rxoutclk",
+          "gtp58_rxoutclk"
+        ],
+        [
+          "gtp215_rxoutclk",
+          "gtp215_rxoutclk"
+        ]
+      ],
+      "mr_ff_net_count": 836,
+      "mr_ff_cell_count": 836,
+      "mr_ff_exception_effectiveness": "REQUIRES_EXCEPTION_COVERAGE_REVIEW",
+      "artifact_hashes": {
+        "clocks.rpt": "967861fcfce0670ca107b0aec532f9a255ce9a612127c1898617e7ecd6e562ce",
+        "exception_report_status.txt": "099b61316f0a92e4ef1c32980ba2571beb3dee124205b6c67958267a5dab64ed",
+        "diagnostic_result.json": "51ef7c2c817ae8e05e636337ae8ff6df5781a3f54815461bbbd53ade93fc36b1",
+        "vivado.log": "6ac899064efb7274e3eb63f5115b39c2f2b005f89a96b25eb112da0c7d411f9a",
+        "synthesis_done.txt": "606ff3248e9bc31780d1ad7776bd48964169e87b39eda9a48bbaf46d2f92bae2",
+        "applied.xdc": "e3765f5fbed3dd75fd4cd6a8e0c826ba34f071fcccff6922f1d2202918b0f03b",
+        "utilization.rpt": "af0ace227f091f84c756c468a6ae4abea5baf90ce7c7d7bdd7e4dfb0cd4d751c",
+        "process_samples.jsonl": "c955e152c73bb537514511f9c811467b1c993bbc58909619e27d5753cb88233f",
+        "stages.tsv": "60b4d646bb5024b63656bcc8fb39d369e8c6c86645bf4701e8d5a2e4e390bf6e",
+        "cdc.rpt": "79b843df82bfc2d1624c2d6da5fbac5f08779ce9d3867bfd93476fef9285a01b",
+        "timing_synth.rpt": "124139b64e077995d11f78b6fd13e37736ae47ec90469ad9bb51c79f027f8c1c",
+        "synth.dcp": "9c549746a89547a971b673c0817266fce38f9fd1377785a3e4fe0c5af7dbf9b1",
+        "exceptions_ignored.rpt": "c8a6cb4691843537972f4626b82eecbb758bcfb3e6b297df13f033a47d4a20fa",
+        "constraint_objects.txt": "7139b7f44620899b8742febd0f92d020ad73e556f5e1c37df58992ac87878244",
+        "exceptions_summary.rpt": "9c203b49d893e89d7096980d7a14a4ec62d4a0369497fff6b2b86375997945c1",
+        "exceptions_coverage.rpt": "6743e90a69b811bb5b0b63b896468abd8a924f3b826e20c59c38eabc71b5974b"
+      },
+      "accounting": {
+        "exit_code": 0,
+        "diagnostic_timeout": false,
+        "elapsed_seconds": 262.2083497340209,
+        "hardware_access": false,
+        "observation_scope": "Own launched Vivado process tree only; no environment or command-line secrets collected",
+        "compiler_cpu_seconds": 288.489729,
+        "compiler_cpu_hours": 0.08013603583333334,
+        "largest_child_peak_rss_kib": 2912436,
+        "accounting_scope": "Actual own Vivado descendant child resource usage; RSS is largest process, not sum"
+      },
+      "timing_qualified": false,
+      "cdc_qualified": false,
+      "physical_board_selected": false,
+      "hardware_access": false,
+      "candidate_binding": {
+        "status": "CLOCK_MUX_CTRL_COPY_PREPARED_NOT_QUALIFIED",
+        "source_sha256": "3e37cfc6a76d7ea10c35c3c8c885bda240fa5a98028cd68cbf43bcf470821b63",
+        "candidate_sha256": "97c86762c610a4553179251def7cb8e96d7f819a96240fdb104b26833e7359b2",
+        "change": "BUFGMUX -> BUFGMUX_CTRL; instance name and all port wiring unchanged",
+        "reference": "https://docs.amd.com/r/2025.2-English/ug953-vivado-7series-libraries/BUFGMUX_CTRL",
+        "deployment": false,
+        "hardware_access": false,
+        "scope": "Candidate requires tool mapping, clock switching and full fixture validation; no CDC waiver or phase qualification."
+      },
+      "source_change_one_primitive_verified": true,
+      "old_xdc_logical_commands_unchanged": true,
+      "collection": {
+        "transfers": {
+          "artifacts": {
+            "exit_code": 0,
+            "stderr": ""
+          },
+          "console.log": {
+            "exit_code": 0,
+            "stderr": ""
+          },
+          "finished.json": {
+            "exit_code": 0,
+            "stderr": ""
+          },
+          "started.json": {
+            "exit_code": 0,
+            "stderr": ""
+          },
+          "input-manifest.json": {
+            "exit_code": 0,
+            "stderr": ""
+          },
+          "artifact-manifest.json": {
+            "exit_code": 0,
+            "stderr": ""
+          },
+          "activity.json": {
+            "exit_code": 0,
+            "stderr": ""
+          },
+          "candidate-binding.json": {
+            "exit_code": 0,
+            "stderr": ""
+          }
+        },
+        "all_files_transferred": true,
+        "artifact_hashes_verified": true,
+        "collected_utc": "2026-12-21T17:39:25.387686+00:00",
+        "scope": "Collection integrity only; build outcome requires finished receipt and independent review."
+      },
+      "scope": "Source-only new primitive; original uncorrected constraint baseline still present, corrections need newDCP qualification."
+    },
+    {
+      "status": "SYNTHESIS_OUTPUT_PIN_CLOCK_INVENTORY_CHECKED",
+      "job_id": "inputs",
+      "revision_fixture": "v2.1",
+      "input_hashes": {
+        "diagnose_satellite_synthesis.py": "302e6f7d43d69d0d24e6aa22bf3eabbf2abb8e2ada951a90a9bbf5dce5661d36",
+        "en_replaces_rom_2.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "fixture-part.txt": "293301ae2dc0825768d0b422afc02f5447e2252fd8fd27eab330f66691ae2302",
+        "en_replaces_rom_5.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "en_replaces_rom_7.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "VexRiscv_G.v": "e22021ca03f21e5b4c2d3126e89c30e17664b47085e769fc061c51d81f8d1b9f",
+        "en_replaces_rom.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "source-closure.json": "2c19a4c0a01ac7705480372889cbd80408b80cb8cbe03b051e95806b61a2a593",
+        "en_replaces_rom_4.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "latency_compensation.init": "0ec7df93b0de9ba7dc71b802b1a4739f2e1e2a5a1c84680ef978dcf3ed8c9a41",
+        "top.xdc": "c6af5f6c1ad6e533112a172e398d3042bea5ddf14cc7d11e5a08fa1d35435ffb",
+        "en_replaces_rom_6.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "top.v": "8ae72a2312952836443ee6fc65ee3e30a257892ce379df7fbeba20f2e29aee6b",
+        "VexRiscv_IMA_wide.v": "bdfaf9e20e34ad64f2fe5767e37b525e6d5be52010d7bc2d1b4ce95e8cf75b18",
+        "en_replaces_rom_1.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "synthesize_fixture_traced.tcl": "7fe82a920b45d2ffdb2bd267bf8589954c2710c8e83f1ee137c5ceb7e6ddc877",
+        "en_replaces_rom_3.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+        "launch.sh": "a20b7213321d378dc2ac0ae6ffd98a0d442490124870265a152b224cbde8d541",
+        "activity.json": "2ea01e658c451c923accffb7c00f82542edf7b7e4d7c87bb58654b3a49c68664",
+        "candidate-binding.json": "7815698b13c14731b4783941ad85abb0fd40b5378fc433594f046c4d8d88bbc3"
+      },
+      "gtp_count": 3,
+      "rx_clock_bindings": [
+        [
+          "genericsatellite_gtp58_rxoutclk",
+          "genericsatellite_gtp58_rxoutclk"
+        ],
+        [
+          "genericsatellite_gtp215_rxoutclk",
+          "genericsatellite_gtp215_rxoutclk"
+        ],
+        [
+          "genericsatellite_gtp372_rxoutclk",
+          "genericsatellite_gtp372_rxoutclk"
+        ]
+      ],
+      "mr_ff_net_count": 1159,
+      "mr_ff_cell_count": 1159,
+      "mr_ff_exception_effectiveness": "REQUIRES_EXCEPTION_COVERAGE_REVIEW",
+      "artifact_hashes": {
+        "clocks.rpt": "f10d738e02a80c38acb36744e7c017c0313286b7a9a4e3e3d2c8574fe05d315d",
+        "exception_report_status.txt": "099b61316f0a92e4ef1c32980ba2571beb3dee124205b6c67958267a5dab64ed",
+        "diagnostic_result.json": "75f39f228edc3bcf844ba2186ed588db84a34092aa7f694e3ba3edb3f74d20e3",
+        "vivado.log": "94c2fb0f41108f8d6403a3b631f7e63c797975962598ee39abb9c92fc555ad95",
+        "synthesis_done.txt": "606ff3248e9bc31780d1ad7776bd48964169e87b39eda9a48bbaf46d2f92bae2",
+        "applied.xdc": "3d8eb70f8ddb777d0c167c044449eb3d7efeb4a90e4391911cd600a524d6759c",
+        "utilization.rpt": "6517d69674f8c48ed472bfff89120ce1beff1c42e30301966465b2ada050a380",
+        "process_samples.jsonl": "8e7042643f34c2a046749a9ba7a2fab0eb415a29de3d46d83de585a65820087b",
+        "stages.tsv": "787a7641a161193b22edbed8f04d81993e15b27e57dac9bebd29ce5e0764269d",
+        "cdc.rpt": "6b35a851cca448550c2eb2d53c4bf18fa4d10dc8ce95369e267ad1b9ad190196",
+        "timing_synth.rpt": "911f802e70db7d421a896d826cdb745206cccef9531dfee7e0c672fe5a56267a",
+        "synth.dcp": "d468bff69967ec22600947ebc7447d4bb667df8a4e78e52904bda72e7f12d344",
+        "exceptions_ignored.rpt": "81d644f337a2c6208e07eb80c489e7ab95fcc88cf974c8ed273f5f4a13193932",
+        "constraint_objects.txt": "d0f69e7ef23dfdb3c4b803663c513dbda030f7e41e1e0af7bca2182924c3e7c7",
+        "exceptions_summary.rpt": "a403d8d1d78d896a9e59551bfb977bfd9009f30546fc1275361d46c77b8ceace",
+        "exceptions_coverage.rpt": "7cb7e8851cf132de127a834c135a62de46c07496d22b432e28f7ba5b388fab76"
+      },
+      "accounting": {
+        "exit_code": 0,
+        "diagnostic_timeout": false,
+        "elapsed_seconds": 331.6316255040001,
+        "hardware_access": false,
+        "observation_scope": "Own launched Vivado process tree only; no environment or command-line secrets collected",
+        "compiler_cpu_seconds": 364.934608,
+        "compiler_cpu_hours": 0.10137072444444445,
+        "largest_child_peak_rss_kib": 3043668,
+        "accounting_scope": "Actual own Vivado descendant child resource usage; RSS is largest process, not sum"
+      },
+      "timing_qualified": false,
+      "cdc_qualified": false,
+      "physical_board_selected": false,
+      "hardware_access": false,
+      "candidate_binding": {
+        "status": "CLOCK_MUX_CTRL_COPY_PREPARED_NOT_QUALIFIED",
+        "source_sha256": "29134cc3d6b4f79beb3afe56d4e36be858c7d9d74fa4067af941aa4c50564cba",
+        "candidate_sha256": "8ae72a2312952836443ee6fc65ee3e30a257892ce379df7fbeba20f2e29aee6b",
+        "change": "BUFGMUX -> BUFGMUX_CTRL; instance name and all port wiring unchanged",
+        "reference": "https://docs.amd.com/r/2025.2-English/ug953-vivado-7series-libraries/BUFGMUX_CTRL",
+        "deployment": false,
+        "hardware_access": false,
+        "scope": "Candidate requires tool mapping, clock switching and full fixture validation; no CDC waiver or phase qualification."
+      },
+      "source_change_one_primitive_verified": true,
+      "old_xdc_logical_commands_unchanged": true,
+      "collection": {
+        "transfers": {
+          "artifacts": {
+            "exit_code": 0,
+            "stderr": ""
+          },
+          "console.log": {
+            "exit_code": 0,
+            "stderr": ""
+          },
+          "finished.json": {
+            "exit_code": 0,
+            "stderr": ""
+          },
+          "started.json": {
+            "exit_code": 0,
+            "stderr": ""
+          },
+          "input-manifest.json": {
+            "exit_code": 0,
+            "stderr": ""
+          },
+          "artifact-manifest.json": {
+            "exit_code": 0,
+            "stderr": ""
+          },
+          "activity.json": {
+            "exit_code": 0,
+            "stderr": ""
+          },
+          "candidate-binding.json": {
+            "exit_code": 0,
+            "stderr": ""
+          }
+        },
+        "all_files_transferred": true,
+        "artifact_hashes_verified": true,
+        "collected_utc": "2026-12-21T17:40:27.317526+00:00",
+        "scope": "Collection integrity only; build outcome requires finished receipt and independent review."
+      },
+      "scope": "Source-only new primitive; original uncorrected constraint baseline still present, corrections need newDCP qualification."
+    }
+  ],
+  "next_safe_offline": "Audit actual BUFGCTRL CE/S drivers on both new source-candidate DCPs, capture fresh first-D/interstage guard and clock-family baselines, then requalify combined constraint copies and detailed CDC against those new checkpoints. Preserve deterministic RX phase/placement and physical revision gates; no hardware access.",
+  "hardware_access": false,
+  "physical_revision_verified": false,
+  "timing_qualified": false,
+  "cdc_qualified": false
+}
