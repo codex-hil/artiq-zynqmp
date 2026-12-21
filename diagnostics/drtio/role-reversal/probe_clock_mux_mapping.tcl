@@ -20,7 +20,7 @@ foreach variant {BUFGMUX BUFGMUX_CTRL} {
         set nets [get_nets -quiet -of_objects $pin]
         set drivers [get_pins -quiet -of_objects $nets -filter {DIRECTION == OUT}]
         set driver_cells [get_cells -quiet -of_objects $drivers]
-        set kinds [get_property REF_NAME $driver_cells]
+        if {[llength $driver_cells]} {set kinds [get_property REF_NAME $driver_cells]} else {set kinds INPUT_PORT_OR_NO_CELL_DRIVER}
         puts $f "PIN\t$name\t$nets\t$drivers\t$kinds"
     }
     close $f
