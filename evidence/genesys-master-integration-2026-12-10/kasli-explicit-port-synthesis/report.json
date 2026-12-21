@@ -3343,5 +3343,246 @@
     "reviewer": "New explicit-fixture data-only Tcl reviewer; stock1482 scripts preserved unchanged. No candidate PASS before actual results.",
     "next": "Collect both candidate receipts and independently verify only one logical first-D exception added, all other XDC commands unchanged and all16guard timings preserved; test refusal controls.",
     "hardware_access": false
+  },
+  "actual_first_d_candidates_reviewed_20261221": {
+    "status": "BOTH_FIRST_D_CANDIDATES_PASS_BOUNDED_REVIEW",
+    "reviews": [
+      {
+        "status": "COLLECTED_EXPLICIT_CANDIDATE_ARTIFACT_REVIEW_PASS",
+        "fixture": "v1.1",
+        "first_stage_d_endpoints": 836,
+        "unchanged_timed_interstage_guards": 16,
+        "guard_clock_counts": {
+          "sys_clk": 9,
+          "gtp58_rxoutclk": 1,
+          "genericsatellite_crg_pll_clk_bootstrap": 6
+        },
+        "existing_xdc_commands_removed": 0,
+        "logical_commands_added": 1,
+        "added_command_sha256": "56516029aef56752fb111f41bdf167304843a4775b0332a45f5a3d05c3cb3f35",
+        "artifact_hashes": {
+          "before.xdc": "26d49bceab14d036d848a8df605089f9f5620a9c058a314c758212c60c268f38",
+          "after.xdc": "ac848e07a1937a0fe3c00dad98001a93de1dcba04150e8b6b6443cff771f0a68",
+          "candidate_scope.txt": "ad4d034b55edd6997f6ff6944da07e9e5b9bd0969a971564517b59404fdd8c0f",
+          "after_coverage.rpt": "f6ca9554eaef0b7244f3a9116ec8f85db4ea033158247fd3f09137a4b9c65602",
+          "after_ignored.rpt": "dd8ec5283a38dcd25da2bd1ba36d35b7cb1c898e0d66403c16af1ae6deaa1ef9",
+          "first_stage_d.txt": "bc581ab760f38f0ddeeca04383488a35101bc7615c0dfb16465acc28fa8000c3",
+          "before_coverage.rpt": "af645e91a5256b356d04e224d88de44f5662b9cfbbbe1878b5306560ade9660e",
+          "interstage_guards.tsv": "eb51f6b2e933e1e69541dc5a5e8e115fe55e60e19e58987863116f7f9e16b789"
+        },
+        "inventory_sha256": "4cf5431c6b65dcf91d49eb21f7237cae625bee0297164f9005c3955df40be576",
+        "scope": "Actual explicit fixture DCP only;16 guards are sampled, not exhaustive path proof.",
+        "hardware_access": false,
+        "deployment": false,
+        "timing_qualified": false,
+        "cdc_qualified": false,
+        "job_id": "64b6a0fa90be49488bf8fe413c7c6b4b",
+        "accounting": {
+          "id": "64b6a0fa90be49488bf8fe413c7c6b4b",
+          "started": "2026-12-20T21:50:27.937063+00:00",
+          "ended": "2026-12-20T21:52:59.453308+00:00",
+          "elapsed_seconds": 151.51626264303923,
+          "exit_code": 0,
+          "error": null,
+          "process_cpu_seconds": 150.679303,
+          "largest_process_peak_rss_kib": 2041576,
+          "inputs": {
+            "candidate.tcl": "f9a88b40f2f1360782ac8d90859aa67d1d0e530b1fe433d66ac9d041280704f0",
+            "inventory.tsv": "4cf5431c6b65dcf91d49eb21f7237cae625bee0297164f9005c3955df40be576",
+            "synth.dcp": "d2094b96dd5b5e66e6e132986e70b3d1ddd7b62c8a4c6e462eaad86047d85add"
+          },
+          "source_version": "0b1bdd7",
+          "activity_description": "Qualify first-stage D false-path candidate only in in-memory copy of actual explicit v1.1 DCP, strict part/count/inventory binding. Preserve all original constraints;16original timed interstage Q-D guards must remain unchanged. No source deployment/route/bit/HW.",
+          "activity_category": "research",
+          "compiler_cpu_seconds": 150.812796,
+          "compiler_cpu_hours": 0.041892443333333335,
+          "compiler_memory_peak_bytes": 1527463936,
+          "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+          "compiler_memory_events": {
+            "low": 0,
+            "high": 0,
+            "max": 0,
+            "oom": 0,
+            "oom_kill": 0,
+            "oom_group_kill": 0
+          },
+          "container_exit_code": 0,
+          "engine_reported_oom": false,
+          "container_oom_killed": false,
+          "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+          "container_started": "2026-12-20T22:50:27.887988836+01:00",
+          "container_finished": "2026-12-20T22:52:59.463881483+01:00",
+          "cpu_seconds": 152.208032,
+          "cpu_hours": 0.04228000888888889,
+          "memory_peak_bytes": 1555693568.0,
+          "systemd": {
+            "RuntimeMaxUSec": "5min",
+            "Result": "success",
+            "ExecMainStatus": "0",
+            "ControlGroup": "",
+            "MemoryPeak": "1555693568",
+            "CPUUsageNSec": "152208032000",
+            "CPUQuotaPerSecUSec": "1s",
+            "MemoryMax": "8589934592",
+            "MemorySwapMax": "0",
+            "LoadState": "loaded",
+            "ActiveState": "active",
+            "SubState": "exited"
+          },
+          "execution_started": "2026-12-20T22:50:27.887988836+01:00",
+          "execution_ended": "2026-12-20T22:52:59.463881483+01:00"
+        }
+      },
+      {
+        "status": "COLLECTED_EXPLICIT_CANDIDATE_ARTIFACT_REVIEW_PASS",
+        "fixture": "v2.1",
+        "first_stage_d_endpoints": 1159,
+        "unchanged_timed_interstage_guards": 16,
+        "guard_clock_counts": {
+          "sys_clk": 16
+        },
+        "existing_xdc_commands_removed": 0,
+        "logical_commands_added": 1,
+        "added_command_sha256": "1eb46fd3345d52a2a38fd25f4ab9bf12de5c4badbf1774fc463fb070c9dad0b9",
+        "artifact_hashes": {
+          "before.xdc": "7a18848eb565e336e5228c81d62140cc5b76ec7e75e2466b0009b30d9ba03fbe",
+          "after.xdc": "ccce7c34e4a83c169376d29f1c0cc43b90c46a6511863a84621999d314152ca9",
+          "candidate_scope.txt": "ad4d034b55edd6997f6ff6944da07e9e5b9bd0969a971564517b59404fdd8c0f",
+          "after_coverage.rpt": "91df1e2395d724a2734840280cd16668e11744c7d72432cf917c9d6d92528e00",
+          "after_ignored.rpt": "8cc642c255c7cd2fd721ede27c871ac2ecee503721c9fc5a74e59b6547db9a5e",
+          "first_stage_d.txt": "3f3a025b857c22cc48c76744c757d1f1c6e331711dca44488eda01d9dfce5b2f",
+          "before_coverage.rpt": "2919751280ed4893a21aa92605d74f7d9bdec97d4a9241dafd8b101dbf603fbe",
+          "interstage_guards.tsv": "d17af057304ac164a2f74df28b448245611b31a7daa731f01973a3083999bf7b"
+        },
+        "inventory_sha256": "8e7f045162f06b99885dd24759fd3fc2cc274df21761a2e0a2fdf2ee6468d5f8",
+        "scope": "Actual explicit fixture DCP only;16 guards are sampled, not exhaustive path proof.",
+        "hardware_access": false,
+        "deployment": false,
+        "timing_qualified": false,
+        "cdc_qualified": false,
+        "job_id": "d7dcd92d2dec424aa1dfe308a816279f",
+        "accounting": {
+          "id": "d7dcd92d2dec424aa1dfe308a816279f",
+          "started": "2026-12-20T21:53:02.279921+00:00",
+          "ended": "2026-12-20T21:56:08.977907+00:00",
+          "elapsed_seconds": 186.69795975461602,
+          "exit_code": 0,
+          "error": null,
+          "process_cpu_seconds": 185.88644299999999,
+          "largest_process_peak_rss_kib": 2112408,
+          "inputs": {
+            "candidate.tcl": "f9a88b40f2f1360782ac8d90859aa67d1d0e530b1fe433d66ac9d041280704f0",
+            "inventory.tsv": "8e7f045162f06b99885dd24759fd3fc2cc274df21761a2e0a2fdf2ee6468d5f8",
+            "synth.dcp": "53595b77b791e7b9a325a4306a53e1463e77ce2544d8b72cf6f8ae3f35454ddf"
+          },
+          "source_version": "0b1bdd7",
+          "activity_description": "Qualify first-stage D false-path candidate only in in-memory copy of actual explicit v2.1 DCP, strict part/count/inventory binding. Preserve all original constraints;16original timed interstage Q-D guards must remain unchanged. No source deployment/route/bit/HW.",
+          "activity_category": "research",
+          "compiler_cpu_seconds": 186.042339,
+          "compiler_cpu_hours": 0.0516784275,
+          "compiler_memory_peak_bytes": 1599627264,
+          "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+          "compiler_memory_events": {
+            "low": 0,
+            "high": 0,
+            "max": 0,
+            "oom": 0,
+            "oom_kill": 0,
+            "oom_group_kill": 0
+          },
+          "container_exit_code": 0,
+          "engine_reported_oom": false,
+          "container_oom_killed": false,
+          "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+          "container_started": "2026-12-20T22:53:02.202175049+01:00",
+          "container_finished": "2026-12-20T22:56:08.987011684+01:00",
+          "cpu_seconds": 187.485125,
+          "cpu_hours": 0.05207920138888889,
+          "memory_peak_bytes": 1627758592.0,
+          "systemd": {
+            "RuntimeMaxUSec": "5min",
+            "Result": "success",
+            "ExecMainStatus": "0",
+            "ControlGroup": "",
+            "MemoryPeak": "1627758592",
+            "CPUUsageNSec": "187485125000",
+            "CPUQuotaPerSecUSec": "1s",
+            "MemoryMax": "8589934592",
+            "MemorySwapMax": "0",
+            "LoadState": "loaded",
+            "ActiveState": "active",
+            "SubState": "exited"
+          },
+          "execution_started": "2026-12-20T22:53:02.202175049+01:00",
+          "execution_ended": "2026-12-20T22:56:08.987011684+01:00"
+        }
+      }
+    ],
+    "negative_controls": [
+      {
+        "fixture": "v1.1",
+        "control": "extra_clock",
+        "status": "REFUSED",
+        "reason": "Expected exactly one added logical Tcl command"
+      },
+      {
+        "fixture": "v1.1",
+        "control": "removed_original",
+        "status": "REFUSED",
+        "reason": "Existing XDC command removed/changed"
+      },
+      {
+        "fixture": "v1.1",
+        "control": "wrong_endpoint",
+        "status": "REFUSED",
+        "reason": "Candidate XDC endpoints differ from first-stage D inventory"
+      },
+      {
+        "fixture": "v1.1",
+        "control": "changed_guard_slack",
+        "status": "REFUSED",
+        "reason": "Strict invariant mismatch"
+      },
+      {
+        "fixture": "v2.1",
+        "control": "extra_clock",
+        "status": "REFUSED",
+        "reason": "Expected exactly one added logical Tcl command"
+      },
+      {
+        "fixture": "v2.1",
+        "control": "removed_original",
+        "status": "REFUSED",
+        "reason": "Existing XDC command removed/changed"
+      },
+      {
+        "fixture": "v2.1",
+        "control": "wrong_endpoint",
+        "status": "REFUSED",
+        "reason": "Candidate XDC endpoints differ from first-stage D inventory"
+      },
+      {
+        "fixture": "v2.1",
+        "control": "changed_guard_slack",
+        "status": "REFUSED",
+        "reason": "Strict invariant mismatch"
+      }
+    ],
+    "coverage_observed": {
+      "v1.1": {
+        "pins": 836,
+        "endpoints": 835,
+        "to_percent": 98.21
+      },
+      "v2.1": {
+        "pins": 1159,
+        "endpoints": 1158,
+        "to_percent": 98.1
+      }
+    },
+    "scope": "Actual explicit checkpoint in-memory candidate only; exactlyone logicalfirstDexception/noothercommandremoved,16sampledtimedinterstageguardsunchanged. Not exhaustive CDC proof, not full coverage/timing/route qualification.",
+    "deployment": false,
+    "hardware_access": false,
+    "next": "Audit actual explicit clock-group queries/families and self-overlap before integrating any source-level constraint changes; keep candidates and original XDC separately hash-bound."
   }
 }
