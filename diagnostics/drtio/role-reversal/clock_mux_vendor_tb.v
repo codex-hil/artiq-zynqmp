@@ -3,7 +3,7 @@
 module tb;
 reg c0=0, c1=0, select=0, monitor=0;
 wire original_out, candidate_out;
-integer changes=0, candidate_edges=0, original_short_pulses=0;
+integer changes=0, candidate_edges=0, original_short_pulses=0, stable_checks=0;
 time candidate_last=0, original_last=0;
 BUFGMUX original_mux(.I0(c0),.I1(c1),.S(select),.O(original_out));
 BUFGMUX_CTRL candidate_mux(.I0(c0),.I1(c1),.S(select),.O(candidate_out));
@@ -29,9 +29,15 @@ initial begin
         #48036;
         for (j=0;j<40;j=j+1) begin
             #211;
-            if (candidate_out !== (select ? c1 : c0)) $fatal(1,"Candidate failed stable selection");
+            // Avoid delta-cycle races within 10ps of either ideal input edge.
+            if (($time % 4000)>10 && ($time % 4000)<3990 &&
+                (($time-137) % 4003)>10 && (($time-137) % 4003)<3993) begin
+                if (candidate_out !== (select ? c1 : c0)) $fatal(1,"Candidate failed stable selection");
+                stable_checks=stable_checks+1;
+            end
         end
     end
+    if (stable_checks < 7680) $fatal(1,"Insufficient stable selection samples");
     if (candidate_edges < 256) $fatal(1,"Insufficient observed clock edges");
     $display("CLOCKMUX_VENDOR_FUNCTIONAL_PASS changes=%0d candidate_edges=%0d original_short_pulses=%0d",changes,candidate_edges,original_short_pulses);
     $finish;
