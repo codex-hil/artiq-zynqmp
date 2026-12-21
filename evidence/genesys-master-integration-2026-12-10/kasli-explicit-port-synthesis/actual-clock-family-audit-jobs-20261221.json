@@ -1,0 +1,114 @@
+{
+  "jobs": [
+    {
+      "fixture": "v1.1",
+      "receipt": "{\n  \"id\": \"cd7db1dbfa854ec8a54010a9d69ec00b\",\n  \"server\": \"s10\",\n  \"transfer\": {\n    \"files\": 4,\n    \"uploaded_blobs\": 2,\n    \"uploaded_bytes\": 4553\n  }\n}\n",
+      "request": "request_id=cc2903a110734ed98e8f8bf6fcea0056\n",
+      "bindings": {
+        "fixture": "v1.1",
+        "source_xdc_sha256": "40ccfcc1662ea1acc710778b7381e7cde81dffebdefe7ec736c335713590a3f4",
+        "dcp_sha256": "d2094b96dd5b5e66e6e132986e70b3d1ddd7b62c8a4c6e462eaad86047d85add",
+        "groups": [
+          {
+            "id": 0,
+            "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks -of [get_nets bootstrap_clk]]"
+          },
+          {
+            "id": 1,
+            "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks -of [get_nets genericsatellite_crg_pll_clk_bootstrap]]"
+          },
+          {
+            "id": 2,
+            "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks gtp57_txoutclk]"
+          },
+          {
+            "id": 3,
+            "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks gtp58_rxoutclk]"
+          },
+          {
+            "id": 4,
+            "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks gtp215_rxoutclk]"
+          },
+          {
+            "id": 5,
+            "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks -of [get_nets siphaser_mmcm_freerun_output_raw]]"
+          },
+          {
+            "id": 6,
+            "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks -of [get_nets bootstrap_clk]] -group [get_clocks -include_generated_clocks -of [get_nets genericsatellite_crg_pll_clk_bootstrap]]"
+          },
+          {
+            "id": 7,
+            "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks gtp57_txoutclk] -group [get_clocks -include_generated_clocks gtp58_rxoutclk]"
+          }
+        ]
+      },
+      "input_hashes": {
+        "synth.dcp": "d2094b96dd5b5e66e6e132986e70b3d1ddd7b62c8a4c6e462eaad86047d85add",
+        "audit.tcl": "493c3e26d1855bd9557e905be6191e383a34b3d5f39cde14ebac12e2ad667c5f",
+        "group-bindings.json": "c56dc184fb0f70859542736c2f3ee264b0a5c624c72e6784136a00d0ed960cf4",
+        "run.py": "ba784c33ced67ec3f8a9a18eaf086df9f7a09e1a61e6d68f4960fb13e5502521"
+      },
+      "job_id": "cd7db1dbfa854ec8a54010a9d69ec00b"
+    },
+    {
+      "fixture": "v2.1",
+      "receipt": "{\n  \"id\": \"798d5d330a924ab4b2cd8c76cda0e45b\",\n  \"server\": \"s10\",\n  \"transfer\": {\n    \"files\": 4,\n    \"uploaded_blobs\": 2,\n    \"uploaded_bytes\": 5275\n  }\n}\n",
+      "request": "request_id=14111b57966e4c42afdda4e87ef45cac\n",
+      "bindings": {
+        "fixture": "v2.1",
+        "source_xdc_sha256": "5618dd3812ed501751af7bc865fcc632b4a25e5ffbd49ce764cf52817e2c4c51",
+        "dcp_sha256": "53595b77b791e7b9a325a4306a53e1463e77ce2544d8b72cf6f8ae3f35454ddf",
+        "groups": [
+          {
+            "id": 0,
+            "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks -of [get_nets bootstrap_clk]]"
+          },
+          {
+            "id": 1,
+            "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks -of [get_nets genericsatellite_genericsatellite_crg_pll_clk_bootstrap]]"
+          },
+          {
+            "id": 2,
+            "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks genericsatellite_gtp57_txoutclk]"
+          },
+          {
+            "id": 3,
+            "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks genericsatellite_gtp58_rxoutclk]"
+          },
+          {
+            "id": 4,
+            "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks genericsatellite_gtp215_rxoutclk]"
+          },
+          {
+            "id": 5,
+            "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks genericsatellite_gtp372_rxoutclk]"
+          },
+          {
+            "id": 6,
+            "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks -of [get_nets genericsatellite_siphaser_mmcm_freerun_output_raw]]"
+          },
+          {
+            "id": 7,
+            "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks -of [get_nets bootstrap_clk]] -group [get_clocks -include_generated_clocks -of [get_nets genericsatellite_genericsatellite_crg_pll_clk_bootstrap]]"
+          },
+          {
+            "id": 8,
+            "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks genericsatellite_gtp57_txoutclk] -group [get_clocks -include_generated_clocks genericsatellite_gtp58_rxoutclk]"
+          }
+        ]
+      },
+      "input_hashes": {
+        "synth.dcp": "53595b77b791e7b9a325a4306a53e1463e77ce2544d8b72cf6f8ae3f35454ddf",
+        "audit.tcl": "68392b6cb679229fc7b1f59baf2030f065893c253702aea357d42d4ba8fe808c",
+        "group-bindings.json": "93bb34ad3bd5b67a0a5df38c8012d7de38f53b8f8d5c0201ef6976579c99ad66",
+        "run.py": "ba784c33ced67ec3f8a9a18eaf086df9f7a09e1a61e6d68f4960fb13e5502521"
+      },
+      "job_id": "798d5d330a924ab4b2cd8c76cda0e45b"
+    }
+  ],
+  "scope": "Read-only actual explicit DCPs and exact applied XDC;8groups v1.1/9groupsv2.1, strictwhitelistqueries, sourcecommandsnot evaluated",
+  "generator_checks": "Positive grammar and3refusalcontrols passed (injectedcommand,unexpectedcount,baddigest)",
+  "next": "Collect actual clock families/master roots and duplicate/self-overlap results independently for each fixture; do not reuse stock cleanup indices without new proof.",
+  "hardware_access": false
+}
