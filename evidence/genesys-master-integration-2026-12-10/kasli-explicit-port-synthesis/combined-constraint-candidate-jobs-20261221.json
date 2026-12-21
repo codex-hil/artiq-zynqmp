@@ -1,0 +1,67 @@
+{
+  "jobs": [
+    {
+      "fixture": "v1.1",
+      "receipt": "{\n  \"id\": \"7597936dff2240da97b30a69c2bb983b\",\n  \"server\": \"s10\",\n  \"transfer\": {\n    \"files\": 7,\n    \"uploaded_blobs\": 5,\n    \"uploaded_bytes\": 85977\n  }\n}\n",
+      "request": "request_id=b1b67669b86f4f78a127d2351f7cf12d\n",
+      "binding": {
+        "fixture": "v1.1",
+        "original_xdc_sha256": "40ccfcc1662ea1acc710778b7381e7cde81dffebdefe7ec736c335713590a3f4",
+        "first_d_after_sha256": "ac848e07a1937a0fe3c00dad98001a93de1dcba04150e8b6b6443cff771f0a68",
+        "combined_xdc_sha256": "ae84d4317e808fa1661d5148f2745f9c1e66db56ffe0377626ac29505d5f295d",
+        "removed_commands": [
+          "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks -of [get_nets bootstrap_clk]]",
+          "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks -of [get_nets bootstrap_clk]] -group [get_clocks -include_generated_clocks -of [get_nets genericsatellite_crg_pll_clk_bootstrap]]"
+        ],
+        "first_d_endpoints": 836,
+        "timed_guards": 16,
+        "source_clock_audit": "cd7db1dbfa854ec8a54010a9d69ec00b",
+        "source_first_d_job": "64b6a0fa90be49488bf8fe413c7c6b4b"
+      },
+      "input_hashes": {
+        "synth.dcp": "d2094b96dd5b5e66e6e132986e70b3d1ddd7b62c8a4c6e462eaad86047d85add",
+        "original.xdc": "40ccfcc1662ea1acc710778b7381e7cde81dffebdefe7ec736c335713590a3f4",
+        "candidate.xdc": "ae84d4317e808fa1661d5148f2745f9c1e66db56ffe0377626ac29505d5f295d",
+        "inventory.tsv": "4cf5431c6b65dcf91d49eb21f7237cae625bee0297164f9005c3955df40be576",
+        "guards.tsv": "eb51f6b2e933e1e69541dc5a5e8e115fe55e60e19e58987863116f7f9e16b789",
+        "qualify.tcl": "83fea887d6991f46848aceb60f415fae163533b59eee12e5bde6a10d18863c63",
+        "binding.json": "b6a6ca612ba27e1b27c0da0a302b2be195a72ea44b880f9085d0b95cf90c90d4"
+      },
+      "job_id": "7597936dff2240da97b30a69c2bb983b"
+    },
+    {
+      "fixture": "v2.1",
+      "receipt": "{\n  \"id\": \"762c8ad53b4c425ea4a7d6d33a0b116b\",\n  \"server\": \"s10\",\n  \"transfer\": {\n    \"files\": 7,\n    \"uploaded_blobs\": 4,\n    \"uploaded_bytes\": 96552\n  }\n}\n",
+      "request": "request_id=7a194d766d6a4f889ee816c3666b3672\n",
+      "binding": {
+        "fixture": "v2.1",
+        "original_xdc_sha256": "5618dd3812ed501751af7bc865fcc632b4a25e5ffbd49ce764cf52817e2c4c51",
+        "first_d_after_sha256": "ccce7c34e4a83c169376d29f1c0cc43b90c46a6511863a84621999d314152ca9",
+        "combined_xdc_sha256": "dd94a6c4b9293a63fd0aa074ae1e80d60d3a15d6627bfbbb1d62a3492a67cb9c",
+        "removed_commands": [
+          "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks -of [get_nets bootstrap_clk]]",
+          "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks -of [get_nets bootstrap_clk]] -group [get_clocks -include_generated_clocks -of [get_nets genericsatellite_genericsatellite_crg_pll_clk_bootstrap]]"
+        ],
+        "first_d_endpoints": 1159,
+        "timed_guards": 16,
+        "source_clock_audit": "798d5d330a924ab4b2cd8c76cda0e45b",
+        "source_first_d_job": "d7dcd92d2dec424aa1dfe308a816279f"
+      },
+      "input_hashes": {
+        "synth.dcp": "53595b77b791e7b9a325a4306a53e1463e77ce2544d8b72cf6f8ae3f35454ddf",
+        "original.xdc": "5618dd3812ed501751af7bc865fcc632b4a25e5ffbd49ce764cf52817e2c4c51",
+        "candidate.xdc": "dd94a6c4b9293a63fd0aa074ae1e80d60d3a15d6627bfbbb1d62a3492a67cb9c",
+        "inventory.tsv": "8e7f045162f06b99885dd24759fd3fc2cc274df21761a2e0a2fdf2ee6468d5f8",
+        "guards.tsv": "d17af057304ac164a2f74df28b448245611b31a7daa731f01973a3083999bf7b",
+        "qualify.tcl": "83fea887d6991f46848aceb60f415fae163533b59eee12e5bde6a10d18863c63",
+        "binding.json": "7652ca5d84efe6c60d7d54b9e2b2451ba2df919c5cba425ffba58fa334101a99"
+      },
+      "job_id": "762c8ad53b4c425ea4a7d6d33a0b116b"
+    }
+  ],
+  "installed_command_inventory_job": "5b234af250aa4d7fbc68943a864fc505 completed0: reset_timing/read_xdc available; reset_clock_groups/delete_clock_groups absent. Help return text was not printed by probe, availability only qualified.",
+  "method_source": "https://docs.amd.com/r/2025.2-English/ug835-vivado-tcl-commands/reset_timing",
+  "scope": "Reset timing only in own in-memory checkpoint; reload original and require identical clock signatures/16guard timings before combined candidate. Candidate must preserve same signatures/guards; separate DCP export, no implementation or hardware.",
+  "next": "Collect both combined qualification receipts; independently compare loaded XDC to source binding, clock signatures, 3guard sets and reports. No source deployment or timing/CDC signoff from pending jobs.",
+  "hardware_access": false
+}
