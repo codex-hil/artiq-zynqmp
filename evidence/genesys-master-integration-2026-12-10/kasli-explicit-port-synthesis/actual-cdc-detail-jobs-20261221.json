@@ -1,0 +1,32 @@
+{
+  "jobs": [
+    {
+      "fixture": "v1.1",
+      "receipt": "{\n  \"id\": \"6ee8bcff055b4118a15e8f8dfe3a6c71\",\n  \"server\": \"s10\",\n  \"transfer\": {\n    \"files\": 2,\n    \"uploaded_blobs\": 2,\n    \"uploaded_bytes\": 6796114\n  }\n}\n",
+      "request": "request_id=688e1fe57c0b46eaa9cbf0cd1c318fd3\n",
+      "candidate_parent": "7597936dff2240da97b30a69c2bb983b",
+      "dcp_sha256": "752d3373c9b7056f2ca6a5bf479282a1d4edbc183f94dd3d807e666016a2fb22",
+      "input_hashes": {
+        "candidate.dcp": "752d3373c9b7056f2ca6a5bf479282a1d4edbc183f94dd3d807e666016a2fb22",
+        "report.tcl": "439f0d66588c878cdade0dd596e73938c9b12d72ddcb2426e6ffac8b57061dc5"
+      },
+      "job_id": "6ee8bcff055b4118a15e8f8dfe3a6c71"
+    },
+    {
+      "fixture": "v2.1",
+      "receipt": "{\n  \"id\": \"d0d15108a7414afa98038a356125f416\",\n  \"server\": \"s10\",\n  \"transfer\": {\n    \"files\": 2,\n    \"uploaded_blobs\": 1,\n    \"uploaded_bytes\": 8993299\n  }\n}\n",
+      "request": "request_id=109b9dc2733545e0af95db3a2a2eed8a\n",
+      "candidate_parent": "762c8ad53b4c425ea4a7d6d33a0b116b",
+      "dcp_sha256": "c935c2348fba80527ee1cce37826ddaaa4d8b0f1f536ba53811561c0f4dfb56e",
+      "input_hashes": {
+        "candidate.dcp": "c935c2348fba80527ee1cce37826ddaaa4d8b0f1f536ba53811561c0f4dfb56e",
+        "report.tcl": "439f0d66588c878cdade0dd596e73938c9b12d72ddcb2426e6ffac8b57061dc5"
+      },
+      "job_id": "d0d15108a7414afa98038a356125f416"
+    }
+  ],
+  "scope": "Read-only exact combined candidate DCPs; check_timing verbose then CDC details/all_checks_per_endpoint/no_waiver; no waiver/constraint edits",
+  "method_source": "https://docs.amd.com/r/2025.2-English/ug835-vivado-tcl-commands/report_cdc",
+  "next": "Collect actual detailed endpoint reports and unconstrained timing checks; hash-bind loaded XDC to reviewed combined candidate, then map remaining findings to exact RTL source/circuits independently per fixture.",
+  "hardware_access": false
+}
