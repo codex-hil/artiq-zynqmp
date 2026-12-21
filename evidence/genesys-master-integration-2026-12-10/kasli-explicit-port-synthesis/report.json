@@ -8114,5 +8114,452 @@
     "scope": "Separate isolated mapping and finite functional vendor model tests.256selectchanges/2idealdriftingclocks/7SERIES override inTB, vendorsourcesunmodified andhashbound; oldshortpulse observationnotrequiredfailure. Stable-output sampling avoids10ps edge races and requires>=7680samples. Mapping onlyprimitive type differs.",
     "next": "Collect actual simulation/mapping results and verify input hashes, clock-mux CE/S pin drivers/inversions and selected clock pulse observations. No fullfixture/HW or metastability/timing qualification inferred.",
     "hardware_access": false
+  },
+  "clockmux_probes_reviewed_full_builds_20261221": {
+    "isolated_probe_reviews": [
+      {
+        "name": "simulation",
+        "job_id": "af690686efc64d31971f5dc2faa45336",
+        "input_hashes": {
+          "run.py": "01bde451312194c18f0b62be50e2688befd386c3021dc989b01162822c6edd8c",
+          "tb.v": "c6da08f8abe05c9b30d9f7a437d1573d370e4a4b57e72d1f6fe1e84e742bc826",
+          "vendor-binding.json": "0b7961f6708bca01fc3be757d7e30c08d9c8a4110cfc0b4284650d34f1a4abe9",
+          "vendor/BUFGCTRL.v": "e439eabc886aa415eec45d9689c67661c0ffe4f8cbcb83359404fd75c5522111",
+          "vendor/BUFGMUX.v": "85b8d8725828c3925737fd489307f2add02278b3114bc04a7b45e61732981896",
+          "vendor/BUFGMUX_CTRL.v": "6d8e0b36aac0a29a456540ba7ddb9777e6f3e2d4314019649c25eaec5f701026",
+          "vendor/INV.v": "f8c8f2b93daa064c911b144a0d1aad58656d638e24eabfd714ae219a1cfc5197",
+          "vendor/glbl.v": "6270251cf35e1fce3119fc79f8fb968912f7983027e43cf030409ba68f048936"
+        },
+        "artifact_hashes": {
+          "scope.json": "0bc34b662240d7417c8cfcaebb0ed9b107e2fcf950b80c6874266ff19aed0911",
+          "clockmux.vvp": "68cb81c3e9b56a50733a2e953c5fd9145fbeb886764e82adb63357b66bb30316",
+          "compile.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "simulation.log": "633d2f137ac866002b8f2234697282a000f1ed5cf58b620174571353a1fa886a"
+        },
+        "accounting": {
+          "id": "af690686efc64d31971f5dc2faa45336",
+          "started": "2026-12-21T17:24:05.602673+00:00",
+          "ended": "2026-12-21T17:24:05.958685+00:00",
+          "elapsed_seconds": 0.35601793974637985,
+          "exit_code": 0,
+          "error": null,
+          "process_cpu_seconds": 0.328871,
+          "largest_process_peak_rss_kib": 12160,
+          "inputs": {
+            "run.py": "01bde451312194c18f0b62be50e2688befd386c3021dc989b01162822c6edd8c",
+            "tb.v": "c6da08f8abe05c9b30d9f7a437d1573d370e4a4b57e72d1f6fe1e84e742bc826",
+            "vendor-binding.json": "0b7961f6708bca01fc3be757d7e30c08d9c8a4110cfc0b4284650d34f1a4abe9",
+            "vendor/BUFGCTRL.v": "e439eabc886aa415eec45d9689c67661c0ffe4f8cbcb83359404fd75c5522111",
+            "vendor/BUFGMUX.v": "85b8d8725828c3925737fd489307f2add02278b3114bc04a7b45e61732981896",
+            "vendor/BUFGMUX_CTRL.v": "6d8e0b36aac0a29a456540ba7ddb9777e6f3e2d4314019649c25eaec5f701026",
+            "vendor/INV.v": "f8c8f2b93daa064c911b144a0d1aad58656d638e24eabfd714ae219a1cfc5197",
+            "vendor/glbl.v": "6270251cf35e1fce3119fc79f8fb968912f7983027e43cf030409ba68f048936"
+          },
+          "source_version": "7b16190",
+          "activity_description": "Finite256select-change functional comparison of unmodifiedAMD2025.2 BUFGMUX/BUFGMUX_CTRL retarget+BUFGCTRL models, explicit7SERIES viaTB defparam. Two ideal drifting clocks, no candidate unknown/shortpulses and boundedsettling samples required; originalshortpulse count observation only. No timingbackannotation/metastability/fullfixture/HW qualification.",
+          "activity_category": "research",
+          "compiler_cpu_seconds": 0.455041,
+          "compiler_cpu_hours": 0.00012640027777777779,
+          "compiler_memory_peak_bytes": 16281600,
+          "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+          "compiler_memory_events": {
+            "low": 0,
+            "high": 0,
+            "max": 0,
+            "oom": 0,
+            "oom_kill": 0,
+            "oom_group_kill": 0
+          },
+          "container_exit_code": 0,
+          "engine_reported_oom": false,
+          "container_oom_killed": false,
+          "container_image": "51f2591cf8afbc16df7391675330fc88d47e9d5fbb2f48a3990944d4fe9af029",
+          "container_started": "2026-12-21T18:24:05.553348737+01:00",
+          "container_finished": "2026-12-21T18:24:05.96979361+01:00",
+          "cpu_seconds": 1.409697,
+          "cpu_hours": 0.0003915825,
+          "memory_peak_bytes": 45907968.0,
+          "systemd": {
+            "RuntimeMaxUSec": "2min",
+            "Result": "success",
+            "ExecMainStatus": "0",
+            "ControlGroup": "",
+            "MemoryPeak": "45907968",
+            "CPUUsageNSec": "1409697000",
+            "CPUQuotaPerSecUSec": "1s",
+            "MemoryMax": "1073741824",
+            "MemorySwapMax": "0",
+            "LoadState": "loaded",
+            "ActiveState": "active",
+            "SubState": "exited"
+          },
+          "execution_started": "2026-12-21T18:24:05.553348737+01:00",
+          "execution_ended": "2026-12-21T18:24:05.96979361+01:00"
+        },
+        "hardware_access": false,
+        "full_fixture_qualified": false,
+        "scope": {
+          "status": "FINITE_VENDOR_FUNCTIONAL_SIM_PASS",
+          "switch_changes": 256,
+          "model_sim_device": "7SERIES",
+          "vendor_models_modified": false,
+          "timing_backannotated": false,
+          "metastability_simulated": false,
+          "full_fixture_qualified": false,
+          "hardware_access": false
+        },
+        "switch_changes": 256,
+        "candidate_edges": 3599,
+        "original_short_pulses": 0,
+        "interpretation": "Finite ideal functional models only; baseline also had zero short pulses, no superiority/physical timing/metastability claim."
+      },
+      {
+        "name": "mapping",
+        "job_id": "bed956128f0949699f5672c820323500",
+        "input_hashes": {
+          "clocks.xdc": "8db571cdfc7e668a68fe6081b39db416cb9f54618b807dc3430b0fd16a9ac517",
+          "probe.tcl": "0c3dbd6194d00aea69cff92fb3ff87bc3bd0a404988369f594d9abbedc0b81d3",
+          "top_BUFGMUX.v": "1fc28a3ee2c2277571aea04f648740d361029e0de2c99e0b73060f04f3fa75e6",
+          "top_BUFGMUX_CTRL.v": "00a2d7a3680e127592b47726eef0c8cd3e83197b0e96608768fe57b424b56335"
+        },
+        "artifact_hashes": {
+          "scope.txt": "6727dd2e7a0040aab5f41d2300bb042ef3ec448de56ba4d549f502fcfbc84574",
+          "BUFGMUX-cdc.rpt": "a01b8622d8e2b6853f16adfc8a7ba38824bfc8a705a13669edc163448068f38b",
+          "BUFGMUX_CTRL.dcp": "04a7b12d078e5823342934579ed2888601eb87845b6fdb965c36f1d60ddd273d",
+          "BUFGMUX-mapping.tsv": "bc2ac67af971db0fe1b3206e53e97e6c65463126f83a52a6787fe2a702eaf437",
+          "BUFGMUX_CTRL-mapping.tsv": "ea8a8f60d031de8eb8d5ec72956c38f174d6424e178d7afbe08cb445c3cf2ae2",
+          "BUFGMUX.dcp": "de8c1ef1d3c03d187a5182614ebb605a9e6c4e9733a88d46b2e7b86ec0cc85dd",
+          "BUFGMUX_CTRL-cdc.rpt": "f447e4dc5ad034937267f1e537524cdd5c69adf350e31b8a9d3c7bcc96999cea"
+        },
+        "accounting": {
+          "id": "bed956128f0949699f5672c820323500",
+          "started": "2026-12-21T17:24:08.915336+00:00",
+          "ended": "2026-12-21T17:26:44.216041+00:00",
+          "elapsed_seconds": 155.3007180504501,
+          "exit_code": 0,
+          "error": null,
+          "process_cpu_seconds": 154.476331,
+          "largest_process_peak_rss_kib": 2219276,
+          "inputs": {
+            "clocks.xdc": "8db571cdfc7e668a68fe6081b39db416cb9f54618b807dc3430b0fd16a9ac517",
+            "probe.tcl": "0c3dbd6194d00aea69cff92fb3ff87bc3bd0a404988369f594d9abbedc0b81d3",
+            "top_BUFGMUX.v": "1fc28a3ee2c2277571aea04f648740d361029e0de2c99e0b73060f04f3fa75e6",
+            "top_BUFGMUX_CTRL.v": "00a2d7a3680e127592b47726eef0c8cd3e83197b0e96608768fe57b424b56335"
+          },
+          "source_version": "7b16190",
+          "activity_description": "Two isolated Artix7 clockmux mapping syntheses; onlyprimitive type differs. Registeredselect/counter sink, exact sameports/clocks. Inventory BUFGCTRL CE/S connections and inversionattrs, CDCdetails. Technologyprobe only, no physicalboardselection/fullfixture/route/bit/HW.",
+          "activity_category": "research",
+          "compiler_cpu_seconds": 154.603127,
+          "compiler_cpu_hours": 0.04294531305555556,
+          "compiler_memory_peak_bytes": 1941635072,
+          "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+          "compiler_memory_events": {
+            "low": 0,
+            "high": 0,
+            "max": 0,
+            "oom": 0,
+            "oom_kill": 0,
+            "oom_group_kill": 0
+          },
+          "container_exit_code": 0,
+          "engine_reported_oom": false,
+          "container_oom_killed": false,
+          "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+          "container_started": "2026-12-21T18:24:08.86635943+01:00",
+          "container_finished": "2026-12-21T18:26:44.224286126+01:00",
+          "cpu_seconds": 156.048551,
+          "cpu_hours": 0.04334681972222222,
+          "memory_peak_bytes": 1968893952.0,
+          "systemd": {
+            "RuntimeMaxUSec": "5min",
+            "Result": "success",
+            "ExecMainStatus": "0",
+            "ControlGroup": "",
+            "MemoryPeak": "1968893952",
+            "CPUUsageNSec": "156048551000",
+            "CPUQuotaPerSecUSec": "1s",
+            "MemoryMax": "4294967296",
+            "MemorySwapMax": "0",
+            "LoadState": "loaded",
+            "ActiveState": "active",
+            "SubState": "exited"
+          },
+          "execution_started": "2026-12-21T18:24:08.86635943+01:00",
+          "execution_ended": "2026-12-21T18:26:44.224286126+01:00"
+        },
+        "hardware_access": false,
+        "full_fixture_qualified": false,
+        "mapping": {
+          "BUFGMUX": {
+            "pins": {
+              "I0": [
+                "PIN",
+                "I0",
+                "c0_IBUF",
+                "c0_IBUF_inst/O",
+                "IBUF"
+              ],
+              "I1": [
+                "PIN",
+                "I1",
+                "c1_IBUF",
+                "c1_IBUF_inst/O",
+                "IBUF"
+              ],
+              "CE0": [
+                "PIN",
+                "CE0",
+                "selected",
+                "selected_reg/Q",
+                "FDRE"
+              ],
+              "CE1": [
+                "PIN",
+                "CE1",
+                "selected",
+                "selected_reg/Q",
+                "FDRE"
+              ],
+              "S0": [
+                "PIN",
+                "S0",
+                "VCC_2",
+                "VCC_1/P",
+                "VCC"
+              ],
+              "S1": [
+                "PIN",
+                "S1",
+                "VCC_2",
+                "VCC_1/P",
+                "VCC"
+              ],
+              "IGNORE0": [
+                "PIN",
+                "IGNORE0",
+                "GND_2",
+                "GND_1/G",
+                "GND"
+              ],
+              "IGNORE1": [
+                "PIN",
+                "IGNORE1",
+                "GND_2",
+                "GND_1/G",
+                "GND"
+              ],
+              "O": [
+                "PIN",
+                "O",
+                "clock_out_OBUF",
+                "clock_mux/O",
+                "BUFGCTRL"
+              ]
+            },
+            "properties": {
+              "IS_CE0_INVERTED": "1'b1",
+              "IS_CE1_INVERTED": "",
+              "IS_S0_INVERTED": "",
+              "IS_S1_INVERTED": "",
+              "INIT_OUT": "0",
+              "PRESELECT_I0": "1",
+              "PRESELECT_I1": "0"
+            },
+            "separator": "TAB"
+          },
+          "BUFGMUX_CTRL": {
+            "pins": {
+              "I0": [
+                "PIN",
+                "I0",
+                "c0_IBUF",
+                "c0_IBUF_inst/O",
+                "IBUF"
+              ],
+              "I1": [
+                "PIN",
+                "I1",
+                "c1_IBUF",
+                "c1_IBUF_inst/O",
+                "IBUF"
+              ],
+              "CE0": [
+                "PIN",
+                "CE0",
+                "VCC_2",
+                "VCC_1/P",
+                "VCC"
+              ],
+              "CE1": [
+                "PIN",
+                "CE1",
+                "VCC_2",
+                "VCC_1/P",
+                "VCC"
+              ],
+              "S0": [
+                "PIN",
+                "S0",
+                "selected",
+                "selected_reg/Q",
+                "FDRE"
+              ],
+              "S1": [
+                "PIN",
+                "S1",
+                "selected",
+                "selected_reg/Q",
+                "FDRE"
+              ],
+              "IGNORE0": [
+                "PIN",
+                "IGNORE0",
+                "GND_2",
+                "GND_1/G",
+                "GND"
+              ],
+              "IGNORE1": [
+                "PIN",
+                "IGNORE1",
+                "GND_2",
+                "GND_1/G",
+                "GND"
+              ],
+              "O": [
+                "PIN",
+                "O",
+                "clock_out_OBUF",
+                "clock_mux/O",
+                "BUFGCTRL"
+              ]
+            },
+            "properties": {
+              "IS_CE0_INVERTED": "",
+              "IS_CE1_INVERTED": "",
+              "IS_S0_INVERTED": "1'b1",
+              "IS_S1_INVERTED": "",
+              "INIT_OUT": "0",
+              "PRESELECT_I0": "1",
+              "PRESELECT_I1": "0"
+            },
+            "separator": "TAB"
+          }
+        },
+        "interpretation": "Actual same isolated device maps selects to CE pins vs S pins; no fullfixture or CDC signoff. Mapping file uses explicit literal backslash-t separators, parsed as data; no rerun needed."
+      }
+    ],
+    "full_fixture_jobs": [
+      {
+        "fixture": "v1.1",
+        "unit": "kasli-clockmux-v11-synth-20261221-v1",
+        "collector": "kasli-clockmux-v11-collector-20261221-v1",
+        "remote": "/srv/nvme-fast-1/vivado-work/kasli-clockmux-v11-dell-20261221-v1",
+        "inputs": "/srv/hp-data/lab-build-artifacts/dell-fallback/kasli-clockmux-v11-dell-20261221-v1/inputs",
+        "outputs": "/srv/hp-data/lab-build-artifacts/dell-fallback/kasli-clockmux-v11-dell-20261221-v1/collected",
+        "manifest": {
+          "files": {
+            "diagnose_satellite_synthesis.py": "302e6f7d43d69d0d24e6aa22bf3eabbf2abb8e2ada951a90a9bbf5dce5661d36",
+            "en_replaces_rom_2.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+            "fixture-part.txt": "3bcb3999a0ffc48a6e47950aa5c88aec2e6e93b6b39d9b9547a1d6b73e6f47e0",
+            "en_replaces_rom_5.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+            "en_replaces_rom_7.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+            "en_replaces_rom.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+            "source-closure.json": "76747f798347cafb390480aee072ab988ccc04b12fbc66b8a132e37d00b7be74",
+            "en_replaces_rom_4.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+            "latency_compensation.init": "0ec7df93b0de9ba7dc71b802b1a4739f2e1e2a5a1c84680ef978dcf3ed8c9a41",
+            "top.xdc": "f055e9379813a813c5765745ffcf91ab3274188c9d7c728943de0bdddc19fd88",
+            "en_replaces_rom_6.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+            "top.v": "97c86762c610a4553179251def7cb8e96d7f819a96240fdb104b26833e7359b2",
+            "VexRiscv_IMA.v": "ef0365e425cd94a16d359522fd1a2c2a40815bf412e5bea87bfe311a8dcd4e2f",
+            "en_replaces_rom_1.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+            "synthesize_fixture_traced.tcl": "7fe82a920b45d2ffdb2bd267bf8589954c2710c8e83f1ee137c5ceb7e6ddc877",
+            "en_replaces_rom_3.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+            "launch.sh": "5160af5792852f94ba37178d4429f59b1c37d18ec621cf7f984e3559600b1bcd",
+            "activity.json": "67fb7266f6067e47bd87203984eb3074c8ffbe0e492b110638a7734a1808212f",
+            "candidate-binding.json": "6a3f0b8b6aaf6eaf6318b477b23a1a12df74af8896076f34a1632e593d20109c"
+          },
+          "base_source_fixture": "v1.1",
+          "base_source_closure_job": "80c11ccacf594c3d847602bf22ae9c40",
+          "candidate_binding": {
+            "status": "CLOCK_MUX_CTRL_COPY_PREPARED_NOT_QUALIFIED",
+            "source_sha256": "3e37cfc6a76d7ea10c35c3c8c885bda240fa5a98028cd68cbf43bcf470821b63",
+            "candidate_sha256": "97c86762c610a4553179251def7cb8e96d7f819a96240fdb104b26833e7359b2",
+            "change": "BUFGMUX -> BUFGMUX_CTRL; instance name and all port wiring unchanged",
+            "reference": "https://docs.amd.com/r/2025.2-English/ug953-vivado-7series-libraries/BUFGMUX_CTRL",
+            "deployment": false,
+            "hardware_access": false,
+            "scope": "Candidate requires tool mapping, clock switching and full fixture validation; no CDC waiver or phase qualification."
+          },
+          "physical_revision_selected": false,
+          "activity": {
+            "project": "graviq",
+            "project_task": "GRAVIQ-KASLI-V11-FULL-CLOCKMUX-CANDIDATE-20261221",
+            "source_version": "9c709bb",
+            "activity_category": "research",
+            "activity_description": "Full v1.1 explicitSFP1 source-only BUFGMUX_CTRL candidate synthesis on qualified Dell fallback. Onlyoneprimitive token differs; allotherRTL/CPU/init/XDC unchanged. Constraint corrections deliberately await newDCP requalification. S10 repeated actual fullproject nonreturn preserved; no runningjobmoved/route/bit/HW."
+          }
+        }
+      },
+      {
+        "fixture": "v2.1",
+        "unit": "kasli-clockmux-v21-synth-20261221-v1",
+        "collector": "kasli-clockmux-v21-collector-20261221-v1",
+        "remote": "/srv/nvme-fast-1/vivado-work/kasli-clockmux-v21-dell-20261221-v1",
+        "inputs": "/srv/hp-data/lab-build-artifacts/dell-fallback/kasli-clockmux-v21-dell-20261221-v1/inputs",
+        "outputs": "/srv/hp-data/lab-build-artifacts/dell-fallback/kasli-clockmux-v21-dell-20261221-v1/collected",
+        "manifest": {
+          "files": {
+            "diagnose_satellite_synthesis.py": "302e6f7d43d69d0d24e6aa22bf3eabbf2abb8e2ada951a90a9bbf5dce5661d36",
+            "en_replaces_rom_2.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+            "fixture-part.txt": "293301ae2dc0825768d0b422afc02f5447e2252fd8fd27eab330f66691ae2302",
+            "en_replaces_rom_5.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+            "en_replaces_rom_7.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+            "VexRiscv_G.v": "e22021ca03f21e5b4c2d3126e89c30e17664b47085e769fc061c51d81f8d1b9f",
+            "en_replaces_rom.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+            "source-closure.json": "2c19a4c0a01ac7705480372889cbd80408b80cb8cbe03b051e95806b61a2a593",
+            "en_replaces_rom_4.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+            "latency_compensation.init": "0ec7df93b0de9ba7dc71b802b1a4739f2e1e2a5a1c84680ef978dcf3ed8c9a41",
+            "top.xdc": "c6af5f6c1ad6e533112a172e398d3042bea5ddf14cc7d11e5a08fa1d35435ffb",
+            "en_replaces_rom_6.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+            "top.v": "8ae72a2312952836443ee6fc65ee3e30a257892ce379df7fbeba20f2e29aee6b",
+            "VexRiscv_IMA_wide.v": "bdfaf9e20e34ad64f2fe5767e37b525e6d5be52010d7bc2d1b4ce95e8cf75b18",
+            "en_replaces_rom_1.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+            "synthesize_fixture_traced.tcl": "7fe82a920b45d2ffdb2bd267bf8589954c2710c8e83f1ee137c5ceb7e6ddc877",
+            "en_replaces_rom_3.init": "a0db8280e47040bfa328b02b87c122e236c9e04571ae34dffbe91f1f8cb05bb4",
+            "launch.sh": "a20b7213321d378dc2ac0ae6ffd98a0d442490124870265a152b224cbde8d541",
+            "activity.json": "2ea01e658c451c923accffb7c00f82542edf7b7e4d7c87bb58654b3a49c68664",
+            "candidate-binding.json": "7815698b13c14731b4783941ad85abb0fd40b5378fc433594f046c4d8d88bbc3"
+          },
+          "base_source_fixture": "v2.1",
+          "base_source_closure_job": "80c11ccacf594c3d847602bf22ae9c40",
+          "candidate_binding": {
+            "status": "CLOCK_MUX_CTRL_COPY_PREPARED_NOT_QUALIFIED",
+            "source_sha256": "29134cc3d6b4f79beb3afe56d4e36be858c7d9d74fa4067af941aa4c50564cba",
+            "candidate_sha256": "8ae72a2312952836443ee6fc65ee3e30a257892ce379df7fbeba20f2e29aee6b",
+            "change": "BUFGMUX -> BUFGMUX_CTRL; instance name and all port wiring unchanged",
+            "reference": "https://docs.amd.com/r/2025.2-English/ug953-vivado-7series-libraries/BUFGMUX_CTRL",
+            "deployment": false,
+            "hardware_access": false,
+            "scope": "Candidate requires tool mapping, clock switching and full fixture validation; no CDC waiver or phase qualification."
+          },
+          "physical_revision_selected": false,
+          "activity": {
+            "project": "graviq",
+            "project_task": "GRAVIQ-KASLI-V21-FULL-CLOCKMUX-CANDIDATE-20261221",
+            "source_version": "9c709bb",
+            "activity_category": "research",
+            "activity_description": "Full v2.1 explicitSFP1 source-only BUFGMUX_CTRL candidate synthesis on qualified Dell fallback. Onlyoneprimitive token differs; allotherRTL/CPU/init/XDC unchanged. Constraint corrections deliberately await newDCP requalification. S10 repeated actual fullproject nonreturn preserved; no runningjobmoved/route/bit/HW."
+          }
+        }
+      }
+    ],
+    "status": "ISOLATED_PROBES_REVIEWED_FULL_SOURCE_CANDIDATES_RUNNING",
+    "simulation_observation": "256changes/3599candidateedges passed; original_short_pulses0 also. Finite ideal vendor functional model, no physical/metastability or general quality superiority claim.",
+    "mapping_observation": "Actual same Artix7 cell maps old selecttoCE0/CE1 vsnewselecttoS0/S1; oppositecontrolsVCC,IGNORE0/1GND andinversionpropertieschecked. RawTSVcontainsliteralbackslash-t; parsedasdata withoutvendor rerun.",
+    "fallback_reason": "S10 API/tool/license available and isolated probespass, but repeated fullKasli project nonreturn remains unqualified. Existing owner-approved Dell fallback, modelinactive+canonicalcomputeleasesfree atpreflight; newbuilds useexistingdell-build-slot/no nestedlock/no movedjobs.",
+    "collection": "New HP direct bounded collectors verify all transfer statuses and remote artifact hashes; no largeOptiplex output writes.",
+    "scope": "Full source-only oneprimitive comparison; original XDC deliberately unchanged. Constraint corrections must be requalified on new DCPs. No fullroute/bit/HW.",
+    "next": "Collect both actual Dell source-candidate outputs with artifact hashes, verify SFP1/GTP/clock inventory and exact newmux topology; then repeat bound combinedconstraint/CDC checks against new DCPs.",
+    "hardware_access": false
   }
 }
