@@ -3698,5 +3698,743 @@
     "generator_checks": "Positive grammar and3refusalcontrols passed (injectedcommand,unexpectedcount,baddigest)",
     "next": "Collect actual clock families/master roots and duplicate/self-overlap results independently for each fixture; do not reuse stock cleanup indices without new proof.",
     "hardware_access": false
+  },
+  "actual_clock_cleanup_prepared_20261221": {
+    "status": "ACTUAL_FAMILIES_REVIEWED_STATIC_CLEANUP_PREPARED",
+    "audits": [
+      {
+        "fixture": "v1.1",
+        "job_id": "cd7db1dbfa854ec8a54010a9d69ec00b",
+        "status": "ACTUAL_CLOCK_FAMILIES_HASH_BOUND_REVIEWED",
+        "binding": {
+          "fixture": "v1.1",
+          "source_xdc_sha256": "40ccfcc1662ea1acc710778b7381e7cde81dffebdefe7ec736c335713590a3f4",
+          "dcp_sha256": "d2094b96dd5b5e66e6e132986e70b3d1ddd7b62c8a4c6e462eaad86047d85add",
+          "groups": [
+            {
+              "id": 0,
+              "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks -of [get_nets bootstrap_clk]]"
+            },
+            {
+              "id": 1,
+              "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks -of [get_nets genericsatellite_crg_pll_clk_bootstrap]]"
+            },
+            {
+              "id": 2,
+              "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks gtp57_txoutclk]"
+            },
+            {
+              "id": 3,
+              "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks gtp58_rxoutclk]"
+            },
+            {
+              "id": 4,
+              "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks gtp215_rxoutclk]"
+            },
+            {
+              "id": 5,
+              "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks -of [get_nets siphaser_mmcm_freerun_output_raw]]"
+            },
+            {
+              "id": 6,
+              "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks -of [get_nets bootstrap_clk]] -group [get_clocks -include_generated_clocks -of [get_nets genericsatellite_crg_pll_clk_bootstrap]]"
+            },
+            {
+              "id": 7,
+              "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks gtp57_txoutclk] -group [get_clocks -include_generated_clocks gtp58_rxoutclk]"
+            }
+          ]
+        },
+        "audit": {
+          "status": "READ_ONLY_CLOCK_GROUP_FAMILIES_RECORDED",
+          "groups": [
+            {
+              "id": 0,
+              "a": [
+                "icap_clk",
+                "sys_clk"
+              ],
+              "b": [
+                "genericsatellite_crg_pll_clk_bootstrap",
+                "mmcm_fb_out_1",
+                "mmcm_sys4x_1",
+                "mmcm_sys4x_dqs_1",
+                "mmcm_sys_1"
+              ],
+              "self_overlap": [],
+              "cut_pair_count": 10
+            },
+            {
+              "id": 1,
+              "a": [
+                "icap_clk",
+                "sys_clk"
+              ],
+              "b": [
+                "genericsatellite_crg_pll_clk_bootstrap",
+                "mmcm_fb_out_1",
+                "mmcm_sys4x_1",
+                "mmcm_sys4x_dqs_1",
+                "mmcm_sys_1"
+              ],
+              "self_overlap": [],
+              "cut_pair_count": 10
+            },
+            {
+              "id": 2,
+              "a": [
+                "icap_clk",
+                "sys_clk"
+              ],
+              "b": [
+                "gtp57_txoutclk",
+                "mmcm_fb_out",
+                "mmcm_sys",
+                "mmcm_sys4x",
+                "mmcm_sys4x_dqs"
+              ],
+              "self_overlap": [],
+              "cut_pair_count": 10
+            },
+            {
+              "id": 3,
+              "a": [
+                "icap_clk",
+                "sys_clk"
+              ],
+              "b": [
+                "gtp58_rxoutclk",
+                "siphaser_mmcm_ps_fb",
+                "siphaser_mmcm_ps_output"
+              ],
+              "self_overlap": [],
+              "cut_pair_count": 6
+            },
+            {
+              "id": 4,
+              "a": [
+                "icap_clk",
+                "sys_clk"
+              ],
+              "b": [
+                "gtp215_rxoutclk"
+              ],
+              "self_overlap": [],
+              "cut_pair_count": 2
+            },
+            {
+              "id": 5,
+              "a": [
+                "icap_clk",
+                "sys_clk"
+              ],
+              "b": [
+                "siphaser_mmcm_freerun_output_raw"
+              ],
+              "self_overlap": [],
+              "cut_pair_count": 2
+            },
+            {
+              "id": 6,
+              "a": [
+                "genericsatellite_crg_pll_clk_bootstrap",
+                "mmcm_fb_out_1",
+                "mmcm_sys4x_1",
+                "mmcm_sys4x_dqs_1",
+                "mmcm_sys_1"
+              ],
+              "b": [
+                "genericsatellite_crg_pll_clk_bootstrap",
+                "mmcm_fb_out_1",
+                "mmcm_sys4x_1",
+                "mmcm_sys4x_dqs_1",
+                "mmcm_sys_1"
+              ],
+              "self_overlap": [
+                "genericsatellite_crg_pll_clk_bootstrap",
+                "mmcm_fb_out_1",
+                "mmcm_sys4x_1",
+                "mmcm_sys4x_dqs_1",
+                "mmcm_sys_1"
+              ],
+              "cut_pair_count": 10
+            },
+            {
+              "id": 7,
+              "a": [
+                "gtp57_txoutclk",
+                "mmcm_fb_out",
+                "mmcm_sys",
+                "mmcm_sys4x",
+                "mmcm_sys4x_dqs"
+              ],
+              "b": [
+                "gtp58_rxoutclk",
+                "siphaser_mmcm_ps_fb",
+                "siphaser_mmcm_ps_output"
+              ],
+              "self_overlap": [],
+              "cut_pair_count": 15
+            }
+          ],
+          "duplicate_cut_sets": [
+            [
+              0,
+              1
+            ]
+          ],
+          "edges_in_multiple_groups": [
+            {
+              "clocks": [
+                "genericsatellite_crg_pll_clk_bootstrap",
+                "icap_clk"
+              ],
+              "groups": [
+                0,
+                1
+              ]
+            },
+            {
+              "clocks": [
+                "genericsatellite_crg_pll_clk_bootstrap",
+                "sys_clk"
+              ],
+              "groups": [
+                0,
+                1
+              ]
+            },
+            {
+              "clocks": [
+                "icap_clk",
+                "mmcm_fb_out_1"
+              ],
+              "groups": [
+                0,
+                1
+              ]
+            },
+            {
+              "clocks": [
+                "icap_clk",
+                "mmcm_sys4x_1"
+              ],
+              "groups": [
+                0,
+                1
+              ]
+            },
+            {
+              "clocks": [
+                "icap_clk",
+                "mmcm_sys4x_dqs_1"
+              ],
+              "groups": [
+                0,
+                1
+              ]
+            },
+            {
+              "clocks": [
+                "icap_clk",
+                "mmcm_sys_1"
+              ],
+              "groups": [
+                0,
+                1
+              ]
+            },
+            {
+              "clocks": [
+                "mmcm_fb_out_1",
+                "sys_clk"
+              ],
+              "groups": [
+                0,
+                1
+              ]
+            },
+            {
+              "clocks": [
+                "mmcm_sys4x_1",
+                "sys_clk"
+              ],
+              "groups": [
+                0,
+                1
+              ]
+            },
+            {
+              "clocks": [
+                "mmcm_sys4x_dqs_1",
+                "sys_clk"
+              ],
+              "groups": [
+                0,
+                1
+              ]
+            },
+            {
+              "clocks": [
+                "mmcm_sys_1",
+                "sys_clk"
+              ],
+              "groups": [
+                0,
+                1
+              ]
+            }
+          ],
+          "constraint_changes": false,
+          "timing_qualified": false,
+          "hardware_access": false
+        },
+        "self_groups": [
+          {
+            "id": 6,
+            "clocks": [
+              "genericsatellite_crg_pll_clk_bootstrap",
+              "mmcm_fb_out_1",
+              "mmcm_sys4x_1",
+              "mmcm_sys4x_dqs_1",
+              "mmcm_sys_1"
+            ],
+            "primary_roots": [
+              "clk125_gtp_p"
+            ]
+          }
+        ],
+        "valid_distinct_async_pairs": 45,
+        "artifact_hashes": {
+          "clock_properties.tsv": "9cce42815faa688872675d1a2b8a5ea786443adf34a06db2194fee312d7ada17",
+          "clock_groups.tsv": "0df14640ed3b0432620e2962dfe1977391c92f2304b0b20566810897a8c078a8",
+          "report.json": "d35f5eff6f206caf9d9905d7b2cdd4f2a00c772c8ffa5881f2037f64aeb45a10",
+          "original_ignored.rpt": "a12ea8da459a6132842a075c09dd6b0a72e4ab94a8dce56536c2505bbf9ce695",
+          "original_clocks.rpt": "aac6b54707ffad2f0b5c1cb5e986fa57b6e4b32858d5792c3c71b743b568d424"
+        },
+        "input_hashes": {
+          "audit.tcl": "493c3e26d1855bd9557e905be6191e383a34b3d5f39cde14ebac12e2ad667c5f",
+          "group-bindings.json": "c56dc184fb0f70859542736c2f3ee264b0a5c624c72e6784136a00d0ed960cf4",
+          "run.py": "ba784c33ced67ec3f8a9a18eaf086df9f7a09e1a61e6d68f4960fb13e5502521",
+          "synth.dcp": "d2094b96dd5b5e66e6e132986e70b3d1ddd7b62c8a4c6e462eaad86047d85add"
+        },
+        "constraint_changes": false,
+        "hardware_access": false
+      },
+      {
+        "fixture": "v2.1",
+        "job_id": "798d5d330a924ab4b2cd8c76cda0e45b",
+        "status": "ACTUAL_CLOCK_FAMILIES_HASH_BOUND_REVIEWED",
+        "binding": {
+          "fixture": "v2.1",
+          "source_xdc_sha256": "5618dd3812ed501751af7bc865fcc632b4a25e5ffbd49ce764cf52817e2c4c51",
+          "dcp_sha256": "53595b77b791e7b9a325a4306a53e1463e77ce2544d8b72cf6f8ae3f35454ddf",
+          "groups": [
+            {
+              "id": 0,
+              "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks -of [get_nets bootstrap_clk]]"
+            },
+            {
+              "id": 1,
+              "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks -of [get_nets genericsatellite_genericsatellite_crg_pll_clk_bootstrap]]"
+            },
+            {
+              "id": 2,
+              "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks genericsatellite_gtp57_txoutclk]"
+            },
+            {
+              "id": 3,
+              "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks genericsatellite_gtp58_rxoutclk]"
+            },
+            {
+              "id": 4,
+              "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks genericsatellite_gtp215_rxoutclk]"
+            },
+            {
+              "id": 5,
+              "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks genericsatellite_gtp372_rxoutclk]"
+            },
+            {
+              "id": 6,
+              "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks -of [get_nets genericsatellite_siphaser_mmcm_freerun_output_raw]]"
+            },
+            {
+              "id": 7,
+              "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks -of [get_nets bootstrap_clk]] -group [get_clocks -include_generated_clocks -of [get_nets genericsatellite_genericsatellite_crg_pll_clk_bootstrap]]"
+            },
+            {
+              "id": 8,
+              "original_command": "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks genericsatellite_gtp57_txoutclk] -group [get_clocks -include_generated_clocks genericsatellite_gtp58_rxoutclk]"
+            }
+          ]
+        },
+        "audit": {
+          "status": "READ_ONLY_CLOCK_GROUP_FAMILIES_RECORDED",
+          "groups": [
+            {
+              "id": 0,
+              "a": [
+                "icap_clk",
+                "sys_clk"
+              ],
+              "b": [
+                "genericsatellite_genericsatellite_crg_pll_clk_bootstrap",
+                "genericsatellite_mmcm_fb_out_1",
+                "genericsatellite_mmcm_sys4x_1",
+                "genericsatellite_mmcm_sys4x_dqs_1",
+                "genericsatellite_mmcm_sys_1"
+              ],
+              "self_overlap": [],
+              "cut_pair_count": 10
+            },
+            {
+              "id": 1,
+              "a": [
+                "icap_clk",
+                "sys_clk"
+              ],
+              "b": [
+                "genericsatellite_genericsatellite_crg_pll_clk_bootstrap",
+                "genericsatellite_mmcm_fb_out_1",
+                "genericsatellite_mmcm_sys4x_1",
+                "genericsatellite_mmcm_sys4x_dqs_1",
+                "genericsatellite_mmcm_sys_1"
+              ],
+              "self_overlap": [],
+              "cut_pair_count": 10
+            },
+            {
+              "id": 2,
+              "a": [
+                "icap_clk",
+                "sys_clk"
+              ],
+              "b": [
+                "genericsatellite_gtp57_txoutclk",
+                "genericsatellite_mmcm_fb_out",
+                "genericsatellite_mmcm_sys",
+                "genericsatellite_mmcm_sys4x",
+                "genericsatellite_mmcm_sys4x_dqs"
+              ],
+              "self_overlap": [],
+              "cut_pair_count": 10
+            },
+            {
+              "id": 3,
+              "a": [
+                "icap_clk",
+                "sys_clk"
+              ],
+              "b": [
+                "genericsatellite_gtp58_rxoutclk",
+                "genericsatellite_siphaser_mmcm_ps_fb",
+                "genericsatellite_siphaser_mmcm_ps_output"
+              ],
+              "self_overlap": [],
+              "cut_pair_count": 6
+            },
+            {
+              "id": 4,
+              "a": [
+                "icap_clk",
+                "sys_clk"
+              ],
+              "b": [
+                "genericsatellite_gtp215_rxoutclk"
+              ],
+              "self_overlap": [],
+              "cut_pair_count": 2
+            },
+            {
+              "id": 5,
+              "a": [
+                "icap_clk",
+                "sys_clk"
+              ],
+              "b": [
+                "genericsatellite_gtp372_rxoutclk"
+              ],
+              "self_overlap": [],
+              "cut_pair_count": 2
+            },
+            {
+              "id": 6,
+              "a": [
+                "icap_clk",
+                "sys_clk"
+              ],
+              "b": [
+                "genericsatellite_siphaser_mmcm_freerun_output_raw"
+              ],
+              "self_overlap": [],
+              "cut_pair_count": 2
+            },
+            {
+              "id": 7,
+              "a": [
+                "genericsatellite_genericsatellite_crg_pll_clk_bootstrap",
+                "genericsatellite_mmcm_fb_out_1",
+                "genericsatellite_mmcm_sys4x_1",
+                "genericsatellite_mmcm_sys4x_dqs_1",
+                "genericsatellite_mmcm_sys_1"
+              ],
+              "b": [
+                "genericsatellite_genericsatellite_crg_pll_clk_bootstrap",
+                "genericsatellite_mmcm_fb_out_1",
+                "genericsatellite_mmcm_sys4x_1",
+                "genericsatellite_mmcm_sys4x_dqs_1",
+                "genericsatellite_mmcm_sys_1"
+              ],
+              "self_overlap": [
+                "genericsatellite_genericsatellite_crg_pll_clk_bootstrap",
+                "genericsatellite_mmcm_fb_out_1",
+                "genericsatellite_mmcm_sys4x_1",
+                "genericsatellite_mmcm_sys4x_dqs_1",
+                "genericsatellite_mmcm_sys_1"
+              ],
+              "cut_pair_count": 10
+            },
+            {
+              "id": 8,
+              "a": [
+                "genericsatellite_gtp57_txoutclk",
+                "genericsatellite_mmcm_fb_out",
+                "genericsatellite_mmcm_sys",
+                "genericsatellite_mmcm_sys4x",
+                "genericsatellite_mmcm_sys4x_dqs"
+              ],
+              "b": [
+                "genericsatellite_gtp58_rxoutclk",
+                "genericsatellite_siphaser_mmcm_ps_fb",
+                "genericsatellite_siphaser_mmcm_ps_output"
+              ],
+              "self_overlap": [],
+              "cut_pair_count": 15
+            }
+          ],
+          "duplicate_cut_sets": [
+            [
+              0,
+              1
+            ]
+          ],
+          "edges_in_multiple_groups": [
+            {
+              "clocks": [
+                "genericsatellite_genericsatellite_crg_pll_clk_bootstrap",
+                "icap_clk"
+              ],
+              "groups": [
+                0,
+                1
+              ]
+            },
+            {
+              "clocks": [
+                "genericsatellite_genericsatellite_crg_pll_clk_bootstrap",
+                "sys_clk"
+              ],
+              "groups": [
+                0,
+                1
+              ]
+            },
+            {
+              "clocks": [
+                "genericsatellite_mmcm_fb_out_1",
+                "icap_clk"
+              ],
+              "groups": [
+                0,
+                1
+              ]
+            },
+            {
+              "clocks": [
+                "genericsatellite_mmcm_fb_out_1",
+                "sys_clk"
+              ],
+              "groups": [
+                0,
+                1
+              ]
+            },
+            {
+              "clocks": [
+                "genericsatellite_mmcm_sys4x_1",
+                "icap_clk"
+              ],
+              "groups": [
+                0,
+                1
+              ]
+            },
+            {
+              "clocks": [
+                "genericsatellite_mmcm_sys4x_1",
+                "sys_clk"
+              ],
+              "groups": [
+                0,
+                1
+              ]
+            },
+            {
+              "clocks": [
+                "genericsatellite_mmcm_sys4x_dqs_1",
+                "icap_clk"
+              ],
+              "groups": [
+                0,
+                1
+              ]
+            },
+            {
+              "clocks": [
+                "genericsatellite_mmcm_sys4x_dqs_1",
+                "sys_clk"
+              ],
+              "groups": [
+                0,
+                1
+              ]
+            },
+            {
+              "clocks": [
+                "genericsatellite_mmcm_sys_1",
+                "icap_clk"
+              ],
+              "groups": [
+                0,
+                1
+              ]
+            },
+            {
+              "clocks": [
+                "genericsatellite_mmcm_sys_1",
+                "sys_clk"
+              ],
+              "groups": [
+                0,
+                1
+              ]
+            }
+          ],
+          "constraint_changes": false,
+          "timing_qualified": false,
+          "hardware_access": false
+        },
+        "self_groups": [
+          {
+            "id": 7,
+            "clocks": [
+              "genericsatellite_genericsatellite_crg_pll_clk_bootstrap",
+              "genericsatellite_mmcm_fb_out_1",
+              "genericsatellite_mmcm_sys4x_1",
+              "genericsatellite_mmcm_sys4x_dqs_1",
+              "genericsatellite_mmcm_sys_1"
+            ],
+            "primary_roots": [
+              "clk125_gtp_p"
+            ]
+          }
+        ],
+        "valid_distinct_async_pairs": 47,
+        "artifact_hashes": {
+          "clock_properties.tsv": "552821d7dd8e595f5fde1bc2d67521985560d569af0778d74e0697194eaeecce",
+          "clock_groups.tsv": "0c4e4ec1ec92babcfa74ae5b4c61455e6060c0e2db1e4e6d9e5c88b1946bfa09",
+          "report.json": "b488e0173c79755b1f351bf1adcb7e7192c1aa8aeb26115a66f7b28030e79ecf",
+          "original_ignored.rpt": "18d48fd36e5203f36e6d7d18fdf148a1f7c943c9c7b66f3399b9bc0b1449e569",
+          "original_clocks.rpt": "643f97b942ac88698cf171ae10ca3c127e393874c5945e41d67919a92b58fc5a"
+        },
+        "input_hashes": {
+          "audit.tcl": "68392b6cb679229fc7b1f59baf2030f065893c253702aea357d42d4ba8fe808c",
+          "group-bindings.json": "93bb34ad3bd5b67a0a5df38c8012d7de38f53b8f8d5c0201ef6976579c99ad66",
+          "run.py": "ba784c33ced67ec3f8a9a18eaf086df9f7a09e1a61e6d68f4960fb13e5502521",
+          "synth.dcp": "53595b77b791e7b9a325a4306a53e1463e77ce2544d8b72cf6f8ae3f35454ddf"
+        },
+        "constraint_changes": false,
+        "hardware_access": false
+      }
+    ],
+    "cleanup_candidates": [
+      {
+        "report": {
+          "status": "BOUND_EXPLICIT_CLOCK_CLEANUP_PREPARED_NOT_VENDOR_TESTED",
+          "fixture": "v1.1",
+          "removed_original_group_ids": {
+            "0": "Redundant cut set; retain later equivalent definition",
+            "6": "Same clock family on both sides; not a valid async cut"
+          },
+          "valid_async_clock_pairs_unchanged": 45,
+          "source_sha256": "40ccfcc1662ea1acc710778b7381e7cde81dffebdefe7ec736c335713590a3f4",
+          "candidate_sha256": "7399feffbd511aafd64cdf997942485e3f63f7ad7c65a157ac02ee541060f477",
+          "other_xdc_commands_changed": false,
+          "deployment": false,
+          "hardware_access": false,
+          "timing_qualified": false,
+          "scope": "Static cut-set model excludes invalid self-family cuts; no vendor or whole-CDC signoff."
+        },
+        "controls": [
+          {
+            "kind": "source_changed",
+            "status": "REFUSED"
+          },
+          {
+            "kind": "missing_group",
+            "status": "REFUSED"
+          },
+          {
+            "kind": "partial_self_overlap",
+            "status": "REFUSED"
+          },
+          {
+            "kind": "different_duplicate_family",
+            "status": "REFUSED"
+          }
+        ],
+        "audit_job": "cd7db1dbfa854ec8a54010a9d69ec00b"
+      },
+      {
+        "report": {
+          "status": "BOUND_EXPLICIT_CLOCK_CLEANUP_PREPARED_NOT_VENDOR_TESTED",
+          "fixture": "v2.1",
+          "removed_original_group_ids": {
+            "0": "Redundant cut set; retain later equivalent definition",
+            "7": "Same clock family on both sides; not a valid async cut"
+          },
+          "valid_async_clock_pairs_unchanged": 47,
+          "source_sha256": "5618dd3812ed501751af7bc865fcc632b4a25e5ffbd49ce764cf52817e2c4c51",
+          "candidate_sha256": "8b3284839fca6ef88045c5771a2c608ed6be2ee6a5d38aa21b85cfb1b5c9042c",
+          "other_xdc_commands_changed": false,
+          "deployment": false,
+          "hardware_access": false,
+          "timing_qualified": false,
+          "scope": "Static cut-set model excludes invalid self-family cuts; no vendor or whole-CDC signoff."
+        },
+        "controls": [
+          {
+            "kind": "source_changed",
+            "status": "REFUSED"
+          },
+          {
+            "kind": "missing_group",
+            "status": "REFUSED"
+          },
+          {
+            "kind": "partial_self_overlap",
+            "status": "REFUSED"
+          },
+          {
+            "kind": "different_duplicate_family",
+            "status": "REFUSED"
+          }
+        ],
+        "audit_job": "798d5d330a924ab4b2cd8c76cda0e45b"
+      }
+    ],
+    "scope": "Per actual explicit fixture removes one redundant group0 and same-family self group6(v1.1)/7(v2.1). All45/47validdistinctasyncpairs and allotherXDCcommands preserved in static model. Eight invalid controls refused. Not vendor-tested/deployed or timing/CDC signoff.",
+    "next": "Determine supported Vivado mechanism to remove existing clock-group constraints in isolated checkpoint copies, then qualify combined clock cleanup plus first-D candidate and interstage timing guards before source integration.",
+    "hardware_access": false
   }
 }
