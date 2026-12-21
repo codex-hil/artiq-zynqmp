@@ -156,7 +156,7 @@
     "Firmware initialization is unchanged generated fixture data; not a qualified boot package.",
     "Original XDC retained; mr_ff matching audit is pending actual synthesized objects."
   ],
-  "next_safe_offline": "Collect/review v21 combined job d79f569a9d844610bcfba0528770cae4 against fresh clock/guard references, and exact BUFGCTRL leaf/default-override export job 2bc1f00b8f534f48b4fe514d969b824c. Do not equate empty S1 property with zero or claim CDC/phase/physical qualification. No hardware access.",
+  "next_safe_offline": "Collect and independently review exact mux leaf/default-override export a8964bae000b4a51b0870f6ca52faceb; compare effective S0/S1/CE/IGNORE inversion and PRESELECT settings to qualified isolated model/mapping. Both combined constraints now reviewed; critical/unknown CDC and deterministic RX phase/physical revision gates remain. No hardware access.",
   "initial_synthesis_attempts": [
     {
       "revision": "v1.1",
@@ -8578,5 +8578,9 @@
   "clockmux_v11_combined_reviewed_polarity_export_20261221": {
     "report": "clockmux-v11-combined-reviewed-polarity-export-20261221.json",
     "status": "V11_COMBINED_REVIEW_PASS_V21_PENDING"
+  },
+  "clockmux_both_combined_reviewed_export_retry_20261221": {
+    "report": "clockmux-both-combined-reviewed-export-retry-20261221.json",
+    "status": "BOTH_NEW_SOURCE_COMBINED_CONSTRAINT_REVIEWS_PASS"
   }
 }
