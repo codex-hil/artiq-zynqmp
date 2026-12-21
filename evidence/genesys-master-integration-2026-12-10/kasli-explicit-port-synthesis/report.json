@@ -4826,5 +4826,1751 @@
     "method_source": "https://docs.amd.com/r/2025.2-English/ug835-vivado-tcl-commands/report_cdc",
     "next": "Collect actual detailed endpoint reports and unconstrained timing checks; hash-bind loaded XDC to reviewed combined candidate, then map remaining findings to exact RTL source/circuits independently per fixture.",
     "hardware_access": false
+  },
+  "remaining_cdc_source_classification_20261221": {
+    "status": "REMAINING_CDC_ENDPOINTS_SOURCE_BOUND_NOT_WAIVED",
+    "reviews": [
+      {
+        "fixture": "v1.1",
+        "job_id": "6ee8bcff055b4118a15e8f8dfe3a6c71",
+        "status": "DETAILED_CDC_SOURCE_BOUND_CLASSIFICATION_NOT_SIGNOFF",
+        "summary": {
+          "CDC-1": {
+            "severity": "Critical",
+            "count": 16,
+            "description": "1-bit unknown CDC circuitry"
+          },
+          "CDC-2": {
+            "severity": "Warning",
+            "count": 8,
+            "description": "1-bit synchronized with missing ASYNC_REG property"
+          },
+          "CDC-3": {
+            "severity": "Info",
+            "count": 30,
+            "description": "1-bit synchronized with ASYNC_REG property"
+          },
+          "CDC-6": {
+            "severity": "Warning",
+            "count": 8,
+            "description": "Multi-bit synchronized with ASYNC_REG property"
+          },
+          "CDC-9": {
+            "severity": "Info",
+            "count": 3,
+            "description": "Asynchronous reset synchronized with ASYNC_REG property"
+          },
+          "CDC-10": {
+            "severity": "Critical",
+            "count": 3,
+            "description": "Combinational logic detected before a synchronizer"
+          },
+          "CDC-13": {
+            "severity": "Critical",
+            "count": 2,
+            "description": "1-bit CDC path on a non-FD primitive"
+          },
+          "CDC-15": {
+            "severity": "Warning",
+            "count": 114,
+            "description": "Clock enable controlled CDC structure detected"
+          }
+        },
+        "critical_findings": [
+          {
+            "row": "1",
+            "rule": "CDC-13",
+            "severity": "Critical",
+            "description": "1-bit CDC path on a non-FD primitive",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "siphaser_storage_full_reg/C",
+            "destination": "BUFGMUX/CE0",
+            "source_clock": "sys_clk",
+            "destination_clock": "siphaser_mmcm_freerun_output_raw"
+          },
+          {
+            "row": "1",
+            "rule": "CDC-13",
+            "severity": "Critical",
+            "description": "1-bit CDC path on a non-FD primitive",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "siphaser_storage_full_reg/C",
+            "destination": "BUFGMUX/CE1",
+            "source_clock": "sys_clk",
+            "destination_clock": "siphaser_mmcm_ps_output"
+          },
+          {
+            "row": "2",
+            "rule": "CDC-10",
+            "severity": "Critical",
+            "description": "Combinational logic detected before a synchronizer",
+            "depth": "2",
+            "exception": "Asynch Clock Groups",
+            "source": "clockdomainsrenamer0_state0_reg[3]/C",
+            "destination": "FDPE/PRE",
+            "source_clock": "genericsatellite_crg_pll_clk_bootstrap",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "4",
+            "rule": "CDC-10",
+            "severity": "Critical",
+            "description": "Combinational logic detected before a synchronizer",
+            "depth": "2",
+            "exception": "Asynch Clock Groups",
+            "source": "clockdomainsrenamer0_state0_reg[3]/C",
+            "destination": "xilinxmultiregimpl13_regs0_reg/D",
+            "source_clock": "genericsatellite_crg_pll_clk_bootstrap",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "6",
+            "rule": "CDC-10",
+            "severity": "Critical",
+            "description": "Combinational logic detected before a synchronizer",
+            "depth": "2",
+            "exception": "Asynch Clock Groups",
+            "source": "FSM_sequential_clockdomainsrenamer1_state0_reg[1]/C",
+            "destination": "xilinxmultiregimpl26_regs0_reg/D",
+            "source_clock": "genericsatellite_crg_pll_clk_bootstrap",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "1",
+            "rule": "CDC-1",
+            "severity": "Critical",
+            "description": "1-bit unknown CDC circuitry",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "FD_10/C",
+            "destination": "FD_11/D",
+            "source_clock": "gtp58_rxoutclk",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "2",
+            "rule": "CDC-1",
+            "severity": "Critical",
+            "description": "1-bit unknown CDC circuitry",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "FD_12/C",
+            "destination": "FD_13/D",
+            "source_clock": "gtp58_rxoutclk",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "3",
+            "rule": "CDC-1",
+            "severity": "Critical",
+            "description": "1-bit unknown CDC circuitry",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "FD_14/C",
+            "destination": "FD_15/D",
+            "source_clock": "gtp58_rxoutclk",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "4",
+            "rule": "CDC-1",
+            "severity": "Critical",
+            "description": "1-bit unknown CDC circuitry",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "FD_16/C",
+            "destination": "FD_17/D",
+            "source_clock": "gtp58_rxoutclk",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "5",
+            "rule": "CDC-1",
+            "severity": "Critical",
+            "description": "1-bit unknown CDC circuitry",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "FD_18/C",
+            "destination": "FD_19/D",
+            "source_clock": "gtp58_rxoutclk",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "6",
+            "rule": "CDC-1",
+            "severity": "Critical",
+            "description": "1-bit unknown CDC circuitry",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "FD_20/C",
+            "destination": "FD_21/D",
+            "source_clock": "gtp58_rxoutclk",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "7",
+            "rule": "CDC-1",
+            "severity": "Critical",
+            "description": "1-bit unknown CDC circuitry",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "FD_22/C",
+            "destination": "FD_23/D",
+            "source_clock": "gtp58_rxoutclk",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "8",
+            "rule": "CDC-1",
+            "severity": "Critical",
+            "description": "1-bit unknown CDC circuitry",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "FD_24/C",
+            "destination": "FD_25/D",
+            "source_clock": "gtp58_rxoutclk",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "9",
+            "rule": "CDC-1",
+            "severity": "Critical",
+            "description": "1-bit unknown CDC circuitry",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "FD_26/C",
+            "destination": "FD_27/D",
+            "source_clock": "gtp58_rxoutclk",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "10",
+            "rule": "CDC-1",
+            "severity": "Critical",
+            "description": "1-bit unknown CDC circuitry",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "FD_28/C",
+            "destination": "FD_29/D",
+            "source_clock": "gtp58_rxoutclk",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "11",
+            "rule": "CDC-1",
+            "severity": "Critical",
+            "description": "1-bit unknown CDC circuitry",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "FD_30/C",
+            "destination": "FD_31/D",
+            "source_clock": "gtp58_rxoutclk",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "12",
+            "rule": "CDC-1",
+            "severity": "Critical",
+            "description": "1-bit unknown CDC circuitry",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "FD_32/C",
+            "destination": "FD_33/D",
+            "source_clock": "gtp58_rxoutclk",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "21",
+            "rule": "CDC-1",
+            "severity": "Critical",
+            "description": "1-bit unknown CDC circuitry",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "FD_4/C",
+            "destination": "FD_5/D",
+            "source_clock": "gtp58_rxoutclk",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "22",
+            "rule": "CDC-1",
+            "severity": "Critical",
+            "description": "1-bit unknown CDC circuitry",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "FD_50/C",
+            "destination": "FD_51/D",
+            "source_clock": "gtp58_rxoutclk",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "23",
+            "rule": "CDC-1",
+            "severity": "Critical",
+            "description": "1-bit unknown CDC circuitry",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "FD_6/C",
+            "destination": "FD_7/D",
+            "source_clock": "gtp58_rxoutclk",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "24",
+            "rule": "CDC-1",
+            "severity": "Critical",
+            "description": "1-bit unknown CDC circuitry",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "FD_8/C",
+            "destination": "FD_9/D",
+            "source_clock": "gtp58_rxoutclk",
+            "destination_clock": "sys_clk"
+          }
+        ],
+        "rx_macro_bindings": [
+          {
+            "finding": {
+              "row": "1",
+              "rule": "CDC-1",
+              "severity": "Critical",
+              "description": "1-bit unknown CDC circuitry",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "FD_10/C",
+              "destination": "FD_11/D",
+              "source_clock": "gtp58_rxoutclk",
+              "destination_clock": "sys_clk"
+            },
+            "source_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X0Y5\"",
+              "ports": {
+                "C": "rtio_rx0_clk",
+                "D": "clockdomainsrenamer0_din[5]",
+                "Q": "clockdomainsrenamer0_inter[5]"
+              }
+            },
+            "destination_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X1Y5\"",
+              "ports": {
+                "C": "sys_clk",
+                "D": "clockdomainsrenamer0_inter[5]",
+                "Q": "clockdomainsrenamer0_dout[5]"
+              }
+            },
+            "classification": "PHASE_DEPENDENT_DETERMINISTIC_RX_MACRO_UNQUALIFIED",
+            "gate": "Requires clock relationship, placement/routing and phase/calibration qualification; no waiver or generic async replacement inferred"
+          },
+          {
+            "finding": {
+              "row": "2",
+              "rule": "CDC-1",
+              "severity": "Critical",
+              "description": "1-bit unknown CDC circuitry",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "FD_12/C",
+              "destination": "FD_13/D",
+              "source_clock": "gtp58_rxoutclk",
+              "destination_clock": "sys_clk"
+            },
+            "source_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X0Y6\"",
+              "ports": {
+                "C": "rtio_rx0_clk",
+                "D": "clockdomainsrenamer0_din[6]",
+                "Q": "clockdomainsrenamer0_inter[6]"
+              }
+            },
+            "destination_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X1Y6\"",
+              "ports": {
+                "C": "sys_clk",
+                "D": "clockdomainsrenamer0_inter[6]",
+                "Q": "clockdomainsrenamer0_dout[6]"
+              }
+            },
+            "classification": "PHASE_DEPENDENT_DETERMINISTIC_RX_MACRO_UNQUALIFIED",
+            "gate": "Requires clock relationship, placement/routing and phase/calibration qualification; no waiver or generic async replacement inferred"
+          },
+          {
+            "finding": {
+              "row": "3",
+              "rule": "CDC-1",
+              "severity": "Critical",
+              "description": "1-bit unknown CDC circuitry",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "FD_14/C",
+              "destination": "FD_15/D",
+              "source_clock": "gtp58_rxoutclk",
+              "destination_clock": "sys_clk"
+            },
+            "source_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X0Y7\"",
+              "ports": {
+                "C": "rtio_rx0_clk",
+                "D": "clockdomainsrenamer0_din[7]",
+                "Q": "clockdomainsrenamer0_inter[7]"
+              }
+            },
+            "destination_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X1Y7\"",
+              "ports": {
+                "C": "sys_clk",
+                "D": "clockdomainsrenamer0_inter[7]",
+                "Q": "clockdomainsrenamer0_dout[7]"
+              }
+            },
+            "classification": "PHASE_DEPENDENT_DETERMINISTIC_RX_MACRO_UNQUALIFIED",
+            "gate": "Requires clock relationship, placement/routing and phase/calibration qualification; no waiver or generic async replacement inferred"
+          },
+          {
+            "finding": {
+              "row": "4",
+              "rule": "CDC-1",
+              "severity": "Critical",
+              "description": "1-bit unknown CDC circuitry",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "FD_16/C",
+              "destination": "FD_17/D",
+              "source_clock": "gtp58_rxoutclk",
+              "destination_clock": "sys_clk"
+            },
+            "source_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X0Y8\"",
+              "ports": {
+                "C": "rtio_rx0_clk",
+                "D": "clockdomainsrenamer0_din[8]",
+                "Q": "clockdomainsrenamer0_inter[8]"
+              }
+            },
+            "destination_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X1Y8\"",
+              "ports": {
+                "C": "sys_clk",
+                "D": "clockdomainsrenamer0_inter[8]",
+                "Q": "clockdomainsrenamer0_dout[8]"
+              }
+            },
+            "classification": "PHASE_DEPENDENT_DETERMINISTIC_RX_MACRO_UNQUALIFIED",
+            "gate": "Requires clock relationship, placement/routing and phase/calibration qualification; no waiver or generic async replacement inferred"
+          },
+          {
+            "finding": {
+              "row": "5",
+              "rule": "CDC-1",
+              "severity": "Critical",
+              "description": "1-bit unknown CDC circuitry",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "FD_18/C",
+              "destination": "FD_19/D",
+              "source_clock": "gtp58_rxoutclk",
+              "destination_clock": "sys_clk"
+            },
+            "source_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X0Y9\"",
+              "ports": {
+                "C": "rtio_rx0_clk",
+                "D": "clockdomainsrenamer0_din[9]",
+                "Q": "clockdomainsrenamer0_inter[9]"
+              }
+            },
+            "destination_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X1Y9\"",
+              "ports": {
+                "C": "sys_clk",
+                "D": "clockdomainsrenamer0_inter[9]",
+                "Q": "clockdomainsrenamer0_dout[9]"
+              }
+            },
+            "classification": "PHASE_DEPENDENT_DETERMINISTIC_RX_MACRO_UNQUALIFIED",
+            "gate": "Requires clock relationship, placement/routing and phase/calibration qualification; no waiver or generic async replacement inferred"
+          },
+          {
+            "finding": {
+              "row": "6",
+              "rule": "CDC-1",
+              "severity": "Critical",
+              "description": "1-bit unknown CDC circuitry",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "FD_20/C",
+              "destination": "FD_21/D",
+              "source_clock": "gtp58_rxoutclk",
+              "destination_clock": "sys_clk"
+            },
+            "source_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X0Y10\"",
+              "ports": {
+                "C": "rtio_rx0_clk",
+                "D": "clockdomainsrenamer0_din[10]",
+                "Q": "clockdomainsrenamer0_inter[10]"
+              }
+            },
+            "destination_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X1Y10\"",
+              "ports": {
+                "C": "sys_clk",
+                "D": "clockdomainsrenamer0_inter[10]",
+                "Q": "clockdomainsrenamer0_dout[10]"
+              }
+            },
+            "classification": "PHASE_DEPENDENT_DETERMINISTIC_RX_MACRO_UNQUALIFIED",
+            "gate": "Requires clock relationship, placement/routing and phase/calibration qualification; no waiver or generic async replacement inferred"
+          },
+          {
+            "finding": {
+              "row": "7",
+              "rule": "CDC-1",
+              "severity": "Critical",
+              "description": "1-bit unknown CDC circuitry",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "FD_22/C",
+              "destination": "FD_23/D",
+              "source_clock": "gtp58_rxoutclk",
+              "destination_clock": "sys_clk"
+            },
+            "source_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X0Y11\"",
+              "ports": {
+                "C": "rtio_rx0_clk",
+                "D": "clockdomainsrenamer0_din[11]",
+                "Q": "clockdomainsrenamer0_inter[11]"
+              }
+            },
+            "destination_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X1Y11\"",
+              "ports": {
+                "C": "sys_clk",
+                "D": "clockdomainsrenamer0_inter[11]",
+                "Q": "clockdomainsrenamer0_dout[11]"
+              }
+            },
+            "classification": "PHASE_DEPENDENT_DETERMINISTIC_RX_MACRO_UNQUALIFIED",
+            "gate": "Requires clock relationship, placement/routing and phase/calibration qualification; no waiver or generic async replacement inferred"
+          },
+          {
+            "finding": {
+              "row": "8",
+              "rule": "CDC-1",
+              "severity": "Critical",
+              "description": "1-bit unknown CDC circuitry",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "FD_24/C",
+              "destination": "FD_25/D",
+              "source_clock": "gtp58_rxoutclk",
+              "destination_clock": "sys_clk"
+            },
+            "source_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X0Y12\"",
+              "ports": {
+                "C": "rtio_rx0_clk",
+                "D": "clockdomainsrenamer0_din[12]",
+                "Q": "clockdomainsrenamer0_inter[12]"
+              }
+            },
+            "destination_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X1Y12\"",
+              "ports": {
+                "C": "sys_clk",
+                "D": "clockdomainsrenamer0_inter[12]",
+                "Q": "clockdomainsrenamer0_dout[12]"
+              }
+            },
+            "classification": "PHASE_DEPENDENT_DETERMINISTIC_RX_MACRO_UNQUALIFIED",
+            "gate": "Requires clock relationship, placement/routing and phase/calibration qualification; no waiver or generic async replacement inferred"
+          },
+          {
+            "finding": {
+              "row": "9",
+              "rule": "CDC-1",
+              "severity": "Critical",
+              "description": "1-bit unknown CDC circuitry",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "FD_26/C",
+              "destination": "FD_27/D",
+              "source_clock": "gtp58_rxoutclk",
+              "destination_clock": "sys_clk"
+            },
+            "source_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X0Y13\"",
+              "ports": {
+                "C": "rtio_rx0_clk",
+                "D": "clockdomainsrenamer0_din[13]",
+                "Q": "clockdomainsrenamer0_inter[13]"
+              }
+            },
+            "destination_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X1Y13\"",
+              "ports": {
+                "C": "sys_clk",
+                "D": "clockdomainsrenamer0_inter[13]",
+                "Q": "clockdomainsrenamer0_dout[13]"
+              }
+            },
+            "classification": "PHASE_DEPENDENT_DETERMINISTIC_RX_MACRO_UNQUALIFIED",
+            "gate": "Requires clock relationship, placement/routing and phase/calibration qualification; no waiver or generic async replacement inferred"
+          },
+          {
+            "finding": {
+              "row": "10",
+              "rule": "CDC-1",
+              "severity": "Critical",
+              "description": "1-bit unknown CDC circuitry",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "FD_28/C",
+              "destination": "FD_29/D",
+              "source_clock": "gtp58_rxoutclk",
+              "destination_clock": "sys_clk"
+            },
+            "source_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X0Y14\"",
+              "ports": {
+                "C": "rtio_rx0_clk",
+                "D": "clockdomainsrenamer0_din[14]",
+                "Q": "clockdomainsrenamer0_inter[14]"
+              }
+            },
+            "destination_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X1Y14\"",
+              "ports": {
+                "C": "sys_clk",
+                "D": "clockdomainsrenamer0_inter[14]",
+                "Q": "clockdomainsrenamer0_dout[14]"
+              }
+            },
+            "classification": "PHASE_DEPENDENT_DETERMINISTIC_RX_MACRO_UNQUALIFIED",
+            "gate": "Requires clock relationship, placement/routing and phase/calibration qualification; no waiver or generic async replacement inferred"
+          },
+          {
+            "finding": {
+              "row": "11",
+              "rule": "CDC-1",
+              "severity": "Critical",
+              "description": "1-bit unknown CDC circuitry",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "FD_30/C",
+              "destination": "FD_31/D",
+              "source_clock": "gtp58_rxoutclk",
+              "destination_clock": "sys_clk"
+            },
+            "source_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X0Y15\"",
+              "ports": {
+                "C": "rtio_rx0_clk",
+                "D": "clockdomainsrenamer0_din[15]",
+                "Q": "clockdomainsrenamer0_inter[15]"
+              }
+            },
+            "destination_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X1Y15\"",
+              "ports": {
+                "C": "sys_clk",
+                "D": "clockdomainsrenamer0_inter[15]",
+                "Q": "clockdomainsrenamer0_dout[15]"
+              }
+            },
+            "classification": "PHASE_DEPENDENT_DETERMINISTIC_RX_MACRO_UNQUALIFIED",
+            "gate": "Requires clock relationship, placement/routing and phase/calibration qualification; no waiver or generic async replacement inferred"
+          },
+          {
+            "finding": {
+              "row": "12",
+              "rule": "CDC-1",
+              "severity": "Critical",
+              "description": "1-bit unknown CDC circuitry",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "FD_32/C",
+              "destination": "FD_33/D",
+              "source_clock": "gtp58_rxoutclk",
+              "destination_clock": "sys_clk"
+            },
+            "source_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X0Y16\"",
+              "ports": {
+                "C": "rtio_rx0_clk",
+                "D": "clockdomainsrenamer0_din[16]",
+                "Q": "clockdomainsrenamer0_inter[16]"
+              }
+            },
+            "destination_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X1Y16\"",
+              "ports": {
+                "C": "sys_clk",
+                "D": "clockdomainsrenamer0_inter[16]",
+                "Q": "clockdomainsrenamer0_dout[16]"
+              }
+            },
+            "classification": "PHASE_DEPENDENT_DETERMINISTIC_RX_MACRO_UNQUALIFIED",
+            "gate": "Requires clock relationship, placement/routing and phase/calibration qualification; no waiver or generic async replacement inferred"
+          },
+          {
+            "finding": {
+              "row": "21",
+              "rule": "CDC-1",
+              "severity": "Critical",
+              "description": "1-bit unknown CDC circuitry",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "FD_4/C",
+              "destination": "FD_5/D",
+              "source_clock": "gtp58_rxoutclk",
+              "destination_clock": "sys_clk"
+            },
+            "source_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X0Y2\"",
+              "ports": {
+                "C": "rtio_rx0_clk",
+                "D": "clockdomainsrenamer0_din[2]",
+                "Q": "clockdomainsrenamer0_inter[2]"
+              }
+            },
+            "destination_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X1Y2\"",
+              "ports": {
+                "C": "sys_clk",
+                "D": "clockdomainsrenamer0_inter[2]",
+                "Q": "clockdomainsrenamer0_dout[2]"
+              }
+            },
+            "classification": "PHASE_DEPENDENT_DETERMINISTIC_RX_MACRO_UNQUALIFIED",
+            "gate": "Requires clock relationship, placement/routing and phase/calibration qualification; no waiver or generic async replacement inferred"
+          },
+          {
+            "finding": {
+              "row": "22",
+              "rule": "CDC-1",
+              "severity": "Critical",
+              "description": "1-bit unknown CDC circuitry",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "FD_50/C",
+              "destination": "FD_51/D",
+              "source_clock": "gtp58_rxoutclk",
+              "destination_clock": "sys_clk"
+            },
+            "source_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X0Y25\"",
+              "ports": {
+                "C": "rtio_rx0_clk",
+                "D": "clockdomainsrenamer0_din[25]",
+                "Q": "clockdomainsrenamer0_inter[25]"
+              }
+            },
+            "destination_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X1Y25\"",
+              "ports": {
+                "C": "sys_clk",
+                "D": "clockdomainsrenamer0_inter[25]",
+                "Q": "clockdomainsrenamer0_dout[25]"
+              }
+            },
+            "classification": "PHASE_DEPENDENT_DETERMINISTIC_RX_MACRO_UNQUALIFIED",
+            "gate": "Requires clock relationship, placement/routing and phase/calibration qualification; no waiver or generic async replacement inferred"
+          },
+          {
+            "finding": {
+              "row": "23",
+              "rule": "CDC-1",
+              "severity": "Critical",
+              "description": "1-bit unknown CDC circuitry",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "FD_6/C",
+              "destination": "FD_7/D",
+              "source_clock": "gtp58_rxoutclk",
+              "destination_clock": "sys_clk"
+            },
+            "source_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X0Y3\"",
+              "ports": {
+                "C": "rtio_rx0_clk",
+                "D": "clockdomainsrenamer0_din[3]",
+                "Q": "clockdomainsrenamer0_inter[3]"
+              }
+            },
+            "destination_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X1Y3\"",
+              "ports": {
+                "C": "sys_clk",
+                "D": "clockdomainsrenamer0_inter[3]",
+                "Q": "clockdomainsrenamer0_dout[3]"
+              }
+            },
+            "classification": "PHASE_DEPENDENT_DETERMINISTIC_RX_MACRO_UNQUALIFIED",
+            "gate": "Requires clock relationship, placement/routing and phase/calibration qualification; no waiver or generic async replacement inferred"
+          },
+          {
+            "finding": {
+              "row": "24",
+              "rule": "CDC-1",
+              "severity": "Critical",
+              "description": "1-bit unknown CDC circuitry",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "FD_8/C",
+              "destination": "FD_9/D",
+              "source_clock": "gtp58_rxoutclk",
+              "destination_clock": "sys_clk"
+            },
+            "source_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X0Y4\"",
+              "ports": {
+                "C": "rtio_rx0_clk",
+                "D": "clockdomainsrenamer0_din[4]",
+                "Q": "clockdomainsrenamer0_inter[4]"
+              }
+            },
+            "destination_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X1Y4\"",
+              "ports": {
+                "C": "sys_clk",
+                "D": "clockdomainsrenamer0_inter[4]",
+                "Q": "clockdomainsrenamer0_dout[4]"
+              }
+            },
+            "classification": "PHASE_DEPENDENT_DETERMINISTIC_RX_MACRO_UNQUALIFIED",
+            "gate": "Requires clock relationship, placement/routing and phase/calibration qualification; no waiver or generic async replacement inferred"
+          }
+        ],
+        "other_critical_classifications": {
+          "CDC-13": "SiPhaser CSR control to synthesized BUFGMUX CE0/CE1; clock switching protocol unqualified",
+          "CDC-10": "GTP startup/status/reset combinational fan-in before synchronizer; exact gate connectivity needs review"
+        },
+        "timing_checks": {
+          "no_clock": 0,
+          "constant_clock": 0,
+          "pulse_width_clock": 2,
+          "unconstrained_internal_endpoints": 0,
+          "no_input_delay": 21,
+          "no_output_delay": 56,
+          "multiple_clock": 77,
+          "generated_clocks": 0,
+          "loops": 0,
+          "partial_input_delay": 0,
+          "partial_output_delay": 0,
+          "latch_loops": 0
+        },
+        "input_hashes": {
+          "candidate.dcp": "752d3373c9b7056f2ca6a5bf479282a1d4edbc183f94dd3d807e666016a2fb22",
+          "report.tcl": "439f0d66588c878cdade0dd596e73938c9b12d72ddcb2426e6ffac8b57061dc5"
+        },
+        "top_verilog_sha256": "3e37cfc6a76d7ea10c35c3c8c885bda240fa5a98028cd68cbf43bcf470821b63",
+        "loaded_xdc_matches_parent": true,
+        "artifact_hashes": {
+          "clocks.rpt": "6161d24f5433e2415bcbd808264c2b312c1f760ed551d09715f5f88a0835df03",
+          "check_timing.rpt": "5eec43ed3df1e1d5867a2bf07ae944702a357e29c86b3e946e011b487901d393",
+          "scope.txt": "b1937756e0973c9011f855fa05fcdc63e733ccb7ab2c996f4db986bb0ea39233",
+          "cdc_details.rpt": "1522af640ee131e5ede7a2f6958524524f022e3d28866f77cdcefa874b4f027e",
+          "loaded_candidate.xdc": "495439f971f36d6963ab966223150c6b5a3131447dd9f95a5e1cc6a07ec8b08c",
+          "cdc_summary.rpt": "35518a69cd979b1575cfc2b60c0739eea558b0fe286dc547b9171c47ec31c189"
+        },
+        "hardware_access": false,
+        "cdc_qualified": false
+      },
+      {
+        "fixture": "v2.1",
+        "job_id": "d0d15108a7414afa98038a356125f416",
+        "status": "DETAILED_CDC_SOURCE_BOUND_CLASSIFICATION_NOT_SIGNOFF",
+        "summary": {
+          "CDC-1": {
+            "severity": "Critical",
+            "count": 16,
+            "description": "1-bit unknown CDC circuitry"
+          },
+          "CDC-2": {
+            "severity": "Warning",
+            "count": 8,
+            "description": "1-bit synchronized with missing ASYNC_REG property"
+          },
+          "CDC-3": {
+            "severity": "Info",
+            "count": 45,
+            "description": "1-bit synchronized with ASYNC_REG property"
+          },
+          "CDC-6": {
+            "severity": "Warning",
+            "count": 14,
+            "description": "Multi-bit synchronized with ASYNC_REG property"
+          },
+          "CDC-9": {
+            "severity": "Info",
+            "count": 4,
+            "description": "Asynchronous reset synchronized with ASYNC_REG property"
+          },
+          "CDC-10": {
+            "severity": "Critical",
+            "count": 4,
+            "description": "Combinational logic detected before a synchronizer"
+          },
+          "CDC-13": {
+            "severity": "Critical",
+            "count": 2,
+            "description": "1-bit CDC path on a non-FD primitive"
+          },
+          "CDC-15": {
+            "severity": "Warning",
+            "count": 228,
+            "description": "Clock enable controlled CDC structure detected"
+          }
+        },
+        "critical_findings": [
+          {
+            "row": "1",
+            "rule": "CDC-13",
+            "severity": "Critical",
+            "description": "1-bit CDC path on a non-FD primitive",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "genericsatellite_siphaser_storage_full_reg/C",
+            "destination": "BUFGMUX/CE0",
+            "source_clock": "sys_clk",
+            "destination_clock": "genericsatellite_siphaser_mmcm_freerun_output_raw"
+          },
+          {
+            "row": "1",
+            "rule": "CDC-13",
+            "severity": "Critical",
+            "description": "1-bit CDC path on a non-FD primitive",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "genericsatellite_siphaser_storage_full_reg/C",
+            "destination": "BUFGMUX/CE1",
+            "source_clock": "sys_clk",
+            "destination_clock": "genericsatellite_siphaser_mmcm_ps_output"
+          },
+          {
+            "row": "2",
+            "rule": "CDC-10",
+            "severity": "Critical",
+            "description": "Combinational logic detected before a synchronizer",
+            "depth": "2",
+            "exception": "Asynch Clock Groups",
+            "source": "clockdomainsrenamer0_state0_reg[2]/C",
+            "destination": "FDPE/PRE",
+            "source_clock": "genericsatellite_genericsatellite_crg_pll_clk_bootstrap",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "4",
+            "rule": "CDC-10",
+            "severity": "Critical",
+            "description": "Combinational logic detected before a synchronizer",
+            "depth": "2",
+            "exception": "Asynch Clock Groups",
+            "source": "clockdomainsrenamer0_state0_reg[2]/C",
+            "destination": "xilinxmultiregimpl13_regs0_reg/D",
+            "source_clock": "genericsatellite_genericsatellite_crg_pll_clk_bootstrap",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "6",
+            "rule": "CDC-10",
+            "severity": "Critical",
+            "description": "Combinational logic detected before a synchronizer",
+            "depth": "2",
+            "exception": "Asynch Clock Groups",
+            "source": "FSM_sequential_clockdomainsrenamer1_state0_reg[1]/C",
+            "destination": "xilinxmultiregimpl26_regs0_reg/D",
+            "source_clock": "genericsatellite_genericsatellite_crg_pll_clk_bootstrap",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "9",
+            "rule": "CDC-10",
+            "severity": "Critical",
+            "description": "Combinational logic detected before a synchronizer",
+            "depth": "2",
+            "exception": "Asynch Clock Groups",
+            "source": "FSM_sequential_clockdomainsrenamer2_state0_reg[1]/C",
+            "destination": "xilinxmultiregimpl39_regs0_reg/D",
+            "source_clock": "genericsatellite_genericsatellite_crg_pll_clk_bootstrap",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "1",
+            "rule": "CDC-1",
+            "severity": "Critical",
+            "description": "1-bit unknown CDC circuitry",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "FD_10/C",
+            "destination": "FD_11/D",
+            "source_clock": "genericsatellite_gtp58_rxoutclk",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "2",
+            "rule": "CDC-1",
+            "severity": "Critical",
+            "description": "1-bit unknown CDC circuitry",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "FD_12/C",
+            "destination": "FD_13/D",
+            "source_clock": "genericsatellite_gtp58_rxoutclk",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "3",
+            "rule": "CDC-1",
+            "severity": "Critical",
+            "description": "1-bit unknown CDC circuitry",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "FD_14/C",
+            "destination": "FD_15/D",
+            "source_clock": "genericsatellite_gtp58_rxoutclk",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "4",
+            "rule": "CDC-1",
+            "severity": "Critical",
+            "description": "1-bit unknown CDC circuitry",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "FD_16/C",
+            "destination": "FD_17/D",
+            "source_clock": "genericsatellite_gtp58_rxoutclk",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "5",
+            "rule": "CDC-1",
+            "severity": "Critical",
+            "description": "1-bit unknown CDC circuitry",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "FD_18/C",
+            "destination": "FD_19/D",
+            "source_clock": "genericsatellite_gtp58_rxoutclk",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "6",
+            "rule": "CDC-1",
+            "severity": "Critical",
+            "description": "1-bit unknown CDC circuitry",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "FD_20/C",
+            "destination": "FD_21/D",
+            "source_clock": "genericsatellite_gtp58_rxoutclk",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "7",
+            "rule": "CDC-1",
+            "severity": "Critical",
+            "description": "1-bit unknown CDC circuitry",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "FD_22/C",
+            "destination": "FD_23/D",
+            "source_clock": "genericsatellite_gtp58_rxoutclk",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "8",
+            "rule": "CDC-1",
+            "severity": "Critical",
+            "description": "1-bit unknown CDC circuitry",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "FD_24/C",
+            "destination": "FD_25/D",
+            "source_clock": "genericsatellite_gtp58_rxoutclk",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "9",
+            "rule": "CDC-1",
+            "severity": "Critical",
+            "description": "1-bit unknown CDC circuitry",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "FD_26/C",
+            "destination": "FD_27/D",
+            "source_clock": "genericsatellite_gtp58_rxoutclk",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "10",
+            "rule": "CDC-1",
+            "severity": "Critical",
+            "description": "1-bit unknown CDC circuitry",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "FD_28/C",
+            "destination": "FD_29/D",
+            "source_clock": "genericsatellite_gtp58_rxoutclk",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "11",
+            "rule": "CDC-1",
+            "severity": "Critical",
+            "description": "1-bit unknown CDC circuitry",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "FD_30/C",
+            "destination": "FD_31/D",
+            "source_clock": "genericsatellite_gtp58_rxoutclk",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "12",
+            "rule": "CDC-1",
+            "severity": "Critical",
+            "description": "1-bit unknown CDC circuitry",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "FD_32/C",
+            "destination": "FD_33/D",
+            "source_clock": "genericsatellite_gtp58_rxoutclk",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "21",
+            "rule": "CDC-1",
+            "severity": "Critical",
+            "description": "1-bit unknown CDC circuitry",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "FD_4/C",
+            "destination": "FD_5/D",
+            "source_clock": "genericsatellite_gtp58_rxoutclk",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "22",
+            "rule": "CDC-1",
+            "severity": "Critical",
+            "description": "1-bit unknown CDC circuitry",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "FD_50/C",
+            "destination": "FD_51/D",
+            "source_clock": "genericsatellite_gtp58_rxoutclk",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "23",
+            "rule": "CDC-1",
+            "severity": "Critical",
+            "description": "1-bit unknown CDC circuitry",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "FD_6/C",
+            "destination": "FD_7/D",
+            "source_clock": "genericsatellite_gtp58_rxoutclk",
+            "destination_clock": "sys_clk"
+          },
+          {
+            "row": "24",
+            "rule": "CDC-1",
+            "severity": "Critical",
+            "description": "1-bit unknown CDC circuitry",
+            "depth": "0",
+            "exception": "Asynch Clock Groups",
+            "source": "FD_8/C",
+            "destination": "FD_9/D",
+            "source_clock": "genericsatellite_gtp58_rxoutclk",
+            "destination_clock": "sys_clk"
+          }
+        ],
+        "rx_macro_bindings": [
+          {
+            "finding": {
+              "row": "1",
+              "rule": "CDC-1",
+              "severity": "Critical",
+              "description": "1-bit unknown CDC circuitry",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "FD_10/C",
+              "destination": "FD_11/D",
+              "source_clock": "genericsatellite_gtp58_rxoutclk",
+              "destination_clock": "sys_clk"
+            },
+            "source_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X0Y5\"",
+              "ports": {
+                "C": "rtio_rx0_clk",
+                "D": "clockdomainsrenamer0_din[5]",
+                "Q": "clockdomainsrenamer0_inter[5]"
+              }
+            },
+            "destination_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X1Y5\"",
+              "ports": {
+                "C": "sys_clk",
+                "D": "clockdomainsrenamer0_inter[5]",
+                "Q": "clockdomainsrenamer0_dout[5]"
+              }
+            },
+            "classification": "PHASE_DEPENDENT_DETERMINISTIC_RX_MACRO_UNQUALIFIED",
+            "gate": "Requires clock relationship, placement/routing and phase/calibration qualification; no waiver or generic async replacement inferred"
+          },
+          {
+            "finding": {
+              "row": "2",
+              "rule": "CDC-1",
+              "severity": "Critical",
+              "description": "1-bit unknown CDC circuitry",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "FD_12/C",
+              "destination": "FD_13/D",
+              "source_clock": "genericsatellite_gtp58_rxoutclk",
+              "destination_clock": "sys_clk"
+            },
+            "source_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X0Y6\"",
+              "ports": {
+                "C": "rtio_rx0_clk",
+                "D": "clockdomainsrenamer0_din[6]",
+                "Q": "clockdomainsrenamer0_inter[6]"
+              }
+            },
+            "destination_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X1Y6\"",
+              "ports": {
+                "C": "sys_clk",
+                "D": "clockdomainsrenamer0_inter[6]",
+                "Q": "clockdomainsrenamer0_dout[6]"
+              }
+            },
+            "classification": "PHASE_DEPENDENT_DETERMINISTIC_RX_MACRO_UNQUALIFIED",
+            "gate": "Requires clock relationship, placement/routing and phase/calibration qualification; no waiver or generic async replacement inferred"
+          },
+          {
+            "finding": {
+              "row": "3",
+              "rule": "CDC-1",
+              "severity": "Critical",
+              "description": "1-bit unknown CDC circuitry",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "FD_14/C",
+              "destination": "FD_15/D",
+              "source_clock": "genericsatellite_gtp58_rxoutclk",
+              "destination_clock": "sys_clk"
+            },
+            "source_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X0Y7\"",
+              "ports": {
+                "C": "rtio_rx0_clk",
+                "D": "clockdomainsrenamer0_din[7]",
+                "Q": "clockdomainsrenamer0_inter[7]"
+              }
+            },
+            "destination_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X1Y7\"",
+              "ports": {
+                "C": "sys_clk",
+                "D": "clockdomainsrenamer0_inter[7]",
+                "Q": "clockdomainsrenamer0_dout[7]"
+              }
+            },
+            "classification": "PHASE_DEPENDENT_DETERMINISTIC_RX_MACRO_UNQUALIFIED",
+            "gate": "Requires clock relationship, placement/routing and phase/calibration qualification; no waiver or generic async replacement inferred"
+          },
+          {
+            "finding": {
+              "row": "4",
+              "rule": "CDC-1",
+              "severity": "Critical",
+              "description": "1-bit unknown CDC circuitry",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "FD_16/C",
+              "destination": "FD_17/D",
+              "source_clock": "genericsatellite_gtp58_rxoutclk",
+              "destination_clock": "sys_clk"
+            },
+            "source_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X0Y8\"",
+              "ports": {
+                "C": "rtio_rx0_clk",
+                "D": "clockdomainsrenamer0_din[8]",
+                "Q": "clockdomainsrenamer0_inter[8]"
+              }
+            },
+            "destination_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X1Y8\"",
+              "ports": {
+                "C": "sys_clk",
+                "D": "clockdomainsrenamer0_inter[8]",
+                "Q": "clockdomainsrenamer0_dout[8]"
+              }
+            },
+            "classification": "PHASE_DEPENDENT_DETERMINISTIC_RX_MACRO_UNQUALIFIED",
+            "gate": "Requires clock relationship, placement/routing and phase/calibration qualification; no waiver or generic async replacement inferred"
+          },
+          {
+            "finding": {
+              "row": "5",
+              "rule": "CDC-1",
+              "severity": "Critical",
+              "description": "1-bit unknown CDC circuitry",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "FD_18/C",
+              "destination": "FD_19/D",
+              "source_clock": "genericsatellite_gtp58_rxoutclk",
+              "destination_clock": "sys_clk"
+            },
+            "source_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X0Y9\"",
+              "ports": {
+                "C": "rtio_rx0_clk",
+                "D": "clockdomainsrenamer0_din[9]",
+                "Q": "clockdomainsrenamer0_inter[9]"
+              }
+            },
+            "destination_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X1Y9\"",
+              "ports": {
+                "C": "sys_clk",
+                "D": "clockdomainsrenamer0_inter[9]",
+                "Q": "clockdomainsrenamer0_dout[9]"
+              }
+            },
+            "classification": "PHASE_DEPENDENT_DETERMINISTIC_RX_MACRO_UNQUALIFIED",
+            "gate": "Requires clock relationship, placement/routing and phase/calibration qualification; no waiver or generic async replacement inferred"
+          },
+          {
+            "finding": {
+              "row": "6",
+              "rule": "CDC-1",
+              "severity": "Critical",
+              "description": "1-bit unknown CDC circuitry",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "FD_20/C",
+              "destination": "FD_21/D",
+              "source_clock": "genericsatellite_gtp58_rxoutclk",
+              "destination_clock": "sys_clk"
+            },
+            "source_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X0Y10\"",
+              "ports": {
+                "C": "rtio_rx0_clk",
+                "D": "clockdomainsrenamer0_din[10]",
+                "Q": "clockdomainsrenamer0_inter[10]"
+              }
+            },
+            "destination_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X1Y10\"",
+              "ports": {
+                "C": "sys_clk",
+                "D": "clockdomainsrenamer0_inter[10]",
+                "Q": "clockdomainsrenamer0_dout[10]"
+              }
+            },
+            "classification": "PHASE_DEPENDENT_DETERMINISTIC_RX_MACRO_UNQUALIFIED",
+            "gate": "Requires clock relationship, placement/routing and phase/calibration qualification; no waiver or generic async replacement inferred"
+          },
+          {
+            "finding": {
+              "row": "7",
+              "rule": "CDC-1",
+              "severity": "Critical",
+              "description": "1-bit unknown CDC circuitry",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "FD_22/C",
+              "destination": "FD_23/D",
+              "source_clock": "genericsatellite_gtp58_rxoutclk",
+              "destination_clock": "sys_clk"
+            },
+            "source_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X0Y11\"",
+              "ports": {
+                "C": "rtio_rx0_clk",
+                "D": "clockdomainsrenamer0_din[11]",
+                "Q": "clockdomainsrenamer0_inter[11]"
+              }
+            },
+            "destination_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X1Y11\"",
+              "ports": {
+                "C": "sys_clk",
+                "D": "clockdomainsrenamer0_inter[11]",
+                "Q": "clockdomainsrenamer0_dout[11]"
+              }
+            },
+            "classification": "PHASE_DEPENDENT_DETERMINISTIC_RX_MACRO_UNQUALIFIED",
+            "gate": "Requires clock relationship, placement/routing and phase/calibration qualification; no waiver or generic async replacement inferred"
+          },
+          {
+            "finding": {
+              "row": "8",
+              "rule": "CDC-1",
+              "severity": "Critical",
+              "description": "1-bit unknown CDC circuitry",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "FD_24/C",
+              "destination": "FD_25/D",
+              "source_clock": "genericsatellite_gtp58_rxoutclk",
+              "destination_clock": "sys_clk"
+            },
+            "source_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X0Y12\"",
+              "ports": {
+                "C": "rtio_rx0_clk",
+                "D": "clockdomainsrenamer0_din[12]",
+                "Q": "clockdomainsrenamer0_inter[12]"
+              }
+            },
+            "destination_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X1Y12\"",
+              "ports": {
+                "C": "sys_clk",
+                "D": "clockdomainsrenamer0_inter[12]",
+                "Q": "clockdomainsrenamer0_dout[12]"
+              }
+            },
+            "classification": "PHASE_DEPENDENT_DETERMINISTIC_RX_MACRO_UNQUALIFIED",
+            "gate": "Requires clock relationship, placement/routing and phase/calibration qualification; no waiver or generic async replacement inferred"
+          },
+          {
+            "finding": {
+              "row": "9",
+              "rule": "CDC-1",
+              "severity": "Critical",
+              "description": "1-bit unknown CDC circuitry",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "FD_26/C",
+              "destination": "FD_27/D",
+              "source_clock": "genericsatellite_gtp58_rxoutclk",
+              "destination_clock": "sys_clk"
+            },
+            "source_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X0Y13\"",
+              "ports": {
+                "C": "rtio_rx0_clk",
+                "D": "clockdomainsrenamer0_din[13]",
+                "Q": "clockdomainsrenamer0_inter[13]"
+              }
+            },
+            "destination_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X1Y13\"",
+              "ports": {
+                "C": "sys_clk",
+                "D": "clockdomainsrenamer0_inter[13]",
+                "Q": "clockdomainsrenamer0_dout[13]"
+              }
+            },
+            "classification": "PHASE_DEPENDENT_DETERMINISTIC_RX_MACRO_UNQUALIFIED",
+            "gate": "Requires clock relationship, placement/routing and phase/calibration qualification; no waiver or generic async replacement inferred"
+          },
+          {
+            "finding": {
+              "row": "10",
+              "rule": "CDC-1",
+              "severity": "Critical",
+              "description": "1-bit unknown CDC circuitry",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "FD_28/C",
+              "destination": "FD_29/D",
+              "source_clock": "genericsatellite_gtp58_rxoutclk",
+              "destination_clock": "sys_clk"
+            },
+            "source_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X0Y14\"",
+              "ports": {
+                "C": "rtio_rx0_clk",
+                "D": "clockdomainsrenamer0_din[14]",
+                "Q": "clockdomainsrenamer0_inter[14]"
+              }
+            },
+            "destination_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X1Y14\"",
+              "ports": {
+                "C": "sys_clk",
+                "D": "clockdomainsrenamer0_inter[14]",
+                "Q": "clockdomainsrenamer0_dout[14]"
+              }
+            },
+            "classification": "PHASE_DEPENDENT_DETERMINISTIC_RX_MACRO_UNQUALIFIED",
+            "gate": "Requires clock relationship, placement/routing and phase/calibration qualification; no waiver or generic async replacement inferred"
+          },
+          {
+            "finding": {
+              "row": "11",
+              "rule": "CDC-1",
+              "severity": "Critical",
+              "description": "1-bit unknown CDC circuitry",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "FD_30/C",
+              "destination": "FD_31/D",
+              "source_clock": "genericsatellite_gtp58_rxoutclk",
+              "destination_clock": "sys_clk"
+            },
+            "source_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X0Y15\"",
+              "ports": {
+                "C": "rtio_rx0_clk",
+                "D": "clockdomainsrenamer0_din[15]",
+                "Q": "clockdomainsrenamer0_inter[15]"
+              }
+            },
+            "destination_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X1Y15\"",
+              "ports": {
+                "C": "sys_clk",
+                "D": "clockdomainsrenamer0_inter[15]",
+                "Q": "clockdomainsrenamer0_dout[15]"
+              }
+            },
+            "classification": "PHASE_DEPENDENT_DETERMINISTIC_RX_MACRO_UNQUALIFIED",
+            "gate": "Requires clock relationship, placement/routing and phase/calibration qualification; no waiver or generic async replacement inferred"
+          },
+          {
+            "finding": {
+              "row": "12",
+              "rule": "CDC-1",
+              "severity": "Critical",
+              "description": "1-bit unknown CDC circuitry",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "FD_32/C",
+              "destination": "FD_33/D",
+              "source_clock": "genericsatellite_gtp58_rxoutclk",
+              "destination_clock": "sys_clk"
+            },
+            "source_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X0Y16\"",
+              "ports": {
+                "C": "rtio_rx0_clk",
+                "D": "clockdomainsrenamer0_din[16]",
+                "Q": "clockdomainsrenamer0_inter[16]"
+              }
+            },
+            "destination_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X1Y16\"",
+              "ports": {
+                "C": "sys_clk",
+                "D": "clockdomainsrenamer0_inter[16]",
+                "Q": "clockdomainsrenamer0_dout[16]"
+              }
+            },
+            "classification": "PHASE_DEPENDENT_DETERMINISTIC_RX_MACRO_UNQUALIFIED",
+            "gate": "Requires clock relationship, placement/routing and phase/calibration qualification; no waiver or generic async replacement inferred"
+          },
+          {
+            "finding": {
+              "row": "21",
+              "rule": "CDC-1",
+              "severity": "Critical",
+              "description": "1-bit unknown CDC circuitry",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "FD_4/C",
+              "destination": "FD_5/D",
+              "source_clock": "genericsatellite_gtp58_rxoutclk",
+              "destination_clock": "sys_clk"
+            },
+            "source_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X0Y2\"",
+              "ports": {
+                "C": "rtio_rx0_clk",
+                "D": "clockdomainsrenamer0_din[2]",
+                "Q": "clockdomainsrenamer0_inter[2]"
+              }
+            },
+            "destination_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X1Y2\"",
+              "ports": {
+                "C": "sys_clk",
+                "D": "clockdomainsrenamer0_inter[2]",
+                "Q": "clockdomainsrenamer0_dout[2]"
+              }
+            },
+            "classification": "PHASE_DEPENDENT_DETERMINISTIC_RX_MACRO_UNQUALIFIED",
+            "gate": "Requires clock relationship, placement/routing and phase/calibration qualification; no waiver or generic async replacement inferred"
+          },
+          {
+            "finding": {
+              "row": "22",
+              "rule": "CDC-1",
+              "severity": "Critical",
+              "description": "1-bit unknown CDC circuitry",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "FD_50/C",
+              "destination": "FD_51/D",
+              "source_clock": "genericsatellite_gtp58_rxoutclk",
+              "destination_clock": "sys_clk"
+            },
+            "source_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X0Y25\"",
+              "ports": {
+                "C": "rtio_rx0_clk",
+                "D": "clockdomainsrenamer0_din[25]",
+                "Q": "clockdomainsrenamer0_inter[25]"
+              }
+            },
+            "destination_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X1Y25\"",
+              "ports": {
+                "C": "sys_clk",
+                "D": "clockdomainsrenamer0_inter[25]",
+                "Q": "clockdomainsrenamer0_dout[25]"
+              }
+            },
+            "classification": "PHASE_DEPENDENT_DETERMINISTIC_RX_MACRO_UNQUALIFIED",
+            "gate": "Requires clock relationship, placement/routing and phase/calibration qualification; no waiver or generic async replacement inferred"
+          },
+          {
+            "finding": {
+              "row": "23",
+              "rule": "CDC-1",
+              "severity": "Critical",
+              "description": "1-bit unknown CDC circuitry",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "FD_6/C",
+              "destination": "FD_7/D",
+              "source_clock": "genericsatellite_gtp58_rxoutclk",
+              "destination_clock": "sys_clk"
+            },
+            "source_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X0Y3\"",
+              "ports": {
+                "C": "rtio_rx0_clk",
+                "D": "clockdomainsrenamer0_din[3]",
+                "Q": "clockdomainsrenamer0_inter[3]"
+              }
+            },
+            "destination_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X1Y3\"",
+              "ports": {
+                "C": "sys_clk",
+                "D": "clockdomainsrenamer0_inter[3]",
+                "Q": "clockdomainsrenamer0_dout[3]"
+              }
+            },
+            "classification": "PHASE_DEPENDENT_DETERMINISTIC_RX_MACRO_UNQUALIFIED",
+            "gate": "Requires clock relationship, placement/routing and phase/calibration qualification; no waiver or generic async replacement inferred"
+          },
+          {
+            "finding": {
+              "row": "24",
+              "rule": "CDC-1",
+              "severity": "Critical",
+              "description": "1-bit unknown CDC circuitry",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "FD_8/C",
+              "destination": "FD_9/D",
+              "source_clock": "genericsatellite_gtp58_rxoutclk",
+              "destination_clock": "sys_clk"
+            },
+            "source_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X0Y4\"",
+              "ports": {
+                "C": "rtio_rx0_clk",
+                "D": "clockdomainsrenamer0_din[4]",
+                "Q": "clockdomainsrenamer0_inter[4]"
+              }
+            },
+            "destination_primitive": {
+              "attributes": "HU_SET = \"drtio_rx_synchronizer\", RLOC = \"X1Y4\"",
+              "ports": {
+                "C": "sys_clk",
+                "D": "clockdomainsrenamer0_inter[4]",
+                "Q": "clockdomainsrenamer0_dout[4]"
+              }
+            },
+            "classification": "PHASE_DEPENDENT_DETERMINISTIC_RX_MACRO_UNQUALIFIED",
+            "gate": "Requires clock relationship, placement/routing and phase/calibration qualification; no waiver or generic async replacement inferred"
+          }
+        ],
+        "other_critical_classifications": {
+          "CDC-13": "SiPhaser CSR control to synthesized BUFGMUX CE0/CE1; clock switching protocol unqualified",
+          "CDC-10": "GTP startup/status/reset combinational fan-in before synchronizer; exact gate connectivity needs review"
+        },
+        "timing_checks": {
+          "no_clock": 0,
+          "constant_clock": 0,
+          "pulse_width_clock": 3,
+          "unconstrained_internal_endpoints": 0,
+          "no_input_delay": 21,
+          "no_output_delay": 55,
+          "multiple_clock": 77,
+          "generated_clocks": 0,
+          "loops": 0,
+          "partial_input_delay": 0,
+          "partial_output_delay": 0,
+          "latch_loops": 0
+        },
+        "input_hashes": {
+          "candidate.dcp": "c935c2348fba80527ee1cce37826ddaaa4d8b0f1f536ba53811561c0f4dfb56e",
+          "report.tcl": "439f0d66588c878cdade0dd596e73938c9b12d72ddcb2426e6ffac8b57061dc5"
+        },
+        "top_verilog_sha256": "29134cc3d6b4f79beb3afe56d4e36be858c7d9d74fa4067af941aa4c50564cba",
+        "loaded_xdc_matches_parent": true,
+        "artifact_hashes": {
+          "clocks.rpt": "8a41a4e8f40826cbeff58d486236c6d94d5edf864ca316598da1ce6aa296c16e",
+          "check_timing.rpt": "61732162c349e0f5d575a1d182e94ad5b54358f3dffe251e4e5672c982197b46",
+          "scope.txt": "b1937756e0973c9011f855fa05fcdc63e733ccb7ab2c996f4db986bb0ea39233",
+          "cdc_details.rpt": "8d398247937ca04bb22d7ef2d0f63ee5bbd8f3a2185edf8ec35cbe2ff0325c3a",
+          "loaded_candidate.xdc": "436c9eb2b35fab1d29186bc9740aaa5471102ae2501201540ff89614b9079a4d",
+          "cdc_summary.rpt": "33b31168fee5c0d6860baebfa1ebf03a677c5120239f46815fbbd02a2d2b9309"
+        },
+        "hardware_access": false,
+        "cdc_qualified": false
+      }
+    ],
+    "archived_sources": {
+      "closure_job": "80c11ccacf594c3d847602bf22ae9c40",
+      "archive_sha256": "008c0f66394e709eae3e56bb750e4bdefc7bc61762ea0a0a1388c43ddb1e4cbd",
+      "source_manifest_sha256": "d3ffe7d84406b8129c1f094f029829c37ffb2495f9344f05e99eec78b8e21017",
+      "sources": [
+        {
+          "archive_path": "deps/artiq/gateware/drtio/rx_synchronizer.py",
+          "sha256": "6b3acd54e87805523ee37e472a33f7625f432294f73c9d361922e1a3b6382f01",
+          "local_reference": "/srv/codex-hil-data/artiq-zynqmp/reference/artiq/artiq/gateware/drtio/rx_synchronizer.py",
+          "reference_byte_exact": true
+        },
+        {
+          "archive_path": "deps/artiq/gateware/drtio/siphaser.py",
+          "sha256": "a8c4d9c6df50c04e88a606819011fb29cbd422a16815c7a0209b6412e62b360c",
+          "local_reference": "/srv/codex-hil-data/artiq-zynqmp/reference/artiq/artiq/gateware/drtio/siphaser.py",
+          "reference_byte_exact": true
+        },
+        {
+          "archive_path": "deps/artiq/gateware/drtio/transceiver/gtp_7series_init.py",
+          "sha256": "935512227720f000ea18d5420d4f32b7a1c1dde6ea1b894199501023d6b0a4b7",
+          "local_reference": "/srv/codex-hil-data/artiq-zynqmp/reference/artiq/artiq/gateware/drtio/transceiver/gtp_7series_init.py",
+          "reference_byte_exact": true
+        }
+      ],
+      "interpretation": "Actual archived RX source describes a relatively placed deterministic two-clock FD macro with phase adjustment requirement. This documents intent, not current placement/phase safety. SiPhaser and GTP source intent similarly does not qualify remaining CDC paths."
+    },
+    "findings": "Both fixtures16CDC1mapbyte-exactto HU_SET/RLOC deterministic RX FD pairs, each first.Q wiredsecond.D. SiPhaser clockmux2CDC13, GTPstatus/reset CDC10v11=3/v21=4. Source intent is not phase/placement safety proof.",
+    "timing_limits": "No missing register clocks or unconstrained internal endpoints reported; I/O delays absent21inputs/56or55outputs, multipleclock77pins, pulsewidth2or3 stillrequire separate review.",
+    "next": "Read-only exact candidate netlist fan-in/primitive attributes for reported clockmux controls and GTPstatus/reset endpoints; preserve deterministic RX architecture and its phase/placement qualification gate. No waivers or ASYNC_REG additions based on report counts alone.",
+    "hardware_access": false,
+    "cdc_qualified": false
   }
 }
