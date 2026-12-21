@@ -8050,5 +8050,69 @@
     "next": "Qualify isolated original/candidate clock-mux primitive mapping and clock-switch behavior with current tools before any full-fixture rebuild; separately design registered GTPstatus/reset functional checks. Preserve deterministic RX phase/placement qualification gate.",
     "hardware_access": false,
     "deployment": false
+  },
+  "clockmux_isolated_test_jobs_20261221": {
+    "jobs": [
+      {
+        "task": "kasli-clockmux-vendor-sim-20261221-v1",
+        "receipt": "{\n  \"id\": \"af690686efc64d31971f5dc2faa45336\",\n  \"server\": \"s10\",\n  \"transfer\": {\n    \"files\": 8,\n    \"uploaded_blobs\": 7,\n    \"uploaded_bytes\": 35517\n  }\n}\n",
+        "request": "request_id=480454bca19640c19c9567da11778fa2\n",
+        "input_hashes": {
+          "run.py": "01bde451312194c18f0b62be50e2688befd386c3021dc989b01162822c6edd8c",
+          "tb.v": "c6da08f8abe05c9b30d9f7a437d1573d370e4a4b57e72d1f6fe1e84e742bc826",
+          "vendor-binding.json": "0b7961f6708bca01fc3be757d7e30c08d9c8a4110cfc0b4284650d34f1a4abe9",
+          "vendor/BUFGMUX.v": "85b8d8725828c3925737fd489307f2add02278b3114bc04a7b45e61732981896",
+          "vendor/BUFGMUX_CTRL.v": "6d8e0b36aac0a29a456540ba7ddb9777e6f3e2d4314019649c25eaec5f701026",
+          "vendor/BUFGCTRL.v": "e439eabc886aa415eec45d9689c67661c0ffe4f8cbcb83359404fd75c5522111",
+          "vendor/INV.v": "f8c8f2b93daa064c911b144a0d1aad58656d638e24eabfd714ae219a1cfc5197",
+          "vendor/glbl.v": "6270251cf35e1fce3119fc79f8fb968912f7983027e43cf030409ba68f048936"
+        },
+        "profile": "open-eda",
+        "job_id": "af690686efc64d31971f5dc2faa45336"
+      },
+      {
+        "task": "kasli-clockmux-mapping-20261221-v1",
+        "receipt": "{\n  \"id\": \"bed956128f0949699f5672c820323500\",\n  \"server\": \"s10\",\n  \"transfer\": {\n    \"files\": 4,\n    \"uploaded_blobs\": 4,\n    \"uploaded_bytes\": 2744\n  }\n}\n",
+        "request": "request_id=d00000cf9e6a45d2a0a99aae449caafa\n",
+        "input_hashes": {
+          "probe.tcl": "0c3dbd6194d00aea69cff92fb3ff87bc3bd0a404988369f594d9abbedc0b81d3",
+          "top_BUFGMUX.v": "1fc28a3ee2c2277571aea04f648740d361029e0de2c99e0b73060f04f3fa75e6",
+          "top_BUFGMUX_CTRL.v": "00a2d7a3680e127592b47726eef0c8cd3e83197b0e96608768fe57b424b56335",
+          "clocks.xdc": "8db571cdfc7e668a68fe6081b39db416cb9f54618b807dc3430b0fd16a9ac517"
+        },
+        "profile": "vivado",
+        "job_id": "bed956128f0949699f5672c820323500"
+      }
+    ],
+    "vendor_binding": {
+      "origin": "Existing preserved Vivado2025.2 installation; selected files copied byte-exact, no package install",
+      "files": {
+        "BUFGMUX.v": {
+          "source": "/srv/codex-hil-data/toolchains/amd/Xilinx/2025.2/Vivado/data/verilog/src/retarget/BUFGMUX.v",
+          "sha256": "85b8d8725828c3925737fd489307f2add02278b3114bc04a7b45e61732981896"
+        },
+        "BUFGMUX_CTRL.v": {
+          "source": "/srv/codex-hil-data/toolchains/amd/Xilinx/2025.2/Vivado/data/verilog/src/retarget/BUFGMUX_CTRL.v",
+          "sha256": "6d8e0b36aac0a29a456540ba7ddb9777e6f3e2d4314019649c25eaec5f701026"
+        },
+        "BUFGCTRL.v": {
+          "source": "/srv/codex-hil-data/toolchains/amd/Xilinx/2025.2/Vivado/data/verilog/src/unisims/BUFGCTRL.v",
+          "sha256": "e439eabc886aa415eec45d9689c67661c0ffe4f8cbcb83359404fd75c5522111"
+        },
+        "INV.v": {
+          "source": "/srv/codex-hil-data/toolchains/amd/Xilinx/2025.2/Vivado/data/verilog/src/unisims/INV.v",
+          "sha256": "f8c8f2b93daa064c911b144a0d1aad58656d638e24eabfd714ae219a1cfc5197"
+        },
+        "glbl.v": {
+          "source": "/srv/codex-hil-data/toolchains/amd/Xilinx/2025.2/Vivado/data/verilog/src/glbl.v",
+          "sha256": "6270251cf35e1fce3119fc79f8fb968912f7983027e43cf030409ba68f048936"
+        }
+      },
+      "simulation_device_override": "7SERIES through testbench defparam; vendor files unchanged"
+    },
+    "physical_scope": "No hardware or fullfixture qualification",
+    "scope": "Separate isolated mapping and finite functional vendor model tests.256selectchanges/2idealdriftingclocks/7SERIES override inTB, vendorsourcesunmodified andhashbound; oldshortpulse observationnotrequiredfailure. Stable-output sampling avoids10ps edge races and requires>=7680samples. Mapping onlyprimitive type differs.",
+    "next": "Collect actual simulation/mapping results and verify input hashes, clock-mux CE/S pin drivers/inversions and selected clock pulse observations. No fullfixture/HW or metastability/timing qualification inferred.",
+    "hardware_access": false
   }
 }
