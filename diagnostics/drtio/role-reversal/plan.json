@@ -63,7 +63,7 @@
     "/srv/codex-hil-data/artiq-zynqmp/work/kasli-master/artiq/gateware/targets/kasli.py": "4abb4c8c27c8192fa8f919988486ea9bace401401e6726374e63e5766bc3b1b7",
     "/srv/codex-hil-data/artiq-zynqmp/work/kasli-master/artiq/gateware/drtio/core.py": "12ed3fee864879c4dba4e1302f8f8ebf0d116376bc87e3ff099780104f0deb1d"
   },
-  "next_safe_offline": "Collect and independently review new-source combined constraint jobs a8cd611d89df4963882c93e7f0110431 / d79f569a9d844610bcfba0528770cae4 using fresh 16 guard slacks and current 23/24 clock signatures. Resolve omitted effective S1 inversion separately; no clock-switch/CDC/physical qualification or hardware access.",
+  "next_safe_offline": "Collect/review v21 combined job d79f569a9d844610bcfba0528770cae4 against fresh clock/guard references, and exact BUFGCTRL leaf/default-override export job 2bc1f00b8f534f48b4fe514d969b824c. Do not equate empty S1 property with zero or claim CDC/phase/physical qualification. No hardware access.",
   "hardware_accessed": false,
   "isolated_master_backend": {
     "status": "THREE_SIMULATION_TESTS_PASS",
