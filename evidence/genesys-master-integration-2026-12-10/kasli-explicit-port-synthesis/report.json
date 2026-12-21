@@ -6572,5 +6572,184 @@
     "next": "Read-only exact candidate netlist fan-in/primitive attributes for reported clockmux controls and GTPstatus/reset endpoints; preserve deterministic RX architecture and its phase/placement qualification gate. No waivers or ASYNC_REG additions based on report counts alone.",
     "hardware_access": false,
     "cdc_qualified": false
+  },
+  "actual_control_cdc_cone_jobs_20261221": {
+    "jobs": [
+      {
+        "fixture": "v1.1",
+        "receipt": "{\n  \"id\": \"4f4f69f1a0024033bedd089678dd1daa\",\n  \"server\": \"s10\",\n  \"transfer\": {\n    \"files\": 4,\n    \"uploaded_blobs\": 3,\n    \"uploaded_bytes\": 5793\n  }\n}\n",
+        "request": "request_id=ab92dbe74f38413680dd052602f079ee\n",
+        "binding": {
+          "fixture": "v1.1",
+          "parent_candidate_job": "7597936dff2240da97b30a69c2bb983b",
+          "source_cdc_job": "6ee8bcff055b4118a15e8f8dfe3a6c71",
+          "candidate_dcp_sha256": "752d3373c9b7056f2ca6a5bf479282a1d4edbc183f94dd3d807e666016a2fb22",
+          "targets": [
+            {
+              "row": "1",
+              "rule": "CDC-13",
+              "severity": "Critical",
+              "description": "1-bit CDC path on a non-FD primitive",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "siphaser_storage_full_reg/C",
+              "destination": "BUFGMUX/CE0",
+              "source_clock": "sys_clk",
+              "destination_clock": "siphaser_mmcm_freerun_output_raw"
+            },
+            {
+              "row": "1",
+              "rule": "CDC-13",
+              "severity": "Critical",
+              "description": "1-bit CDC path on a non-FD primitive",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "siphaser_storage_full_reg/C",
+              "destination": "BUFGMUX/CE1",
+              "source_clock": "sys_clk",
+              "destination_clock": "siphaser_mmcm_ps_output"
+            },
+            {
+              "row": "2",
+              "rule": "CDC-10",
+              "severity": "Critical",
+              "description": "Combinational logic detected before a synchronizer",
+              "depth": "2",
+              "exception": "Asynch Clock Groups",
+              "source": "clockdomainsrenamer0_state0_reg[3]/C",
+              "destination": "FDPE/PRE",
+              "source_clock": "genericsatellite_crg_pll_clk_bootstrap",
+              "destination_clock": "sys_clk"
+            },
+            {
+              "row": "4",
+              "rule": "CDC-10",
+              "severity": "Critical",
+              "description": "Combinational logic detected before a synchronizer",
+              "depth": "2",
+              "exception": "Asynch Clock Groups",
+              "source": "clockdomainsrenamer0_state0_reg[3]/C",
+              "destination": "xilinxmultiregimpl13_regs0_reg/D",
+              "source_clock": "genericsatellite_crg_pll_clk_bootstrap",
+              "destination_clock": "sys_clk"
+            },
+            {
+              "row": "6",
+              "rule": "CDC-10",
+              "severity": "Critical",
+              "description": "Combinational logic detected before a synchronizer",
+              "depth": "2",
+              "exception": "Asynch Clock Groups",
+              "source": "FSM_sequential_clockdomainsrenamer1_state0_reg[1]/C",
+              "destination": "xilinxmultiregimpl26_regs0_reg/D",
+              "source_clock": "genericsatellite_crg_pll_clk_bootstrap",
+              "destination_clock": "sys_clk"
+            }
+          ]
+        },
+        "input_hashes": {
+          "candidate.dcp": "752d3373c9b7056f2ca6a5bf479282a1d4edbc183f94dd3d807e666016a2fb22",
+          "targets.tsv": "63d7734829edd42957db88910aa623e76d542da095c6e3c16ba8e97b19ee79f8",
+          "audit.tcl": "66615cef3bd373f72f3b67fc146a653b34ef6938987f75bcdf650ac47e7e9ed2",
+          "binding.json": "1e1173fdbbdec92205a4eefead43526eef31de42580ec2302c240f38a95d61b5"
+        },
+        "job_id": "4f4f69f1a0024033bedd089678dd1daa"
+      },
+      {
+        "fixture": "v2.1",
+        "receipt": "{\n  \"id\": \"0605523e39c144228601438eec7d2a7d\",\n  \"server\": \"s10\",\n  \"transfer\": {\n    \"files\": 4,\n    \"uploaded_blobs\": 2,\n    \"uploaded_bytes\": 3346\n  }\n}\n",
+        "request": "request_id=9fde2996593b4fc6a50ce2c6a5151059\n",
+        "binding": {
+          "fixture": "v2.1",
+          "parent_candidate_job": "762c8ad53b4c425ea4a7d6d33a0b116b",
+          "source_cdc_job": "d0d15108a7414afa98038a356125f416",
+          "candidate_dcp_sha256": "c935c2348fba80527ee1cce37826ddaaa4d8b0f1f536ba53811561c0f4dfb56e",
+          "targets": [
+            {
+              "row": "1",
+              "rule": "CDC-13",
+              "severity": "Critical",
+              "description": "1-bit CDC path on a non-FD primitive",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "genericsatellite_siphaser_storage_full_reg/C",
+              "destination": "BUFGMUX/CE0",
+              "source_clock": "sys_clk",
+              "destination_clock": "genericsatellite_siphaser_mmcm_freerun_output_raw"
+            },
+            {
+              "row": "1",
+              "rule": "CDC-13",
+              "severity": "Critical",
+              "description": "1-bit CDC path on a non-FD primitive",
+              "depth": "0",
+              "exception": "Asynch Clock Groups",
+              "source": "genericsatellite_siphaser_storage_full_reg/C",
+              "destination": "BUFGMUX/CE1",
+              "source_clock": "sys_clk",
+              "destination_clock": "genericsatellite_siphaser_mmcm_ps_output"
+            },
+            {
+              "row": "2",
+              "rule": "CDC-10",
+              "severity": "Critical",
+              "description": "Combinational logic detected before a synchronizer",
+              "depth": "2",
+              "exception": "Asynch Clock Groups",
+              "source": "clockdomainsrenamer0_state0_reg[2]/C",
+              "destination": "FDPE/PRE",
+              "source_clock": "genericsatellite_genericsatellite_crg_pll_clk_bootstrap",
+              "destination_clock": "sys_clk"
+            },
+            {
+              "row": "4",
+              "rule": "CDC-10",
+              "severity": "Critical",
+              "description": "Combinational logic detected before a synchronizer",
+              "depth": "2",
+              "exception": "Asynch Clock Groups",
+              "source": "clockdomainsrenamer0_state0_reg[2]/C",
+              "destination": "xilinxmultiregimpl13_regs0_reg/D",
+              "source_clock": "genericsatellite_genericsatellite_crg_pll_clk_bootstrap",
+              "destination_clock": "sys_clk"
+            },
+            {
+              "row": "6",
+              "rule": "CDC-10",
+              "severity": "Critical",
+              "description": "Combinational logic detected before a synchronizer",
+              "depth": "2",
+              "exception": "Asynch Clock Groups",
+              "source": "FSM_sequential_clockdomainsrenamer1_state0_reg[1]/C",
+              "destination": "xilinxmultiregimpl26_regs0_reg/D",
+              "source_clock": "genericsatellite_genericsatellite_crg_pll_clk_bootstrap",
+              "destination_clock": "sys_clk"
+            },
+            {
+              "row": "9",
+              "rule": "CDC-10",
+              "severity": "Critical",
+              "description": "Combinational logic detected before a synchronizer",
+              "depth": "2",
+              "exception": "Asynch Clock Groups",
+              "source": "FSM_sequential_clockdomainsrenamer2_state0_reg[1]/C",
+              "destination": "xilinxmultiregimpl39_regs0_reg/D",
+              "source_clock": "genericsatellite_genericsatellite_crg_pll_clk_bootstrap",
+              "destination_clock": "sys_clk"
+            }
+          ]
+        },
+        "input_hashes": {
+          "candidate.dcp": "c935c2348fba80527ee1cce37826ddaaa4d8b0f1f536ba53811561c0f4dfb56e",
+          "targets.tsv": "034ae1e96a7c82f3d4e68b9e909e08a4714d47ba882177beda328f69b0cd0432",
+          "audit.tcl": "66615cef3bd373f72f3b67fc146a653b34ef6938987f75bcdf650ac47e7e9ed2",
+          "binding.json": "64757a4a6f598382169cbae6b8b2d7950f471a3fa3fa6f5c53a57c4a7ecb34c9"
+        },
+        "job_id": "0605523e39c144228601438eec7d2a7d"
+      }
+    ],
+    "scope": "Read-only exact reported5v11/6v21 CDC10/13 endpoints; primitive attrs+pins/drivers,4logic-level cone max128cells and256startpoints. Only LUT INIT in control cones, no BRAM data or whole design dump.",
+    "next": "Collect hash-bound cone inventories, identify source registration/reset and mux control topology, then choose targeted functional qualification; do not waive deterministic RX phase/placement requirement.",
+    "hardware_access": false
   }
 }
