@@ -30,7 +30,10 @@ def review(collection, inputs):
         assert pins[name][4] == 'FDRE', pins[name]
     assert pins['S0'][3] == pins['S1'][3], 'Selection drivers differ'
     props = {row[1]: row[2] for row in rows if row[0] == 'PROPERTY'}
-    assert props == {'IS_S0_INVERTED': '1', 'IS_S1_INVERTED': '0'}, props
+    assert props['IS_S0_INVERTED'] in {'1', "1'b1"}, props
+    assert props['IS_S1_INVERTED'] in {'', '0', "1'b0"}, props
+    # An omitted property is not evidence of its effective default.
+    polarity_qualified = props['IS_S1_INVERTED'] in {'0', "1'b0"}
     prior = [line.split('\t') for line in (inputs / 'prior_guards.tsv').read_text().splitlines()]
     guards = [line.split('\t') for line in (artifacts / 'fresh_guards.tsv').read_text().splitlines()]
     assert len(guards) == len(prior) == 16
@@ -43,12 +46,13 @@ def review(collection, inputs):
     assert (artifacts / 'scope.txt').read_text().strip() == 'READ_ONLY_NEW_SOURCE_BASELINE_NO_CONSTRAINT_CHANGE_NO_ROUTE_NO_HARDWARE'
     for name in ['loaded.xdc', 'check_timing.rpt', 'cdc_details.rpt']:
         assert (artifacts / name).stat().st_size > 0, name
-    return {'status': 'NEW_SOURCE_MUX_MAPPING_AND_BASELINE_REVIEWED',
+    return {'status': 'NEW_SOURCE_MUX_CONNECTIVITY_AND_BASELINE_REVIEWED',
             'job_id': job['id'], 'fixture': binding['fixture'],
             'input_hashes': job['spec']['inputs'],
             'artifact_hashes': {p.name: sha(p) for p in artifacts.iterdir() if p.is_file()},
             'fresh_timed_guards': 16, 'clock_count': len(clocks),
-            'mux_selection_driver': pins['S0'][3], 'inversions': props,
+            'mux_selection_driver': pins['S0'][3], 'inversions': props, 'polarity_qualified': polarity_qualified,
+            'unresolved': [] if polarity_qualified else ['Effective S1 inversion not exported by get_property'],
             'accounting': job['result'], 'hardware_access': False,
             'cdc_qualified': False, 'timing_qualified': False,
             'scope': 'Actual synthesized control topology and fresh baseline only; no CDC waiver or phase/physical qualification.'}

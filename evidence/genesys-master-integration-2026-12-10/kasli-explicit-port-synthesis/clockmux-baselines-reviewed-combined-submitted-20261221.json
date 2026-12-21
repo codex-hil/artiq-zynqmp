@@ -1,0 +1,200 @@
+{
+  "status": "FRESH_BASELINES_REVIEWED_COMBINED_JOBS_SUBMITTED",
+  "reviews": [
+    {
+      "status": "NEW_SOURCE_MUX_CONNECTIVITY_AND_BASELINE_REVIEWED",
+      "job_id": "ccc4ab8709e3484f97e7ee2fa1652cc6",
+      "fixture": "v1.1",
+      "input_hashes": {
+        "audit.tcl": "0a3782e91348291132d25b1ac69aece1aa2e613d5329a885c879c63e321cff00",
+        "binding.json": "906a55400248e8c25c5fc2ebee219981d2f61cd824b49c54c7d371c615ad2b47",
+        "inventory.tsv": "4cf5431c6b65dcf91d49eb21f7237cae625bee0297164f9005c3955df40be576",
+        "prior_guards.tsv": "eb51f6b2e933e1e69541dc5a5e8e115fe55e60e19e58987863116f7f9e16b789",
+        "synth.dcp": "9c549746a89547a971b673c0817266fce38f9fd1377785a3e4fe0c5af7dbf9b1"
+      },
+      "artifact_hashes": {
+        "check_timing.rpt": "aa7abed436e1fbf80f75eb2d4c27cb59d56e487c7f5952a561a84a3e3de9c441",
+        "scope.txt": "03df7266a62c9e1c3610db90fcf5f92b7a7641658fb35346a9ce47483e888a7b",
+        "cdc_details.rpt": "2c9f48867082b2bed5b8f69e42d4106b53df807f85e58d706b5bfff406d62ed2",
+        "mux_pins.tsv": "589ee66670f0dda7e7e990697b0a013a20bd70f79f8744230748303823a88df5",
+        "fresh_guards.tsv": "eb51f6b2e933e1e69541dc5a5e8e115fe55e60e19e58987863116f7f9e16b789",
+        "clock_signature.tsv": "9cce42815faa688872675d1a2b8a5ea786443adf34a06db2194fee312d7ada17",
+        "loaded.xdc": "464fa4f84b770f3d16995bc6df65d3d690e9d5fea1e9638d8aa4fb990f4a21e9"
+      },
+      "fresh_timed_guards": 16,
+      "clock_count": 23,
+      "mux_selection_driver": "siphaser_storage_full_reg/Q",
+      "inversions": {
+        "IS_S0_INVERTED": "1'b1",
+        "IS_S1_INVERTED": ""
+      },
+      "polarity_qualified": false,
+      "unresolved": [
+        "Effective S1 inversion not exported by get_property"
+      ],
+      "accounting": {
+        "id": "ccc4ab8709e3484f97e7ee2fa1652cc6",
+        "started": "2026-12-21T17:55:23.328492+00:00",
+        "ended": "2026-12-21T17:56:58.034526+00:00",
+        "elapsed_seconds": 94.70601004362106,
+        "exit_code": 0,
+        "error": null,
+        "process_cpu_seconds": 94.092575,
+        "largest_process_peak_rss_kib": 2010732,
+        "inputs": {
+          "audit.tcl": "0a3782e91348291132d25b1ac69aece1aa2e613d5329a885c879c63e321cff00",
+          "binding.json": "906a55400248e8c25c5fc2ebee219981d2f61cd824b49c54c7d371c615ad2b47",
+          "inventory.tsv": "4cf5431c6b65dcf91d49eb21f7237cae625bee0297164f9005c3955df40be576",
+          "prior_guards.tsv": "eb51f6b2e933e1e69541dc5a5e8e115fe55e60e19e58987863116f7f9e16b789",
+          "synth.dcp": "9c549746a89547a971b673c0817266fce38f9fd1377785a3e4fe0c5af7dbf9b1"
+        },
+        "source_version": "23c5712+new-baseline-audit",
+        "activity_description": "Read-only actual new clock-mux source DCP: verify first-stage identities, capture fresh 16 timed guards and clock signature, require BUFGCTRL S-register/CE-high topology and report detailed CDC. No constraints/source edits, route, bitstream or HW.",
+        "activity_category": "research",
+        "compiler_cpu_seconds": 94.248537,
+        "compiler_cpu_hours": 0.026180149166666666,
+        "compiler_memory_peak_bytes": 1496170496,
+        "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+        "compiler_memory_events": {
+          "low": 0,
+          "high": 0,
+          "max": 0,
+          "oom": 0,
+          "oom_kill": 0,
+          "oom_group_kill": 0
+        },
+        "container_exit_code": 0,
+        "engine_reported_oom": false,
+        "container_oom_killed": false,
+        "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+        "container_started": "2026-12-21T18:55:23.258460148+01:00",
+        "container_finished": "2026-12-21T18:56:58.043321338+01:00",
+        "cpu_seconds": 95.460257,
+        "cpu_hours": 0.026516738055555555,
+        "memory_peak_bytes": 1523613696.0,
+        "systemd": {
+          "RuntimeMaxUSec": "6min",
+          "Result": "success",
+          "ExecMainStatus": "0",
+          "ControlGroup": "",
+          "MemoryPeak": "1523613696",
+          "CPUUsageNSec": "95460257000",
+          "CPUQuotaPerSecUSec": "1s",
+          "MemoryMax": "8589934592",
+          "MemorySwapMax": "0",
+          "LoadState": "loaded",
+          "ActiveState": "active",
+          "SubState": "exited"
+        },
+        "execution_started": "2026-12-21T18:55:23.258460148+01:00",
+        "execution_ended": "2026-12-21T18:56:58.043321338+01:00"
+      },
+      "hardware_access": false,
+      "cdc_qualified": false,
+      "timing_qualified": false,
+      "scope": "Actual synthesized control topology and fresh baseline only; no CDC waiver or phase/physical qualification.",
+      "initial_review_failure": "Strict decimal inversion assertion refused actual S0=1b1/S1=empty; raw artifacts preserved. Revised scope explicitly leaves S1 polarity unqualified."
+    },
+    {
+      "status": "NEW_SOURCE_MUX_CONNECTIVITY_AND_BASELINE_REVIEWED",
+      "job_id": "8c5c9fb750fb4533a6f41d98566a7c2c",
+      "fixture": "v2.1",
+      "input_hashes": {
+        "audit.tcl": "0a3782e91348291132d25b1ac69aece1aa2e613d5329a885c879c63e321cff00",
+        "binding.json": "84b7f435572a58ff61ba2e172dba8b2fad4c41144861bbc36c45a8cccc43329d",
+        "inventory.tsv": "8e7f045162f06b99885dd24759fd3fc2cc274df21761a2e0a2fdf2ee6468d5f8",
+        "prior_guards.tsv": "d17af057304ac164a2f74df28b448245611b31a7daa731f01973a3083999bf7b",
+        "synth.dcp": "d468bff69967ec22600947ebc7447d4bb667df8a4e78e52904bda72e7f12d344"
+      },
+      "artifact_hashes": {
+        "check_timing.rpt": "22e1cd17293bfa7824de3cc8d4f0b95c1b30cee43443f2267c603085ad8816e2",
+        "scope.txt": "03df7266a62c9e1c3610db90fcf5f92b7a7641658fb35346a9ce47483e888a7b",
+        "cdc_details.rpt": "c6626342d32524a4e5f2a4263d717855cc98039e0a8a8b1a35391f8333abad5d",
+        "mux_pins.tsv": "7f635ebe71df2645c995f9762ec467601d46bb1f1e66cd0054513b7d686031d6",
+        "fresh_guards.tsv": "d17af057304ac164a2f74df28b448245611b31a7daa731f01973a3083999bf7b",
+        "clock_signature.tsv": "552821d7dd8e595f5fde1bc2d67521985560d569af0778d74e0697194eaeecce",
+        "loaded.xdc": "53e6ec5e4bd47a11e3bbd54f582d1d01a483f106e2075f75cd2c1fad73830ac3"
+      },
+      "fresh_timed_guards": 16,
+      "clock_count": 24,
+      "mux_selection_driver": "genericsatellite_siphaser_storage_full_reg/Q",
+      "inversions": {
+        "IS_S0_INVERTED": "1'b1",
+        "IS_S1_INVERTED": ""
+      },
+      "polarity_qualified": false,
+      "unresolved": [
+        "Effective S1 inversion not exported by get_property"
+      ],
+      "accounting": {
+        "id": "8c5c9fb750fb4533a6f41d98566a7c2c",
+        "started": "2026-12-21T17:57:02.371762+00:00",
+        "ended": "2026-12-21T17:58:56.645137+00:00",
+        "elapsed_seconds": 114.27336635068059,
+        "exit_code": 0,
+        "error": null,
+        "process_cpu_seconds": 113.615534,
+        "largest_process_peak_rss_kib": 2086588,
+        "inputs": {
+          "audit.tcl": "0a3782e91348291132d25b1ac69aece1aa2e613d5329a885c879c63e321cff00",
+          "binding.json": "84b7f435572a58ff61ba2e172dba8b2fad4c41144861bbc36c45a8cccc43329d",
+          "inventory.tsv": "8e7f045162f06b99885dd24759fd3fc2cc274df21761a2e0a2fdf2ee6468d5f8",
+          "prior_guards.tsv": "d17af057304ac164a2f74df28b448245611b31a7daa731f01973a3083999bf7b",
+          "synth.dcp": "d468bff69967ec22600947ebc7447d4bb667df8a4e78e52904bda72e7f12d344"
+        },
+        "source_version": "23c5712+new-baseline-audit",
+        "activity_description": "Read-only actual new clock-mux source DCP: verify first-stage identities, capture fresh 16 timed guards and clock signature, require BUFGCTRL S-register/CE-high topology and report detailed CDC. No constraints/source edits, route, bitstream or HW.",
+        "activity_category": "research",
+        "compiler_cpu_seconds": 113.741274,
+        "compiler_cpu_hours": 0.031594798333333333,
+        "compiler_memory_peak_bytes": 1573072896,
+        "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+        "compiler_memory_events": {
+          "low": 0,
+          "high": 0,
+          "max": 0,
+          "oom": 0,
+          "oom_kill": 0,
+          "oom_group_kill": 0
+        },
+        "container_exit_code": 0,
+        "engine_reported_oom": false,
+        "container_oom_killed": false,
+        "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+        "container_started": "2026-12-21T18:57:02.322677595+01:00",
+        "container_finished": "2026-12-21T18:58:56.658012098+01:00",
+        "cpu_seconds": 115.084471,
+        "cpu_hours": 0.03196790861111111,
+        "memory_peak_bytes": 1601282048.0,
+        "systemd": {
+          "RuntimeMaxUSec": "6min",
+          "Result": "success",
+          "ExecMainStatus": "0",
+          "ControlGroup": "",
+          "MemoryPeak": "1601282048",
+          "CPUUsageNSec": "115084471000",
+          "CPUQuotaPerSecUSec": "1s",
+          "MemoryMax": "8589934592",
+          "MemorySwapMax": "0",
+          "LoadState": "loaded",
+          "ActiveState": "active",
+          "SubState": "exited"
+        },
+        "execution_started": "2026-12-21T18:57:02.322677595+01:00",
+        "execution_ended": "2026-12-21T18:58:56.658012098+01:00"
+      },
+      "hardware_access": false,
+      "cdc_qualified": false,
+      "timing_qualified": false,
+      "scope": "Actual synthesized control topology and fresh baseline only; no CDC waiver or phase/physical qualification.",
+      "initial_review_failure": "Strict decimal inversion assertion refused actual S0=1b1/S1=empty; raw artifacts preserved. Revised scope explicitly leaves S1 polarity unqualified."
+    }
+  ],
+  "combined_jobs": {
+    "v1.1": "a8cd611d89df4963882c93e7f0110431",
+    "v2.1": "d79f569a9d844610bcfba0528770cae4"
+  },
+  "next_safe_offline": "Collect and independently review new-source combined constraint jobs a8cd611d89df4963882c93e7f0110431 / d79f569a9d844610bcfba0528770cae4 using fresh 16 guard slacks and current 23/24 clock signatures. Resolve omitted effective S1 inversion separately; no clock-switch/CDC/physical qualification or hardware access.",
+  "hardware_access": false,
+  "polarity_qualified": false
+}

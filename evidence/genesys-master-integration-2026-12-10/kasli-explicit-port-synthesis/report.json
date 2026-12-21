@@ -156,7 +156,7 @@
     "Firmware initialization is unchanged generated fixture data; not a qualified boot package.",
     "Original XDC retained; mr_ff matching audit is pending actual synthesized objects."
   ],
-  "next_safe_offline": "Audit actual BUFGCTRL CE/S drivers on both new source-candidate DCPs, capture fresh first-D/interstage guard and clock-family baselines, then requalify combined constraint copies and detailed CDC against those new checkpoints. Preserve deterministic RX phase/placement and physical revision gates; no hardware access.",
+  "next_safe_offline": "Collect and independently review new-source combined constraint jobs a8cd611d89df4963882c93e7f0110431 / d79f569a9d844610bcfba0528770cae4 using fresh 16 guard slacks and current 23/24 clock signatures. Resolve omitted effective S1 inversion separately; no clock-switch/CDC/physical qualification or hardware access.",
   "initial_synthesis_attempts": [
     {
       "revision": "v1.1",
@@ -8570,5 +8570,9 @@
   "clockmux_new_baseline_jobs_20261221": {
     "report": "clockmux-new-baseline-jobs-20261221.json",
     "status": "SUBMITTED_NO_RESULT_CLAIM"
+  },
+  "clockmux_baselines_reviewed_combined_submitted_20261221": {
+    "report": "clockmux-baselines-reviewed-combined-submitted-20261221.json",
+    "status": "FRESH_BASELINES_REVIEWED_COMBINED_JOBS_SUBMITTED"
   }
 }
