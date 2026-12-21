@@ -4515,5 +4515,284 @@
     "scope": "Reset timing only in own in-memory checkpoint; reload original and require identical clock signatures/16guard timings before combined candidate. Candidate must preserve same signatures/guards; separate DCP export, no implementation or hardware.",
     "next": "Collect both combined qualification receipts; independently compare loaded XDC to source binding, clock signatures, 3guard sets and reports. No source deployment or timing/CDC signoff from pending jobs.",
     "hardware_access": false
+  },
+  "combined_constraint_candidates_reviewed_20261221": {
+    "status": "BOTH_COMBINED_CONSTRAINT_COPIES_QUALIFIED_BOUNDED_SCOPE",
+    "reviews": [
+      {
+        "status": "COMBINED_CONSTRAINT_ARTIFACT_REVIEW_PASS",
+        "fixture": "v1.1",
+        "job_id": "7597936dff2240da97b30a69c2bb983b",
+        "first_d_endpoints": 836,
+        "original_commands_removed": [
+          "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks -of [get_nets bootstrap_clk]]",
+          "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks -of [get_nets bootstrap_clk]] -group [get_clocks -include_generated_clocks -of [get_nets genericsatellite_crg_pll_clk_bootstrap]]"
+        ],
+        "logical_commands_added": 1,
+        "original_reload_xdc_identical": true,
+        "loaded_candidate_xdc_exact": true,
+        "unchanged_timed_interstage_guards": 16,
+        "clock_signature_matches_reference": true,
+        "clock_reference_sha256": "9cce42815faa688872675d1a2b8a5ea786443adf34a06db2194fee312d7ada17",
+        "input_hashes": {
+          "binding.json": "b6a6ca612ba27e1b27c0da0a302b2be195a72ea44b880f9085d0b95cf90c90d4",
+          "candidate.xdc": "ae84d4317e808fa1661d5148f2745f9c1e66db56ffe0377626ac29505d5f295d",
+          "guards.tsv": "eb51f6b2e933e1e69541dc5a5e8e115fe55e60e19e58987863116f7f9e16b789",
+          "inventory.tsv": "4cf5431c6b65dcf91d49eb21f7237cae625bee0297164f9005c3955df40be576",
+          "original.xdc": "40ccfcc1662ea1acc710778b7381e7cde81dffebdefe7ec736c335713590a3f4",
+          "qualify.tcl": "83fea887d6991f46848aceb60f415fae163533b59eee12e5bde6a10d18863c63",
+          "synth.dcp": "d2094b96dd5b5e66e6e132986e70b3d1ddd7b62c8a4c6e462eaad86047d85add"
+        },
+        "artifact_hashes": {
+          "reloaded_original_guards.tsv": "eb51f6b2e933e1e69541dc5a5e8e115fe55e60e19e58987863116f7f9e16b789",
+          "scope.txt": "77e194a241fcb1b91333b635ac9a69f2498510fbe6eb1bc17e49496b91e27ff1",
+          "combined_loaded.xdc": "b8079d8f1a5f1c13f4f9b8b062e1469228083b1d9eb5ff12383490bf490cf5eb",
+          "original_guards.tsv": "eb51f6b2e933e1e69541dc5a5e8e115fe55e60e19e58987863116f7f9e16b789",
+          "combined_cdc.rpt": "bdb0f647c65587a753a5d44bb3b92b9c7a462c53627943b0b0ec8a5a6f2bcc21",
+          "combined_timing.rpt": "afb2d100eecf74a52e129b3ff92fbef7b201efad99b6fc88ec6f7058c839b460",
+          "clock_signature.tsv": "9cce42815faa688872675d1a2b8a5ea786443adf34a06db2194fee312d7ada17",
+          "combined_clocks.rpt": "38846c0d9c3b117e9c85b17fb7f0623d32a6b1d08381967f5c420ccf2b20457e",
+          "combined_coverage.rpt": "0b88e4ac7bbfe457b56c044978a26ea456df7ac1be79f75d943291c87cd2ec68",
+          "reloaded_original.xdc": "2e2a19c07c02420e30f50312b22cdd7ee2ef2710985a97990514248a9efc3aa7",
+          "combined_ignored.rpt": "f02afac4e8e7b7ff569717d8e93ffe561bc585296bd0d18487d1a89b1400ddf8",
+          "original_loaded.xdc": "1ed75b1526a53d72a9d0f381380faa967688de2d03c7161a7c4bfde18cfcda57",
+          "candidate_synth.dcp": "752d3373c9b7056f2ca6a5bf479282a1d4edbc183f94dd3d807e666016a2fb22",
+          "combined_guards.tsv": "eb51f6b2e933e1e69541dc5a5e8e115fe55e60e19e58987863116f7f9e16b789"
+        },
+        "accounting": {
+          "id": "7597936dff2240da97b30a69c2bb983b",
+          "started": "2026-12-21T11:55:55.164164+00:00",
+          "ended": "2026-12-21T11:59:39.811022+00:00",
+          "elapsed_seconds": 224.6468989290297,
+          "exit_code": 0,
+          "error": null,
+          "process_cpu_seconds": 223.598876,
+          "largest_process_peak_rss_kib": 2080296,
+          "inputs": {
+            "binding.json": "b6a6ca612ba27e1b27c0da0a302b2be195a72ea44b880f9085d0b95cf90c90d4",
+            "candidate.xdc": "ae84d4317e808fa1661d5148f2745f9c1e66db56ffe0377626ac29505d5f295d",
+            "guards.tsv": "eb51f6b2e933e1e69541dc5a5e8e115fe55e60e19e58987863116f7f9e16b789",
+            "inventory.tsv": "4cf5431c6b65dcf91d49eb21f7237cae625bee0297164f9005c3955df40be576",
+            "original.xdc": "40ccfcc1662ea1acc710778b7381e7cde81dffebdefe7ec736c335713590a3f4",
+            "qualify.tcl": "83fea887d6991f46848aceb60f415fae163533b59eee12e5bde6a10d18863c63",
+            "synth.dcp": "d2094b96dd5b5e66e6e132986e70b3d1ddd7b62c8a4c6e462eaad86047d85add"
+          },
+          "source_version": "04c8fb5",
+          "activity_description": "In-memory actual explicit v1.1 DCP: qualify reset_timing -invalid + reload original first; identical clock signatures/16guard slacks required. Then reload bound combined first-D+duplicate/self-group cleanup; sameclock/guard invariants, timing/CDC reports and separate candidate DCP only. No original overwrite/route/bit/HW.",
+          "activity_category": "research",
+          "compiler_cpu_seconds": 223.742619,
+          "compiler_cpu_hours": 0.0621507275,
+          "compiler_memory_peak_bytes": 1582628864,
+          "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+          "compiler_memory_events": {
+            "low": 0,
+            "high": 0,
+            "max": 0,
+            "oom": 0,
+            "oom_kill": 0,
+            "oom_group_kill": 0
+          },
+          "container_exit_code": 0,
+          "engine_reported_oom": false,
+          "container_oom_killed": false,
+          "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+          "container_started": "2026-12-21T12:55:55.068348057+01:00",
+          "container_finished": "2026-12-21T12:59:39.819946233+01:00",
+          "cpu_seconds": 225.345565,
+          "cpu_hours": 0.06259599027777778,
+          "memory_peak_bytes": 1611280384.0,
+          "systemd": {
+            "RuntimeMaxUSec": "10min",
+            "Result": "success",
+            "ExecMainStatus": "0",
+            "ControlGroup": "",
+            "MemoryPeak": "1611280384",
+            "CPUUsageNSec": "225345565000",
+            "CPUQuotaPerSecUSec": "1s",
+            "MemoryMax": "8589934592",
+            "MemorySwapMax": "0",
+            "LoadState": "loaded",
+            "ActiveState": "active",
+            "SubState": "exited"
+          },
+          "execution_started": "2026-12-21T12:55:55.068348057+01:00",
+          "execution_ended": "2026-12-21T12:59:39.819946233+01:00"
+        },
+        "hardware_access": false,
+        "deployment": false,
+        "timing_qualified": false,
+        "cdc_qualified": false,
+        "scope": "Synthesized candidate only;16 guards sampled, remaining CDC findings need separate review."
+      },
+      {
+        "status": "COMBINED_CONSTRAINT_ARTIFACT_REVIEW_PASS",
+        "fixture": "v2.1",
+        "job_id": "762c8ad53b4c425ea4a7d6d33a0b116b",
+        "first_d_endpoints": 1159,
+        "original_commands_removed": [
+          "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks sys_clk] -group [get_clocks -include_generated_clocks -of [get_nets bootstrap_clk]]",
+          "set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks -of [get_nets bootstrap_clk]] -group [get_clocks -include_generated_clocks -of [get_nets genericsatellite_genericsatellite_crg_pll_clk_bootstrap]]"
+        ],
+        "logical_commands_added": 1,
+        "original_reload_xdc_identical": true,
+        "loaded_candidate_xdc_exact": true,
+        "unchanged_timed_interstage_guards": 16,
+        "clock_signature_matches_reference": true,
+        "clock_reference_sha256": "552821d7dd8e595f5fde1bc2d67521985560d569af0778d74e0697194eaeecce",
+        "input_hashes": {
+          "binding.json": "7652ca5d84efe6c60d7d54b9e2b2451ba2df919c5cba425ffba58fa334101a99",
+          "candidate.xdc": "dd94a6c4b9293a63fd0aa074ae1e80d60d3a15d6627bfbbb1d62a3492a67cb9c",
+          "guards.tsv": "d17af057304ac164a2f74df28b448245611b31a7daa731f01973a3083999bf7b",
+          "inventory.tsv": "8e7f045162f06b99885dd24759fd3fc2cc274df21761a2e0a2fdf2ee6468d5f8",
+          "original.xdc": "5618dd3812ed501751af7bc865fcc632b4a25e5ffbd49ce764cf52817e2c4c51",
+          "qualify.tcl": "83fea887d6991f46848aceb60f415fae163533b59eee12e5bde6a10d18863c63",
+          "synth.dcp": "53595b77b791e7b9a325a4306a53e1463e77ce2544d8b72cf6f8ae3f35454ddf"
+        },
+        "artifact_hashes": {
+          "reloaded_original_guards.tsv": "d17af057304ac164a2f74df28b448245611b31a7daa731f01973a3083999bf7b",
+          "scope.txt": "77e194a241fcb1b91333b635ac9a69f2498510fbe6eb1bc17e49496b91e27ff1",
+          "combined_loaded.xdc": "f1a3bb0b5aae7458d605114021f270116c7757118e5b699bfae06d61aab2c77a",
+          "original_guards.tsv": "d17af057304ac164a2f74df28b448245611b31a7daa731f01973a3083999bf7b",
+          "combined_cdc.rpt": "f36bc187675fe7fdcbfd3e8977bf26dca567f6e263ce767781c5df6909914030",
+          "combined_timing.rpt": "3fd17e2b5b0ca590cf24b8642a46d42470a9b10a7313a92fbf44192aed364e5d",
+          "clock_signature.tsv": "552821d7dd8e595f5fde1bc2d67521985560d569af0778d74e0697194eaeecce",
+          "combined_clocks.rpt": "85ea14a6ea004a40a522a90fab45fa4696152089bd609d61ba8fa8f724272156",
+          "combined_coverage.rpt": "8f846c5336afba95247a3af9f80760b063c38eae294c010cbd5f1765a8bcff44",
+          "reloaded_original.xdc": "bae88be495a2fe211c30e09fdc85b5efc796a99ed355266a420834dd0f5a6144",
+          "combined_ignored.rpt": "22dd12ba2ea8c820b1782fa528fb97e9b9b18e13a6ddc3aa47db49c68318710f",
+          "original_loaded.xdc": "eaddd20a37fad2c42092ce84c86b82219aee0db0a087065817e86d11efffab06",
+          "candidate_synth.dcp": "c935c2348fba80527ee1cce37826ddaaa4d8b0f1f536ba53811561c0f4dfb56e",
+          "combined_guards.tsv": "d17af057304ac164a2f74df28b448245611b31a7daa731f01973a3083999bf7b"
+        },
+        "accounting": {
+          "id": "762c8ad53b4c425ea4a7d6d33a0b116b",
+          "started": "2026-12-21T11:59:44.431373+00:00",
+          "ended": "2026-12-21T12:04:22.487114+00:00",
+          "elapsed_seconds": 278.0557500459254,
+          "exit_code": 0,
+          "error": null,
+          "process_cpu_seconds": 276.87086999999997,
+          "largest_process_peak_rss_kib": 2157064,
+          "inputs": {
+            "binding.json": "7652ca5d84efe6c60d7d54b9e2b2451ba2df919c5cba425ffba58fa334101a99",
+            "candidate.xdc": "dd94a6c4b9293a63fd0aa074ae1e80d60d3a15d6627bfbbb1d62a3492a67cb9c",
+            "guards.tsv": "d17af057304ac164a2f74df28b448245611b31a7daa731f01973a3083999bf7b",
+            "inventory.tsv": "8e7f045162f06b99885dd24759fd3fc2cc274df21761a2e0a2fdf2ee6468d5f8",
+            "original.xdc": "5618dd3812ed501751af7bc865fcc632b4a25e5ffbd49ce764cf52817e2c4c51",
+            "qualify.tcl": "83fea887d6991f46848aceb60f415fae163533b59eee12e5bde6a10d18863c63",
+            "synth.dcp": "53595b77b791e7b9a325a4306a53e1463e77ce2544d8b72cf6f8ae3f35454ddf"
+          },
+          "source_version": "04c8fb5",
+          "activity_description": "In-memory actual explicit v2.1 DCP: qualify reset_timing -invalid + reload original first; identical clock signatures/16guard slacks required. Then reload bound combined first-D+duplicate/self-group cleanup; sameclock/guard invariants, timing/CDC reports and separate candidate DCP only. No original overwrite/route/bit/HW.",
+          "activity_category": "research",
+          "compiler_cpu_seconds": 277.041174,
+          "compiler_cpu_hours": 0.07695588166666667,
+          "compiler_memory_peak_bytes": 1669029888,
+          "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+          "compiler_memory_events": {
+            "low": 0,
+            "high": 0,
+            "max": 0,
+            "oom": 0,
+            "oom_kill": 0,
+            "oom_group_kill": 0
+          },
+          "container_exit_code": 0,
+          "engine_reported_oom": false,
+          "container_oom_killed": false,
+          "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+          "container_started": "2026-12-21T12:59:44.374493766+01:00",
+          "container_finished": "2026-12-21T13:04:22.498869553+01:00",
+          "cpu_seconds": 278.770985,
+          "cpu_hours": 0.07743638472222222,
+          "memory_peak_bytes": 1697267712.0,
+          "systemd": {
+            "RuntimeMaxUSec": "10min",
+            "Result": "success",
+            "ExecMainStatus": "0",
+            "ControlGroup": "",
+            "MemoryPeak": "1697267712",
+            "CPUUsageNSec": "278770985000",
+            "CPUQuotaPerSecUSec": "1s",
+            "MemoryMax": "8589934592",
+            "MemorySwapMax": "0",
+            "LoadState": "loaded",
+            "ActiveState": "active",
+            "SubState": "exited"
+          },
+          "execution_started": "2026-12-21T12:59:44.374493766+01:00",
+          "execution_ended": "2026-12-21T13:04:22.498869553+01:00"
+        },
+        "hardware_access": false,
+        "deployment": false,
+        "timing_qualified": false,
+        "cdc_qualified": false,
+        "scope": "Synthesized candidate only;16 guards sampled, remaining CDC findings need separate review."
+      }
+    ],
+    "negative_controls": [
+      {
+        "fixture": "v1.1",
+        "control": "extra_candidate_exception",
+        "status": "REFUSED",
+        "reason": "Loaded constraint mismatch: combined_loaded.xdc"
+      },
+      {
+        "fixture": "v1.1",
+        "control": "lost_original_reload",
+        "status": "REFUSED",
+        "reason": "Loaded constraint mismatch: reloaded_original.xdc"
+      },
+      {
+        "fixture": "v1.1",
+        "control": "changed_clock",
+        "status": "REFUSED",
+        "reason": "Clock signature changed"
+      },
+      {
+        "fixture": "v1.1",
+        "control": "changed_guard",
+        "status": "REFUSED",
+        "reason": "Guard timing changed"
+      },
+      {
+        "fixture": "v2.1",
+        "control": "extra_candidate_exception",
+        "status": "REFUSED",
+        "reason": "Loaded constraint mismatch: combined_loaded.xdc"
+      },
+      {
+        "fixture": "v2.1",
+        "control": "lost_original_reload",
+        "status": "REFUSED",
+        "reason": "Loaded constraint mismatch: reloaded_original.xdc"
+      },
+      {
+        "fixture": "v2.1",
+        "control": "changed_clock",
+        "status": "REFUSED",
+        "reason": "Clock signature changed"
+      },
+      {
+        "fixture": "v2.1",
+        "control": "changed_guard",
+        "status": "REFUSED",
+        "reason": "Guard timing changed"
+      }
+    ],
+    "preplacement_timing": {
+      "v1.1": {
+        "WNS_ns": 0.231,
+        "WHS_ns": 0.035
+      },
+      "v2.1": {
+        "WNS_ns": 1.088,
+        "WHS_ns": 0.035
+      }
+    },
+    "remaining_gate": "Actual combined CDC reports still contain critical findings; no implementation/deployment or whole CDC/timing signoff.",
+    "storage": "Optiplex NVMe refilled during new reviewer write; initial empty helper failed import/no review credit. Identical own historical stockDCP copies hardlinked3/reclaimed125632512B, allpaths/content retained, receiptHP. Original complete results on HP.",
+    "next": "Classify remaining CDC findings on actual combined candidate DCPs with endpoint/source-clock binding; no blanket waivers or hardware programming.",
+    "hardware_access": false
   }
 }
