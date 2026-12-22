@@ -8,7 +8,7 @@ foreach tag {v11 v21} checkpoint $argv part {xc7a100tfgg484-2 xc7a100tfgg484-3} 
     set mux [get_cells -hier -quiet -filter {NAME == "BUFGMUX"}]
     if {[llength $mux] != 1 || [get_property REF_NAME $mux] ne "BUFGCTRL"} {error "Unexpected primitive"}
     report_property -all $mux -file $out/${tag}_properties.rpt
-    # Prepared from local vendor generator; await actual S10 help before running.
+    # Standalone override flag confirmed by S10 help; explicit file follows vendor generator.
     set command [list write_verilog -force -mode funcsim -cell $mux -write_all_overrides -file $out/${tag}_mux.v]
     puts "SELECTED_PRIMITIVE_EXPORT_COMMAND: $command"
     if {[catch {{*}$command} message options]} {

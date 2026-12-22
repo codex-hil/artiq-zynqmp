@@ -1,0 +1,75 @@
+{
+  "status": "INSTALLED_HELP_REVIEWED_EXPORT_V3_SUBMITTED",
+  "help_review": {
+    "status": "INSTALLED_WRITE_VERILOG_HELP_REVIEWED",
+    "job_id": "2a34b5296a2a4fe399417121beca0910",
+    "inputs": {
+      "help.tcl": "fcf09756f89e07ee09877dbe3e2fc6eb1c540bd672e8641a1aab24fc48f09c33"
+    },
+    "result": {
+      "id": "2a34b5296a2a4fe399417121beca0910",
+      "started": "2026-12-22T02:52:12.197303+00:00",
+      "ended": "2026-12-22T02:52:24.141583+00:00",
+      "elapsed_seconds": 11.94426430389285,
+      "exit_code": 0,
+      "error": null,
+      "process_cpu_seconds": 11.86362,
+      "largest_process_peak_rss_kib": 991536,
+      "inputs": {
+        "help.tcl": "fcf09756f89e07ee09877dbe3e2fc6eb1c540bd672e8641a1aab24fc48f09c33"
+      },
+      "source_version": "80cc8cb",
+      "activity_description": "Read actual installed write_verilog command help after two argument-parser failures; no checkpoint loaded, no synthesis, source/constraints modification or HW.",
+      "activity_category": "infrastructure",
+      "compiler_cpu_seconds": 12.018416,
+      "compiler_cpu_hours": 0.003338448888888889,
+      "compiler_memory_peak_bytes": 465276928,
+      "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+      "compiler_memory_events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0
+      },
+      "container_exit_code": 0,
+      "engine_reported_oom": false,
+      "container_oom_killed": false,
+      "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+      "container_started": "2026-12-22T03:52:12.133967692+01:00",
+      "container_finished": "2026-12-22T03:52:24.152538988+01:00",
+      "cpu_seconds": 12.966414,
+      "cpu_hours": 0.003601781666666667,
+      "memory_peak_bytes": 493965312.0,
+      "systemd": {
+        "RuntimeMaxUSec": "2min",
+        "Result": "success",
+        "ExecMainStatus": "0",
+        "ControlGroup": "",
+        "MemoryPeak": "493965312",
+        "CPUUsageNSec": "12966414000",
+        "CPUQuotaPerSecUSec": "1s",
+        "MemoryMax": "2147483648",
+        "MemorySwapMax": "0",
+        "LoadState": "loaded",
+        "ActiveState": "active",
+        "SubState": "exited"
+      },
+      "execution_started": "2026-12-22T03:52:12.133967692+01:00",
+      "execution_ended": "2026-12-22T03:52:24.152538988+01:00"
+    },
+    "console_sha256": "572aac2c0995ce11d029a9078857e54ca636d442bcffdd08999f03920fed9e01",
+    "observations": [
+      "Syntax lists standalone write_all_overrides flag and positional file.",
+      "Long argument description also mentions optional true/false; this does not establish cause of prior parser failures.",
+      "Explicit -file prepared from local vendor generator, not claimed listed in installed help."
+    ],
+    "hardware_access": false
+  },
+  "export_job": "580fd72e7985408fb76a217ad869187c",
+  "export_inputs": "Both unchanged new source synthesis DCPs; only own query command syntax/diagnostics changed.",
+  "polarity_qualified": false,
+  "hardware_access": false,
+  "next_safe_offline": "Collect and review bounded selected-primitive export580fd72e7985408fb76a217ad869187c, including exact command/error-stack diagnostics if refused. Resolve effective S1 polarity only from actual tool output. Preserve prior failures; no full netlist export, source/constraint modifications, route/bit/HW."
+}
