@@ -1,0 +1,259 @@
+{
+  "status": "CRITICAL_ENDPOINT_DIFFERENCES_REVIEWED",
+  "reviews": [
+    {
+      "fixture": "v1.1",
+      "status": "CRITICAL_ENDPOINT_DIFFERENCE_REVIEW_PASS",
+      "old_job": "6ee8bcff055b4118a15e8f8dfe3a6c71",
+      "new_job": "ccc4ab8709e3484f97e7ee2fa1652cc6",
+      "old_report_sha256": "1522af640ee131e5ede7a2f6958524524f022e3d28866f77cdcefa874b4f027e",
+      "new_report_sha256": "2c9f48867082b2bed5b8f69e42d4106b53df807f85e58d706b5bfff406d62ed2",
+      "counts": {
+        "CDC-1": 16,
+        "CDC-10": 3,
+        "CDC-13": 2
+      },
+      "changed_endpoints_only": "BUFGMUX/CE0->S0 and CE1->S1 for CDC-13; source pins and all CDC-1/10 endpoints identical",
+      "new_critical_endpoints": [
+        [
+          "CDC-1",
+          "FD_10/C",
+          "FD_11/D"
+        ],
+        [
+          "CDC-1",
+          "FD_12/C",
+          "FD_13/D"
+        ],
+        [
+          "CDC-1",
+          "FD_14/C",
+          "FD_15/D"
+        ],
+        [
+          "CDC-1",
+          "FD_16/C",
+          "FD_17/D"
+        ],
+        [
+          "CDC-1",
+          "FD_18/C",
+          "FD_19/D"
+        ],
+        [
+          "CDC-1",
+          "FD_20/C",
+          "FD_21/D"
+        ],
+        [
+          "CDC-1",
+          "FD_22/C",
+          "FD_23/D"
+        ],
+        [
+          "CDC-1",
+          "FD_24/C",
+          "FD_25/D"
+        ],
+        [
+          "CDC-1",
+          "FD_26/C",
+          "FD_27/D"
+        ],
+        [
+          "CDC-1",
+          "FD_28/C",
+          "FD_29/D"
+        ],
+        [
+          "CDC-1",
+          "FD_30/C",
+          "FD_31/D"
+        ],
+        [
+          "CDC-1",
+          "FD_32/C",
+          "FD_33/D"
+        ],
+        [
+          "CDC-1",
+          "FD_4/C",
+          "FD_5/D"
+        ],
+        [
+          "CDC-1",
+          "FD_50/C",
+          "FD_51/D"
+        ],
+        [
+          "CDC-1",
+          "FD_6/C",
+          "FD_7/D"
+        ],
+        [
+          "CDC-1",
+          "FD_8/C",
+          "FD_9/D"
+        ],
+        [
+          "CDC-10",
+          "FSM_sequential_clockdomainsrenamer1_state0_reg[1]/C",
+          "xilinxmultiregimpl26_regs0_reg/D"
+        ],
+        [
+          "CDC-10",
+          "clockdomainsrenamer0_state0_reg[3]/C",
+          "FDPE/PRE"
+        ],
+        [
+          "CDC-10",
+          "clockdomainsrenamer0_state0_reg[3]/C",
+          "xilinxmultiregimpl13_regs0_reg/D"
+        ],
+        [
+          "CDC-13",
+          "siphaser_storage_full_reg/C",
+          "BUFGMUX/S0"
+        ],
+        [
+          "CDC-13",
+          "siphaser_storage_full_reg/C",
+          "BUFGMUX/S1"
+        ]
+      ],
+      "scope": "Comparison of emitted critical rows only, not full CDC equivalence or safety qualification; old report uses corrected constraints, new report uses original constraint baseline.",
+      "hardware_access": false
+    },
+    {
+      "fixture": "v2.1",
+      "status": "CRITICAL_ENDPOINT_DIFFERENCE_REVIEW_PASS",
+      "old_job": "d0d15108a7414afa98038a356125f416",
+      "new_job": "8c5c9fb750fb4533a6f41d98566a7c2c",
+      "old_report_sha256": "8d398247937ca04bb22d7ef2d0f63ee5bbd8f3a2185edf8ec35cbe2ff0325c3a",
+      "new_report_sha256": "c6626342d32524a4e5f2a4263d717855cc98039e0a8a8b1a35391f8333abad5d",
+      "counts": {
+        "CDC-1": 16,
+        "CDC-10": 4,
+        "CDC-13": 2
+      },
+      "changed_endpoints_only": "BUFGMUX/CE0->S0 and CE1->S1 for CDC-13; source pins and all CDC-1/10 endpoints identical",
+      "new_critical_endpoints": [
+        [
+          "CDC-1",
+          "FD_10/C",
+          "FD_11/D"
+        ],
+        [
+          "CDC-1",
+          "FD_12/C",
+          "FD_13/D"
+        ],
+        [
+          "CDC-1",
+          "FD_14/C",
+          "FD_15/D"
+        ],
+        [
+          "CDC-1",
+          "FD_16/C",
+          "FD_17/D"
+        ],
+        [
+          "CDC-1",
+          "FD_18/C",
+          "FD_19/D"
+        ],
+        [
+          "CDC-1",
+          "FD_20/C",
+          "FD_21/D"
+        ],
+        [
+          "CDC-1",
+          "FD_22/C",
+          "FD_23/D"
+        ],
+        [
+          "CDC-1",
+          "FD_24/C",
+          "FD_25/D"
+        ],
+        [
+          "CDC-1",
+          "FD_26/C",
+          "FD_27/D"
+        ],
+        [
+          "CDC-1",
+          "FD_28/C",
+          "FD_29/D"
+        ],
+        [
+          "CDC-1",
+          "FD_30/C",
+          "FD_31/D"
+        ],
+        [
+          "CDC-1",
+          "FD_32/C",
+          "FD_33/D"
+        ],
+        [
+          "CDC-1",
+          "FD_4/C",
+          "FD_5/D"
+        ],
+        [
+          "CDC-1",
+          "FD_50/C",
+          "FD_51/D"
+        ],
+        [
+          "CDC-1",
+          "FD_6/C",
+          "FD_7/D"
+        ],
+        [
+          "CDC-1",
+          "FD_8/C",
+          "FD_9/D"
+        ],
+        [
+          "CDC-10",
+          "FSM_sequential_clockdomainsrenamer1_state0_reg[1]/C",
+          "xilinxmultiregimpl26_regs0_reg/D"
+        ],
+        [
+          "CDC-10",
+          "FSM_sequential_clockdomainsrenamer2_state0_reg[1]/C",
+          "xilinxmultiregimpl39_regs0_reg/D"
+        ],
+        [
+          "CDC-10",
+          "clockdomainsrenamer0_state0_reg[2]/C",
+          "FDPE/PRE"
+        ],
+        [
+          "CDC-10",
+          "clockdomainsrenamer0_state0_reg[2]/C",
+          "xilinxmultiregimpl13_regs0_reg/D"
+        ],
+        [
+          "CDC-13",
+          "genericsatellite_siphaser_storage_full_reg/C",
+          "BUFGMUX/S0"
+        ],
+        [
+          "CDC-13",
+          "genericsatellite_siphaser_storage_full_reg/C",
+          "BUFGMUX/S1"
+        ]
+      ],
+      "scope": "Comparison of emitted critical rows only, not full CDC equivalence or safety qualification; old report uses corrected constraints, new report uses original constraint baseline.",
+      "hardware_access": false
+    }
+  ],
+  "polarity_qualified": false,
+  "cdc_qualified": false,
+  "hardware_access": false
+}
