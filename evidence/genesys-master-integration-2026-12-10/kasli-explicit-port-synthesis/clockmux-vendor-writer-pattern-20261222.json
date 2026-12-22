@@ -1,0 +1,21 @@
+{
+  "status": "LOCAL_VENDOR_INVOCATION_PATTERN_REVIEWED_CANDIDATE_PREPARED_NOT_RUN",
+  "local_vendor_file": "/srv/codex-hil-data/toolchains/amd/Xilinx/2025.2/Vivado/scripts/sim/common/utils.tcl",
+  "local_vendor_sha256": "84e2808c54b79ac020478a27f9fe7851f59a9a7ac1911500cd2180c888b8d516",
+  "observations": [
+    {
+      "lines": "2442-2444",
+      "fact": "Generator appends standalone -write_all_overrides flag when enabled."
+    },
+    {
+      "lines": "2605-2615",
+      "fact": "Functional writer constructs -mode funcsim, -file with quoted output, and executes write_verilog."
+    }
+  ],
+  "scope": "Read-only inspection of preserved local 2025.2 installation. No claim local script equals S10 installation and no actual successful export. Prepared explicit-file variant includes command/error-stack diagnostics; not submitted pending S10 help.",
+  "prepared_script_sha256": "470654f34e5f923f7d50d3fc35c220edf894f28396289ed173d393b93b832186",
+  "pending_help_job": "2a34b5296a2a4fe399417121beca0910",
+  "pending_help_state": "queued",
+  "hardware_access": false,
+  "polarity_qualified": false
+}
