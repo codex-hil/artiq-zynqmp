@@ -1,0 +1,76 @@
+{
+  "status": "SECOND_EXPORT_FAILED_ARGUMENT_PARSING_HELP_QUEUED",
+  "failed_job": "a8964bae000b4a51b0870f6ca52faceb",
+  "failed_result": {
+    "id": "a8964bae000b4a51b0870f6ca52faceb",
+    "started": "2026-12-21T18:10:58.267419+00:00",
+    "ended": "2026-12-21T18:11:54.489140+00:00",
+    "elapsed_seconds": 56.22172264754772,
+    "exit_code": 1,
+    "error": null,
+    "process_cpu_seconds": 55.830822000000005,
+    "largest_process_peak_rss_kib": 1862288,
+    "inputs": {
+      "export.tcl": "e0b54e086740aaeaec077429438f712890df6c775c2c54197f38d313e4151cc5",
+      "v11.dcp": "9c549746a89547a971b673c0817266fce38f9fd1377785a3e4fe0c5af7dbf9b1",
+      "v21.dcp": "d468bff69967ec22600947ebc7447d4bb667df8a4e78e52904bda72e7f12d344"
+    },
+    "source_version": "35f9cdd+write-all-overrides-explicit-true",
+    "activity_description": "Read-only exact BUFGCTRL leaf export from both new-source DCPs using documented write_verilog -cell/-write_all_overrides; resolve absent S1 inversion without treating empty property as zero. No full netlist export, source/constraint modification, route/bit/HW. Prior v1 failed CLI argument parsing before export; this changes only documented boolean option value to true.",
+    "activity_category": "research",
+    "compiler_cpu_seconds": 55.960634,
+    "compiler_cpu_hours": 0.015544620555555555,
+    "compiler_memory_peak_bytes": 1337835520,
+    "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+    "compiler_memory_events": {
+      "low": 0,
+      "high": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_kill": 0,
+      "oom_group_kill": 0
+    },
+    "container_exit_code": 1,
+    "engine_reported_oom": false,
+    "container_oom_killed": false,
+    "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+    "container_started": "2026-12-21T19:10:58.219627892+01:00",
+    "container_finished": "2026-12-21T19:11:54.500560888+01:00",
+    "cpu_seconds": 57.369802,
+    "cpu_hours": 0.01593605611111111,
+    "memory_peak_bytes": 1365266432.0,
+    "systemd": {
+      "RuntimeMaxUSec": "6min",
+      "Result": "exit-code",
+      "ExecMainStatus": "1",
+      "ControlGroup": "",
+      "MemoryPeak": "1365266432",
+      "CPUUsageNSec": "57369802000",
+      "CPUQuotaPerSecUSec": "1s",
+      "MemoryMax": "8589934592",
+      "MemorySwapMax": "0",
+      "LoadState": "loaded",
+      "ActiveState": "failed",
+      "SubState": "failed"
+    },
+    "execution_started": "2026-12-21T19:10:58.219627892+01:00",
+    "execution_ended": "2026-12-21T19:11:54.500560888+01:00"
+  },
+  "source_inputs": {
+    "export.tcl": "e0b54e086740aaeaec077429438f712890df6c775c2c54197f38d313e4151cc5",
+    "v11.dcp": "9c549746a89547a971b673c0817266fce38f9fd1377785a3e4fe0c5af7dbf9b1",
+    "v21.dcp": "d468bff69967ec22600947ebc7447d4bb667df8a4e78e52904bda72e7f12d344"
+  },
+  "correction": "Adding explicit true did not resolve missing file-option error. Prior claim that absent boolean was the root cause is withdrawn; actual cause unresolved. No parameter export or polarity PASS.",
+  "help_job": "2a34b5296a2a4fe399417121beca0910",
+  "help_scope": "Installed command help only, no checkpoint or synthesis",
+  "observed_queue": {
+    "running": 2,
+    "queued": 4,
+    "action": "Preserve existing jobs and wait; no fallback or duplicate."
+  },
+  "combined_constraint_reviews": "BOTH_PASS_UNCHANGED",
+  "polarity_qualified": false,
+  "hardware_access": false,
+  "next_safe_offline": "Collect installed write_verilog help job 2a34b5296a2a4fe399417121beca0910 (queued behind existing S10 work). Determine actual parser syntax before another bounded selected-primitive parameter export. Both combined-constraint reviews remain valid; effective S1 polarity remains unqualified. No preemption, duplicate job, synthesis or HW."
+}
