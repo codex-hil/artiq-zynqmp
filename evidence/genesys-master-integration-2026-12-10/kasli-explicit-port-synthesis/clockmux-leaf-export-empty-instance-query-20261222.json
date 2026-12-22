@@ -1,0 +1,88 @@
+{
+  "status": "LEAF_EXPORT_EMPTY_BOUND_INSTANCE_QUERY_SUBMITTED",
+  "leaf_review": {
+    "status": "TOOL_EXPORT_COMPLETED_BUT_LEAF_EMPTY_NO_PARAMETER_QUALIFICATION",
+    "job_id": "580fd72e7985408fb76a217ad869187c",
+    "inputs": {
+      "binding.json": "1003c04fe2b3e2627ae071e179d29b918393249bbccc64340396eb432f409bfc",
+      "export.tcl": "306821b5cf91e543445717750478bbd4845d316e79eeebbe659c3ce720316c88",
+      "v11.dcp": "9c549746a89547a971b673c0817266fce38f9fd1377785a3e4fe0c5af7dbf9b1",
+      "v21.dcp": "d468bff69967ec22600947ebc7447d4bb667df8a4e78e52904bda72e7f12d344"
+    },
+    "accounting": {
+      "id": "580fd72e7985408fb76a217ad869187c",
+      "started": "2026-12-22T04:07:18.772977+00:00",
+      "ended": "2026-12-22T04:08:34.324860+00:00",
+      "elapsed_seconds": 75.55188231170177,
+      "exit_code": 0,
+      "error": null,
+      "process_cpu_seconds": 75.11509000000001,
+      "largest_process_peak_rss_kib": 1942832,
+      "inputs": {
+        "binding.json": "1003c04fe2b3e2627ae071e179d29b918393249bbccc64340396eb432f409bfc",
+        "export.tcl": "306821b5cf91e543445717750478bbd4845d316e79eeebbe659c3ce720316c88",
+        "v11.dcp": "9c549746a89547a971b673c0817266fce38f9fd1377785a3e4fe0c5af7dbf9b1",
+        "v21.dcp": "d468bff69967ec22600947ebc7447d4bb667df8a4e78e52904bda72e7f12d344"
+      },
+      "source_version": "b43a525+installed-help-reviewed",
+      "activity_description": "Read-only exact BUFGCTRL leaf export for both bound new-source DCPs. Installed S10 help completed0 confirms standalone write_all_overrides; explicit -file follows preserved vendor generator. Log exact constructed command/error stack. Two prior failed export receipts preserved; no DCP/source/constraint edits, route/bit/HW.",
+      "activity_category": "research",
+      "compiler_cpu_seconds": 75.254266,
+      "compiler_cpu_hours": 0.020903962777777778,
+      "compiler_memory_peak_bytes": 1424130048,
+      "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+      "compiler_memory_events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0
+      },
+      "container_exit_code": 0,
+      "engine_reported_oom": false,
+      "container_oom_killed": false,
+      "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+      "container_started": "2026-12-22T05:07:18.712047826+01:00",
+      "container_finished": "2026-12-22T05:08:34.338311325+01:00",
+      "cpu_seconds": 76.437435,
+      "cpu_hours": 0.02123262083333333,
+      "memory_peak_bytes": 1452081152.0,
+      "systemd": {
+        "RuntimeMaxUSec": "6min",
+        "Result": "success",
+        "ExecMainStatus": "0",
+        "ControlGroup": "",
+        "MemoryPeak": "1452081152",
+        "CPUUsageNSec": "76437435000",
+        "CPUQuotaPerSecUSec": "1s",
+        "MemoryMax": "8589934592",
+        "MemorySwapMax": "0",
+        "LoadState": "loaded",
+        "ActiveState": "active",
+        "SubState": "exited"
+      },
+      "execution_started": "2026-12-22T05:07:18.712047826+01:00",
+      "execution_ended": "2026-12-22T05:08:34.338311325+01:00"
+    },
+    "artifacts": [
+      {
+        "fixture": "v11",
+        "sha256": "820038f41a5cada1018e22bbed463239b13c619f9087dfd7af8b1eac8545c977",
+        "primitive_body": "Ports/declarations only; no instance parameters or behavior."
+      },
+      {
+        "fixture": "v21",
+        "sha256": "ec155b12ef8fa2f8ed5afd3e13ccc06c291b386cea5d7dc753a6c5580868466d",
+        "primitive_body": "Ports/declarations only; no instance parameters or behavior."
+      }
+    ],
+    "polarity_qualified": false,
+    "hardware_access": false
+  },
+  "new_job": "efa2e29d5bbf4c41b7978c542aa7a8e3",
+  "scope_change": "Temporary all-design text now used only with LUT/RAM INIT stripping, one exact clock-instance extraction, and temporary removal; no full netlist artifact collected.",
+  "polarity_qualified": false,
+  "hardware_access": false,
+  "next_safe_offline": "Collect and independently review exact bound BUFGMUX instance extraction efa2e29d5bbf4c41b7978c542aa7a8e3. Prior completed leaf export is an empty module, not parameter proof. Current query uses stripped temporary all-design text and retains only one bound clock instance; no functional model/CDC/physical qualification or HW."
+}
