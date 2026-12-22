@@ -1,0 +1,40 @@
+{
+  "status": "REFERENCE_FIRMWARE_CLOCK_SEQUENCE_REVIEWED_ONLY",
+  "files": {
+    "libboard_artiq/si5324.rs": {
+      "path": "/srv/codex-hil-data/artiq-zynqmp/reference/artiq/artiq/firmware/libboard_artiq/si5324.rs",
+      "sha256": "573582c7674f2ee8f78cb6a3d67b15734941dcb977196a5347c478238224e5f6"
+    },
+    "satman/main.rs": {
+      "path": "/srv/codex-hil-data/artiq-zynqmp/reference/artiq/artiq/firmware/satman/main.rs",
+      "sha256": "1cb6c5c76a1fce9e3733aa09b15a020fefc0bc1124e487f82c04edfd3d032f1c"
+    }
+  },
+  "sequence": [
+    {
+      "reference": "satman/main.rs:63,1043-1067",
+      "observation": "Wait for rx_up CSR; then select_recovered_clock(true), then calibrate_skew."
+    },
+    {
+      "reference": "libboard_artiq/si5324.rs:302-310",
+      "observation": "DHOLD set, clock-select CSR write, DHOLD cleared, monitor_lock."
+    },
+    {
+      "reference": "libboard_artiq/si5324.rs:190-201",
+      "observation": "Monitor lock returns error after elapsed timestamp exceeds 20 seconds; no hardware timing claim."
+    },
+    {
+      "reference": "libboard_artiq/si5324.rs:348-385",
+      "observation": "Calibration seeks timing-error edges and applies phase shifts to center the working region; source intent only."
+    },
+    {
+      "reference": "satman/main.rs:1138-1145",
+      "observation": "Reset satellite PHY/core before selecting local oscillator after link loss."
+    }
+  ],
+  "scope": "Local reference Rust source inspection only. No binary provenance, compilation, register action, Si5324 action, phase-margin or stopped-input clock-switch qualification. Does not resolve effective mux S1 inversion.",
+  "help_job": "2a34b5296a2a4fe399417121beca0910",
+  "help_state_at_check": "queued",
+  "hardware_access": false,
+  "polarity_qualified": false
+}
