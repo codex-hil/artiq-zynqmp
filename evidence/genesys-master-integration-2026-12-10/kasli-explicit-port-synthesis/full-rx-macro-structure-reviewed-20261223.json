@@ -1,0 +1,344 @@
+{
+  "status": "BOTH_FULL_RX_MACRO_STRUCTURAL_REVIEWS_PASS",
+  "review_bundle": {
+    "reviews": [
+      {
+        "status": "FULL_SYNTHESIZED_RX_MACRO_STRUCTURAL_REVIEW_PASS",
+        "fixture": "v1.1",
+        "job_id": "5867b7c4d8e7420f803e50a0ee1c517d",
+        "input_hashes": {
+          "audit.tcl": "d7abce6ada742a1d961d14b2c762e0ce352335d7c513909b3b008070da7698d8",
+          "binding.json": "2a2eba763ebc2815922ef14b86835ee21c0d3657c3b660e1cf1625ce5c550a69",
+          "expected_cells.tsv": "79783a765a41a4e8849234c6dcf6a126c484844550165bacb62d53e4313275d4",
+          "rx_synchronizer_reference.py": "6b3acd54e87805523ee37e472a33f7625f432294f73c9d361922e1a3b6382f01",
+          "synth.dcp": "3f739c77e57d19a0d832c06ac9a7850d8a9d90e6d93317bf1efcfeb94b46d1b8",
+          "target_classes.tsv": "510f70d3dbb62fa8c04398ed06e425a4c8c36450ccbdcf46ea885e86d6c254e4",
+          "targets.tsv": "e7d2e038a122f9240d868df63721902802da2f47821ae9056ec5adb8d5d4917e"
+        },
+        "source_top_sha256": "97c86762c610a4553179251def7cb8e96d7f819a96240fdb104b26833e7359b2",
+        "synthesized_pairs": 24,
+        "synthesized_cells": 48,
+        "source_cells": 52,
+        "source_only_cells": [
+          "FD",
+          "FD_1",
+          "FD_2",
+          "FD_3"
+        ],
+        "relative_rows": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "clock_pair": [
+          "gtp58_rxoutclk",
+          "sys_clk"
+        ],
+        "controls": "All48 FDRE CE=VCC/R=GND/INIT=0",
+        "placed_cells_observed": 0,
+        "artifact_hashes": {
+          "scope.txt": "4cb8dc9776b792116b039f83f16d8beca6a640ec4ceb802b38009809240fff87",
+          "macro.tsv": "8d79e0a0a84e3786bd4a2b8dcd68ad4c7487deba4ff960d3affbe987b71d73b9"
+        },
+        "accounting": {
+          "id": "5867b7c4d8e7420f803e50a0ee1c517d",
+          "started": "2026-12-23T21:00:27.702382+00:00",
+          "ended": "2026-12-23T21:01:46.037376+00:00",
+          "elapsed_seconds": 78.33499017730355,
+          "exit_code": 0,
+          "error": null,
+          "process_cpu_seconds": 77.901836,
+          "largest_process_peak_rss_kib": 1956108,
+          "inputs": {
+            "audit.tcl": "d7abce6ada742a1d961d14b2c762e0ce352335d7c513909b3b008070da7698d8",
+            "binding.json": "2a2eba763ebc2815922ef14b86835ee21c0d3657c3b660e1cf1625ce5c550a69",
+            "expected_cells.tsv": "79783a765a41a4e8849234c6dcf6a126c484844550165bacb62d53e4313275d4",
+            "rx_synchronizer_reference.py": "6b3acd54e87805523ee37e472a33f7625f432294f73c9d361922e1a3b6382f01",
+            "synth.dcp": "3f739c77e57d19a0d832c06ac9a7850d8a9d90e6d93317bf1efcfeb94b46d1b8",
+            "target_classes.tsv": "510f70d3dbb62fa8c04398ed06e425a4c8c36450ccbdcf46ea885e86d6c254e4",
+            "targets.tsv": "e7d2e038a122f9240d868df63721902802da2f47821ae9056ec5adb8d5d4917e"
+          },
+          "source_version": "a0ab16d+full-source-bound-macro-census",
+          "activity_description": "Read-only full actual RX macro census after prior16-critical-pair query refused incomplete membership: all24 CDC1/2 pairs/48 cells must equal source-bound expected cell/RLOC census, QD controls and clocks. No design edits, placement/route/CDC waiver/HW. Four source-only cells remain unexplained, no absent-zero inference.",
+          "activity_category": "research",
+          "compiler_cpu_seconds": 78.022013,
+          "compiler_cpu_hours": 0.02167278138888889,
+          "compiler_memory_peak_bytes": 1433001984,
+          "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+          "compiler_memory_events": {
+            "low": 0,
+            "high": 0,
+            "max": 0,
+            "oom": 0,
+            "oom_kill": 0,
+            "oom_group_kill": 0
+          },
+          "container_exit_code": 0,
+          "engine_reported_oom": false,
+          "container_oom_killed": false,
+          "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+          "container_started": "2026-12-23T22:00:27.655399656+01:00",
+          "container_finished": "2026-12-23T22:01:46.047314155+01:00",
+          "cpu_seconds": 79.242799,
+          "cpu_hours": 0.022011888611111113,
+          "memory_peak_bytes": 1462759424.0,
+          "systemd": {
+            "RuntimeMaxUSec": "6min",
+            "Result": "success",
+            "ExecMainStatus": "0",
+            "ControlGroup": "",
+            "MemoryPeak": "1462759424",
+            "CPUUsageNSec": "79242799000",
+            "CPUQuotaPerSecUSec": "1s",
+            "MemoryMax": "8589934592",
+            "MemorySwapMax": "0",
+            "LoadState": "loaded",
+            "ActiveState": "active",
+            "SubState": "exited"
+          },
+          "execution_started": "2026-12-23T22:00:27.655399656+01:00",
+          "execution_ended": "2026-12-23T22:01:46.047314155+01:00"
+        },
+        "hardware_access": false,
+        "placement_qualified": false,
+        "phase_qualified": false,
+        "cdc_qualified": false,
+        "scope": "Exact source-relative constraints and wiring on synthesized DCP only; no physical placement/routing/delay/calibration safety claim.",
+        "unused_source_output_review": {
+          "status": "TWO_SOURCE_OUTPUT_LEAVES_UNUSED_REFERENCE_CENSUS_PASS",
+          "source_top_sha256": "97c86762c610a4553179251def7cb8e96d7f819a96240fdb104b26833e7359b2",
+          "fixture": "v1.1",
+          "output_leaves": [
+            "drtiosatellite_link_layer_rx_aux_stb_drtiosatellite_synchronized0",
+            "drtiosatellite_link_layer_rx_aux_frame_drtiosatellite_synchronized1"
+          ],
+          "source_cells": [
+            "FD",
+            "FD_1",
+            "FD_2",
+            "FD_3"
+          ],
+          "net_vector_references": 28,
+          "leaf_references_each": 2,
+          "value_zero_inferred": false,
+          "optimizer_action_observed": false,
+          "scope": "Exact source reference census: one declaration and one concatenation assignment per leaf, no other consumers; no synthesized absent-net value or full-design equivalence claim."
+        }
+      },
+      {
+        "status": "FULL_SYNTHESIZED_RX_MACRO_STRUCTURAL_REVIEW_PASS",
+        "fixture": "v2.1",
+        "job_id": "35cb57c560da4c6089cd7c3201ad9b3a",
+        "input_hashes": {
+          "audit.tcl": "d7abce6ada742a1d961d14b2c762e0ce352335d7c513909b3b008070da7698d8",
+          "binding.json": "dba6c187ca27402871a70bd846423bf2e59969eaed1f218ddef501d0d0abfe6c",
+          "expected_cells.tsv": "79783a765a41a4e8849234c6dcf6a126c484844550165bacb62d53e4313275d4",
+          "rx_synchronizer_reference.py": "6b3acd54e87805523ee37e472a33f7625f432294f73c9d361922e1a3b6382f01",
+          "synth.dcp": "f2240a28451750a26e00c42569ae04a4d0b821a31c79f0c94e173887701e462c",
+          "target_classes.tsv": "510f70d3dbb62fa8c04398ed06e425a4c8c36450ccbdcf46ea885e86d6c254e4",
+          "targets.tsv": "e7d2e038a122f9240d868df63721902802da2f47821ae9056ec5adb8d5d4917e"
+        },
+        "source_top_sha256": "8ae72a2312952836443ee6fc65ee3e30a257892ce379df7fbeba20f2e29aee6b",
+        "synthesized_pairs": 24,
+        "synthesized_cells": 48,
+        "source_cells": 52,
+        "source_only_cells": [
+          "FD",
+          "FD_1",
+          "FD_2",
+          "FD_3"
+        ],
+        "relative_rows": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "clock_pair": [
+          "genericsatellite_gtp58_rxoutclk",
+          "sys_clk"
+        ],
+        "controls": "All48 FDRE CE=VCC/R=GND/INIT=0",
+        "placed_cells_observed": 0,
+        "artifact_hashes": {
+          "scope.txt": "4cb8dc9776b792116b039f83f16d8beca6a640ec4ceb802b38009809240fff87",
+          "macro.tsv": "9adbc2a31259c203f13bdcf8709a23e8d0cfed03be4bea438c572cade3bbf317"
+        },
+        "accounting": {
+          "id": "35cb57c560da4c6089cd7c3201ad9b3a",
+          "started": "2026-12-23T21:01:52.649297+00:00",
+          "ended": "2026-12-23T21:03:18.141676+00:00",
+          "elapsed_seconds": 85.49237964302301,
+          "exit_code": 0,
+          "error": null,
+          "process_cpu_seconds": 85.045769,
+          "largest_process_peak_rss_kib": 1994344,
+          "inputs": {
+            "audit.tcl": "d7abce6ada742a1d961d14b2c762e0ce352335d7c513909b3b008070da7698d8",
+            "binding.json": "dba6c187ca27402871a70bd846423bf2e59969eaed1f218ddef501d0d0abfe6c",
+            "expected_cells.tsv": "79783a765a41a4e8849234c6dcf6a126c484844550165bacb62d53e4313275d4",
+            "rx_synchronizer_reference.py": "6b3acd54e87805523ee37e472a33f7625f432294f73c9d361922e1a3b6382f01",
+            "synth.dcp": "f2240a28451750a26e00c42569ae04a4d0b821a31c79f0c94e173887701e462c",
+            "target_classes.tsv": "510f70d3dbb62fa8c04398ed06e425a4c8c36450ccbdcf46ea885e86d6c254e4",
+            "targets.tsv": "e7d2e038a122f9240d868df63721902802da2f47821ae9056ec5adb8d5d4917e"
+          },
+          "source_version": "a0ab16d+full-source-bound-macro-census",
+          "activity_description": "Read-only full actual RX macro census after prior16-critical-pair query refused incomplete membership: all24 CDC1/2 pairs/48 cells must equal source-bound expected cell/RLOC census, QD controls and clocks. No design edits, placement/route/CDC waiver/HW. Four source-only cells remain unexplained, no absent-zero inference.",
+          "activity_category": "research",
+          "compiler_cpu_seconds": 85.188609,
+          "compiler_cpu_hours": 0.0236635025,
+          "compiler_memory_peak_bytes": 1474097152,
+          "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+          "compiler_memory_events": {
+            "low": 0,
+            "high": 0,
+            "max": 0,
+            "oom": 0,
+            "oom_kill": 0,
+            "oom_group_kill": 0
+          },
+          "container_exit_code": 0,
+          "engine_reported_oom": false,
+          "container_oom_killed": false,
+          "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+          "container_started": "2026-12-23T22:01:52.582776582+01:00",
+          "container_finished": "2026-12-23T22:03:18.152351079+01:00",
+          "cpu_seconds": 86.510641,
+          "cpu_hours": 0.02403073361111111,
+          "memory_peak_bytes": 1504186368.0,
+          "systemd": {
+            "RuntimeMaxUSec": "6min",
+            "Result": "success",
+            "ExecMainStatus": "0",
+            "ControlGroup": "",
+            "MemoryPeak": "1504186368",
+            "CPUUsageNSec": "86510641000",
+            "CPUQuotaPerSecUSec": "1s",
+            "MemoryMax": "8589934592",
+            "MemorySwapMax": "0",
+            "LoadState": "loaded",
+            "ActiveState": "active",
+            "SubState": "exited"
+          },
+          "execution_started": "2026-12-23T22:01:52.582776582+01:00",
+          "execution_ended": "2026-12-23T22:03:18.152351079+01:00"
+        },
+        "hardware_access": false,
+        "placement_qualified": false,
+        "phase_qualified": false,
+        "cdc_qualified": false,
+        "scope": "Exact source-relative constraints and wiring on synthesized DCP only; no physical placement/routing/delay/calibration safety claim.",
+        "unused_source_output_review": {
+          "status": "TWO_SOURCE_OUTPUT_LEAVES_UNUSED_REFERENCE_CENSUS_PASS",
+          "source_top_sha256": "8ae72a2312952836443ee6fc65ee3e30a257892ce379df7fbeba20f2e29aee6b",
+          "fixture": "v2.1",
+          "output_leaves": [
+            "genericsatellite_drtiosatellite_link_layer_rx_aux_stb_drtiosatellite_synchronized0",
+            "genericsatellite_drtiosatellite_link_layer_rx_aux_frame_drtiosatellite_synchronized1"
+          ],
+          "source_cells": [
+            "FD",
+            "FD_1",
+            "FD_2",
+            "FD_3"
+          ],
+          "net_vector_references": 28,
+          "leaf_references_each": 2,
+          "value_zero_inferred": false,
+          "optimizer_action_observed": false,
+          "scope": "Exact source reference census: one declaration and one concatenation assignment per leaf, no other consumers; no synthesized absent-net value or full-design equivalence claim."
+        }
+      }
+    ],
+    "negative_controls": [
+      {
+        "fixture": "v1.1",
+        "case": "wrong_rloc",
+        "status": "REFUSED"
+      },
+      {
+        "fixture": "v1.1",
+        "case": "wrong_q_driver",
+        "status": "REFUSED"
+      },
+      {
+        "fixture": "v1.1",
+        "case": "missing_group_member",
+        "status": "REFUSED"
+      },
+      {
+        "fixture": "v1.1",
+        "case": "duplicate_clock_pair",
+        "status": "REFUSED"
+      },
+      {
+        "fixture": "v2.1",
+        "case": "wrong_rloc",
+        "status": "REFUSED"
+      },
+      {
+        "fixture": "v2.1",
+        "case": "wrong_q_driver",
+        "status": "REFUSED"
+      },
+      {
+        "fixture": "v2.1",
+        "case": "missing_group_member",
+        "status": "REFUSED"
+      },
+      {
+        "fixture": "v2.1",
+        "case": "duplicate_clock_pair",
+        "status": "REFUSED"
+      }
+    ]
+  },
+  "source_unused_outputs_verified": true,
+  "absent_net_zero_inferred": false,
+  "placement_qualified": false,
+  "phase_qualified": false,
+  "cdc_qualified": false,
+  "hardware_access": false,
+  "next_safe_offline": "Prepare bounded opt/place implementation diagnostics on separate copies of the two reviewed combined DCPs. Preserve exact48-cell RX macro census/RLOC, record actual placed sites and DRC/timing without waivers. No bitstream/HW; physical revision, calibration and CDC-10/startup/reset gates remain open."
+}
