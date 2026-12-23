@@ -1,10 +1,22 @@
 # SPDX-License-Identifier: LGPL-3.0-or-later
 # Read-only structural/source-intent audit, not phase or placement qualification.
-if {$argc != 3} {error "Expected checkpoint, target TSV and fixture"}
-lassign $argv rx_checkpoint rx_targetfile rx_fixture
+if {$argc != 4} {error "Expected checkpoint, target TSV, source-bound cell/RLOC census and fixture"}
+lassign $argv rx_checkpoint rx_targetfile rx_expectedfile rx_fixture
 set rx_parts [dict create v1.1 xc7a100tfgg484-2 v2.1 xc7a100tfgg484-3]
 if {![dict exists $rx_parts $rx_fixture]} {error "Unknown fixture"}
 set rx_output $::env(BUILD_ARTIFACTS)
+set rx_expected {}; set rx_expected_y {}
+set rx_census [open $rx_expectedfile r]
+while {[gets $rx_census rx_line] >= 0} {
+    set rx_fields [split $rx_line "\t"]
+    if {[llength $rx_fields] != 2} {error "Malformed source-bound census"}
+    lassign $rx_fields rx_cell rx_rloc
+    if {[dict exists $rx_expected $rx_cell] || ![regexp {^X[01]Y[0-9]+$} $rx_rloc]} {error "Invalid census entry"}
+    dict set rx_expected $rx_cell $rx_rloc
+    if {[regexp {^X0Y([0-9]+)$} $rx_rloc -> rx_y]} {lappend rx_expected_y $rx_y}
+}
+close $rx_census
+if {[dict size $rx_expected] != 48 || [llength [lsort -unique $rx_expected_y]] != 24} {error "Expected bound48-cell/24-row full census"}
 open_checkpoint $rx_checkpoint
 if {[get_property PART [current_design]] ne [dict get $rx_parts $rx_fixture]} {error "Part mismatch"}
 proc rx_exact_pin {name} {
@@ -56,6 +68,7 @@ while {[gets $rx_input rx_line] >= 0} {
     if {[llength $rx_drivers] != 1 || $rx_drivers ne $rx_q} {error "Pair Q-to-D wiring differs"}
     foreach rx_cell [list $rx_source $rx_dest] {
         if {[get_property HU_SET $rx_cell] ne "drtio_rx_synchronizer"} {error "HU_SET differs"}
+        if {![dict exists $rx_expected $rx_cell] || [get_property RLOC $rx_cell] ne [dict get $rx_expected $rx_cell]} {error "Cell/RLOC differs from exact generated source census"}
     }
     if {![regexp {^X0Y([0-9]+)$} [get_property RLOC $rx_source] -> rx_y]} {error "Source RLOC differs"}
     if {[get_property RLOC $rx_dest] ne "X1Y$rx_y"} {error "Destination relative Y differs"}
@@ -66,10 +79,11 @@ close $rx_input
 set rx_macro_cells [get_cells -hier -quiet -filter {HU_SET == "drtio_rx_synchronizer"}]
 puts $rx_report [join [list GROUP $rx_macro_cells] "\t"]
 close $rx_report
-if {$rx_count != 16 || [llength [lsort -unique $rx_cells]] != 32} {error "Expected16 distinct pairs/32 cells"}
+if {$rx_count != 24 || [llength [lsort -unique $rx_cells]] != 48} {error "Expected24 distinct pairs/48 cells"}
+if {[lsort $rx_cells] ne [lsort [dict keys $rx_expected]]} {error "Targets differ from bound full census"}
 if {[lsort $rx_macro_cells] ne [lsort $rx_cells]} {error "Macro group membership differs"}
-if {[lsort -integer $rx_y_values] ne {0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15}} {error "Relative row census differs"}
+if {[lsort -integer $rx_y_values] ne [lsort -integer $rx_expected_y]} {error "Relative row census differs from generated source"}
 set rx_report [open $rx_output/scope.txt w]
-puts $rx_report "READ_ONLY_16_RX_MACRO_PAIRS_QD_HU_SET_RLOC_NOT_PLACED_ROUTED_PHASE_OR_CDC_QUALIFICATION_NO_HARDWARE"
+puts $rx_report "READ_ONLY_24_RX_MACRO_PAIRS_SOURCE_BOUND_FULL_CENSUS_NOT_PLACED_ROUTED_PHASE_OR_CDC_QUALIFICATION_NO_HARDWARE"
 close $rx_report
 exit

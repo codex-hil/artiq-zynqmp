@@ -1,0 +1,199 @@
+{
+  "status": "INITIAL_INCOMPLETE_CENSUS_REFUSED_FULL_SOURCE_BOUND_AUDITS_SUBMITTED",
+  "initial_jobs": {
+    "v1.1": "567993144047408f96f315ea9afc1935",
+    "v2.1": "84d6f43039d54df1bcc3f46c2619d30b"
+  },
+  "initial_failure": "Macro group membership differs; initial16 CDC1 pairs cover32 of48 actual macro cells. No whole-query PASS.",
+  "full_jobs": {
+    "v1.1": "5867b7c4d8e7420f803e50a0ee1c517d",
+    "v2.1": "35cb57c560da4c6089cd7c3201ad9b3a"
+  },
+  "submissions": [
+    {
+      "task": "/home/codex-hil/graviq-plock/tasks/kasli-v11-rx-macro-audit-20261223-v2",
+      "binding": {
+        "fixture": "v1.1",
+        "combined_parent_job": "a8cd611d89df4963882c93e7f0110431",
+        "combined_dcp_sha256": "3f739c77e57d19a0d832c06ac9a7850d8a9d90e6d93317bf1efcfeb94b46d1b8",
+        "target_report_job": "ccc4ab8709e3484f97e7ee2fa1652cc6",
+        "target_report_sha256": "2c9f48867082b2bed5b8f69e42d4106b53df807f85e58d706b5bfff406d62ed2",
+        "source_intent_sha256": "6b3acd54e87805523ee37e472a33f7625f432294f73c9d361922e1a3b6382f01",
+        "first_d_inventory_sha256": "4cf5431c6b65dcf91d49eb21f7237cae625bee0297164f9005c3955df40be576",
+        "no_macro_target_is_generic_first_d": true,
+        "hardware_access": false,
+        "scope": "Full actual synthesized group must match exact source-bound census. Four source cells not in synthesized group are recorded, not assumed zero or semantically explained.",
+        "prior_failed_job": "567993144047408f96f315ea9afc1935",
+        "prior_failed_result": {
+          "id": "567993144047408f96f315ea9afc1935",
+          "started": "2026-12-23T20:53:43.578627+00:00",
+          "ended": "2026-12-23T20:54:55.732046+00:00",
+          "elapsed_seconds": 72.15346144512296,
+          "exit_code": 1,
+          "error": null,
+          "process_cpu_seconds": 71.626407,
+          "largest_process_peak_rss_kib": 1951016,
+          "inputs": {
+            "audit.tcl": "b76351288e44c0932e3e30093062a380f71db3780f5e74e6f8846932c2f67961",
+            "binding.json": "a7ac6911326aad00ffe7250772bf24301127d91f1bd3dea73f587a69807cce92",
+            "rx_synchronizer_reference.py": "6b3acd54e87805523ee37e472a33f7625f432294f73c9d361922e1a3b6382f01",
+            "synth.dcp": "3f739c77e57d19a0d832c06ac9a7850d8a9d90e6d93317bf1efcfeb94b46d1b8",
+            "targets.tsv": "447da0ead0c16cea11ad31bbcf596dfd662695770b3b909fd0631552f2af375c"
+          },
+          "source_version": "9201500+rx-macro-query",
+          "activity_description": "Read-only exact16 CDC-1 deterministic RX pairs on actual new combined DCP: Q-to-D driver, HU_SET/RLOC membership/row pairing, pin/control and clock inventory. No source/constraint/DCP edits, placement, routing, phase or CDC waiver/HW.",
+          "activity_category": "research",
+          "compiler_cpu_seconds": 71.769769,
+          "compiler_cpu_hours": 0.019936046944444445,
+          "compiler_memory_peak_bytes": 1430917120,
+          "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+          "compiler_memory_events": {
+            "low": 0,
+            "high": 0,
+            "max": 0,
+            "oom": 0,
+            "oom_kill": 0,
+            "oom_group_kill": 0
+          },
+          "container_exit_code": 1,
+          "engine_reported_oom": false,
+          "container_oom_killed": false,
+          "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+          "container_started": "2026-12-23T21:53:43.528239454+01:00",
+          "container_finished": "2026-12-23T21:54:55.743590999+01:00",
+          "cpu_seconds": 73.210669,
+          "cpu_hours": 0.020336296944444443,
+          "memory_peak_bytes": 1461194752.0,
+          "systemd": {
+            "RuntimeMaxUSec": "6min",
+            "Result": "exit-code",
+            "ExecMainStatus": "1",
+            "ControlGroup": "",
+            "MemoryPeak": "1461194752",
+            "CPUUsageNSec": "73210669000",
+            "CPUQuotaPerSecUSec": "1s",
+            "MemoryMax": "8589934592",
+            "MemorySwapMax": "0",
+            "LoadState": "loaded",
+            "ActiveState": "failed",
+            "SubState": "failed"
+          },
+          "execution_started": "2026-12-23T21:53:43.528239454+01:00",
+          "execution_ended": "2026-12-23T21:54:55.743590999+01:00"
+        },
+        "prior_failed_macro_report_sha256": "e27949252a84e84a804dd97c3f04514eef2c6c36bf0fd3c143dfdf9a5ec18f45",
+        "complete_census_cells": 48,
+        "complete_pairs": 24,
+        "target_classes": {
+          "CDC-1": 16,
+          "CDC-2": 8
+        },
+        "source_top_sha256": "97c86762c610a4553179251def7cb8e96d7f819a96240fdb104b26833e7359b2",
+        "source_macro_cells": 52,
+        "source_cells_not_in_synth_macro": [
+          "FD",
+          "FD_1",
+          "FD_2",
+          "FD_3"
+        ],
+        "absence_reason_qualified": false
+      },
+      "all24_targets_outside_generic_first_d": true,
+      "submission": "{\n  \"id\": \"5867b7c4d8e7420f803e50a0ee1c517d\",\n  \"server\": \"s10\",\n  \"transfer\": {\n    \"files\": 7,\n    \"uploaded_blobs\": 5,\n    \"uploaded_bytes\": 10711\n  }\n}\nrequest_id=f6362182e44f4aab96c80350019cdc23\n"
+    },
+    {
+      "task": "/home/codex-hil/graviq-plock/tasks/kasli-v21-rx-macro-audit-20261223-v2",
+      "binding": {
+        "fixture": "v2.1",
+        "combined_parent_job": "d79f569a9d844610bcfba0528770cae4",
+        "combined_dcp_sha256": "f2240a28451750a26e00c42569ae04a4d0b821a31c79f0c94e173887701e462c",
+        "target_report_job": "8c5c9fb750fb4533a6f41d98566a7c2c",
+        "target_report_sha256": "c6626342d32524a4e5f2a4263d717855cc98039e0a8a8b1a35391f8333abad5d",
+        "source_intent_sha256": "6b3acd54e87805523ee37e472a33f7625f432294f73c9d361922e1a3b6382f01",
+        "first_d_inventory_sha256": "8e7f045162f06b99885dd24759fd3fc2cc274df21761a2e0a2fdf2ee6468d5f8",
+        "no_macro_target_is_generic_first_d": true,
+        "hardware_access": false,
+        "scope": "Full actual synthesized group must match exact source-bound census. Four source cells not in synthesized group are recorded, not assumed zero or semantically explained.",
+        "prior_failed_job": "84d6f43039d54df1bcc3f46c2619d30b",
+        "prior_failed_result": {
+          "id": "84d6f43039d54df1bcc3f46c2619d30b",
+          "started": "2026-12-23T20:54:58.821074+00:00",
+          "ended": "2026-12-23T20:56:15.580744+00:00",
+          "elapsed_seconds": 76.75965604931116,
+          "exit_code": 1,
+          "error": null,
+          "process_cpu_seconds": 76.328744,
+          "largest_process_peak_rss_kib": 1993532,
+          "inputs": {
+            "audit.tcl": "b76351288e44c0932e3e30093062a380f71db3780f5e74e6f8846932c2f67961",
+            "binding.json": "3775cf41f37e25c406cdda15e2a66073810df4acfbdd14562713e4ad7f7e9a72",
+            "rx_synchronizer_reference.py": "6b3acd54e87805523ee37e472a33f7625f432294f73c9d361922e1a3b6382f01",
+            "synth.dcp": "f2240a28451750a26e00c42569ae04a4d0b821a31c79f0c94e173887701e462c",
+            "targets.tsv": "447da0ead0c16cea11ad31bbcf596dfd662695770b3b909fd0631552f2af375c"
+          },
+          "source_version": "9201500+rx-macro-query",
+          "activity_description": "Read-only exact16 CDC-1 deterministic RX pairs on actual new combined DCP: Q-to-D driver, HU_SET/RLOC membership/row pairing, pin/control and clock inventory. No source/constraint/DCP edits, placement, routing, phase or CDC waiver/HW.",
+          "activity_category": "research",
+          "compiler_cpu_seconds": 76.456603,
+          "compiler_cpu_hours": 0.021237945277777778,
+          "compiler_memory_peak_bytes": 1472454656,
+          "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+          "compiler_memory_events": {
+            "low": 0,
+            "high": 0,
+            "max": 0,
+            "oom": 0,
+            "oom_kill": 0,
+            "oom_group_kill": 0
+          },
+          "container_exit_code": 1,
+          "engine_reported_oom": false,
+          "container_oom_killed": false,
+          "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+          "container_started": "2026-12-23T21:54:58.775449796+01:00",
+          "container_finished": "2026-12-23T21:56:15.59076094+01:00",
+          "cpu_seconds": 77.83281,
+          "cpu_hours": 0.021620225,
+          "memory_peak_bytes": 1502363648.0,
+          "systemd": {
+            "RuntimeMaxUSec": "6min",
+            "Result": "exit-code",
+            "ExecMainStatus": "1",
+            "ControlGroup": "",
+            "MemoryPeak": "1502363648",
+            "CPUUsageNSec": "77832810000",
+            "CPUQuotaPerSecUSec": "1s",
+            "MemoryMax": "8589934592",
+            "MemorySwapMax": "0",
+            "LoadState": "loaded",
+            "ActiveState": "failed",
+            "SubState": "failed"
+          },
+          "execution_started": "2026-12-23T21:54:58.775449796+01:00",
+          "execution_ended": "2026-12-23T21:56:15.59076094+01:00"
+        },
+        "prior_failed_macro_report_sha256": "2ccd7c6b34405dbf84f70551fcf627c3be30282c928b8113ad4caed52bbce667",
+        "complete_census_cells": 48,
+        "complete_pairs": 24,
+        "target_classes": {
+          "CDC-1": 16,
+          "CDC-2": 8
+        },
+        "source_top_sha256": "8ae72a2312952836443ee6fc65ee3e30a257892ce379df7fbeba20f2e29aee6b",
+        "source_macro_cells": 52,
+        "source_cells_not_in_synth_macro": [
+          "FD",
+          "FD_1",
+          "FD_2",
+          "FD_3"
+        ],
+        "absence_reason_qualified": false
+      },
+      "all24_targets_outside_generic_first_d": true,
+      "submission": "{\n  \"id\": \"35cb57c560da4c6089cd7c3201ad9b3a\",\n  \"server\": \"s10\",\n  \"transfer\": {\n    \"files\": 7,\n    \"uploaded_blobs\": 1,\n    \"uploaded_bytes\": 3801\n  }\n}\nrequest_id=7ae18e9e58cb4e3fb022d18116b185b6\n"
+    }
+  ],
+  "hardware_access": false,
+  "cdc_qualified": false,
+  "next_safe_offline": "Collect/review full source-bound RX macro audits5867b7c4d8e7420f803e50a0ee1c517d(v11)/35cb57c560da4c6089cd7c3201ad9b3a(v21):24 pairs/48 cells including16 CDC1 and8 CDC2, exact source RLOC census and group equality. Preserve initial membership failures; four source-only cells remain unexplained, no absent-zero inference. No route/placement/phase/CDC waiver/HW."
+}
