@@ -1,0 +1,46 @@
+{
+  "status": "READ_ONLY_RX_MACRO_AUDITS_SUBMITTED_NO_RESULT_CLAIM",
+  "jobs": {
+    "v1.1": "567993144047408f96f315ea9afc1935",
+    "v2.1": "84d6f43039d54df1bcc3f46c2619d30b"
+  },
+  "submissions": [
+    {
+      "task": "/home/codex-hil/graviq-plock/tasks/kasli-v11-rx-macro-audit-20261223-v1",
+      "binding": {
+        "fixture": "v1.1",
+        "combined_parent_job": "a8cd611d89df4963882c93e7f0110431",
+        "combined_dcp_sha256": "3f739c77e57d19a0d832c06ac9a7850d8a9d90e6d93317bf1efcfeb94b46d1b8",
+        "target_report_job": "ccc4ab8709e3484f97e7ee2fa1652cc6",
+        "target_report_sha256": "2c9f48867082b2bed5b8f69e42d4106b53df807f85e58d706b5bfff406d62ed2",
+        "source_intent_sha256": "6b3acd54e87805523ee37e472a33f7625f432294f73c9d361922e1a3b6382f01",
+        "first_d_inventory_sha256": "4cf5431c6b65dcf91d49eb21f7237cae625bee0297164f9005c3955df40be576",
+        "no_macro_target_is_generic_first_d": true,
+        "hardware_access": false,
+        "scope": "Report structural source intent only; no relative placement/route/phase/CDC signoff."
+      },
+      "submission": "{\n  \"id\": \"567993144047408f96f315ea9afc1935\",\n  \"server\": \"s10\",\n  \"transfer\": {\n    \"files\": 5,\n    \"uploaded_blobs\": 5,\n    \"uploaded_bytes\": 6803489\n  }\n}\nrequest_id=7cc26749ea21447dbe775bcbb253318b\n"
+    },
+    {
+      "task": "/home/codex-hil/graviq-plock/tasks/kasli-v21-rx-macro-audit-20261223-v1",
+      "binding": {
+        "fixture": "v2.1",
+        "combined_parent_job": "d79f569a9d844610bcfba0528770cae4",
+        "combined_dcp_sha256": "f2240a28451750a26e00c42569ae04a4d0b821a31c79f0c94e173887701e462c",
+        "target_report_job": "8c5c9fb750fb4533a6f41d98566a7c2c",
+        "target_report_sha256": "c6626342d32524a4e5f2a4263d717855cc98039e0a8a8b1a35391f8333abad5d",
+        "source_intent_sha256": "6b3acd54e87805523ee37e472a33f7625f432294f73c9d361922e1a3b6382f01",
+        "first_d_inventory_sha256": "8e7f045162f06b99885dd24759fd3fc2cc274df21761a2e0a2fdf2ee6468d5f8",
+        "no_macro_target_is_generic_first_d": true,
+        "hardware_access": false,
+        "scope": "Report structural source intent only; no relative placement/route/phase/CDC signoff."
+      },
+      "submission": "{\n  \"id\": \"84d6f43039d54df1bcc3f46c2619d30b\",\n  \"server\": \"s10\",\n  \"transfer\": {\n    \"files\": 5,\n    \"uploaded_blobs\": 2,\n    \"uploaded_bytes\": 8984838\n  }\n}\nrequest_id=33092fbc78034bd5904d131cb225be4a\n"
+    }
+  ],
+  "query_sha256": "b76351288e44c0932e3e30093062a380f71db3780f5e74e6f8846932c2f67961",
+  "hardware_access": false,
+  "placement_qualified": false,
+  "phase_qualified": false,
+  "next_safe_offline": "Collect and independently review actual RX macro audits567993144047408f96f315ea9afc1935(v11)/84d6f43039d54df1bcc3f46c2619d30b(v21):16 unique Q-D pairs/32 cells, HU_SET/RLOC rows and clocks/control pins. Do not equate source relative constraints with actual placement/route/phase safety. Preserve CDC-10/physical revision gates; no HW."
+}
