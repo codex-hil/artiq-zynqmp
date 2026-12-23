@@ -1,0 +1,52 @@
+{
+  "status": "V11_OPT_PLACE_DIAGNOSTIC_RUNNING_V21_PREPARED_NOT_SUBMITTED",
+  "v11_job": "def4ca1483c540ca8bb4b231b0ab4faa",
+  "tasks": [
+    {
+      "task": "/home/codex-hil/graviq-plock/tasks/kasli-v11-placement-diagnostic-20261223-v1",
+      "binding": {
+        "fixture": "v1.1",
+        "parent_combined_job": "a8cd611d89df4963882c93e7f0110431",
+        "parent_macro_audit_job": "5867b7c4d8e7420f803e50a0ee1c517d",
+        "macro_review_sha256": "86cb9fdd8054e917c9d3a2e4881c3bdca2607f94f184c0063f2033c3b2b9dfc2",
+        "source_top_sha256": "97c86762c610a4553179251def7cb8e96d7f819a96240fdb104b26833e7359b2",
+        "input_dcp_sha256": "3f739c77e57d19a0d832c06ac9a7850d8a9d90e6d93317bf1efcfeb94b46d1b8",
+        "expected_macro_cells": 48,
+        "expected_pairs": 24,
+        "scope": "New derived optimized/placed copies only; native constraints preserved, diagnostic timing/DRC not physical timing/CDC/calibration signoff. No route/bit/HW."
+      },
+      "resources": {
+        "cpus": 4,
+        "memory_mib": 32768,
+        "seconds": 1800
+      },
+      "submission": "{\n  \"id\": \"def4ca1483c540ca8bb4b231b0ab4faa\",\n  \"server\": \"s10\",\n  \"transfer\": {\n    \"files\": 7,\n    \"uploaded_blobs\": 4,\n    \"uploaded_bytes\": 73865\n  }\n}\nrequest_id=6d6ae2624148477aa1db19e74ff49c3d\n"
+    },
+    {
+      "task": "/home/codex-hil/graviq-plock/tasks/kasli-v21-placement-diagnostic-20261223-v1",
+      "binding": {
+        "fixture": "v2.1",
+        "parent_combined_job": "d79f569a9d844610bcfba0528770cae4",
+        "parent_macro_audit_job": "35cb57c560da4c6089cd7c3201ad9b3a",
+        "macro_review_sha256": "712e7e95cfc9e5e522eb888cafedc6f9722ea4f45ce03dbeef72e21acb830869",
+        "source_top_sha256": "8ae72a2312952836443ee6fc65ee3e30a257892ce379df7fbeba20f2e29aee6b",
+        "input_dcp_sha256": "f2240a28451750a26e00c42569ae04a4d0b821a31c79f0c94e173887701e462c",
+        "expected_macro_cells": 48,
+        "expected_pairs": 24,
+        "scope": "New derived optimized/placed copies only; native constraints preserved, diagnostic timing/DRC not physical timing/CDC/calibration signoff. No route/bit/HW."
+      },
+      "resources": {
+        "cpus": 4,
+        "memory_mib": 32768,
+        "seconds": 1800
+      },
+      "submission": null
+    }
+  ],
+  "script_sha256": "f2de10d794b5adf25bb913cbfaf637e64b080a7ded90a663bee7611dc8ebac98",
+  "scope": "Separate optimized/placed diagnostic copies; all48 macro cells, QD/control/RLOC and clock signature must survive. Save checkpoints before post-stage guard checks, native DRC/timing without waivers. No routing or bitstream.",
+  "hardware_access": false,
+  "placement_qualified": false,
+  "phase_qualified": false,
+  "next_safe_offline": "Monitor/collect first v11 placement diagnostic def4ca1483c540ca8bb4b231b0ab4faa. Review stage outcome, optimized/placed macro48-cell QD/RLOC/control/clock guards, native DRC and diagnostic timing before submitting prepared v21. Preserve original DCPs and all failures. No routing/bitstream/HW; physical revision/calibration/CDC gates remain open."
+}
