@@ -1,0 +1,423 @@
+{
+  "status": "V11_PLACEMENT_STRUCTURE_REVIEW_PASS_PRE_ROUTE_TIMING_FAIL_V21_SUBMITTED",
+  "v11_review": {
+    "status": "PLACEMENT_DIAGNOSTIC_STRUCTURE_AND_ARTIFACT_REVIEW_PASS",
+    "job_id": "def4ca1483c540ca8bb4b231b0ab4faa",
+    "fixture": "v1.1",
+    "input_hashes": {
+      "binding.json": "c16e89f18d94d0ef4fd84b2dc9d84355f13aa3caf6071afdf620551c868d8f8e",
+      "expected_before.xdc": "b8079d8f1a5f1c13f4f9b8b062e1469228083b1d9eb5ff12383490bf490cf5eb",
+      "expected_cells.tsv": "79783a765a41a4e8849234c6dcf6a126c484844550165bacb62d53e4313275d4",
+      "expected_clocks.tsv": "9cce42815faa688872675d1a2b8a5ea786443adf34a06db2194fee312d7ada17",
+      "place.tcl": "f2de10d794b5adf25bb913cbfaf637e64b080a7ded90a663bee7611dc8ebac98",
+      "synth.dcp": "3f739c77e57d19a0d832c06ac9a7850d8a9d90e6d93317bf1efcfeb94b46d1b8",
+      "targets.tsv": "e7d2e038a122f9240d868df63721902802da2f47821ae9056ec5adb8d5d4917e"
+    },
+    "artifact_hashes": {
+      "before.xdc": "3c6238310568cc05f17afe7687bf1fb0745bb19058b73fd38a39067d26098b3c",
+      "placed_clocks.tsv": "9cce42815faa688872675d1a2b8a5ea786443adf34a06db2194fee312d7ada17",
+      "check_timing.rpt": "ed0cadbbf5a980e4de400f5809e10a2a83b24fb75ad85ef833689eec2bd65d56",
+      "placed_timing.rpt": "855b4db616810d0108daaf08edd02e0a840149869aea07f6759e1ab9c4eceb3d",
+      "scope.txt": "f504f1062f9eee04ff3cc5215ede9b99d8f736c9d3d14f90bc1894a4759ca0c4",
+      "optimized_clocks.tsv": "9cce42815faa688872675d1a2b8a5ea786443adf34a06db2194fee312d7ada17",
+      "placed_macro.tsv": "15d44ed631a6078704579984199d4a56ae9702f6d17dca058d33b9020c8e2448",
+      "placed.dcp": "ab2c1c6321d687112517a95d03f7ee1b73faaec941337f4c216340f917836db0",
+      "placed_cdc.rpt": "f57921c72b9b79ae70f5d76566cee98f0b628662608dc877feb39f12ff83a7b1",
+      "placed_exception_coverage.rpt": "1539900d433db5003b9ed030a79fbf8a8496c6d420d693053cbbdb3e97a0494c",
+      "before_drc.rpt": "582c06deae1286f4df7e02dabb53ec9710d9a60abfd590ea83753e3c3ea531d9",
+      "placed_utilization.rpt": "ba73334cabd2f7126e4a5b6075e8fdfeaad14edd445ddf6e93e66f3e8b311c5d",
+      "placed_drc.rpt": "cebd18d46a2ed2771e15931f7fb4a1fa32099e7a8b4e54e8127ef8d8cccda126",
+      "stages.tsv": "e141986455386986387947f1485915bce6a227404c642735b6cb150f3b52cf63",
+      "placed_exceptions_ignored.rpt": "7a3172fb9ba01f7fe260d4c4399f9853a851de2e61ffdc7d804f6ab42a32b1ef",
+      "optimized_macro.tsv": "3f375db9aef1cc3944bf6036798da49fbb12fdc195ebe9745074aded4fa13a96",
+      "before_clocks.tsv": "9cce42815faa688872675d1a2b8a5ea786443adf34a06db2194fee312d7ada17",
+      "before_macro.tsv": "078e3f2d8f7d3a87e281035710d11138c6758b630c1883510206b07073aa396c",
+      "optimized.dcp": "864dae306a459a2bc134273a014e3c403bd132f7e39f075f92571f72fdf64e44",
+      "placed.xdc": "2c77e9dd902b6b15d65356991547fca77a8b222e8805248d7f7bc96265d5dd65"
+    },
+    "macro_cells_preserved": 48,
+    "pairs_preserved": 24,
+    "clock_count": 23,
+    "logical_constraints_unchanged": true,
+    "placed_sites": {
+      "FD_10": {
+        "LOC": "SLICE_X62Y121",
+        "BEL": "SLICEM.A5FF",
+        "RLOC": "X0Y5"
+      },
+      "FD_11": {
+        "LOC": "SLICE_X63Y121",
+        "BEL": "SLICEL.A5FF",
+        "RLOC": "X1Y5"
+      },
+      "FD_12": {
+        "LOC": "SLICE_X62Y122",
+        "BEL": "SLICEM.A5FF",
+        "RLOC": "X0Y6"
+      },
+      "FD_13": {
+        "LOC": "SLICE_X63Y122",
+        "BEL": "SLICEL.A5FF",
+        "RLOC": "X1Y6"
+      },
+      "FD_14": {
+        "LOC": "SLICE_X62Y123",
+        "BEL": "SLICEM.A5FF",
+        "RLOC": "X0Y7"
+      },
+      "FD_15": {
+        "LOC": "SLICE_X63Y123",
+        "BEL": "SLICEL.A5FF",
+        "RLOC": "X1Y7"
+      },
+      "FD_16": {
+        "LOC": "SLICE_X62Y124",
+        "BEL": "SLICEM.A5FF",
+        "RLOC": "X0Y8"
+      },
+      "FD_17": {
+        "LOC": "SLICE_X63Y124",
+        "BEL": "SLICEL.A5FF",
+        "RLOC": "X1Y8"
+      },
+      "FD_18": {
+        "LOC": "SLICE_X62Y125",
+        "BEL": "SLICEM.A5FF",
+        "RLOC": "X0Y9"
+      },
+      "FD_19": {
+        "LOC": "SLICE_X63Y125",
+        "BEL": "SLICEL.A5FF",
+        "RLOC": "X1Y9"
+      },
+      "FD_20": {
+        "LOC": "SLICE_X62Y126",
+        "BEL": "SLICEM.A5FF",
+        "RLOC": "X0Y10"
+      },
+      "FD_21": {
+        "LOC": "SLICE_X63Y126",
+        "BEL": "SLICEL.A5FF",
+        "RLOC": "X1Y10"
+      },
+      "FD_22": {
+        "LOC": "SLICE_X62Y127",
+        "BEL": "SLICEM.A5FF",
+        "RLOC": "X0Y11"
+      },
+      "FD_23": {
+        "LOC": "SLICE_X63Y127",
+        "BEL": "SLICEL.A5FF",
+        "RLOC": "X1Y11"
+      },
+      "FD_24": {
+        "LOC": "SLICE_X62Y128",
+        "BEL": "SLICEM.A5FF",
+        "RLOC": "X0Y12"
+      },
+      "FD_25": {
+        "LOC": "SLICE_X63Y128",
+        "BEL": "SLICEL.A5FF",
+        "RLOC": "X1Y12"
+      },
+      "FD_26": {
+        "LOC": "SLICE_X62Y129",
+        "BEL": "SLICEM.A5FF",
+        "RLOC": "X0Y13"
+      },
+      "FD_27": {
+        "LOC": "SLICE_X63Y129",
+        "BEL": "SLICEL.A5FF",
+        "RLOC": "X1Y13"
+      },
+      "FD_28": {
+        "LOC": "SLICE_X62Y130",
+        "BEL": "SLICEM.A5FF",
+        "RLOC": "X0Y14"
+      },
+      "FD_29": {
+        "LOC": "SLICE_X63Y130",
+        "BEL": "SLICEL.A5FF",
+        "RLOC": "X1Y14"
+      },
+      "FD_30": {
+        "LOC": "SLICE_X62Y131",
+        "BEL": "SLICEM.A5FF",
+        "RLOC": "X0Y15"
+      },
+      "FD_31": {
+        "LOC": "SLICE_X63Y131",
+        "BEL": "SLICEL.A5FF",
+        "RLOC": "X1Y15"
+      },
+      "FD_32": {
+        "LOC": "SLICE_X62Y132",
+        "BEL": "SLICEM.A5FF",
+        "RLOC": "X0Y16"
+      },
+      "FD_33": {
+        "LOC": "SLICE_X63Y132",
+        "BEL": "SLICEL.A5FF",
+        "RLOC": "X1Y16"
+      },
+      "FD_34": {
+        "LOC": "SLICE_X62Y133",
+        "BEL": "SLICEM.A5FF",
+        "RLOC": "X0Y17"
+      },
+      "FD_35": {
+        "LOC": "SLICE_X63Y133",
+        "BEL": "SLICEL.A5FF",
+        "RLOC": "X1Y17"
+      },
+      "FD_36": {
+        "LOC": "SLICE_X62Y134",
+        "BEL": "SLICEM.A5FF",
+        "RLOC": "X0Y18"
+      },
+      "FD_37": {
+        "LOC": "SLICE_X63Y134",
+        "BEL": "SLICEL.A5FF",
+        "RLOC": "X1Y18"
+      },
+      "FD_38": {
+        "LOC": "SLICE_X62Y135",
+        "BEL": "SLICEM.A5FF",
+        "RLOC": "X0Y19"
+      },
+      "FD_39": {
+        "LOC": "SLICE_X63Y135",
+        "BEL": "SLICEL.A5FF",
+        "RLOC": "X1Y19"
+      },
+      "FD_4": {
+        "LOC": "SLICE_X62Y118",
+        "BEL": "SLICEM.A5FF",
+        "RLOC": "X0Y2"
+      },
+      "FD_40": {
+        "LOC": "SLICE_X62Y136",
+        "BEL": "SLICEM.A5FF",
+        "RLOC": "X0Y20"
+      },
+      "FD_41": {
+        "LOC": "SLICE_X63Y136",
+        "BEL": "SLICEL.A5FF",
+        "RLOC": "X1Y20"
+      },
+      "FD_42": {
+        "LOC": "SLICE_X62Y137",
+        "BEL": "SLICEM.A5FF",
+        "RLOC": "X0Y21"
+      },
+      "FD_43": {
+        "LOC": "SLICE_X63Y137",
+        "BEL": "SLICEL.A5FF",
+        "RLOC": "X1Y21"
+      },
+      "FD_44": {
+        "LOC": "SLICE_X62Y138",
+        "BEL": "SLICEM.A5FF",
+        "RLOC": "X0Y22"
+      },
+      "FD_45": {
+        "LOC": "SLICE_X63Y138",
+        "BEL": "SLICEL.A5FF",
+        "RLOC": "X1Y22"
+      },
+      "FD_46": {
+        "LOC": "SLICE_X62Y139",
+        "BEL": "SLICEM.A5FF",
+        "RLOC": "X0Y23"
+      },
+      "FD_47": {
+        "LOC": "SLICE_X63Y139",
+        "BEL": "SLICEL.A5FF",
+        "RLOC": "X1Y23"
+      },
+      "FD_48": {
+        "LOC": "SLICE_X62Y140",
+        "BEL": "SLICEM.A5FF",
+        "RLOC": "X0Y24"
+      },
+      "FD_49": {
+        "LOC": "SLICE_X63Y140",
+        "BEL": "SLICEL.A5FF",
+        "RLOC": "X1Y24"
+      },
+      "FD_5": {
+        "LOC": "SLICE_X63Y118",
+        "BEL": "SLICEL.A5FF",
+        "RLOC": "X1Y2"
+      },
+      "FD_50": {
+        "LOC": "SLICE_X62Y141",
+        "BEL": "SLICEM.A5FF",
+        "RLOC": "X0Y25"
+      },
+      "FD_51": {
+        "LOC": "SLICE_X63Y141",
+        "BEL": "SLICEL.A5FF",
+        "RLOC": "X1Y25"
+      },
+      "FD_6": {
+        "LOC": "SLICE_X62Y119",
+        "BEL": "SLICEM.A5FF",
+        "RLOC": "X0Y3"
+      },
+      "FD_7": {
+        "LOC": "SLICE_X63Y119",
+        "BEL": "SLICEL.A5FF",
+        "RLOC": "X1Y3"
+      },
+      "FD_8": {
+        "LOC": "SLICE_X62Y120",
+        "BEL": "SLICEM.A5FF",
+        "RLOC": "X0Y4"
+      },
+      "FD_9": {
+        "LOC": "SLICE_X63Y120",
+        "BEL": "SLICEL.A5FF",
+        "RLOC": "X1Y4"
+      }
+    },
+    "observed_pair_site_coordinate_deltas": [
+      [
+        1,
+        0
+      ]
+    ],
+    "drc_before_and_after": {
+      "CFGBVS-1": {
+        "severity": "Warning",
+        "count": 1
+      },
+      "DPIP-1": {
+        "severity": "Warning",
+        "count": 16
+      },
+      "DPOP-2": {
+        "severity": "Warning",
+        "count": 6
+      }
+    },
+    "pre_route_timing": {
+      "WNS": -0.326,
+      "TNS": -16.685,
+      "setup_failing": 83.0,
+      "setup_total": 43397.0,
+      "WHS": -0.16,
+      "THS": -5.096,
+      "hold_failing": 64.0,
+      "hold_total": 43391.0,
+      "WPWS": 0.264,
+      "TPWS": 0.0,
+      "pulse_failing": 0.0,
+      "pulse_total": 17972.0
+    },
+    "check_timing": {
+      "no_clock": 0,
+      "constant_clock": 0,
+      "pulse_width_clock": 2,
+      "unconstrained_internal_endpoints": 0,
+      "no_input_delay": 21,
+      "no_output_delay": 56,
+      "multiple_clock": 77,
+      "generated_clocks": 0,
+      "loops": 0,
+      "partial_input_delay": 0,
+      "partial_output_delay": 0,
+      "latch_loops": 0
+    },
+    "accounting": {
+      "id": "def4ca1483c540ca8bb4b231b0ab4faa",
+      "started": "2026-12-23T21:16:25.482555+00:00",
+      "ended": "2026-12-23T21:22:10.366767+00:00",
+      "elapsed_seconds": 344.8842179439962,
+      "exit_code": 0,
+      "error": null,
+      "process_cpu_seconds": 586.561197,
+      "largest_process_peak_rss_kib": 2543652,
+      "inputs": {
+        "binding.json": "c16e89f18d94d0ef4fd84b2dc9d84355f13aa3caf6071afdf620551c868d8f8e",
+        "expected_before.xdc": "b8079d8f1a5f1c13f4f9b8b062e1469228083b1d9eb5ff12383490bf490cf5eb",
+        "expected_cells.tsv": "79783a765a41a4e8849234c6dcf6a126c484844550165bacb62d53e4313275d4",
+        "expected_clocks.tsv": "9cce42815faa688872675d1a2b8a5ea786443adf34a06db2194fee312d7ada17",
+        "place.tcl": "f2de10d794b5adf25bb913cbfaf637e64b080a7ded90a663bee7611dc8ebac98",
+        "synth.dcp": "3f739c77e57d19a0d832c06ac9a7850d8a9d90e6d93317bf1efcfeb94b46d1b8",
+        "targets.tsv": "e7d2e038a122f9240d868df63721902802da2f47821ae9056ec5adb8d5d4917e"
+      },
+      "source_version": "86cd656+placement-diagnostic",
+      "activity_description": "Offline source-bound SFP1 fixture checkpoint: opt_design/place_design on separate derived copies, strict48-cell RX macro/QD/RLOC/control and clock-signature guards before/after. Record actual sites, DRC/timing/CDC/exception coverage without waivers. No route, bitstream or HW.",
+      "activity_category": "research",
+      "compiler_cpu_seconds": 586.74308,
+      "compiler_cpu_hours": 0.16298418888888888,
+      "compiler_memory_peak_bytes": 2067898368,
+      "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+      "compiler_memory_events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0
+      },
+      "container_exit_code": 0,
+      "engine_reported_oom": false,
+      "container_oom_killed": false,
+      "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+      "container_started": "2026-12-23T22:16:25.43008015+01:00",
+      "container_finished": "2026-12-23T22:22:10.378292325+01:00",
+      "cpu_seconds": 588.784679,
+      "cpu_hours": 0.1635512997222222,
+      "memory_peak_bytes": 2097266688.0,
+      "systemd": {
+        "RuntimeMaxUSec": "30min",
+        "Result": "success",
+        "ExecMainStatus": "0",
+        "ControlGroup": "",
+        "MemoryPeak": "2097266688",
+        "CPUUsageNSec": "588784679000",
+        "CPUQuotaPerSecUSec": "4s",
+        "MemoryMax": "34359738368",
+        "MemorySwapMax": "0",
+        "LoadState": "loaded",
+        "ActiveState": "active",
+        "SubState": "exited"
+      },
+      "execution_started": "2026-12-23T22:16:25.43008015+01:00",
+      "execution_ended": "2026-12-23T22:22:10.378292325+01:00"
+    },
+    "routed_timing_qualified": false,
+    "cdc_qualified": false,
+    "phase_qualified": false,
+    "hardware_access": false,
+    "scope": "Placed diagnostic only; site-coordinate deltas are observations, not routed path delays or phase safety. Captured clock signature unchanged; unavailable MASTER_CLOCK properties may be empty. CFGBVS/IO-delay/CDC gates remain open; no voltage assumed."
+  },
+  "negative_controls": [
+    {
+      "case": "missing_placed_site",
+      "status": "REFUSED"
+    },
+    {
+      "case": "wrong_q_driver",
+      "status": "REFUSED"
+    },
+    {
+      "case": "drc_error",
+      "status": "REFUSED"
+    },
+    {
+      "case": "changed_clock_period",
+      "status": "REFUSED"
+    }
+  ],
+  "v21_job": "87e6ce968f41491ea4fe6ecfcffd6118",
+  "v21_task_prepared_date": "2026-12-23",
+  "v21_submission_date": "2026-12-28",
+  "timing_qualified": false,
+  "cdc_qualified": false,
+  "phase_qualified": false,
+  "hardware_access": false,
+  "next_safe_offline": "Monitor/collect and independently review v21 placement diagnostic87e6ce968f41491ea4fe6ecfcffd6118. Then plan bounded routing diagnostics on the reviewed placed copies without constraint/voltage/CDC waivers. v11 pre-route timing is NOT met (WNS-0.326/WHS-0.160), CFGBVS/configuration-voltage metadata and IO-delay/physical-revision/calibration/CDC gates remain open. No bitstream/HW."
+}
