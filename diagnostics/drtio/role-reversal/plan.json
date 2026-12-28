@@ -63,7 +63,7 @@
     "/srv/codex-hil-data/artiq-zynqmp/work/kasli-master/artiq/gateware/targets/kasli.py": "4abb4c8c27c8192fa8f919988486ea9bace401401e6726374e63e5766bc3b1b7",
     "/srv/codex-hil-data/artiq-zynqmp/work/kasli-master/artiq/gateware/drtio/core.py": "12ed3fee864879c4dba4e1302f8f8ebf0d116376bc87e3ff099780104f0deb1d"
   },
-  "next_safe_offline": "Monitor/collect and independently review v21 placement diagnostic87e6ce968f41491ea4fe6ecfcffd6118. Then plan bounded routing diagnostics on the reviewed placed copies without constraint/voltage/CDC waivers. v11 pre-route timing is NOT met (WNS-0.326/WHS-0.160), CFGBVS/configuration-voltage metadata and IO-delay/physical-revision/calibration/CDC gates remain open. No bitstream/HW.",
+  "next_safe_offline": "Monitor/collect routing diagnostics a4da0886e44c43d59dee38291e6b5b7f(v11)/24e1feb1c74148629aa928c99de4a17e(v21). Independently verify native full-route/error flags, exact48-cell macro/QD/RLOC/control/clock/XDC preservation, routed setup/hold/pulse and native DRC/CDC/IO reports. No voltage/severity/constraint waiver, bitstream or HW; revision/calibration/CDC gates remain open.",
   "hardware_accessed": false,
   "isolated_master_backend": {
     "status": "THREE_SIMULATION_TESTS_PASS",

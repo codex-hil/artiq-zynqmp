@@ -156,7 +156,7 @@
     "Firmware initialization is unchanged generated fixture data; not a qualified boot package.",
     "Original XDC retained; mr_ff matching audit is pending actual synthesized objects."
   ],
-  "next_safe_offline": "Monitor/collect and independently review v21 placement diagnostic87e6ce968f41491ea4fe6ecfcffd6118. Then plan bounded routing diagnostics on the reviewed placed copies without constraint/voltage/CDC waivers. v11 pre-route timing is NOT met (WNS-0.326/WHS-0.160), CFGBVS/configuration-voltage metadata and IO-delay/physical-revision/calibration/CDC gates remain open. No bitstream/HW.",
+  "next_safe_offline": "Monitor/collect routing diagnostics a4da0886e44c43d59dee38291e6b5b7f(v11)/24e1feb1c74148629aa928c99de4a17e(v21). Independently verify native full-route/error flags, exact48-cell macro/QD/RLOC/control/clock/XDC preservation, routed setup/hold/pulse and native DRC/CDC/IO reports. No voltage/severity/constraint waiver, bitstream or HW; revision/calibration/CDC gates remain open.",
   "initial_synthesis_attempts": [
     {
       "revision": "v1.1",
@@ -8630,5 +8630,9 @@
   "v11_placement_reviewed_v21_submitted_20261228": {
     "report": "v11-placement-reviewed-v21-submitted-20261228.json",
     "status": "V11_PLACEMENT_STRUCTURE_REVIEW_PASS_PRE_ROUTE_TIMING_FAIL_V21_SUBMITTED"
+  },
+  "v21_placement_reviewed_both_routing_submitted_20261228": {
+    "report": "v21-placement-reviewed-both-routing-submitted-20261228.json",
+    "status": "BOTH_PLACEMENT_STRUCTURES_REVIEWED_ROUTING_DIAGNOSTICS_SUBMITTED"
   }
 }
