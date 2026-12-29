@@ -1,0 +1,863 @@
+{
+  "status": "BOTH_ROUTES_FULL_STRUCTURE_REVIEWED_V21_CONSTRAINED_TIMING_PASS_V11_SETUP_FAIL",
+  "routing_reviews": [
+    {
+      "status": "ROUTING_DIAGNOSTIC_STRUCTURE_AND_ARTIFACT_REVIEW_PASS",
+      "job_id": "a4da0886e44c43d59dee38291e6b5b7f",
+      "fixture": "v1.1",
+      "input_hashes": {
+        "binding.json": "bc37992f16524c889b74371b451c29e549a9c1956db1a3486ca3b089684de3c5",
+        "checkpoint_macro_helpers.tcl": "e4cf7ae7766bf20550ddfb46f0b60623ec03633323c06b5d47d8c6d3247179c4",
+        "expected_before.xdc": "2c77e9dd902b6b15d65356991547fca77a8b222e8805248d7f7bc96265d5dd65",
+        "expected_cells.tsv": "79783a765a41a4e8849234c6dcf6a126c484844550165bacb62d53e4313275d4",
+        "expected_clocks.tsv": "9cce42815faa688872675d1a2b8a5ea786443adf34a06db2194fee312d7ada17",
+        "placed.dcp": "ab2c1c6321d687112517a95d03f7ee1b73faaec941337f4c216340f917836db0",
+        "route.tcl": "c0564cd89a1475ca6bee0ecc912d29b6c5423e62f2930cf52c1f59da2ac94a27",
+        "targets.tsv": "e7d2e038a122f9240d868df63721902802da2f47821ae9056ec5adb8d5d4917e"
+      },
+      "artifact_hashes": {
+        "before.xdc": "3c6238310568cc05f17afe7687bf1fb0745bb19058b73fd38a39067d26098b3c",
+        "routed_exception_coverage.rpt": "f2c8a22e325b39efeabf470eb8fc59b9e62ab31a49d04bbd166f36c4df22828d",
+        "check_timing.rpt": "b755abf6e6fc3edcdefb2f7b546621c0e0c12b483b57dba6f180b6060a3043b5",
+        "scope.txt": "8f8ed4f10ba7a618af6c3f5008f9070af8937b1332e9f381a326601d9e55e2f3",
+        "routed_exceptions_ignored.rpt": "349e2eec7cf71a9399a44b639c91ef34d0b4c8bf4eec2cdb87c7bf0b6ee1424c",
+        "routed_timing.rpt": "78422df2a042cdd7f0767509540ebe4c1cd362d398010b6c6ae33aabd5ec5014",
+        "routed.dcp": "da27c45c9794fc776abc314d4d07c44aa2a1b540bc8a2e4d1192a2e5e511bf6e",
+        "routed_utilization.rpt": "a95bae609dd874c8048f4124fbb313bc1f65724d33fa11d1f56688a971344f2c",
+        "routed_drc.rpt": "0e74eade74325b0dc8745889327446df92636e5161f5a711bfa3423a5a7518ff",
+        "routed_clocks.tsv": "9cce42815faa688872675d1a2b8a5ea786443adf34a06db2194fee312d7ada17",
+        "routed_macro.tsv": "9103cfe0d75b4ab8d660b309ade5aaa3a4f35173530ac492d2d977731696493a",
+        "before_drc.rpt": "8afeeb90abeb5ed06146950aa02e26ff05332f3e8b984a11e8c9a3af367f40a8",
+        "route_flags.tsv": "38014c9799d91295404a7c2bab5a91467140a934b77a408ddfc64be473dab92a",
+        "stages.tsv": "4daf4e1f066246850fecb852ac66d78a71f42d96ada49519236732c5e5a7acf4",
+        "before_clocks.tsv": "9cce42815faa688872675d1a2b8a5ea786443adf34a06db2194fee312d7ada17",
+        "route_status.rpt": "a73d2a01e0e482d727cf9a06e84af03deb4012685685766322ea05e36c5f115f",
+        "before_macro.tsv": "d9a52f7277e67b3a5a77b5f12aace08a7b10260227243b8a8e4e7189b95c43c4",
+        "routed.xdc": "dc42b840e35f7f60ab1199578d38cdb411273b2c5b3a9db93ab88f66b1e3440d",
+        "routed_cdc.rpt": "b703918647bf7163b6c99de2b00b74622e1e929e5d49f95b35fc9acad6d23611"
+      },
+      "macro_cells_preserved": 48,
+      "pairs_preserved": 24,
+      "clock_count": 23,
+      "logical_constraints_unchanged": true,
+      "routed_sites": {
+        "FD_10": {
+          "LOC": "SLICE_X62Y121",
+          "BEL": "SLICEM.A5FF",
+          "RLOC": "X0Y5"
+        },
+        "FD_11": {
+          "LOC": "SLICE_X63Y121",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y5"
+        },
+        "FD_12": {
+          "LOC": "SLICE_X62Y122",
+          "BEL": "SLICEM.A5FF",
+          "RLOC": "X0Y6"
+        },
+        "FD_13": {
+          "LOC": "SLICE_X63Y122",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y6"
+        },
+        "FD_14": {
+          "LOC": "SLICE_X62Y123",
+          "BEL": "SLICEM.A5FF",
+          "RLOC": "X0Y7"
+        },
+        "FD_15": {
+          "LOC": "SLICE_X63Y123",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y7"
+        },
+        "FD_16": {
+          "LOC": "SLICE_X62Y124",
+          "BEL": "SLICEM.A5FF",
+          "RLOC": "X0Y8"
+        },
+        "FD_17": {
+          "LOC": "SLICE_X63Y124",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y8"
+        },
+        "FD_18": {
+          "LOC": "SLICE_X62Y125",
+          "BEL": "SLICEM.A5FF",
+          "RLOC": "X0Y9"
+        },
+        "FD_19": {
+          "LOC": "SLICE_X63Y125",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y9"
+        },
+        "FD_20": {
+          "LOC": "SLICE_X62Y126",
+          "BEL": "SLICEM.A5FF",
+          "RLOC": "X0Y10"
+        },
+        "FD_21": {
+          "LOC": "SLICE_X63Y126",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y10"
+        },
+        "FD_22": {
+          "LOC": "SLICE_X62Y127",
+          "BEL": "SLICEM.A5FF",
+          "RLOC": "X0Y11"
+        },
+        "FD_23": {
+          "LOC": "SLICE_X63Y127",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y11"
+        },
+        "FD_24": {
+          "LOC": "SLICE_X62Y128",
+          "BEL": "SLICEM.A5FF",
+          "RLOC": "X0Y12"
+        },
+        "FD_25": {
+          "LOC": "SLICE_X63Y128",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y12"
+        },
+        "FD_26": {
+          "LOC": "SLICE_X62Y129",
+          "BEL": "SLICEM.A5FF",
+          "RLOC": "X0Y13"
+        },
+        "FD_27": {
+          "LOC": "SLICE_X63Y129",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y13"
+        },
+        "FD_28": {
+          "LOC": "SLICE_X62Y130",
+          "BEL": "SLICEM.A5FF",
+          "RLOC": "X0Y14"
+        },
+        "FD_29": {
+          "LOC": "SLICE_X63Y130",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y14"
+        },
+        "FD_30": {
+          "LOC": "SLICE_X62Y131",
+          "BEL": "SLICEM.A5FF",
+          "RLOC": "X0Y15"
+        },
+        "FD_31": {
+          "LOC": "SLICE_X63Y131",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y15"
+        },
+        "FD_32": {
+          "LOC": "SLICE_X62Y132",
+          "BEL": "SLICEM.A5FF",
+          "RLOC": "X0Y16"
+        },
+        "FD_33": {
+          "LOC": "SLICE_X63Y132",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y16"
+        },
+        "FD_34": {
+          "LOC": "SLICE_X62Y133",
+          "BEL": "SLICEM.A5FF",
+          "RLOC": "X0Y17"
+        },
+        "FD_35": {
+          "LOC": "SLICE_X63Y133",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y17"
+        },
+        "FD_36": {
+          "LOC": "SLICE_X62Y134",
+          "BEL": "SLICEM.A5FF",
+          "RLOC": "X0Y18"
+        },
+        "FD_37": {
+          "LOC": "SLICE_X63Y134",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y18"
+        },
+        "FD_38": {
+          "LOC": "SLICE_X62Y135",
+          "BEL": "SLICEM.A5FF",
+          "RLOC": "X0Y19"
+        },
+        "FD_39": {
+          "LOC": "SLICE_X63Y135",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y19"
+        },
+        "FD_4": {
+          "LOC": "SLICE_X62Y118",
+          "BEL": "SLICEM.A5FF",
+          "RLOC": "X0Y2"
+        },
+        "FD_40": {
+          "LOC": "SLICE_X62Y136",
+          "BEL": "SLICEM.A5FF",
+          "RLOC": "X0Y20"
+        },
+        "FD_41": {
+          "LOC": "SLICE_X63Y136",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y20"
+        },
+        "FD_42": {
+          "LOC": "SLICE_X62Y137",
+          "BEL": "SLICEM.A5FF",
+          "RLOC": "X0Y21"
+        },
+        "FD_43": {
+          "LOC": "SLICE_X63Y137",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y21"
+        },
+        "FD_44": {
+          "LOC": "SLICE_X62Y138",
+          "BEL": "SLICEM.A5FF",
+          "RLOC": "X0Y22"
+        },
+        "FD_45": {
+          "LOC": "SLICE_X63Y138",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y22"
+        },
+        "FD_46": {
+          "LOC": "SLICE_X62Y139",
+          "BEL": "SLICEM.A5FF",
+          "RLOC": "X0Y23"
+        },
+        "FD_47": {
+          "LOC": "SLICE_X63Y139",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y23"
+        },
+        "FD_48": {
+          "LOC": "SLICE_X62Y140",
+          "BEL": "SLICEM.A5FF",
+          "RLOC": "X0Y24"
+        },
+        "FD_49": {
+          "LOC": "SLICE_X63Y140",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y24"
+        },
+        "FD_5": {
+          "LOC": "SLICE_X63Y118",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y2"
+        },
+        "FD_50": {
+          "LOC": "SLICE_X62Y141",
+          "BEL": "SLICEM.A5FF",
+          "RLOC": "X0Y25"
+        },
+        "FD_51": {
+          "LOC": "SLICE_X63Y141",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y25"
+        },
+        "FD_6": {
+          "LOC": "SLICE_X62Y119",
+          "BEL": "SLICEM.A5FF",
+          "RLOC": "X0Y3"
+        },
+        "FD_7": {
+          "LOC": "SLICE_X63Y119",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y3"
+        },
+        "FD_8": {
+          "LOC": "SLICE_X62Y120",
+          "BEL": "SLICEM.A5FF",
+          "RLOC": "X0Y4"
+        },
+        "FD_9": {
+          "LOC": "SLICE_X63Y120",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y4"
+        }
+      },
+      "observed_pair_site_coordinate_deltas": [
+        [
+          1,
+          0
+        ]
+      ],
+      "drc_before_and_after": {
+        "CFGBVS-1": {
+          "severity": "Warning",
+          "count": 1
+        },
+        "DPIP-1": {
+          "severity": "Warning",
+          "count": 16
+        },
+        "DPOP-2": {
+          "severity": "Warning",
+          "count": 6
+        },
+        "RTSTAT-10": {
+          "severity": "Warning",
+          "count": 1
+        }
+      },
+      "reported_constrained_timing_met": false,
+      "route_counts": {
+        "logical nets": 48599,
+        "nets not needing routing": 11782,
+        "internally routed nets": 11721,
+        "nets with no loads": 61,
+        "routable nets": 36817,
+        "fully routed nets": 36817,
+        "nets with routing errors": 0
+      },
+      "native_route_flags": {
+        "ROUTED_FULLY": "1",
+        "ERRORS_IN_ROUTES": "0"
+      },
+      "RTSTAT10_unresolved_nets": [
+        "xilinxmultiregimpl56_regs1"
+      ],
+      "post_route_timing": {
+        "WNS": -0.154,
+        "TNS": -0.731,
+        "setup_failing": 13.0,
+        "setup_total": 43397.0,
+        "WHS": 0.033,
+        "THS": 0.0,
+        "hold_failing": 0.0,
+        "hold_total": 43391.0,
+        "WPWS": 0.264,
+        "TPWS": 0.0,
+        "pulse_failing": 0.0,
+        "pulse_total": 17972.0
+      },
+      "check_timing": {
+        "no_clock": 0,
+        "constant_clock": 0,
+        "pulse_width_clock": 2,
+        "unconstrained_internal_endpoints": 0,
+        "no_input_delay": 21,
+        "no_output_delay": 56,
+        "multiple_clock": 77,
+        "generated_clocks": 0,
+        "loops": 0,
+        "partial_input_delay": 0,
+        "partial_output_delay": 0,
+        "latch_loops": 0
+      },
+      "accounting": {
+        "id": "a4da0886e44c43d59dee38291e6b5b7f",
+        "started": "2026-12-28T11:24:47.288444+00:00",
+        "ended": "2026-12-28T11:29:38.386235+00:00",
+        "elapsed_seconds": 291.0977956093848,
+        "exit_code": 0,
+        "error": null,
+        "process_cpu_seconds": 513.725479,
+        "largest_process_peak_rss_kib": 2411564,
+        "inputs": {
+          "binding.json": "bc37992f16524c889b74371b451c29e549a9c1956db1a3486ca3b089684de3c5",
+          "checkpoint_macro_helpers.tcl": "e4cf7ae7766bf20550ddfb46f0b60623ec03633323c06b5d47d8c6d3247179c4",
+          "expected_before.xdc": "2c77e9dd902b6b15d65356991547fca77a8b222e8805248d7f7bc96265d5dd65",
+          "expected_cells.tsv": "79783a765a41a4e8849234c6dcf6a126c484844550165bacb62d53e4313275d4",
+          "expected_clocks.tsv": "9cce42815faa688872675d1a2b8a5ea786443adf34a06db2194fee312d7ada17",
+          "placed.dcp": "ab2c1c6321d687112517a95d03f7ee1b73faaec941337f4c216340f917836db0",
+          "route.tcl": "c0564cd89a1475ca6bee0ecc912d29b6c5423e62f2930cf52c1f59da2ac94a27",
+          "targets.tsv": "e7d2e038a122f9240d868df63721902802da2f47821ae9056ec5adb8d5d4917e"
+        },
+        "source_version": "dcbbd76+route-diagnostic",
+        "activity_description": "Offline routing diagnostic from independently reviewed placed SFP1 fixture checkpoint. Strict48-cell RX macro/QD/RLOC/control and clock guards, native full-route/error flags, unwaived DRC/timing/CDC/IO reports. Separate routed DCP only, no constraints/voltage/severity edits, bitstream or HW.",
+        "activity_category": "research",
+        "compiler_cpu_seconds": 513.843688,
+        "compiler_cpu_hours": 0.14273435777777777,
+        "compiler_memory_peak_bytes": 1944752128,
+        "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+        "compiler_memory_events": {
+          "low": 0,
+          "high": 0,
+          "max": 0,
+          "oom": 0,
+          "oom_kill": 0,
+          "oom_group_kill": 0
+        },
+        "container_exit_code": 0,
+        "engine_reported_oom": false,
+        "container_oom_killed": false,
+        "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+        "container_started": "2026-12-28T12:24:47.242386047+01:00",
+        "container_finished": "2026-12-28T12:29:38.395126228+01:00",
+        "cpu_seconds": 515.738879,
+        "cpu_hours": 0.14326079972222222,
+        "memory_peak_bytes": 1974743040.0,
+        "systemd": {
+          "RuntimeMaxUSec": "30min",
+          "Result": "success",
+          "ExecMainStatus": "0",
+          "ControlGroup": "",
+          "MemoryPeak": "1974743040",
+          "CPUUsageNSec": "515738879000",
+          "CPUQuotaPerSecUSec": "4s",
+          "MemoryMax": "34359738368",
+          "MemorySwapMax": "0",
+          "LoadState": "loaded",
+          "ActiveState": "active",
+          "SubState": "exited"
+        },
+        "execution_started": "2026-12-28T12:24:47.242386047+01:00",
+        "execution_ended": "2026-12-28T12:29:38.395126228+01:00"
+      },
+      "routed_timing_qualified": false,
+      "cdc_qualified": false,
+      "phase_qualified": false,
+      "hardware_access": false,
+      "scope": "Routed diagnostic only; constrained timing coverage excludes open IO/CDC/phase gates. Site-coordinate deltas do not qualify phase safety. Captured clock signature unchanged; unavailable MASTER_CLOCK properties may be empty. CFGBVS/IO-delay/CDC gates remain open; no voltage assumed."
+    },
+    {
+      "status": "ROUTING_DIAGNOSTIC_STRUCTURE_AND_ARTIFACT_REVIEW_PASS",
+      "job_id": "24e1feb1c74148629aa928c99de4a17e",
+      "fixture": "v2.1",
+      "input_hashes": {
+        "binding.json": "cfe2d14f77a4c057d0350edbe81fd257801f793dfd9c99c2611a8ef852e31b13",
+        "checkpoint_macro_helpers.tcl": "e4cf7ae7766bf20550ddfb46f0b60623ec03633323c06b5d47d8c6d3247179c4",
+        "expected_before.xdc": "31a22b36d1159899cf51b53d053f8115670494043430bc4e8e8dae177dbcb77b",
+        "expected_cells.tsv": "79783a765a41a4e8849234c6dcf6a126c484844550165bacb62d53e4313275d4",
+        "expected_clocks.tsv": "552821d7dd8e595f5fde1bc2d67521985560d569af0778d74e0697194eaeecce",
+        "placed.dcp": "6bd05f279bc0fd0b52c05c27ce3220e78f2207389cb3ad3694be0b863b92f725",
+        "route.tcl": "c0564cd89a1475ca6bee0ecc912d29b6c5423e62f2930cf52c1f59da2ac94a27",
+        "targets.tsv": "e7d2e038a122f9240d868df63721902802da2f47821ae9056ec5adb8d5d4917e"
+      },
+      "artifact_hashes": {
+        "before.xdc": "a726fa181c84fa5b1b8942380350d64d09854481374a7de3eebb8ba1497baf01",
+        "routed_exception_coverage.rpt": "f80d0c344c551036a68d5268c52de862794de141caffe66fa8969ee080bbba5e",
+        "check_timing.rpt": "86332044ca372240237380cd54232d4dfffddff6ce588c4753a8482a4066e0ed",
+        "scope.txt": "8f8ed4f10ba7a618af6c3f5008f9070af8937b1332e9f381a326601d9e55e2f3",
+        "routed_exceptions_ignored.rpt": "b4f44406663926e9d496d1e772374c8e8e202e261f5ca332bd484d616d125ae1",
+        "routed_timing.rpt": "d8322c310217c0452efedf8c9d0c7f70339663a402668df983da6ad4f1d15c81",
+        "routed.dcp": "301cc9a5ecd6ade451526b422da8f62690090e01e6e9f1cf485964a38403492a",
+        "routed_utilization.rpt": "fd4ebd6da47933031fec3f4d8524ee38135579e93d8d9609e7ba649afe52d4e1",
+        "routed_drc.rpt": "c59dadbe46d0f31cc75a26839d7e7b4d3ed8122bc89f970b007237e7b34bf1e6",
+        "routed_clocks.tsv": "552821d7dd8e595f5fde1bc2d67521985560d569af0778d74e0697194eaeecce",
+        "routed_macro.tsv": "371be5be2bd1122c34f4ef864db71ecec82f2209aebc1b60e499224044c1b570",
+        "before_drc.rpt": "f6d96e2f939d29bbb6998518d2ec91a6760f2088b5a6d6651ee7329e9e73292e",
+        "route_flags.tsv": "38014c9799d91295404a7c2bab5a91467140a934b77a408ddfc64be473dab92a",
+        "stages.tsv": "a317e7e131c9cbd72393a45ec6e677c64e51a3e8baad99600cb89877cde3ec04",
+        "before_clocks.tsv": "552821d7dd8e595f5fde1bc2d67521985560d569af0778d74e0697194eaeecce",
+        "route_status.rpt": "257d3bc6f91081245c22fe715b9d4503944c2cea89fd3e573a1900186201e502",
+        "before_macro.tsv": "3388c0837e337b7f4e761b7cc2129371ceefc7102bddd8ce346b393a5c30fabb",
+        "routed.xdc": "3a9f34920a5db05cd5e2dc9896a053063a25dd8f6283726402e1da9222a544a2",
+        "routed_cdc.rpt": "0413f42314c2818844d4ed2cef33c92711c185275f23bdd3066354263492895d"
+      },
+      "macro_cells_preserved": 48,
+      "pairs_preserved": 24,
+      "clock_count": 24,
+      "logical_constraints_unchanged": true,
+      "routed_sites": {
+        "FD_10": {
+          "LOC": "SLICE_X72Y134",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X0Y5"
+        },
+        "FD_11": {
+          "LOC": "SLICE_X73Y134",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y5"
+        },
+        "FD_12": {
+          "LOC": "SLICE_X72Y135",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X0Y6"
+        },
+        "FD_13": {
+          "LOC": "SLICE_X73Y135",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y6"
+        },
+        "FD_14": {
+          "LOC": "SLICE_X72Y136",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X0Y7"
+        },
+        "FD_15": {
+          "LOC": "SLICE_X73Y136",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y7"
+        },
+        "FD_16": {
+          "LOC": "SLICE_X72Y137",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X0Y8"
+        },
+        "FD_17": {
+          "LOC": "SLICE_X73Y137",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y8"
+        },
+        "FD_18": {
+          "LOC": "SLICE_X72Y138",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X0Y9"
+        },
+        "FD_19": {
+          "LOC": "SLICE_X73Y138",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y9"
+        },
+        "FD_20": {
+          "LOC": "SLICE_X72Y139",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X0Y10"
+        },
+        "FD_21": {
+          "LOC": "SLICE_X73Y139",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y10"
+        },
+        "FD_22": {
+          "LOC": "SLICE_X72Y140",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X0Y11"
+        },
+        "FD_23": {
+          "LOC": "SLICE_X73Y140",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y11"
+        },
+        "FD_24": {
+          "LOC": "SLICE_X72Y141",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X0Y12"
+        },
+        "FD_25": {
+          "LOC": "SLICE_X73Y141",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y12"
+        },
+        "FD_26": {
+          "LOC": "SLICE_X72Y142",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X0Y13"
+        },
+        "FD_27": {
+          "LOC": "SLICE_X73Y142",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y13"
+        },
+        "FD_28": {
+          "LOC": "SLICE_X72Y143",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X0Y14"
+        },
+        "FD_29": {
+          "LOC": "SLICE_X73Y143",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y14"
+        },
+        "FD_30": {
+          "LOC": "SLICE_X72Y144",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X0Y15"
+        },
+        "FD_31": {
+          "LOC": "SLICE_X73Y144",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y15"
+        },
+        "FD_32": {
+          "LOC": "SLICE_X72Y145",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X0Y16"
+        },
+        "FD_33": {
+          "LOC": "SLICE_X73Y145",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y16"
+        },
+        "FD_34": {
+          "LOC": "SLICE_X72Y146",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X0Y17"
+        },
+        "FD_35": {
+          "LOC": "SLICE_X73Y146",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y17"
+        },
+        "FD_36": {
+          "LOC": "SLICE_X72Y147",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X0Y18"
+        },
+        "FD_37": {
+          "LOC": "SLICE_X73Y147",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y18"
+        },
+        "FD_38": {
+          "LOC": "SLICE_X72Y148",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X0Y19"
+        },
+        "FD_39": {
+          "LOC": "SLICE_X73Y148",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y19"
+        },
+        "FD_4": {
+          "LOC": "SLICE_X72Y131",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X0Y2"
+        },
+        "FD_40": {
+          "LOC": "SLICE_X72Y149",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X0Y20"
+        },
+        "FD_41": {
+          "LOC": "SLICE_X73Y149",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y20"
+        },
+        "FD_42": {
+          "LOC": "SLICE_X72Y150",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X0Y21"
+        },
+        "FD_43": {
+          "LOC": "SLICE_X73Y150",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y21"
+        },
+        "FD_44": {
+          "LOC": "SLICE_X72Y151",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X0Y22"
+        },
+        "FD_45": {
+          "LOC": "SLICE_X73Y151",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y22"
+        },
+        "FD_46": {
+          "LOC": "SLICE_X72Y152",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X0Y23"
+        },
+        "FD_47": {
+          "LOC": "SLICE_X73Y152",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y23"
+        },
+        "FD_48": {
+          "LOC": "SLICE_X72Y153",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X0Y24"
+        },
+        "FD_49": {
+          "LOC": "SLICE_X73Y153",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y24"
+        },
+        "FD_5": {
+          "LOC": "SLICE_X73Y131",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y2"
+        },
+        "FD_50": {
+          "LOC": "SLICE_X72Y154",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X0Y25"
+        },
+        "FD_51": {
+          "LOC": "SLICE_X73Y154",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y25"
+        },
+        "FD_6": {
+          "LOC": "SLICE_X72Y132",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X0Y3"
+        },
+        "FD_7": {
+          "LOC": "SLICE_X73Y132",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y3"
+        },
+        "FD_8": {
+          "LOC": "SLICE_X72Y133",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X0Y4"
+        },
+        "FD_9": {
+          "LOC": "SLICE_X73Y133",
+          "BEL": "SLICEL.A5FF",
+          "RLOC": "X1Y4"
+        }
+      },
+      "observed_pair_site_coordinate_deltas": [
+        [
+          1,
+          0
+        ]
+      ],
+      "drc_before_and_after": {
+        "CFGBVS-1": {
+          "severity": "Warning",
+          "count": 1
+        },
+        "DPIP-1": {
+          "severity": "Warning",
+          "count": 16
+        },
+        "DPOP-2": {
+          "severity": "Warning",
+          "count": 11
+        },
+        "RTSTAT-10": {
+          "severity": "Warning",
+          "count": 1
+        }
+      },
+      "reported_constrained_timing_met": true,
+      "route_counts": {
+        "logical nets": 65616,
+        "nets not needing routing": 15794,
+        "internally routed nets": 15723,
+        "nets with no loads": 71,
+        "routable nets": 49822,
+        "fully routed nets": 49822,
+        "nets with routing errors": 0
+      },
+      "native_route_flags": {
+        "ROUTED_FULLY": "1",
+        "ERRORS_IN_ROUTES": "0"
+      },
+      "RTSTAT10_unresolved_nets": [
+        "xilinxmultiregimpl69_regs1"
+      ],
+      "post_route_timing": {
+        "WNS": 0.063,
+        "TNS": 0.0,
+        "setup_failing": 0.0,
+        "setup_total": 59848.0,
+        "WHS": 0.045,
+        "THS": 0.0,
+        "hold_failing": 0.0,
+        "hold_total": 59841.0,
+        "WPWS": 0.264,
+        "TPWS": 0.0,
+        "pulse_failing": 0.0,
+        "pulse_total": 25169.0
+      },
+      "check_timing": {
+        "no_clock": 0,
+        "constant_clock": 0,
+        "pulse_width_clock": 3,
+        "unconstrained_internal_endpoints": 0,
+        "no_input_delay": 21,
+        "no_output_delay": 55,
+        "multiple_clock": 77,
+        "generated_clocks": 0,
+        "loops": 0,
+        "partial_input_delay": 0,
+        "partial_output_delay": 0,
+        "latch_loops": 0
+      },
+      "accounting": {
+        "id": "24e1feb1c74148629aa928c99de4a17e",
+        "started": "2026-12-28T11:29:41.767399+00:00",
+        "ended": "2026-12-28T11:35:20.519726+00:00",
+        "elapsed_seconds": 338.7523278668523,
+        "exit_code": 0,
+        "error": null,
+        "process_cpu_seconds": 605.4670169999999,
+        "largest_process_peak_rss_kib": 2481024,
+        "inputs": {
+          "binding.json": "cfe2d14f77a4c057d0350edbe81fd257801f793dfd9c99c2611a8ef852e31b13",
+          "checkpoint_macro_helpers.tcl": "e4cf7ae7766bf20550ddfb46f0b60623ec03633323c06b5d47d8c6d3247179c4",
+          "expected_before.xdc": "31a22b36d1159899cf51b53d053f8115670494043430bc4e8e8dae177dbcb77b",
+          "expected_cells.tsv": "79783a765a41a4e8849234c6dcf6a126c484844550165bacb62d53e4313275d4",
+          "expected_clocks.tsv": "552821d7dd8e595f5fde1bc2d67521985560d569af0778d74e0697194eaeecce",
+          "placed.dcp": "6bd05f279bc0fd0b52c05c27ce3220e78f2207389cb3ad3694be0b863b92f725",
+          "route.tcl": "c0564cd89a1475ca6bee0ecc912d29b6c5423e62f2930cf52c1f59da2ac94a27",
+          "targets.tsv": "e7d2e038a122f9240d868df63721902802da2f47821ae9056ec5adb8d5d4917e"
+        },
+        "source_version": "dcbbd76+route-diagnostic",
+        "activity_description": "Offline routing diagnostic from independently reviewed placed SFP1 fixture checkpoint. Strict48-cell RX macro/QD/RLOC/control and clock guards, native full-route/error flags, unwaived DRC/timing/CDC/IO reports. Separate routed DCP only, no constraints/voltage/severity edits, bitstream or HW.",
+        "activity_category": "research",
+        "compiler_cpu_seconds": 605.590061,
+        "compiler_cpu_hours": 0.16821946138888888,
+        "compiler_memory_peak_bytes": 2049048576,
+        "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+        "compiler_memory_events": {
+          "low": 0,
+          "high": 0,
+          "max": 0,
+          "oom": 0,
+          "oom_kill": 0,
+          "oom_group_kill": 0
+        },
+        "container_exit_code": 0,
+        "engine_reported_oom": false,
+        "container_oom_killed": false,
+        "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+        "container_started": "2026-12-28T12:29:41.722351554+01:00",
+        "container_finished": "2026-12-28T12:35:20.529002895+01:00",
+        "cpu_seconds": 607.581244,
+        "cpu_hours": 0.16877256777777777,
+        "memory_peak_bytes": 2079105024.0,
+        "systemd": {
+          "RuntimeMaxUSec": "30min",
+          "Result": "success",
+          "ExecMainStatus": "0",
+          "ControlGroup": "",
+          "MemoryPeak": "2079105024",
+          "CPUUsageNSec": "607581244000",
+          "CPUQuotaPerSecUSec": "4s",
+          "MemoryMax": "34359738368",
+          "MemorySwapMax": "0",
+          "LoadState": "loaded",
+          "ActiveState": "active",
+          "SubState": "exited"
+        },
+        "execution_started": "2026-12-28T12:29:41.722351554+01:00",
+        "execution_ended": "2026-12-28T12:35:20.529002895+01:00"
+      },
+      "routed_timing_qualified": false,
+      "cdc_qualified": false,
+      "phase_qualified": false,
+      "hardware_access": false,
+      "scope": "Routed diagnostic only; constrained timing coverage excludes open IO/CDC/phase gates. Site-coordinate deltas do not qualify phase safety. Captured clock signature unchanged; unavailable MASTER_CLOCK properties may be empty. CFGBVS/IO-delay/CDC gates remain open; no voltage assumed."
+    }
+  ],
+  "negative_controls": [
+    {
+      "case": "not_fully_routed",
+      "status": "REFUSED"
+    },
+    {
+      "case": "routing_errors",
+      "status": "REFUSED"
+    },
+    {
+      "case": "extra_exception",
+      "status": "REFUSED"
+    },
+    {
+      "case": "missing_macro_site",
+      "status": "REFUSED"
+    }
+  ],
+  "new_queries": {
+    "v1.1": "796729c9a28c4f3d871ef937cc232b0a",
+    "v2.1": "5b6fd903b23548e8abc5cd4f1bd8ae00"
+  },
+  "routed_timing_fully_qualified": false,
+  "cdc_qualified": false,
+  "hardware_access": false,
+  "next_safe_offline": "Collect/review read-only routed setup/net queries796729c9a28c4f3d871ef937cc232b0a(v11)/5b6fd903b23548e8abc5cd4f1bd8ae00(v21). Classify13 v11 negative setup endpoints and exact RTSTAT10 net segment/driver/load/port observations. v21 reported constrained setup/hold/pulse passes, but IO/CFGBVS/CDC/physical-revision/calibration remain open; no bitstream/HW or waiver."
+}

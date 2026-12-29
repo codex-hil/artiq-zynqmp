@@ -156,7 +156,7 @@
     "Firmware initialization is unchanged generated fixture data; not a qualified boot package.",
     "Original XDC retained; mr_ff matching audit is pending actual synthesized objects."
   ],
-  "next_safe_offline": "Monitor/collect routing diagnostics a4da0886e44c43d59dee38291e6b5b7f(v11)/24e1feb1c74148629aa928c99de4a17e(v21). Independently verify native full-route/error flags, exact48-cell macro/QD/RLOC/control/clock/XDC preservation, routed setup/hold/pulse and native DRC/CDC/IO reports. No voltage/severity/constraint waiver, bitstream or HW; revision/calibration/CDC gates remain open.",
+  "next_safe_offline": "Collect/review read-only routed setup/net queries796729c9a28c4f3d871ef937cc232b0a(v11)/5b6fd903b23548e8abc5cd4f1bd8ae00(v21). Classify13 v11 negative setup endpoints and exact RTSTAT10 net segment/driver/load/port observations. v21 reported constrained setup/hold/pulse passes, but IO/CFGBVS/CDC/physical-revision/calibration remain open; no bitstream/HW or waiver.",
   "initial_synthesis_attempts": [
     {
       "revision": "v1.1",
@@ -8634,5 +8634,9 @@
   "v21_placement_reviewed_both_routing_submitted_20261228": {
     "report": "v21-placement-reviewed-both-routing-submitted-20261228.json",
     "status": "BOTH_PLACEMENT_STRUCTURES_REVIEWED_ROUTING_DIAGNOSTICS_SUBMITTED"
+  },
+  "both_routing_reviewed_setup_net_queries_20261229": {
+    "report": "both-routing-reviewed-setup-net-queries-20261229.json",
+    "status": "BOTH_ROUTES_FULL_STRUCTURE_REVIEWED_V21_CONSTRAINED_TIMING_PASS_V11_SETUP_FAIL"
   }
 }
