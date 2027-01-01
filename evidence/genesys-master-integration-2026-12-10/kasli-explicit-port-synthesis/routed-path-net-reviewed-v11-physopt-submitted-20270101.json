@@ -1,0 +1,396 @@
+{
+  "status": "ROUTED_PATH_NET_OBSERVATIONS_REVIEWED_V11_CONTROLLED_PHYSOPT_SUBMITTED",
+  "reviews": [
+    {
+      "status": "ROUTED_PATH_CENSUS_AND_UNUSED_OUTPUT_OBSERVATIONS_REVIEWED",
+      "job_id": "796729c9a28c4f3d871ef937cc232b0a",
+      "fixture": "v1.1",
+      "input_hashes": {
+        "binding.json": "50d23df9a1be9df6fcdff0d4f928dbf3cade0d41ffb2b0a2803bdf94f5d5187d",
+        "query.tcl": "038390e1633d96169575433c3e4142047e68f6d6f0d2e1582705bb650c3e70a2",
+        "routed.dcp": "da27c45c9794fc776abc314d4d07c44aa2a1b540bc8a2e4d1192a2e5e511bf6e"
+      },
+      "artifact_hashes": {
+        "scope.txt": "7d05cfa3603485bf34c1fa67979e371f202a7373bac1d3c12d88b44d1dce2fb3",
+        "failing_setup_paths.tsv": "f8c03e6675db3cbaa807db3b98242024aa5e283394f24a13adeb79da66e91f04",
+        "failing_setup_details.rpt": "1fc3a15a12c1f398fd0c3472eb979a38841426b65a1fc2595f65bd90c287b354",
+        "unused_net.tsv": "4a54d62a9d8701e6470c507f84bee892c1740ef4361fb75ec57d6c9f1c3ceae4"
+      },
+      "failing_setup_endpoints": 13,
+      "startpoint_counts": {
+        "VexRiscv_IMA_1/decode_to_execute_INSTRUCTION_reg[7]/C": 5,
+        "tag_mem_reg/CLKARDCLK": 7,
+        "storage_10_reg_1/CLKARDCLK": 1
+      },
+      "failing_paths": [
+        [
+          "PATH",
+          "VexRiscv_IMA_1/decode_to_execute_INSTRUCTION_reg[7]/C",
+          "VexRiscv_IMA_1/IBusCachedPlugin_predictor_history_reg_0/ADDRBWRADDR[5]",
+          "sys_clk",
+          "sys_clk",
+          "-0.154",
+          "8.000",
+          "7.377"
+        ],
+        [
+          "PATH",
+          "VexRiscv_IMA_1/decode_to_execute_INSTRUCTION_reg[7]/C",
+          "VexRiscv_IMA_1/IBusCachedPlugin_predictor_history_reg_0/ADDRBWRADDR[12]",
+          "sys_clk",
+          "sys_clk",
+          "-0.097",
+          "8.000",
+          "7.328"
+        ],
+        [
+          "PATH",
+          "tag_mem_reg/CLKARDCLK",
+          "VexRiscv_IMA/dataCache_io_mem_cmd_s2mPipe_rData_address_reg[27]/CE",
+          "sys_clk",
+          "sys_clk",
+          "-0.091",
+          "8.000",
+          "7.739"
+        ],
+        [
+          "PATH",
+          "tag_mem_reg/CLKARDCLK",
+          "VexRiscv_IMA/dataCache_io_mem_cmd_s2mPipe_rData_address_reg[28]/CE",
+          "sys_clk",
+          "sys_clk",
+          "-0.091",
+          "8.000",
+          "7.739"
+        ],
+        [
+          "PATH",
+          "tag_mem_reg/CLKARDCLK",
+          "VexRiscv_IMA/dataCache_io_mem_cmd_s2mPipe_rData_data_reg[8]/CE",
+          "sys_clk",
+          "sys_clk",
+          "-0.091",
+          "8.000",
+          "7.739"
+        ],
+        [
+          "PATH",
+          "storage_10_reg_1/CLKARDCLK",
+          "rtio_dma_rawslicer_self_reg[162]/D",
+          "sys_clk",
+          "sys_clk",
+          "-0.051",
+          "8.000",
+          "7.801"
+        ],
+        [
+          "PATH",
+          "VexRiscv_IMA_1/decode_to_execute_INSTRUCTION_reg[7]/C",
+          "VexRiscv_IMA_1/IBusCachedPlugin_cache/banks_0_reg_0/ADDRBWRADDR[4]",
+          "sys_clk",
+          "sys_clk",
+          "-0.027",
+          "8.000",
+          "7.255"
+        ],
+        [
+          "PATH",
+          "VexRiscv_IMA_1/decode_to_execute_INSTRUCTION_reg[7]/C",
+          "VexRiscv_IMA_1/IBusCachedPlugin_predictor_history_reg_0/ADDRBWRADDR[9]",
+          "sys_clk",
+          "sys_clk",
+          "-0.023",
+          "8.000",
+          "7.254"
+        ],
+        [
+          "PATH",
+          "tag_mem_reg/CLKARDCLK",
+          "VexRiscv_IMA/dataCache_io_mem_cmd_s2mPipe_rData_address_reg[13]/CE",
+          "sys_clk",
+          "sys_clk",
+          "-0.022",
+          "8.000",
+          "7.641"
+        ],
+        [
+          "PATH",
+          "tag_mem_reg/CLKARDCLK",
+          "VexRiscv_IMA/dataCache_io_mem_cmd_s2mPipe_rData_address_reg[14]/CE",
+          "sys_clk",
+          "sys_clk",
+          "-0.022",
+          "8.000",
+          "7.641"
+        ],
+        [
+          "PATH",
+          "tag_mem_reg/CLKARDCLK",
+          "VexRiscv_IMA/dataCache_io_mem_cmd_s2mPipe_rData_address_reg[23]/CE",
+          "sys_clk",
+          "sys_clk",
+          "-0.022",
+          "8.000",
+          "7.641"
+        ],
+        [
+          "PATH",
+          "tag_mem_reg/CLKARDCLK",
+          "VexRiscv_IMA/dataCache_io_mem_cmd_s2mPipe_rData_address_reg[24]/CE",
+          "sys_clk",
+          "sys_clk",
+          "-0.022",
+          "8.000",
+          "7.641"
+        ],
+        [
+          "PATH",
+          "VexRiscv_IMA_1/decode_to_execute_INSTRUCTION_reg[7]/C",
+          "VexRiscv_IMA_1/IBusCachedPlugin_predictor_history_reg_0/ADDRBWRADDR[6]",
+          "sys_clk",
+          "sys_clk",
+          "-0.016",
+          "8.000",
+          "7.239"
+        ]
+      ],
+      "RTSTAT10_net": "xilinxmultiregimpl56_regs1",
+      "net_segments": [
+        "xilinxmultiregimpl56_regs1"
+      ],
+      "sink_pins": [],
+      "top_ports": [],
+      "retained_sync_cells": {
+        "TARGET_DRIVER": [
+          "CELL",
+          "TARGET_DRIVER",
+          "xilinxmultiregimpl56_regs1_reg",
+          "FDRE",
+          "1",
+          "1",
+          "",
+          "SLICE_X11Y111",
+          "SLICEL.C5FF",
+          "1'b0"
+        ],
+        "PREVIOUS_STAGE": [
+          "CELL",
+          "PREVIOUS_STAGE",
+          "xilinxmultiregimpl56_regs0_reg",
+          "FDRE",
+          "1",
+          "1",
+          "true",
+          "SLICE_X11Y111",
+          "SLICEL.DFF",
+          "1'b0"
+        ]
+      },
+      "driver_d_to_previous_q_verified": true,
+      "output_value_inferred": false,
+      "warning_waived": false,
+      "accounting": {
+        "id": "796729c9a28c4f3d871ef937cc232b0a",
+        "started": "2026-12-29T19:18:39.687683+00:00",
+        "ended": "2026-12-29T19:20:36.849259+00:00",
+        "elapsed_seconds": 117.16158053651452,
+        "exit_code": 0,
+        "error": null,
+        "process_cpu_seconds": 116.570073,
+        "largest_process_peak_rss_kib": 2109644,
+        "inputs": {
+          "binding.json": "50d23df9a1be9df6fcdff0d4f928dbf3cade0d41ffb2b0a2803bdf94f5d5187d",
+          "query.tcl": "038390e1633d96169575433c3e4142047e68f6d6f0d2e1582705bb650c3e70a2",
+          "routed.dcp": "da27c45c9794fc776abc314d4d07c44aa2a1b540bc8a2e4d1192a2e5e511bf6e"
+        },
+        "source_version": "b2f0b9a+independent-route-review",
+        "activity_description": "Read-only actual routed setup failures (cap100) and one exact RTSTAT10 net per fixture: all segments/drivers/loads/top ports and bounded driver/previous FF metadata. Keep negative v11 timing and warnings open until actual results. No DCP/constraint/severity/clock changes, optimization, bitgen or HW.",
+        "activity_category": "research",
+        "compiler_cpu_seconds": 116.691228,
+        "compiler_cpu_hours": 0.03241423,
+        "compiler_memory_peak_bytes": 1597370368,
+        "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+        "compiler_memory_events": {
+          "low": 0,
+          "high": 0,
+          "max": 0,
+          "oom": 0,
+          "oom_kill": 0,
+          "oom_group_kill": 0
+        },
+        "container_exit_code": 0,
+        "engine_reported_oom": false,
+        "container_oom_killed": false,
+        "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+        "container_started": "2026-12-29T20:18:39.638904396+01:00",
+        "container_finished": "2026-12-29T20:20:36.860520329+01:00",
+        "cpu_seconds": 118.069368,
+        "cpu_hours": 0.03279704666666666,
+        "memory_peak_bytes": 1624854528.0,
+        "systemd": {
+          "RuntimeMaxUSec": "6min",
+          "Result": "success",
+          "ExecMainStatus": "0",
+          "ControlGroup": "",
+          "MemoryPeak": "1624854528",
+          "CPUUsageNSec": "118069368000",
+          "CPUQuotaPerSecUSec": "1s",
+          "MemoryMax": "8589934592",
+          "MemorySwapMax": "0",
+          "LoadState": "loaded",
+          "ActiveState": "active",
+          "SubState": "exited"
+        },
+        "execution_started": "2026-12-29T20:18:39.638904396+01:00",
+        "execution_ended": "2026-12-29T20:20:36.860520329+01:00"
+      },
+      "hardware_access": false,
+      "cdc_qualified": false,
+      "scope": "Actual routed negative setup census under existing constraints and bounded unused-output graph only. No path/clock exception, state value, alias or overall CDC/physical safety inference."
+    },
+    {
+      "status": "ROUTED_PATH_CENSUS_AND_UNUSED_OUTPUT_OBSERVATIONS_REVIEWED",
+      "job_id": "5b6fd903b23548e8abc5cd4f1bd8ae00",
+      "fixture": "v2.1",
+      "input_hashes": {
+        "binding.json": "efa3c89a62303a75543c990482a40f63ee23632a1ee95fd604e8090f691b3635",
+        "query.tcl": "038390e1633d96169575433c3e4142047e68f6d6f0d2e1582705bb650c3e70a2",
+        "routed.dcp": "301cc9a5ecd6ade451526b422da8f62690090e01e6e9f1cf485964a38403492a"
+      },
+      "artifact_hashes": {
+        "scope.txt": "7d05cfa3603485bf34c1fa67979e371f202a7373bac1d3c12d88b44d1dce2fb3",
+        "failing_setup_paths.tsv": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "failing_setup_details.rpt": "b8acbd00b56c090be3a575e3e43d16fa9214997c549655b0b12535ee7d86ac0a",
+        "unused_net.tsv": "7a7b13ddb3b8e073912b7fddd24b101540257288530e69fe14c030e713d2eae8"
+      },
+      "failing_setup_endpoints": 0,
+      "startpoint_counts": {},
+      "failing_paths": [],
+      "RTSTAT10_net": "xilinxmultiregimpl69_regs1",
+      "net_segments": [
+        "xilinxmultiregimpl69_regs1"
+      ],
+      "sink_pins": [],
+      "top_ports": [],
+      "retained_sync_cells": {
+        "TARGET_DRIVER": [
+          "CELL",
+          "TARGET_DRIVER",
+          "xilinxmultiregimpl69_regs1_reg",
+          "FDRE",
+          "1",
+          "1",
+          "",
+          "SLICE_X34Y137",
+          "SLICEM.B5FF",
+          "1'b0"
+        ],
+        "PREVIOUS_STAGE": [
+          "CELL",
+          "PREVIOUS_STAGE",
+          "xilinxmultiregimpl69_regs0_reg",
+          "FDRE",
+          "1",
+          "1",
+          "true",
+          "SLICE_X34Y137",
+          "SLICEM.CFF",
+          "1'b0"
+        ]
+      },
+      "driver_d_to_previous_q_verified": true,
+      "output_value_inferred": false,
+      "warning_waived": false,
+      "accounting": {
+        "id": "5b6fd903b23548e8abc5cd4f1bd8ae00",
+        "started": "2026-12-29T19:20:45.844872+00:00",
+        "ended": "2026-12-29T19:23:09.205370+00:00",
+        "elapsed_seconds": 143.36050157994032,
+        "exit_code": 0,
+        "error": null,
+        "process_cpu_seconds": 142.62598400000002,
+        "largest_process_peak_rss_kib": 2196352,
+        "inputs": {
+          "binding.json": "efa3c89a62303a75543c990482a40f63ee23632a1ee95fd604e8090f691b3635",
+          "query.tcl": "038390e1633d96169575433c3e4142047e68f6d6f0d2e1582705bb650c3e70a2",
+          "routed.dcp": "301cc9a5ecd6ade451526b422da8f62690090e01e6e9f1cf485964a38403492a"
+        },
+        "source_version": "b2f0b9a+independent-route-review",
+        "activity_description": "Read-only actual routed setup failures (cap100) and one exact RTSTAT10 net per fixture: all segments/drivers/loads/top ports and bounded driver/previous FF metadata. Keep negative v11 timing and warnings open until actual results. No DCP/constraint/severity/clock changes, optimization, bitgen or HW.",
+        "activity_category": "research",
+        "compiler_cpu_seconds": 142.794253,
+        "compiler_cpu_hours": 0.03966507027777778,
+        "compiler_memory_peak_bytes": 1686761472,
+        "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+        "compiler_memory_events": {
+          "low": 0,
+          "high": 0,
+          "max": 0,
+          "oom": 0,
+          "oom_kill": 0,
+          "oom_group_kill": 0
+        },
+        "container_exit_code": 0,
+        "engine_reported_oom": false,
+        "container_oom_killed": false,
+        "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+        "container_started": "2026-12-29T20:20:45.786770365+01:00",
+        "container_finished": "2026-12-29T20:23:09.21665037+01:00",
+        "cpu_seconds": 144.26144,
+        "cpu_hours": 0.04007262222222222,
+        "memory_peak_bytes": 1716449280.0,
+        "systemd": {
+          "RuntimeMaxUSec": "6min",
+          "Result": "success",
+          "ExecMainStatus": "0",
+          "ControlGroup": "",
+          "MemoryPeak": "1716449280",
+          "CPUUsageNSec": "144261440000",
+          "CPUQuotaPerSecUSec": "1s",
+          "MemoryMax": "8589934592",
+          "MemorySwapMax": "0",
+          "LoadState": "loaded",
+          "ActiveState": "active",
+          "SubState": "exited"
+        },
+        "execution_started": "2026-12-29T20:20:45.786770365+01:00",
+        "execution_ended": "2026-12-29T20:23:09.21665037+01:00"
+      },
+      "hardware_access": false,
+      "cdc_qualified": false,
+      "scope": "Actual routed negative setup census under existing constraints and bounded unused-output graph only. No path/clock exception, state value, alias or overall CDC/physical safety inference."
+    }
+  ],
+  "negative_controls": [
+    {
+      "fixture": "v11",
+      "case": "lost_path",
+      "status": "REFUSED"
+    },
+    {
+      "fixture": "v11",
+      "case": "changed_clock",
+      "status": "REFUSED"
+    },
+    {
+      "fixture": "v21",
+      "case": "hidden_sink",
+      "status": "REFUSED"
+    },
+    {
+      "fixture": "v21",
+      "case": "hidden_port",
+      "status": "REFUSED"
+    }
+  ],
+  "new_job": "2460d859e37848c1ba76154dbc922f1f",
+  "implementation_options": [
+    "-fanout_opt",
+    "-placement_opt"
+  ],
+  "explicit_retiming_requested": false,
+  "v21_control_unchanged": true,
+  "warnings_waived": false,
+  "hardware_access": false,
+  "next_safe_offline": "Monitor/collect controlled v11 fanout/placement optimization plus reroute2460d859e37848c1ba76154dbc922f1f. Compare with same placed-DCP default-route baseline, verify all48RX macro/QD/RLOC/control/clock/XDC invariants through physopt and routing, full-route flags and actual timing/DRC/CDC. No automatic retry/waiver. v21 positive constrained-timing control preserved; physical revision/IO/config-voltage/calibration gates remain open, no bitstream/HW."
+}

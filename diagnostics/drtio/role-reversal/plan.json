@@ -63,7 +63,7 @@
     "/srv/codex-hil-data/artiq-zynqmp/work/kasli-master/artiq/gateware/targets/kasli.py": "4abb4c8c27c8192fa8f919988486ea9bace401401e6726374e63e5766bc3b1b7",
     "/srv/codex-hil-data/artiq-zynqmp/work/kasli-master/artiq/gateware/drtio/core.py": "12ed3fee864879c4dba4e1302f8f8ebf0d116376bc87e3ff099780104f0deb1d"
   },
-  "next_safe_offline": "Collect/review read-only routed setup/net queries796729c9a28c4f3d871ef937cc232b0a(v11)/5b6fd903b23548e8abc5cd4f1bd8ae00(v21). Classify13 v11 negative setup endpoints and exact RTSTAT10 net segment/driver/load/port observations. v21 reported constrained setup/hold/pulse passes, but IO/CFGBVS/CDC/physical-revision/calibration remain open; no bitstream/HW or waiver.",
+  "next_safe_offline": "Monitor/collect controlled v11 fanout/placement optimization plus reroute2460d859e37848c1ba76154dbc922f1f. Compare with same placed-DCP default-route baseline, verify all48RX macro/QD/RLOC/control/clock/XDC invariants through physopt and routing, full-route flags and actual timing/DRC/CDC. No automatic retry/waiver. v21 positive constrained-timing control preserved; physical revision/IO/config-voltage/calibration gates remain open, no bitstream/HW.",
   "hardware_accessed": false,
   "isolated_master_backend": {
     "status": "THREE_SIMULATION_TESTS_PASS",
