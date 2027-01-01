@@ -1,0 +1,92 @@
+{
+  "status": "THREE_REPORTED_SETUP_PATH_DELAY_BREAKDOWNS_REVIEWED",
+  "parent_job": "e25c0a53ce8b4acf851c23a2c7540878",
+  "report_sha256": "3c2bdbd6e2a245ef57759c1f6458a87cbb93117e6df9c89aa995ef481eb91535",
+  "paths": [
+    {
+      "source": "VexRiscv_IMA_1/decode_to_execute_SRC2_CTRL_reg[1]/C",
+      "destination": "VexRiscv_IMA_1/IBusCachedPlugin_predictor_history_reg_0/ADDRBWRADDR[5]",
+      "slack_ns": -0.059,
+      "data_ns": 7.282,
+      "logic_ns": 2.76,
+      "route_ns": 4.522,
+      "route_percent": 62.097,
+      "max_data_fanout": 43,
+      "largest_route_segments": [
+        {
+          "fanout": 6,
+          "delay_ns": 0.987,
+          "net": "VexRiscv_IMA_1/IBusCachedPlugin_iBusRsp_stages_0_output_payload[2]"
+        },
+        {
+          "fanout": 36,
+          "delay_ns": 0.743,
+          "net": "VexRiscv_IMA_1/IBusCachedPlugin_cache/execute_to_memory_SHIFT_RIGHT_reg[29][1]"
+        },
+        {
+          "fanout": 30,
+          "delay_ns": 0.664,
+          "net": "VexRiscv_IMA_1/dataCache/IBusCachedPlugin_fetchPc_pcReg[28]_i_3__0_n_0"
+        }
+      ]
+    },
+    {
+      "source": "tag_mem_reg/CLKARDCLK",
+      "destination": "data_mem_reg_11/WEA[0]",
+      "slack_ns": -0.032,
+      "data_ns": 7.578,
+      "logic_ns": 3.493,
+      "route_ns": 4.085,
+      "route_percent": 53.904,
+      "max_data_fanout": 16,
+      "largest_route_segments": [
+        {
+          "fanout": 16,
+          "delay_ns": 0.963,
+          "net": "VexRiscv_IMA_1/IBusCachedPlugin_cache/data_mem_reg_31_0"
+        },
+        {
+          "fanout": 2,
+          "delay_ns": 0.953,
+          "net": "VexRiscv_IMA_1/IBusCachedPlugin_cache/DOADO[3]"
+        },
+        {
+          "fanout": 1,
+          "delay_ns": 0.864,
+          "net": "VexRiscv_IMA_1_n_975"
+        }
+      ]
+    },
+    {
+      "source": "tag_mem_reg/CLKARDCLK",
+      "destination": "data_mem_reg_15/WEA[0]",
+      "slack_ns": -0.021,
+      "data_ns": 7.566,
+      "logic_ns": 3.493,
+      "route_ns": 4.073,
+      "route_percent": 53.834,
+      "max_data_fanout": 16,
+      "largest_route_segments": [
+        {
+          "fanout": 16,
+          "delay_ns": 0.961,
+          "net": "VexRiscv_IMA_1/IBusCachedPlugin_cache/data_mem_reg_31_0"
+        },
+        {
+          "fanout": 2,
+          "delay_ns": 0.953,
+          "net": "VexRiscv_IMA_1/IBusCachedPlugin_cache/DOADO[3]"
+        },
+        {
+          "fanout": 1,
+          "delay_ns": 0.854,
+          "net": "VexRiscv_IMA_1_n_967"
+        }
+      ]
+    }
+  ],
+  "conclusion": "Routing contributes 53.834-62.097 percent. Worst path has 15 logic levels; other two share cache-control prefix and separate final LUT-to-BRAM nets. Fanout alone is not demonstrated as sole cause.",
+  "next_safe_offline": "Prepare one separate post-route placement-only physical optimization diagnostic from current routed DCP; verify supported command behavior and preserve complete RX macro/clocks/XDC/hold guards before submission. No retiming, RTL or constraint change.",
+  "hardware_access": false,
+  "timing_met": false
+}
