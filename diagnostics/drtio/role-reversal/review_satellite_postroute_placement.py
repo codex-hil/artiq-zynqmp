@@ -105,7 +105,7 @@ def review(collection, inputs):
     timing=dict(zip(['WNS','TNS','setup_failing','setup_total','WHS','THS','hold_failing','hold_total','WPWS','TPWS','pulse_failing','pulse_total'],values))
     checks=dict((name,int(count)) for name,count in re.findall(r'^\d+\. checking (\w+) \((\d+)\)',(a/'check_timing.rpt').read_text(),re.M))
     assert checks and checks['no_clock']==0 and checks['unconstrained_internal_endpoints']==0
-    for name in ['phys_opt_help.txt','physopt_placed.dcp','physopt_timing.rpt','physopt_drc.rpt','routed.dcp','routed_cdc.rpt','routed_exception_coverage.rpt','routed_exceptions_ignored.rpt','routed_utilization.rpt']:
+    for name in ['physopt_placed.dcp','physopt_timing.rpt','physopt_drc.rpt','routed.dcp','routed_cdc.rpt','routed_exception_coverage.rpt','routed_exceptions_ignored.rpt','routed_utilization.rpt']:
         assert (a/name).stat().st_size>0
     assert (a/'scope.txt').read_text().strip()=='ROUTED_DIAGNOSTIC_COPIES_ONLY_NO_BITSTREAM_NO_HARDWARE_NO_CDC_PHASE_SIGNOFF'
     return {'status':'POSTROUTE_PLACEMENT_DIAGNOSTIC_STRUCTURE_AND_ARTIFACT_REVIEW_PASS','job_id':job['id'],'fixture':binding['fixture'],

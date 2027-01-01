@@ -44,7 +44,8 @@ write_xdc -force $route_out/before.xdc
 report_drc -file $route_out/before_drc.rpt
 # Require a fully routed parent; retain installed command help for provenance.
 if {[report_route_status -boolean_check ROUTED_FULLY] != 1 || [report_route_status -boolean_check ERRORS_IN_ROUTES] != 0} {error "Parent is not cleanly fully routed"}
-redirect -file $route_out/phys_opt_help.txt {help phys_opt_design}
+# Help is retained in the canonical console log; no unsupported redirect wrapper.
+help phys_opt_design
 # Explicit option disables other default optimizations; no retiming requested.
 route_stage physopt {phys_opt_design -placement_opt}
 write_checkpoint -force $route_out/physopt_placed.dcp

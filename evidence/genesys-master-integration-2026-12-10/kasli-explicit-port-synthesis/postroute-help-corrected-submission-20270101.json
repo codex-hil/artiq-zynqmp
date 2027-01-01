@@ -1,0 +1,57 @@
+{
+  "fixture": "v1.1",
+  "parent_placement_job": "def4ca1483c540ca8bb4b231b0ab4faa",
+  "parent_placement_review_sha256": "64f5ddf5a0c017ce80840b9265bf0799b09034e8546524f53c931883cc5bd9ae",
+  "input_placed_dcp_sha256": "64043d4ce33f33cbbecaefcc9adc23fed60d667553d69c8d5586ed744fa76787",
+  "source_top_sha256": "97c86762c610a4553179251def7cb8e96d7f819a96240fdb104b26833e7359b2",
+  "helpers_exact_placement_procedures": true,
+  "helper_origin_script_sha256": "f2de10d794b5adf25bb913cbfaf637e64b080a7ded90a663bee7611dc8ebac98",
+  "native_route_flags_required": {
+    "ROUTED_FULLY": 1,
+    "ERRORS_IN_ROUTES": 0
+  },
+  "pre_route_timing": {
+    "WNS": -0.059,
+    "TNS": -0.112,
+    "setup_failing": 3.0,
+    "setup_total": 43397.0,
+    "WHS": 0.033,
+    "THS": 0.0,
+    "hold_failing": 0.0,
+    "hold_total": 43391.0,
+    "WPWS": 0.264,
+    "TPWS": 0.0,
+    "pulse_failing": 0.0,
+    "pulse_total": 17972.0
+  },
+  "open_gates": [
+    "CFGBVS/configuration_voltage",
+    "missing_IO_delays",
+    "CDC",
+    "physical_revision",
+    "phase/calibration"
+  ],
+  "documentation": [
+    "https://docs.amd.com/r/2025.2-English/ug835-vivado-tcl-commands/route_design",
+    "https://docs.amd.com/r/2025.2-English/ug835-vivado-tcl-commands/report_route_status"
+  ],
+  "hardware_access": false,
+  "scope": "ONE post-route placement-only optimization then route on copied routed parent; no explicit retiming/clock/source/constraints changes or HW. Preserve macro/clock/XDC/route/hold evidence.",
+  "reference_v11_route_job": "2460d859e37848c1ba76154dbc922f1f",
+  "reference_v11_route_review_sha256": "60e3eed066c50482c904d1b672093d6566e13cf4e2d75698f7ce14bd43ba8935",
+  "diagnostic_path_query_job": "e25c0a53ce8b4acf851c23a2c7540878",
+  "phys_opt_options": [
+    "-placement_opt"
+  ],
+  "retiming_enabled": false,
+  "v21_control_route_job": "24e1feb1c74148629aa928c99de4a17e",
+  "input_state": "fully_routed",
+  "failed_preoptimization_job": "1164f0fa49fa4e82b600250787778072",
+  "failure_reason": "Unsupported redirect wrapper before physopt; help now retained in console",
+  "failed_console_sha256": "e16447c78dd5878b2104e8c28489a46483343cd0cd56cd619ea139b106a53b6b",
+  "job_id": "0ab077bd79784b6bba1487f994b6b136",
+  "last_observed_state": "running",
+  "cpus": 4,
+  "memory_mib": 32768,
+  "seconds": 1800
+}
