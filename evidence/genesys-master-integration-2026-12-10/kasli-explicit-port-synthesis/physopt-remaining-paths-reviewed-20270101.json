@@ -1,0 +1,146 @@
+{
+  "status": "ROUTED_PATH_CENSUS_AND_UNUSED_OUTPUT_OBSERVATIONS_REVIEWED",
+  "job_id": "e25c0a53ce8b4acf851c23a2c7540878",
+  "fixture": "v1.1",
+  "input_hashes": {
+    "binding.json": "111bf7b18045942b5eee9efe1c373f2c736f19616ed4fe48c136d6375183fa3f",
+    "query.tcl": "038390e1633d96169575433c3e4142047e68f6d6f0d2e1582705bb650c3e70a2",
+    "routed.dcp": "64043d4ce33f33cbbecaefcc9adc23fed60d667553d69c8d5586ed744fa76787"
+  },
+  "artifact_hashes": {
+    "scope.txt": "7d05cfa3603485bf34c1fa67979e371f202a7373bac1d3c12d88b44d1dce2fb3",
+    "failing_setup_paths.tsv": "57206382392f01ec132364a095b7c32508e12edbb56d3ea4e2586cf3bb6385af",
+    "failing_setup_details.rpt": "3c2bdbd6e2a245ef57759c1f6458a87cbb93117e6df9c89aa995ef481eb91535",
+    "unused_net.tsv": "4a54d62a9d8701e6470c507f84bee892c1740ef4361fb75ec57d6c9f1c3ceae4"
+  },
+  "failing_setup_endpoints": 3,
+  "startpoint_counts": {
+    "VexRiscv_IMA_1/decode_to_execute_SRC2_CTRL_reg[1]/C": 1,
+    "tag_mem_reg/CLKARDCLK": 2
+  },
+  "failing_paths": [
+    [
+      "PATH",
+      "VexRiscv_IMA_1/decode_to_execute_SRC2_CTRL_reg[1]/C",
+      "VexRiscv_IMA_1/IBusCachedPlugin_predictor_history_reg_0/ADDRBWRADDR[5]",
+      "sys_clk",
+      "sys_clk",
+      "-0.059",
+      "8.000",
+      "7.282"
+    ],
+    [
+      "PATH",
+      "tag_mem_reg/CLKARDCLK",
+      "data_mem_reg_11/WEA[0]",
+      "sys_clk",
+      "sys_clk",
+      "-0.032",
+      "8.000",
+      "7.578"
+    ],
+    [
+      "PATH",
+      "tag_mem_reg/CLKARDCLK",
+      "data_mem_reg_15/WEA[0]",
+      "sys_clk",
+      "sys_clk",
+      "-0.021",
+      "8.000",
+      "7.566"
+    ]
+  ],
+  "RTSTAT10_net": "xilinxmultiregimpl56_regs1",
+  "net_segments": [
+    "xilinxmultiregimpl56_regs1"
+  ],
+  "sink_pins": [],
+  "top_ports": [],
+  "retained_sync_cells": {
+    "TARGET_DRIVER": [
+      "CELL",
+      "TARGET_DRIVER",
+      "xilinxmultiregimpl56_regs1_reg",
+      "FDRE",
+      "1",
+      "1",
+      "",
+      "SLICE_X11Y111",
+      "SLICEL.C5FF",
+      "1'b0"
+    ],
+    "PREVIOUS_STAGE": [
+      "CELL",
+      "PREVIOUS_STAGE",
+      "xilinxmultiregimpl56_regs0_reg",
+      "FDRE",
+      "1",
+      "1",
+      "true",
+      "SLICE_X11Y111",
+      "SLICEL.DFF",
+      "1'b0"
+    ]
+  },
+  "driver_d_to_previous_q_verified": true,
+  "output_value_inferred": false,
+  "warning_waived": false,
+  "accounting": {
+    "id": "e25c0a53ce8b4acf851c23a2c7540878",
+    "started": "2027-01-01T16:04:07.701150+00:00",
+    "ended": "2027-01-01T16:06:07.737448+00:00",
+    "elapsed_seconds": 120.03629561886191,
+    "exit_code": 0,
+    "error": null,
+    "process_cpu_seconds": 119.324844,
+    "largest_process_peak_rss_kib": 2109776,
+    "inputs": {
+      "binding.json": "111bf7b18045942b5eee9efe1c373f2c736f19616ed4fe48c136d6375183fa3f",
+      "query.tcl": "038390e1633d96169575433c3e4142047e68f6d6f0d2e1582705bb650c3e70a2",
+      "routed.dcp": "64043d4ce33f33cbbecaefcc9adc23fed60d667553d69c8d5586ed744fa76787"
+    },
+    "source_version": "d5035c0+physopt-routing-review",
+    "activity_description": "Read-only actual three remaining v11 SYS setup violations after controlled fanout/placement optimization; same qualified path/net query byteexact, cap100 and exact retained RTSTAT10 output graph. No optimization retry/source/clock/constraint/severity/bit/HW actions.",
+    "activity_category": "research",
+    "compiler_cpu_seconds": 119.453185,
+    "compiler_cpu_hours": 0.03318144027777778,
+    "compiler_memory_peak_bytes": 1598627840,
+    "compiler_accounting_scope": "Container cgroup, sampled after child exits before runner finalization",
+    "compiler_memory_events": {
+      "low": 0,
+      "high": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_kill": 0,
+      "oom_group_kill": 0
+    },
+    "container_exit_code": 0,
+    "engine_reported_oom": false,
+    "container_oom_killed": false,
+    "container_image": "7f5c8ab2b1ec25170030b9e832f6075a5a8e3d50ec69a47802f7f1644ba4bbbd",
+    "container_started": "2027-01-01T17:04:07.649160364+01:00",
+    "container_finished": "2027-01-01T17:06:07.747657688+01:00",
+    "cpu_seconds": 120.902416,
+    "cpu_hours": 0.03358400444444445,
+    "memory_peak_bytes": 1628475392.0,
+    "systemd": {
+      "RuntimeMaxUSec": "6min",
+      "Result": "success",
+      "ExecMainStatus": "0",
+      "ControlGroup": "",
+      "MemoryPeak": "1628475392",
+      "CPUUsageNSec": "120902416000",
+      "CPUQuotaPerSecUSec": "1s",
+      "MemoryMax": "8589934592",
+      "MemorySwapMax": "0",
+      "LoadState": "loaded",
+      "ActiveState": "active",
+      "SubState": "exited"
+    },
+    "execution_started": "2027-01-01T17:04:07.649160364+01:00",
+    "execution_ended": "2027-01-01T17:06:07.747657688+01:00"
+  },
+  "hardware_access": false,
+  "cdc_qualified": false,
+  "scope": "Actual routed negative setup census under existing constraints and bounded unused-output graph only. No path/clock exception, state value, alias or overall CDC/physical safety inference."
+}
