@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: LGPL-3.0-or-later
-"""Independent review of the explicitly bounded fanout/placement optimization trial."""
+"""Independent review of the post-route placement-only diagnostic trial."""
 import collections
 import hashlib
 import json
